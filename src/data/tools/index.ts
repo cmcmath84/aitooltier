@@ -66,6 +66,7 @@ import { sora } from "./sora";
 import { heygen } from "./heygen";
 import { klingAi } from "./kling-ai";
 import { veo } from "./veo";
+import { genie } from "./genie";
 import { luma } from "./luma";
 import { captionsAi } from "./captions-ai";
 import { opusClip } from "./opus-clip";
@@ -251,6 +252,7 @@ export const tools: ToolReview[] = [
   heygen,
   klingAi,
   veo,
+  genie,
   luma,
   captionsAi,
   opusClip,

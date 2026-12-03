@@ -3,9 +3,9 @@ import { ToolReview } from "@/lib/types";
 export const runway: ToolReview = {
   slug: "runway",
   name: "Runway",
-  tagline: "**Nov 11: Runway released Praxis-1, its 27B-parameter world action model for robots, as open weights under Apache 2.0 with inference and fine-tuning code, on GitHub and Hugging Face and with hosted inference on Reactor -- a robotics release, not a video product.****GWM Worlds 2 (research preview, 2026-09-03)**: real-time interactive worlds at 720p/24fps with 48 kHz generated audio, steered by text actions to any subject or the scene -- not in the product yet. Runway Gen-4.5 (shipped 2025-12-01) -- #1 on Artificial Analysis text-to-video leaderboard at 1,247 Elo. **GWM-1 (General World Model family) announced May 2026** for Worlds / Avatars / Robotics, built on Gen-4.5. Gen-4.5 also gained **native audio generation + native audio editing** (May 2026). Gen-4 Turbo supports native 4K. The most capable professional AI video generator available in 2026",
+  tagline: "Professional AI video generator and editing suite, now at runway.com. **Runway sells four personal plans: Free, Standard at $15, Pro at $35 and Max at $95 a month.** **Its apps now also run other companies' models, including Kling 4.0 and Seedance 2.5.** Its own main video model is still Gen-4.5.",
   category: "ai-video-generators",
-  url: "https://runwayml.com",
+  url: "https://runway.com",
 
   scores: {
     easeOfUse: 7,
@@ -20,38 +20,60 @@ export const runway: ToolReview = {
     {
       plan: "Free",
       price: "$0",
-      features: ["125 credits", "3 projects", "720p export", "Watermarked"],
+      features: ["125 credits, one time only", "A selection of models to test", "5GB storage"],
     },
     {
       plan: "Standard",
       price: "$15",
       period: "month",
-      features: ["625 credits/mo", "Unlimited projects", "4K upscale"],
+      features: ["$12/month billed yearly", "625 credits/mo, about 52 seconds of Gen-4.5", "All AI video and image models, no watermarks, 4K upscaling", "Up to 3 projects; credits do not roll over"],
     },
     {
       plan: "Pro",
       price: "$35",
       period: "month",
-      features: ["2,250 credits/mo", "No watermarks", "Custom models"],
+      features: ["$28/month billed yearly", "2,250 credits/mo, about 187 seconds of Gen-4.5", "Runway MCP, 1 custom voice clone, unlimited 4K video upscaling", "Up to 5 projects; credits do not roll over"],
+    },
+    {
+      plan: "Max",
+      price: "$95",
+      period: "month",
+      features: ["$76/month billed yearly", "9,500 credits/mo, about 791 seconds of Gen-4.5; unused credits roll over 1 month", "HDR, ProRes and image sequence output", "Up to 10 projects and 3 custom voice clones"],
+    },
+    {
+      plan: "Team (since 2026-09-04)",
+      price: "$69",
+      period: "seat/month",
+      features: ["$55/seat/month billed yearly", "6,900 credits per seat each month in one shared pool", "Up to nine people, 1TB of storage"],
     },
   ],
 
   pros: [
-    "Gen-4.5 holds #1 on Artificial Analysis text-to-video leaderboard (1,247 Elo as of 2026-04) -- ahead of Kling, Pika, Runway Gen-4, and Veo 3.0",
+    "Gen-4.5 was #1 on the Artificial Analysis text-to-video leaderboard (1,247 Elo as of 2026-04) -- ahead of Kling, Pika, Runway Gen-4, and Veo 3.0",
     "Gen-4 Turbo ships native 4K output (Gen-3 topped out at 720p native / 4K upscale)",
     "Full creative suite -- not just text-to-video but also inpainting, motion brush, image-to-video, video-to-video",
     "Motion and physics are substantially improved over Gen-3 -- fewer hand/face distortions",
     "The web editor is professional-grade with timeline, layers, masking",
-    "Available on all paid plans (Standard / Pro / Unlimited) -- Gen-4.5 isn't gated to top tier",
+    "Available on all paid plans (Standard / Pro / Max) -- Gen-4.5 isn't gated to top tier",
   ],
   cons: [
     "Credits still burn fast at premium resolutions -- a 4K Gen-4.5 clip can cost 100+ credits",
     "Generation times are longer at 4K; lower-resolution output is much faster",
-    "Free tier is still basically a demo -- 125 credits gets you maybe 2-3 clips",
+    "Free tier is still basically a demo -- 125 one-time credits is about 10 seconds of Gen-4.5 at 12 credits per second",
     "Generated videos max out at about 10 seconds before quality degrades, same as Gen-3",
     "Competition is closing -- Kling 3.0 and Veo 3.1 are both credible alternatives at similar price points",
   ],
   knownIssues: [
+    {
+      description: "Correction: Runway's plans and web address (checked 2026-12-03). This page listed only Free, Standard and Pro, and said Standard had unlimited projects. Runway's pricing page now shows Standard at $15 ($12 yearly) with up to 3 projects, Pro at $35 ($28 yearly) with up to 5, and Max at $95 ($76 yearly) with 9,500 credits. Free's 125 credits are one time only. A self-serve Team plan started on Sept 4, with 6,900 credits per seat. It costs $69 a seat per month, or $55 billed yearly. Runwayml.com now redirects to runway.com.",
+      source: "Runway pricing (runway.com/pricing) and changelog (runwayml.com/changelog, Sep 4, 2026) -- fetched 2026-12-03",
+      date: "2026-12-03",
+    },
+    {
+      description: "November additions: more outside models, and Praxis-1 on smaller machines (2026-11-12 to 2026-11-25, vendor-primary). Runway added Seedance 2.5 Flash (Nov 12), Kling 4.0 Image (Nov 17), Ideogram 4.6 (Nov 19) and Minimax H3 Image (Nov 20) to paid plans. On Nov 18 it added 3D model generation to Runway MCP for ChatGPT and Claude, and publishing to Google Display and Performance Max ads. On Nov 25 it said its robot model Praxis-1 runs on ExecuTorch 'up to 1.7x faster than our reference code' on NVIDIA H100 and A100 GPUs.",
+      source: "Runway changelog (runwayml.com/changelog) and runwayml.com/news/company-news/runway-meta-praxis-1-executorch (JSON-LD datePublished 2026-11-25) -- fetched 2026-12-03",
+      date: "2026-11-25",
+    },
     {
       description: "PRAXIS-1 RELEASED AS OPEN WEIGHTS UNDER APACHE 2.0 (2026-11-11, vendor-primary; supersedes the 'not released' status in the 9/30 entry below): 'Praxis-1, our state-of-the-art world action model, is now available to everyone with open weights under the Apache 2.0 license.' **What it is:** 'a 27B-parameter mixture-of-experts diffusion transformer that predicts video and actions together'. **Where:** 'available today on GitHub, on Hugging Face with native LeRobot support, and in vLLM-Omni, with hosted inference on Reactor', and Runway says you can also try it on Runway Dev. **Licence scope:** 'Everything you need to run and adapt it on your own hardware is released under Apache 2.0, including for commercial use. That covers the weights and the inference and fine-tuning code, with support for both full fine-tuning and LoRA.' **Hardware:** runs 'across NVIDIA hardware, from data center GPUs like H100 and B200, to workstation GPUs like RTX 5090 and RTX PRO 6000, to Jetson Thor on the robot itself'. **Vendor-reported results:** on NVIDIA's RoboLab-120 leaderboard 'Praxis-1 reaches 46.2% success across 1,200 episodes, compared with 42.9% for FLUX 3 Action, 36.8% for Cosmos3 Nano and 28.0% for pi0.5' ('Data as of November 2026'); fine-tuned on Google's RT-1 robot, which was not in its training data, it 'reaches 80.0% success on SimplerEnv, well above the original RT-1 policy at 52.4%'. The launch partners from September (Noble Machines, Standard Bots, Ultra) ran it on a legged humanoid, a six-axis industrial arm and a dual-arm warehouse robot. No price is given for the hosted inference. **What it means for this page:** nothing changes for Gen-4.5 users, plans or credits -- this is Runway's Robotics line, and it is the first Runway model anyone can download.",
       source: "Runway (runwayml.com/news/company-news/praxis-1-is-now-available, JSON-LD datePublished 2026-11-11T15:00Z, on-page 'November 11, 2026') -- fetched 2026-11-11",
@@ -113,12 +135,15 @@ export const runway: ToolReview = {
       date: "2026-04",
     },
   ],
-  bestFor: "Video creators, filmmakers, and agencies who need top AI video quality with the full creative suite (inpainting, motion brush, video-to-video). Gen-4.5 at #1 on the Artificial Analysis leaderboard makes it the benchmark pick for professional work in 2026.",
+  bestFor: "Video creators, filmmakers, and agencies who need top AI video quality with the full creative suite (inpainting, motion brush, video-to-video). Gen-4.5 was #1 on the Artificial Analysis leaderboard as of April 2026, and outside models such as Kling 4.0 and Seedance 2.5 are in the same app.",
   notFor: "Casual users or anyone on a tight budget. Credits disappear fast (especially at 4K), and the free tier barely lets you try it. For experimentation, Pika or Kling at similar price points are more forgiving.",
-  verdict: "Runway remains the professional-tier pick for AI video in 2026. Gen-4.5 (shipped 2025-12-01) holds #1 on Artificial Analysis's text-to-video leaderboard at 1,247 Elo, with native 4K via Gen-4 Turbo and meaningful improvements in motion and physics over Gen-3. The creative suite -- inpainting, motion brush, video-to-video -- is still the widest in the market. Downsides are unchanged from Gen-3: credits burn fast (worse at 4K), 10-second clip cap, competition from Kling 3.0 and Veo 3.1 is tightening. If you need the best available quality or the full creative toolset, Runway. If you're budget-conscious or experimenting, Pika or Kling first.",
+  verdict: "Runway remains the professional-tier pick for AI video in 2026. Gen-4.5 (shipped 2025-12-01) was #1 on Artificial Analysis's text-to-video leaderboard at 1,247 Elo as of April 2026, with native 4K via Gen-4 Turbo and meaningful improvements in motion and physics over Gen-3. The creative suite -- inpainting, motion brush, video-to-video -- is still the widest in the market. Downsides are unchanged from Gen-3: credits burn fast (worse at 4K), 10-second clip cap, competition from Kling 3.0 and Veo 3.1 is tightening. If you need the best available quality or the full creative toolset, Runway. If you're budget-conscious or experimenting, Pika or Kling first.",
 
-  lastReviewedDate: "2026-11-11",
+  lastReviewedDate: "2026-12-03",
   dataSources: [
+    { name: "Runway pricing (Free, Standard, Pro, Max)", url: "https://runway.com/pricing", dateAccessed: "2026-12-03" },
+    { name: "Runway product changelog (entries to Nov 20, 2026)", url: "https://runwayml.com/changelog", dateAccessed: "2026-12-03" },
+    { name: "Runway and Meta bring Praxis-1 to ExecuTorch (2026-11-25)", url: "https://runwayml.com/news/company-news/runway-meta-praxis-1-executorch", dateAccessed: "2026-12-03" },
     { name: "Runway: Praxis-1 is now available (2026-11-11) -- Apache 2.0 open weights, 27B MoE diffusion transformer, RoboLab-120 46.2%", url: "https://www.runwayml.com/news/company-news/praxis-1-is-now-available", dateAccessed: "2026-11-11" },
     { name: "Runway Research: Introducing Praxis-1 (2026-09-30) -- open-weight world action model for robots, early partners, public release in coming months", url: "https://runwayml.com/research/introducing-praxis-1", dateAccessed: "2026-10-02" },
     { name: "Runway Research: Introducing GWM Worlds 2 -- real-time 720p/24fps + 48kHz audio interactive worlds, WorldPrompt (2026-09-03)", url: "https://runwayml.com/research/introducing-gwm-worlds-2", dateAccessed: "2026-09-14" },
@@ -135,5 +160,5 @@ export const runway: ToolReview = {
   affiliateUrl: "https://runwayml.com",
   status: "active",
   metaTitle: "Runway Review 2026: Gen-4.5 Video, Praxis-1 Open Weights",
-  metaDescription: "Runway review. Gen-4.5 leads Artificial Analysis text-to-video at 1,247 Elo. Praxis-1, its robot model, shipped as Apache 2.0 open weights Nov 11, 2026. $15-$35/mo.",
+  metaDescription: "Runway review, December 2026. Gen-4.5 video plus outside models like Kling 4.0 and Seedance 2.5 in one app. Plans run from $15 to $95 a month.",
 };

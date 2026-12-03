@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const deepseek: ToolReview = {
   slug: "deepseek",
   name: "DeepSeek",
-  tagline: "**DeepSeek-V4.1-Flash-1017 (2026-10-17) replaced V4.1-Flash on the web, app and API at unchanged prices** (the deepseek-flash model name now serves it; MIT weights on Hugging Face), with higher scores and shorter outputs, and DeepSeek opened its in-house **Search and Fetch APIs at $0.75 per 1,000 calls per endpoint** -- server-side Search/Fetch calls through DeepSeek Harness, Claude Code and Codex were free until 2026-10-31 16:00 UTC (00:00 Beijing time on 11/01) and are now past their free period. Earlier: **DeepSeek-V4.1-Flash shipped 2026-09-10**: a 552B MoE on a new Causal Encoder-Decoder architecture (8B active for input, 16B for output), natively multimodal, MIT-licensed on HF, and priced BELOW the V4-Flash it replaces -- $0.15/$0.60 off-peak, $0.30/$1.20 peak per 1M, with cache-hit input cut to $0.003/$0.006. V4-Flash and V4-Flash-Vision-Exp are retired (aliases route to V4.1-Flash). DeepSeek said V4-Pro would be phased out on 9/14, then **reversed that four days later** -- V4-Pro stays on the API at unchanged $0.66/$1.98 off-peak, $1.32/$3.96 peak until V4.1-Pro lands. V4.1-Flash's vendor benchmarks beat V4-Pro (DeepSWE 74.2, Terminal-Bench 2.1 90.6, GPQA 90.9)",
+  tagline: "**Since 2026-11-18, DeepSeek no longer charges a fee for web searches its models run inside an API call.** You pay only for the result text as normal tokens. On 2026-11-13 it also opened the app features to developers, including search, file reading, URL reading, text to speech and speech to text.",
   category: "ai-local-models",
   url: "https://www.deepseek.com",
 
@@ -26,13 +26,24 @@ export const deepseek: ToolReview = {
       plan: "API -- V4.1-Flash (model name `deepseek-flash`, since 2026-09-10)",
       price: "$0.15/$0.60 off-peak, $0.30/$1.20 peak",
       period: "per 1M tokens input/output (peak/off-peak; new rates effective 04:00 UTC 2026-09-10)",
-      features: ["552B total MoE, Causal Encoder-Decoder: 8B active for input, 16B active for output", "1M context, 384K max output, native vision input (no separate Vision model any more)", "PRICE CUT vs the retired V4-Flash: input down ~32% ($0.22 -> $0.15 off-peak), output down ~9% ($0.66 -> $0.60), cache-hit input down ~57% ($0.007 -> $0.003)", "Still above the pre-August flat V4-Flash rate on output ($0.28 -> $0.60 off-peak) -- the 8/16 rise is only partly unwound", "Peak hours 01:00-04:00 and 06:00-10:00 UTC Mon-Fri; all other hours off-peak", "Cache-hit input $0.003 off-peak / $0.006 peak", "Legacy names deepseek-v4-flash and deepseek-v4-flash-vision-exp still accepted, served by V4.1-Flash at Flash prices", "Concurrency limit 2500", "Pay-as-you-go, no minimum"],
+      features: ["552B total MoE, Causal Encoder-Decoder: 8B active for input, 16B active for output", "1M context, 384K max output, native vision input (no separate Vision model any more)", "PRICE CUT vs the retired V4-Flash: input down ~32% ($0.22 -> $0.15 off-peak), output down ~9% ($0.66 -> $0.60), cache-hit input down ~57% ($0.007 -> $0.003)", "Still above the pre-August flat V4-Flash rate on output ($0.28 -> $0.60 off-peak) -- the 8/16 rise is only partly unwound", "Peak hours 01:00-04:00 and 06:00-10:00 UTC Mon-Fri, excluding Chinese public holidays; all other hours off-peak", "Cache-hit input $0.003 off-peak / $0.006 peak", "Legacy names deepseek-v4-flash and deepseek-v4-flash-vision-exp still accepted, served by V4.1-Flash at Flash prices", "Concurrency limit 2500", "Pay-as-you-go, no minimum"],
     },
     {
       plan: "API -- V4-Pro",
       price: "$0.66/$1.98 off-peak, $1.32/$3.96 peak",
       period: "per 1M tokens input/output (peak/off-peak since 2026-08-16)",
       features: ["1.6T total / 49B active MoE", "1M native context", "GA as DeepSeek-V4-Pro-0813 on 2026-08-13", "STILL SERVED AFTER 2026-09-14: DeepSeek announced on 9/10 that all deepseek-v4-pro requests would route to V4.1-Flash from 9/14, then reversed on the change log and rate card -- 'we have decided to continue providing API services for DeepSeek V4 Pro after September 14, 2026, with the billing method remaining unchanged'", "No vision input (V4.1-Flash has it; V4-Pro does not)", "Trails only Gemini 3.1 Pro on world knowledge benchmarks", "PRICING CHANGED 2026-08-16 16:00 UTC (EXECUTED, verified live 8/17): the $0.435/$0.87 standing rate is gone, replaced by peak/off-peak billing at $0.66/$1.98 off-peak and $1.32/$3.96 peak -- a rise at every hour, not a discount. Peak hours are 01:00-04:00 and 06:00-10:00 UTC. See knownIssues", "Still cheaper than Western frontier models, but the gap narrowed sharply on 8/16"],
+    },
+    {
+      plan: "API -- tools (search, files, voice)",
+      price: "$0.75",
+      period: "per 1,000 successful standalone Search or Fetch requests",
+      features: [
+        "Searches and page fetches that run inside a model call have no separate fee since 2026-11-18. Results are billed as model tokens",
+        "File parsing and OCR: $0.225 per 1,000 pages",
+        "Text to speech: $0.45 per 10,000 characters, now $0.225 for a limited time",
+        "Speech to text: $0.116 per hour of audio, now $0.058 for a limited time",
+      ],
     },
     {
       plan: "Self-hosted (open-source)",
@@ -42,25 +53,35 @@ export const deepseek: ToolReview = {
   ],
 
   pros: [
-    "Pricing is absurdly cheap compared to GPT-4 or Claude -- we're talking 90%+ savings on API calls",
-    "DeepSeek-R1 reasoning model genuinely competes with o1 and o3 on math and coding benchmarks",
+    "Very low API prices: deepseek-flash costs $0.15 input and $0.60 output per 1M tokens off-peak",
+    "Web search inside a model call has no separate fee since 2026-11-18, so a search app is cheap to build",
     "Fully open-source weights mean you can run it locally or fine-tune for your own use case",
     "130M+ users and growing fast, so the ecosystem and community support are solid",
   ],
   cons: [
     "Censorship on politically sensitive topics is real and unavoidable -- it's a Chinese company subject to PRC regulations",
-    "English output quality is good but noticeably behind Claude or GPT-4 for nuanced writing tasks",
+    "English output quality is good but noticeably behind Claude or ChatGPT for nuanced writing tasks",
     "Hallucinations on niche or domain-specific topics happen more often than with top-tier Western models",
     "Service reliability has been spotty during high-demand periods -- the free tier especially suffers from rate limiting",
   ],
   knownIssues: [
     {
-      description: "HARNESS SEARCH/FETCH BILLING: THE 'CURRENTLY FREE' SENTENCE IS GONE FROM THE RATE CARD (checked 2026-11-05, vendor-primary): the 11/02 check found DeepSeek still saying harness Search/Fetch calls 'are currently free of charge' beside the 11/01 Beijing-time billing start. On 2026-11-05 that sentence has been removed: the Search & Fetch section now reads only 'Search and Fetch are standalone APIs billed per request' at **$0.75 per 1,000 successful requests** each, and the deduction rules say 'Search and Fetch are charged per successful request at the rates above'. No reversal was posted -- the change log's newest entry is still 2026-10-17 -- so treat the free period as ended. Token prices on the same card are unchanged: deepseek-flash (V4.1-Flash-1017) $0.003 / $0.15 / $0.60 off-peak and $0.006 / $0.30 / $1.20 peak; deepseek-v4-pro (V4-Pro-0813) $0.022 / $0.66 / $1.98 off-peak and $0.044 / $1.32 / $3.96 peak per 1M (cache hit / cache miss / output); peak hours 01:00-04:00 and 06:00-10:00 UTC, Monday to Friday.",
+      description: "Searches inside a model call no longer cost extra (2026-11-18). From 12:00 Beijing time on November 18, DeepSeek stopped charging per search for web searches and page fetches that the server runs while you call a model. The results are added to the model context and billed as tokens. The standalone Search and Fetch APIs still cost $0.75 per 1,000 successful requests each. This replaces the per-call fee that began on November 1. Model token prices did not change.",
+      source: "DeepSeek API docs (api-docs.deepseek.com/quick_start/pricing) -- fetched 2026-12-03",
+      date: "2026-11-18",
+    },
+    {
+      description: "DeepSeek opened its app features to developers (2026-11-13). The deepseek-flash model now supports web search, deep thinking search, file input, URL reading and a safety check in the Messages, Responses and Chat Completions APIs. Search, Fetch, OCR, speech to text and text to speech are also separate APIs. File parsing and OCR cost $0.225 per 1,000 pages. Text to speech lists at $0.45 per 10,000 characters and speech to text at $0.116 per hour, both half price for a limited time. DeepSeek says public-facing apps must turn on the safety checks. It also open-sourced a demo chat app.",
+      source: "DeepSeek (api-docs.deepseek.com/updates, entry dated 2026-11-13; api-docs.deepseek.com/news/news261113; api-docs.deepseek.com/quick_start/pricing) -- fetched 2026-12-03",
+      date: "2026-11-13",
+    },
+    {
+      description: "**Superseded on 2026-11-18: see the top entry.** HARNESS SEARCH/FETCH BILLING: THE 'CURRENTLY FREE' SENTENCE IS GONE FROM THE RATE CARD (checked 2026-11-05, vendor-primary): the 11/02 check found DeepSeek still saying harness Search/Fetch calls 'are currently free of charge' beside the 11/01 Beijing-time billing start. On 2026-11-05 that sentence has been removed: the Search & Fetch section now reads only 'Search and Fetch are standalone APIs billed per request' at **$0.75 per 1,000 successful requests** each, and the deduction rules say 'Search and Fetch are charged per successful request at the rates above'. No reversal was posted -- the change log's newest entry is still 2026-10-17 -- so treat the free period as ended. Token prices on the same card are unchanged: deepseek-flash (V4.1-Flash-1017) $0.003 / $0.15 / $0.60 off-peak and $0.006 / $0.30 / $1.20 peak; deepseek-v4-pro (V4-Pro-0813) $0.022 / $0.66 / $1.98 off-peak and $0.044 / $1.32 / $3.96 peak per 1M (cache hit / cache miss / output); peak hours 01:00-04:00 and 06:00-10:00 UTC, Monday to Friday.",
       source: "DeepSeek (api-docs.deepseek.com/quick_start/pricing and /updates, rendered via Firecrawl 2026-11-05)",
       date: "2026-11-05",
     },
     {
-      description: "HARNESS SEARCH/FETCH CALLS: THE FREE PERIOD HAS ENDED (start time 2026-11-01 00:00 Beijing = 2026-10-31 16:00 UTC, vendor-primary): the rate card now gives the start in Beijing time: 'when you use the DeepSeek API through DeepSeek Harness, Claude Code, or Codex, server-side tool calls already hit the Search and Fetch APIs. These calls are currently free of charge; per-request billing starts at 00:00 Beijing time on November 1, 2026.' That moment has passed, so by DeepSeek's own schedule those calls now bill at the standalone rates -- **Search $0.75 and Fetch $0.75 per 1,000 successful requests**. On 11/02 the sentence still read 'currently free of charge'; by 11/05 DeepSeek had removed it and the card lists only per-request billing (see the 2026-11-05 entry). Token prices are unchanged: deepseek-flash (V4.1-Flash-1017) $0.15 / $0.30 cache-miss input and $0.60 / $1.20 output per 1M off-peak / peak, deepseek-v4-pro (V4-Pro-0813) $0.66 / $1.32 and $1.98 / $3.96; peak hours are 01:00-04:00 and 06:00-10:00 UTC on weekdays. The change log's newest entry is still 2026-10-17.",
+      description: "**Superseded on 2026-11-18: see the top entry.** HARNESS SEARCH/FETCH CALLS: THE FREE PERIOD HAS ENDED (start time 2026-11-01 00:00 Beijing = 2026-10-31 16:00 UTC, vendor-primary): the rate card now gives the start in Beijing time: 'when you use the DeepSeek API through DeepSeek Harness, Claude Code, or Codex, server-side tool calls already hit the Search and Fetch APIs. These calls are currently free of charge; per-request billing starts at 00:00 Beijing time on November 1, 2026.' That moment has passed, so by DeepSeek's own schedule those calls now bill at the standalone rates -- **Search $0.75 and Fetch $0.75 per 1,000 successful requests**. On 11/02 the sentence still read 'currently free of charge'; by 11/05 DeepSeek had removed it and the card lists only per-request billing (see the 2026-11-05 entry). Token prices are unchanged: deepseek-flash (V4.1-Flash-1017) $0.15 / $0.30 cache-miss input and $0.60 / $1.20 output per 1M off-peak / peak, deepseek-v4-pro (V4-Pro-0813) $0.66 / $1.32 and $1.98 / $3.96; peak hours are 01:00-04:00 and 06:00-10:00 UTC on weekdays. The change log's newest entry is still 2026-10-17.",
       source: "DeepSeek API docs (api-docs.deepseek.com/quick_start/pricing and /updates, both via Firecrawl), fetched 2026-11-02",
       date: "2026-11-01",
     },
@@ -140,12 +161,15 @@ export const deepseek: ToolReview = {
       date: "2026-02",
     },
   ],
-  bestFor: "Developers and teams who need strong reasoning and coding capabilities on a budget. If you're building AI features and can't justify GPT-4 API costs, DeepSeek is the obvious first stop.",
+  bestFor: "Developers and teams who need strong reasoning and coding capabilities on a budget. It also suits developers who want built-in web search, file reading and voice from one low-cost API.",
   notFor: "Anyone working on content that touches geopolitical topics, or teams that need guaranteed uptime and enterprise SLAs. Also not ideal if your primary use case is creative English writing.",
-  verdict: "DeepSeek is the real deal when it comes to bang-for-your-buck AI. The reasoning capabilities are legitimately impressive, and the open-source angle gives it a flexibility that closed models can't match. The censorship limitations are a dealbreaker for some use cases, and the writing quality trails behind Claude and GPT-4. But for coding, math, and analytical tasks? It's hard to argue with near-frontier performance at a fraction of the cost.",
+  verdict: "DeepSeek is the real deal when it comes to bang-for-your-buck AI. The reasoning capabilities are legitimately impressive, and the open-source angle gives it a flexibility that closed models can't match. The censorship limitations are a dealbreaker for some use cases, and the writing quality trails behind Claude and ChatGPT. But for coding, math, and analytical tasks? It's hard to argue with near-frontier performance at a fraction of the cost.",
 
-  lastReviewedDate: "2026-11-05",
+  lastReviewedDate: "2026-12-03",
   dataSources: [
+    { name: "DeepSeek API Docs: Models & Pricing (tool-call fee removed 2026-11-18; OCR, TTS and ASR prices)", url: "https://api-docs.deepseek.com/quick_start/pricing", dateAccessed: "2026-12-03" },
+    { name: "DeepSeek API Change Log (2026-11-13 entry)", url: "https://api-docs.deepseek.com/updates", dateAccessed: "2026-12-03" },
+    { name: "DeepSeek News: application APIs (2026-11-13)", url: "https://api-docs.deepseek.com/news/news261113", dateAccessed: "2026-12-03" },
     { name: "DeepSeek API Docs: Models & Pricing -- harness free-period sentence removed, Search/Fetch $0.75 per 1,000 requests", url: "https://api-docs.deepseek.com/quick_start/pricing", dateAccessed: "2026-11-05" },
     { name: "DeepSeek API docs: Models and Pricing -- Search/Fetch $0.75 per 1K; harness calls billed from 00:00 Beijing time 2026-11-01", url: "https://api-docs.deepseek.com/quick_start/pricing", dateAccessed: "2026-11-02" },
     { name: "DeepSeek News: DeepSeek-V4.1-Flash-1017 (2026-10-17)", url: "https://api-docs.deepseek.com/news/news261017", dateAccessed: "2026-10-17" },
@@ -216,6 +240,6 @@ export const deepseek: ToolReview = {
     tone: "Direct and technical. DeepSeek's chat models give compact, math- and code-first answers and are noticeably less chatty than Claude or ChatGPT. When asked to reason, they expose a lot of visible thinking.",
     quirks: "Refusal patterns differ from Western models -- more permissive on many technical and gray-area prompts, more cautious on China-specific political questions. Community-tuned variants exist with different system prompts and guardrails.",
   },
-  metaTitle: "DeepSeek Review 2026: V4.1-Flash-1017 Update, $0.75 Search and Fetch API, V4-Pro Stays",
-  metaDescription: "DeepSeek review. V4.1-Flash-1017 (Oct 17, 2026) replaced V4.1-Flash at unchanged prices ($0.15/$0.60 off-peak, $0.30/$1.20 peak per 1M) with higher scores and shorter outputs; new Search and Fetch APIs cost $0.75 per 1,000 calls. MIT weights, V4-Pro still on the API.",
+  metaTitle: "DeepSeek Review 2026: Prices, App APIs and Open Weights",
+  metaDescription: "DeepSeek review: V4.1-Flash costs $0.15/$0.60 per 1M off-peak. Web search inside model calls has no separate fee since Nov 18, 2026. New file and voice APIs.",
 };

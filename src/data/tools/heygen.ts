@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const heygen: ToolReview = {
   slug: "heygen",
   name: "HeyGen",
-  tagline: "**Nov 2026: HeyGen now ships its own models -- HeyGen Video (2026-09-30) and HeyGen Voice (2026-10-09) -- and Creator and Pro credits now roll over, with Creator $29, Pro $49+ and Business $149 unchanged.** AI avatar videos for marketing and sales -- like Synthesia but with better lip-sync and more personality",
+  tagline: "**HeyGen released Avatar 6, its newest talking-avatar model, in November 2026, and every plan can use some of it.** HeyGen makes videos with AI presenters for marketing, sales and training. Plans are Free, Creator $29, Pro from $49 and Business $149 a month.",
   category: "ai-video-generators",
   url: "https://heygen.com",
 
@@ -23,7 +23,7 @@ export const heygen: ToolReview = {
       features: [
         "Up to 3 videos a month, watermarked (help center: 1 to 3 depending on region); no monthly credits",
         "Videos up to 1 minute each",
-        "One custom video avatar plus stock presenters",
+        "One custom video avatar plus stock presenters; limited trial access to Avatar 6 and Video Agent",
         "For learning / exploring HeyGen",
       ],
     },
@@ -34,7 +34,8 @@ export const heygen: ToolReview = {
       features: [
         "600 credits/month; credits roll over one month",
         "No watermark, 1080p export",
-        "Instant avatar (your own clone); Avatar V with limited usage",
+        "Avatar 6 Turbo, plus a custom avatar with your own voice and likeness",
+        "$24/month if you pay yearly",
         "Cannot buy add-on credits -- upgrade to Pro to scale",
       ],
     },
@@ -44,7 +45,7 @@ export const heygen: ToolReview = {
       period: "month",
       features: [
         "1,000 to 100,000 credits/month (tiered), with rollover",
-        "All avatars + Avatar V",
+        "Avatar 6 Pro, Cinematic Avatars and 1 Professional Voice Clone at no extra cost",
         "4K export, videos up to 30 minutes",
         "Seedance 2.5, VEO 3.1 and Nano Banana inside HeyGen",
         "Faster processing",
@@ -58,6 +59,7 @@ export const heygen: ToolReview = {
       features: [
         "1,500 credits/month base (first seat)",
         "$20/month per additional seat",
+        "5 custom video avatars with Avatar 6 Pro",
         "Add-on credits $0.05 each (100-credit blocks, $5 min) + auto-reload",
         "Team controls, SAML/SSO, brand kit; videos up to 60 minutes",
       ],
@@ -83,10 +85,20 @@ export const heygen: ToolReview = {
   cons: [
     "Credit math is opaque -- a minute of finished video can eat several credits, so the 600-credit Creator plan goes faster than the number suggests",
     "The Creator $29 -> Pro $49 -> Business $149 ladder climbs fast once you need real volume or multiple seats",
-    "Avatar gestures and body movement still look robotic, especially during longer monologues",
+    "Avatar gestures and body movement looked robotic in our earlier testing, especially in longer monologues; we have not re-tested with Avatar 6",
     "Rendering can be slow -- complex videos with multiple scenes regularly take 15-20 minutes",
   ],
   knownIssues: [
+    {
+      description: "HeyGen released Avatar 6, its newest talking-avatar model. Its technical report is dated November 17. From one photo, plus an optional short recording, it copies how a person looks, talks and moves, at up to 2K and with no length limit in the model. HeyGen says it ranks first against nine commercial avatar products, but that is HeyGen's own test. The Free plan gets limited trial access. Creator gets Avatar 6 Turbo, and Pro and Business get Avatar 6 Pro. Avatar 6 videos can run 1 minute on Free and 30 minutes on paid plans. Plan prices did not change. Avatar 6 joined the developer docs on November 27.",
+      source: "HeyGen Research: Avatar 6 Technical Report (2026-11-17), heygen.com/pricing, HeyGen developer changelog feed (2026-11-27)",
+      date: "2026-11-17",
+    },
+    {
+      description: "HeyGen Voice Turbo is no longer simply free to try. The October offer ran through November 30. HeyGen updated its page that day: the first three generations are now free. After that, Turbo costs $4 per 1 million characters and the full HeyGen Voice costs $15 per 1 million characters. A December 3 changelog entry adds that the free model has a total limit per workspace, and then returns a payment error. Professional voice clones still need the full HeyGen Voice model.",
+      source: "HeyGen blog: HeyGen Voice Turbo (heygen.com/blog/heygen-voice-turbo, updated 2026-11-30), HeyGen developer changelog feed (2026-12-03)",
+      date: "2026-11-30",
+    },
     {
       description: "CORRECTION (2026-11-05): this page listed 'API access' as a Pro plan feature. HeyGen's help center says its credit-based Avatar and Video subscriptions 'are separate from API credits (pay-as-you-go) and LiveAvatar plans', and the pricing page links API pricing separately. Pro now lists API billing as separate.",
       source: "HeyGen help center: credit-based pricing plans (help.heygen.com/en/articles/15125761), heygen.com/pricing (vendor-primary)",
@@ -98,7 +110,7 @@ export const heygen: ToolReview = {
       date: "2026-11-05",
     },
     {
-      description: "PRODUCT: HEYGEN VOICE, VOICE TURBO, VOICE MIRRORING (2026-10-09 to 2026-10-28, vendor-primary): HeyGen's October update: 'On October 9, we launched' HeyGen Voice, its in-house voice model, which HeyGen says debuted at #1 on the Artificial Analysis leaderboard (HeyGen's claim, not checked here). Professional Voice Clone is 'a paid add-on launched alongside HeyGen Voice'. HeyGen Voice Turbo (2026-10-21) 'is a lower-cost, lower-latency mode of HeyGen Voice through the API', and 'The Turbo endpoint is free to try through November 30 on shared capacity'. Voice Mirroring (2026-10-28) is speech-to-speech that keeps the original delivery. LiveAvatar added 30 public avatars on 2026-10-07.",
+      description: "PRODUCT: HEYGEN VOICE, VOICE TURBO, VOICE MIRRORING (2026-10-09 to 2026-10-28, vendor-primary): HeyGen's October update: 'On October 9, we launched' HeyGen Voice, its in-house voice model, which HeyGen says debuted at #1 on the Artificial Analysis leaderboard (HeyGen's claim, not checked here). Professional Voice Clone was launched as a paid add-on; the Pro plan now includes one. HeyGen Voice Turbo (2026-10-21) 'is a lower-cost, lower-latency mode of HeyGen Voice through the API', and HeyGen said it would be free to try through November 30 (see the November 30 entry above). Voice Mirroring (2026-10-28) is speech-to-speech that keeps the original delivery. LiveAvatar added 30 public avatars on 2026-10-07.",
       source: "HeyGen blog: What's new at HeyGen, October 2026 (heygen.com/blog/heygen-october-2026-release), vendor-primary",
       date: "2026-10-28",
     },
@@ -139,19 +151,23 @@ export const heygen: ToolReview = {
   verdict:
     "HeyGen edges out Synthesia on lip-sync quality and the Instant Avatar feature is a genuine differentiator for personal branding. The video translation is also a strong unique feature. But the credit-based pricing is frustrating -- you'll burn through your monthly allotment faster than expected, and the Business plan is expensive for what you get. Best for teams doing high-volume personalized video outreach where the per-video time savings justify the cost.",
 
-  lastReviewedDate: "2026-11-05",
+  lastReviewedDate: "2026-12-03",
   dataSources: [
-    { name: "HeyGen blog: What's new at HeyGen, October 2026", url: "https://www.heygen.com/blog/heygen-october-2026-release", dateAccessed: "2026-11-05" },
-    { name: "HeyGen help center: credit-based pricing plans explained", url: "https://help.heygen.com/en/articles/15125761-heygen-credit-based-pricing-plans-explained", dateAccessed: "2026-11-05" },
+    { name: "HeyGen Research: Avatar 6 Technical Report (2026-11-17)", url: "https://www.heygen.com/research/avatar-6-model", dateAccessed: "2026-12-03" },
+    { name: "HeyGen: Avatar 6 model page", url: "https://www.heygen.com/models/heygen-avatar-6", dateAccessed: "2026-12-03" },
+    { name: "HeyGen blog: HeyGen Voice Turbo (updated 2026-11-30)", url: "https://www.heygen.com/blog/heygen-voice-turbo", dateAccessed: "2026-12-03" },
+    { name: "HeyGen developer changelog feed", url: "https://developers.heygen.com/changelog/rss.xml", dateAccessed: "2026-12-03" },
+    { name: "HeyGen pricing page", url: "https://www.heygen.com/pricing", dateAccessed: "2026-12-03" },
+    { name: "HeyGen help center: credit-based pricing plans explained", url: "https://help.heygen.com/en/articles/15125761-heygen-credit-based-pricing-plans-explained", dateAccessed: "2026-12-03" },
+    { name: "HeyGen blog: What's new at HeyGen, October 2026", url: "https://www.heygen.com/blog/heygen-october-2026-release", dateAccessed: "2026-12-03" },
     { name: "HeyGen: Announcing Avatar V (2026-05-04)", url: "https://www.heygen.com/blog/announcing-avatar-v", dateAccessed: "2026-05-13" },
     { name: "HeyGen blog: product updates", url: "https://www.heygen.com/blog/category/product-updates", dateAccessed: "2026-11-05" },
-    { name: "HeyGen pricing page", url: "https://www.heygen.com/pricing", dateAccessed: "2026-11-05" },
     { name: "G2 Reviews", dateAccessed: "2026-04-18" },
     { name: "Reddit r/heygen", dateAccessed: "2026-04-18" },
   ],
   affiliateUrl: "https://heygen.com",
   status: "active",
-  metaTitle: "HeyGen Review 2026: AI Video Avatars With Best-in-Class Lip Sync",
+  metaTitle: "HeyGen Review Dec 2026: Avatar 6, Voice and Pricing",
   metaDescription:
-    "HeyGen review (Nov 2026). AI avatar videos with top lip-sync, instant cloning, video translation, Avatar V, plus in-house HeyGen Video and HeyGen Voice models. Credit-based: Creator $29, Pro $49+, Business $149. Scores + pricing.",
+    "HeyGen review (Dec 2026). AI avatar videos with the new Avatar 6 model, voice cloning and translation. Free, Creator $29, Pro $49+, Business $149.",
 };

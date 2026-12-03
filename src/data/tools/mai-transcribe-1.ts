@@ -2,8 +2,8 @@ import { ToolReview } from "@/lib/types";
 
 export const maiTranscribe1: ToolReview = {
   slug: "mai-transcribe-1",
-  name: "Microsoft MAI-Transcribe-1.5",
-  tagline: "Microsoft's in-house speech-recognition line. **MAI-Transcribe-2-Streaming launched 2026-10-01 -- Microsoft's first real-time streaming transcription model, ranked No. 1 on Artificial Analysis for both final and partial transcripts, 60 languages with continuous language detection, first partial hypotheses just over 100 ms after audio arrives, at an introductory $0.54 per hour of audio through the end of 2026.** It sits beside the batch **MAI-Transcribe-2 (2026-09-03, $0.10 per hour)**, which superseded the 1.5 model this page was built on: diarization, configurable styles, word-level timestamps, No. 1 on FLEURS across 60 languages. Microsoft pairs the streaming model with the new MAI-Voice-2.1-Flash for voice agents.",
+  name: "Microsoft MAI-Transcribe-2",
+  tagline: "**MAI-Transcribe-2 turns recorded speech into text for $0.10 per hour of audio, but that is a promotional price that ends on December 31, 2026.** The live version, MAI-Transcribe-2-Streaming, costs $0.54 per hour until the end of 2026. Both handle 60 languages, and doctors already use the model through Dragon Copilot.",
   category: "ai-business-productivity",
   url: "https://microsoft.ai/news/state-of-the-art-speech-recognition-with-mai-transcribe-1/",
 
@@ -18,6 +18,17 @@ export const maiTranscribe1: ToolReview = {
   hasFreeTier: true,
   pricing: [
     {
+      plan: "MAI-Transcribe-2 (launched 2026-09-03)",
+      price: "$0.10",
+      period: "per hour of audio -- promotional price until 2026-12-31",
+      features: [
+        "Azure's price page says: 'Limited-time promotional offer till 12/31/2026'. The price after that is not published",
+        "60 languages, speaker labels, word-level timestamps and adjustable transcript styles",
+        "Available through Microsoft Foundry, OpenRouter and MAI Labs (free to try, personal use only)",
+        "No. 1 on the FLEURS benchmark at launch, with a 5.2% average word error rate across 60 languages (Microsoft)",
+      ],
+    },
+    {
       plan: "MAI-Transcribe-2-Streaming (launched 2026-10-01)",
       price: "$0.54",
       period: "per hour of audio -- introductory price through the end of 2026",
@@ -31,8 +42,8 @@ export const maiTranscribe1: ToolReview = {
     },
     {
       plan: "MAI-Transcribe-1.5 (Azure Foundry, launched 2026-06-02)",
-      price: "Not disclosed",
-      period: "per hour of audio",
+      price: "$0.36",
+      period: "per hour of audio (Azure Speech price page, checked 2026-12-03)",
       features: [
         "43 supported languages (up from 25)",
         "Best-in-class FLEURS WER; #3 on Artificial Analysis at 2.4% WER",
@@ -49,33 +60,43 @@ export const maiTranscribe1: ToolReview = {
         "25 supported languages",
         "~3.8% average WER across FLEURS benchmark",
         "2.5x faster than Azure Fast transcription",
-        "Reference price point for the 1.5 generation pending vendor disclosure",
       ],
     },
     {
-      plan: "MAI Playground (Free preview)",
+      plan: "MAI Labs (free to try, limited preview)",
       price: "$0",
       features: [
-        "US-only web playground for testing",
-        "Rate-limited preview",
-        "Evaluation only -- no commercial use",
+        "Formerly MAI Playground",
+        "For personal, non-commercial use only; you must be 18 or older",
       ],
     },
   ],
 
   pros: [
-    "#1 on FLEURS WER overall is a genuinely significant benchmark result -- beats Whisper-large-v3, ElevenLabs Scribe v2, OpenAI gpt-4o-transcribe, and Gemini 3.1 Flash-Lite per Microsoft's published comparisons. Expect third-party verification through Q2 2026",
+    "Accurate. Microsoft says MAI-Transcribe-2 ranked No. 1 on FLEURS across 60 languages at launch, ahead of Gemini 3.5 Transcribe, GPT-Transcribe, Whisper V3-Large and Scribe v2",
+    "Fast. Microsoft's model page says it turns one hour of audio into text in about 10 seconds",
     "Handles noise, overlapping speech, and accented / code-switched audio noticeably better than Whisper in Microsoft's published evaluations -- the real-world robustness story matters more than the headline WER for meeting transcription and IVR workflows",
-    "Pricing at $0.36/hour of audio is competitive with Whisper-as-a-service pricing on most providers and substantially cheaper than ElevenLabs Scribe v2 for high-volume use cases",
-    "25 language support with #1 WER in 11 top languages means this is a real global product, not just an English-first model with a long tail of poorly-supported locales",
+    "Very cheap through the end of 2026: $0.10 per hour of audio for MAI-Transcribe-2, compared with $0.36 for MAI-Transcribe-1.5",
+    "Already used at scale: Microsoft says Dragon Copilot Transcribe, built on MAI-Transcribe-2, handles 10 million patient visits a month",
   ],
   cons: [
+    "Both low prices are temporary. The $0.10 batch price and the $0.54 streaming price run only through the end of 2026, and Microsoft has not published what comes next",
     "Competes with the raw-model tier (Whisper, gpt-4o-transcribe, Scribe v2, Gemini Flash-Lite) -- NOT with meeting apps like Otter, Fireflies, or Descript, which sit higher in the stack and would likely adopt MAI-Transcribe-1 as a backend option rather than compete with it. If you want a meeting UX, stay with your current app",
-    "Foundry-only at launch means you need an Azure account and engineering work. No consumer-facing UI. Otter.ai, Fireflies, and Descript remain the right answer for end-user transcription workflows",
-    "Microsoft's published benchmarks are self-reported. Independent FLEURS-leaderboard confirmation is still pending -- third-party verification typically lags announcement by 4-8 weeks",
-    "MAI Playground access is US-only during public preview. International evaluators must use the API",
+    "Built for developers. You call it through Microsoft Foundry or OpenRouter, so expect some engineering work. Otter.ai, Fireflies, and Descript remain the right answer for end-user transcription",
+    "The FLEURS numbers come from Microsoft's own tests",
+    "The free MAI Labs site is for personal, non-commercial use only, so you cannot use it for school or work",
   ],
   knownIssues: [
+    {
+      description: "Correction (checked 2026-12-03): the $0.10 price is temporary. This page listed MAI-Transcribe-2 at a plain $0.10 per hour of audio. Microsoft's launch post calls it 'a limited-time offer until the end of the year', and Azure's price page says the promotion runs until 12/31/2026. Microsoft has not published the price after that. This page also said the MAI-Transcribe-1.5 price was not disclosed. Azure lists it at $0.36 per hour. MAI-Transcribe-2-Streaming is still $0.54 per hour, and that price is also promised only through the end of 2026.",
+      source: "Azure Speech pricing page; microsoft.ai/models/mai-transcribe-2/; MAI-Transcribe-2 launch post (2026-09-03); streaming post (2026-10-01) -- all fetched 2026-12-03",
+      date: "2026-12-03",
+    },
+    {
+      description: "Dragon Copilot now runs on MAI-Transcribe-2. At Ignite on November 17, 2026, Microsoft announced Dragon Copilot Transcribe, a medical version built on MAI-Transcribe-2. Microsoft says it now handles every doctor and patient conversation in Dragon Copilot, about 10 million visits a month. It says errors in visits with more than one language were cut in half. There was no new general transcription model at Ignite. Microsoft's web test site, MAI Playground, is now called MAI Labs and is limited to personal, non-commercial use.",
+      source: "Microsoft AI: Microsoft Ignite 2026 (microsoft.ai/news/microsoft-ignite-2026/, 2026-11-17); microsoft.ai/models/mai-transcribe-2/ (fetched 2026-12-03)",
+      date: "2026-11-17",
+    },
     {
       description: "MAI-TRANSCRIBE-2-STREAMING -- MICROSOFT'S FIRST STREAMING ASR, NO. 1 ON ARTIFICIAL ANALYSIS FOR PARTIALS AND FINALS, $0.54 PER HOUR INTRO (2026-10-01, vendor-primary): Microsoft AI launched **MAI-Transcribe-2-Streaming**, which 'delivers low-latency, real-time transcripts in 60 languages, all while supporting automatic, continuous language detection'. **Leaderboard claim, as a dated snapshot:** 'It ranks no. 1 for accuracy for both final and partial transcripts on Artificial Analysis', and on the accuracy-versus-latency evaluation Microsoft says it 'sit[s] on the Pareto frontier'. **Mechanics:** rather than waiting for the speaker to finish, it 'produces its first hypotheses (known as partials) in just over 100ms of receiving audio', revises them, and commits a stable transcript; Microsoft's internal evaluation says words appear 'in the transcript 2x faster than with our closest competitor' for dictation and subtitling, and voice agents 'can start reasoning or calling tools mid-sentence'. **Price: 'available at an introductory price of $0.54 per hour of audio through the end of the year'** -- a dated flip (post-2026 rate unstated) and 5.4x the batch MAI-Transcribe-2 rate of $0.10/hr recorded below. **Launched alongside MAI-Voice-2.1 ($22 per 1M characters, 23 languages / 26 locales, one voice across languages with a native accent) and MAI-Voice-2.1-Flash ($15 per 1M characters, 45 s of audio at 150 ms end-to-end latency)**, which Microsoft positions as the other half of a voice-agent loop; a 'Chatter' demo in the MAI Playground shows them together. The voice models are on OpenRouter; the post's distribution list for all three was cut off in our extract, so Azure Foundry availability is assumed from the Transcribe-2 precedent rather than verified. Comparison for this page: Grok Voice Transcribe 2.0 is $0.10/$0.20 per hour (streaming), Gemini 3.5 Transcribe about $0.005/min ($0.30/hr) -- so $0.54/hr is a premium streaming price justified by the accuracy claim, not a price lead.",
       source: "Microsoft AI (microsoft.ai/news/our-first-streaming-transcription-model/, JSON-LD datePublished 2026-10-01T16:00Z; listed first on microsoft.ai/blog/ via Firecrawl) -- fetched 2026-10-02 via curl with browser UA",
@@ -103,13 +124,16 @@ export const maiTranscribe1: ToolReview = {
     },
   ],
   bestFor: "Developers and enterprises who need best-in-class multilingual speech-to-text for high-volume use cases (meeting recording pipelines, call-center transcription, accessibility captioning at scale, multilingual audio indexing). Especially relevant for Azure shops already on Microsoft infrastructure.",
-  notFor: "End-user meeting transcription -- use Otter.ai, Fireflies, or Descript for that. Also not the right answer for on-device / edge transcription -- use Whisper-tiny or a compressed local model there. MAI-Transcribe-1 is a cloud-API tier-1 accuracy play.",
-  verdict: "MAI-Transcribe-1.5 (2026-06-02) widens the lead Microsoft opened in April. Going from 25 to 43 languages while pushing transcription speed to under 15 seconds per audio hour -- a 3.5x speedup -- and adding context-aware keyword biasing (a ~30% WER cut on domain terms) makes this a serious production backend, not just a benchmark flex. The #3 Artificial Analysis placement at 2.4% WER and the 'most cost-effective of any hyperscaler' framing position it as the default speech-to-text layer for Azure shops. It is now baked into Copilot, Teams, GitHub, and Dynamics 365 Contact Center, so most Microsoft customers get it without a separate integration. For consumer meeting transcription, Otter/Fireflies/Descript remain the right end-user products -- but their Whisper-based backends now have a faster, cheaper, more multilingual alternative to evaluate. Per-hour pricing for 1.5 is still undisclosed; that is the one open question.",
+  notFor: "End-user meeting transcription -- use Otter.ai, Fireflies, or Descript for that. Also not the right answer for on-device / edge transcription -- use Whisper-tiny or a compressed local model there. MAI-Transcribe is a cloud service. Teams that need a fixed price into 2027 should also wait, because the current prices end with 2026.",
+  verdict: "MAI-Transcribe-2 is a strong and very cheap way for developers to turn speech into text. Through the end of 2026 it costs $0.10 per hour of audio. It covers 60 languages, labels speakers and adds word-level timestamps. If you need live text, MAI-Transcribe-2-Streaming costs $0.54 per hour. Treat both prices as temporary: they end with 2026, and Microsoft has not said what follows. The accuracy claims are mostly Microsoft's own, but the model already runs every Dragon Copilot conversation, about 10 million patient visits a month. If you just want meeting notes, use Otter, Fireflies or Descript instead.",
 
-  lastReviewedDate: "2026-10-02",
+  lastReviewedDate: "2026-12-03",
   dataSources: [
-    { name: "Microsoft AI: Our first streaming transcription model debuts at no. 1 on Artificial Analysis (2026-10-01) -- MAI-Transcribe-2-Streaming $0.54/hr intro, MAI-Voice-2.1 $22/1M chars, Voice-2.1-Flash $15/1M chars", url: "https://microsoft.ai/news/our-first-streaming-transcription-model/", dateAccessed: "2026-10-02" },
-    { name: "Microsoft AI: MAI-Transcribe-2 (2026-09-03) -- $0.10/hr audio, FLEURS No. 1 across 60 languages at 5.2% WER, adds diarization and word-level timestamps", url: "https://microsoft.ai/news/mai-transcribe-2-is-the-fastest-most-accurate-and-cheapest-speech-recognition-model-in-the-world/", dateAccessed: "2026-09-05" },
+    { name: "Microsoft Azure: Azure Speech pricing (MAI Transcribe-2, MAI Transcribe-1.5)", url: "https://azure.microsoft.com/en-us/pricing/details/speech/", dateAccessed: "2026-12-03" },
+    { name: "Microsoft AI: MAI-Transcribe-2 model page", url: "https://microsoft.ai/models/mai-transcribe-2/", dateAccessed: "2026-12-03" },
+    { name: "Microsoft AI: Microsoft Ignite 2026 (2026-11-17)", url: "https://microsoft.ai/news/microsoft-ignite-2026/", dateAccessed: "2026-12-03" },
+    { name: "Microsoft AI: Our first streaming transcription model debuts at no. 1 on Artificial Analysis (2026-10-01) -- MAI-Transcribe-2-Streaming $0.54/hr intro, MAI-Voice-2.1 $22/1M chars, Voice-2.1-Flash $15/1M chars", url: "https://microsoft.ai/news/our-first-streaming-transcription-model/", dateAccessed: "2026-12-03" },
+    { name: "Microsoft AI: MAI-Transcribe-2 (2026-09-03) -- $0.10/hr audio, FLEURS No. 1 across 60 languages at 5.2% WER, adds diarization and word-level timestamps", url: "https://microsoft.ai/news/mai-transcribe-2-is-the-fastest-most-accurate-and-cheapest-speech-recognition-model-in-the-world/", dateAccessed: "2026-12-03" },
     { name: "Microsoft AI: MAI-Transcribe-1.5 -- more accurate, context-aware, built for production (2026-06-02)", url: "https://microsoft.ai/news/mai-transcribe-1-5more-accurate-context-aware-and-built-for-production/", dateAccessed: "2026-06-02" },
     { name: "Microsoft AI: Launching seven new MAI models (2026-06-02)", url: "https://microsoft.ai/news/building-a-hillclimbing-machine-launching-seven-new-mai-models/", dateAccessed: "2026-06-02" },
     { name: "Microsoft AI: State-of-the-art speech recognition with MAI-Transcribe-1", url: "https://microsoft.ai/news/state-of-the-art-speech-recognition-with-mai-transcribe-1/", dateAccessed: "2026-04-17" },
@@ -118,6 +142,6 @@ export const maiTranscribe1: ToolReview = {
   ],
   affiliateUrl: "https://microsoft.ai/news/state-of-the-art-speech-recognition-with-mai-transcribe-1/",
   status: "active",
-  metaTitle: "MAI-Transcribe Review 2026: Transcribe-2-Streaming at $0.54/hr (No. 1 on Artificial Analysis), Transcribe-2 at $0.10/hr",
-  metaDescription: "MAI-Transcribe review. MAI-Transcribe-2-Streaming (Oct 1, 2026) is Microsoft's first real-time ASR: 60 languages with continuous language detection, partials in about 100 ms, No. 1 on Artificial Analysis for final and partial transcripts, $0.54 per hour of audio through end of 2026. Batch MAI-Transcribe-2 (Sept 3) costs $0.10/hr with diarization and word timestamps. Lineage from the 1.5 model (June 2026).",
+  metaTitle: "MAI-Transcribe-2 Review 2026: $0.10 an Hour Until Dec 31",
+  metaDescription: "Microsoft MAI-Transcribe-2 review. $0.10 per hour of audio until December 31, 2026; live streaming costs $0.54. 60 languages, speaker labels, timestamps.",
 };

@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const gamma: ToolReview = {
   slug: "gamma",
   name: "Gamma",
-  tagline: "**Gamma 5 (announced in the Sept-Oct 2026 changelog) rebuilds the product around an agent that brainstorms, researches and designs a deck from a sentence, doc, PDF or old deck. Paid plans are now credit-metered: Plus $9, Pro $18 and Ultra $90 a month on annual billing.** AI presentation maker that turns prompts into polished, web-native decks in minutes",
+  tagline: "AI presentation maker that turns a prompt, document or old deck into a finished deck in minutes. **Since Dec 2, 2026, Gamma 5 can also make image slides and webpages through its agent.** **Annual plans currently show an extra 30% off: Plus is $6.30 a month instead of $9.**",
   category: "ai-design-tools",
   url: "https://gamma.app",
 
@@ -26,24 +26,25 @@ export const gamma: ToolReview = {
       plan: "Plus",
       price: "$9",
       period: "month (billed annually, $108/yr)",
-      features: ["1,500 monthly credits", "Create up to 100 slides per prompt", "Remove Gamma branding", "Advanced AI image models"],
+      features: ["Limited-time offer seen 2026-12-03: $6.30 a month ($75.60 billed annually); no end date shown", "1,500 monthly credits", "Create up to 100 slides per prompt", "Remove Gamma branding", "Advanced AI image models"],
     },
     {
       plan: "Pro",
       price: "$18",
       period: "month (billed annually, $216/yr)",
-      features: ["4,000 monthly credits", "Premium AI image models", "Custom branding", "Detailed analytics & advanced sharing", "Publish up to 10 custom domains"],
+      features: ["Limited-time offer seen 2026-12-03: $12.60 a month ($151.20 billed annually)", "4,000 monthly credits", "Premium AI image models", "Custom branding", "Detailed analytics & advanced sharing", "Publish up to 10 custom domains"],
     },
     {
       plan: "Ultra",
       price: "$90",
       period: "month (billed annually, $1,080/yr)",
-      features: ["20,000 monthly credits", "Access to the most advanced AI models (text, image, video)", "Publish up to 100 custom domains", "Early access to new features"],
+      features: ["Limited-time offer seen 2026-12-03: $63 a month ($756 billed annually)", "20,000 monthly credits", "Access to the most advanced AI models (text, image, video)", "Publish up to 100 custom domains", "Early access to new features"],
     },
   ],
 
   pros: [
     "Fastest way to go from idea to finished presentation -- type a prompt, get a full deck in under two minutes",
+    "Gamma 5 now makes image slides and webpages as well as normal decks (Dec 2, 2026), and you can edit decks from inside ChatGPT",
     "Web-native format means your slides are interactive, responsive, and easy to share via link",
     "The design quality out of the box is genuinely good -- better than most people could do manually in PowerPoint",
     "Still cheap at $9/mo (annual billing) for 1,500 monthly credits and no branding -- way cheaper than hiring a designer for one-off decks",
@@ -55,6 +56,16 @@ export const gamma: ToolReview = {
     "Not a PowerPoint replacement for corporate environments that need specific slide master templates",
   ],
   knownIssues: [
+    {
+      description: "Image slides and webpages arrive in Gamma 5, plus a ChatGPT sidebar (2026-12-02, vendor changelog). Image slides used to be called Studio mode. 'Each slide is one AI-generated image, with text you can still edit.' Webpages lets the agent build landing pages and personal sites through chat. The November round-up, published the same day, adds three things. You can build and edit decks in the ChatGPT sidebar. Gamma keeps Aptos, Arial, Calibri, Cambria and Times New Roman when you import a PowerPoint. Plus now includes '1,500 credits a month, up from 1,000', and unused credits can build up to 3,000.",
+      source: "Gamma changelog (meetgamma.canny.io/changelog, entries publishedAt 2026-12-02T00:39Z and 2026-12-02T04:24Z) -- fetched 2026-12-03",
+      date: "2026-12-02",
+    },
+    {
+      description: "Limited-time discount on annual plans (seen 2026-12-03). Gamma's pricing page shows 'Limited time extra 30% off' when you pay for a year. Plus drops from $9 to $6.30 a month ($75.60 for the year). Pro drops from $18 to $12.60 ($151.20). Ultra drops from $90 to $63 ($756). The page gives no end date. It also does not say what the price will be when the plan renews, so check before you buy. The credit amounts are unchanged: 1,500, 4,000 and 20,000 a month.",
+      source: "Gamma pricing page (gamma.app/pricing) -- fetched 2026-12-03 via Firecrawl",
+      date: "2026-12-03",
+    },
     {
       description: "CORRECTION (2026-11-11): this page listed Plus at $8/month with 'Unlimited AI credits' and Pro at $15/month. Gamma's live pricing page shows no unlimited tier: Plus is $9/month ($108 billed annually) with 1,500 monthly credits, Pro is $18/month ($216 billed annually) with 4,000, and a new Ultra plan is $90/month ($1,080 billed annually) with 20,000; Business is 10,000 credits per seat per month. Unused credits roll over up to 2x the monthly amount and paid users can buy more. Prices shown are the annual-billing rates -- the page says annual saves up to 28%, and the pay-monthly figures were not captured, so do not quote a monthly-billing price from this page",
       source: "Gamma pricing page (gamma.app/pricing, fetched 2026-11-11)",
@@ -85,8 +96,10 @@ export const gamma: ToolReview = {
   notFor: "Corporate teams locked into PowerPoint/Google Slides workflows, or designers who need pixel-perfect control over every element.",
   verdict: "Gamma is the best AI presentation tool right now, and it's not particularly close. The speed from prompt to polished deck is impressive, and the web-native format genuinely adds value over traditional slides. The catch is that it's a different format -- if your audience expects a .pptx file, the export quality drops noticeably. For web-shared presentations, it's excellent. For traditional slide decks, you'll still want PowerPoint.",
 
-  lastReviewedDate: "2026-11-11",
+  lastReviewedDate: "2026-12-03",
   dataSources: [
+    { name: "Gamma changelog (entries published 2026-12-02)", url: "https://meetgamma.canny.io/changelog", dateAccessed: "2026-12-03" },
+    { name: "Gamma plans and pricing (extra 30% off annual plans)", url: "https://gamma.app/pricing", dateAccessed: "2026-12-03" },
     { name: "Gamma plans and pricing", url: "https://gamma.app/pricing", dateAccessed: "2026-11-11" },
     { name: "Gamma changelog (June 12 - October 26, 2026 entries)", url: "https://meetgamma.canny.io/changelog", dateAccessed: "2026-11-11" },
     { name: "Gamma home page", url: "https://gamma.app/", dateAccessed: "2026-11-11" },
@@ -97,6 +110,6 @@ export const gamma: ToolReview = {
   ],
   affiliateUrl: "https://gamma.app",
   status: "active",
-  metaTitle: "Gamma Review 2026: AI Presentation Maker That Actually Looks Good",
-  metaDescription: "Gamma review. AI presentation maker with the new Gamma 5 agent and credit-metered plans from $9/mo (annual). Can it replace PowerPoint? November 2026.",
+  metaTitle: "Gamma Review 2026: AI Decks, Image Slides and Webpages",
+  metaDescription: "Gamma review, December 2026. The Gamma 5 agent now makes image slides and webpages. Plans from $9 a month on annual billing. Can it replace PowerPoint?",
 };

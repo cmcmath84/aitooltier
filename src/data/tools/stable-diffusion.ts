@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const stableDiffusion: ToolReview = {
   slug: "stable-diffusion",
   name: "Stable Diffusion",
-  tagline: "Open-source AI image generation with unlimited free local use and full customization",
+  tagline: "Open-weight image models you can run on your own computer for free. The newest is still Stable Diffusion 3.5 from 2024. Its maker, Stability AI, raised $76 million in August 2026 and now focuses on tools for brands and music.",
   category: "ai-image-generators",
   url: "https://stability.ai",
 
@@ -24,15 +24,15 @@ export const stableDiffusion: ToolReview = {
     },
     {
       plan: "Stability AI API",
-      price: "$0.01-0.05",
-      period: "per image",
-      features: ["Cloud-based", "No GPU needed", "Multiple models"],
+      price: "$0.025-0.08",
+      period: "per image (SDXL 1.0 from $0.009)",
+      features: ["Stable Image Ultra $0.08, SD 3.5 Large $0.065", "SD 3.5 Large Turbo $0.04, Medium $0.035, Flash $0.025", "Stable Image Core $0.03", "Upscaling $0.02 to $0.60", "25 free credits to start"],
     },
     {
       plan: "Brand Studio (replaced DreamStudio)",
       price: "Free tier + enterprise",
       period: "contact sales for Brand ID models",
-      features: ["DreamStudio is RETIRED -- dreamstudio.ai now 301-redirects to brandstudio.com", "Web creative production platform (launched 2026-04-08)", "Enterprise adds Brand Central / Brand ID models, Producer Mode, Curated Model Routing, Precision Inpainting"],
+      features: ["DreamStudio is retired, and dreamstudio.ai sends you to brandstudio.com", "Web creative production platform (launched 2026-04-08)", "Enterprise adds Brand Central / Brand ID models, Producer Mode, Curated Model Routing, Precision Inpainting"],
     },
   ],
 
@@ -51,14 +51,19 @@ export const stableDiffusion: ToolReview = {
   ],
   knownIssues: [
     {
-      description: "DREAMSTUDIO IS RETIRED -- AND STABILITY IS NOT THE DISTRESSED COMPANY OUR OLDER COPY DESCRIBED (checked 2026-08-03): **dreamstudio.ai now 301-redirects to brandstudio.com** (verified directly this sweep), so the DreamStudio credit packs we previously listed are for a product that no longer exists. The flagship app is now **Brand Studio** (launched 2026-04-08): 'the end-to-end creative production platform powered by your brand', built around **Brand Central** (custom Brand ID models trained on your photography style, colour palette, design motifs, logo placement and composition, plus Campaigns), **Producer Mode** ('Turn prompts into step-by-step production plans'), **Curated Model Routing**, and **Precision Inpainting**. On company health: the 2024-era 'financial instability' framing is stale. Stability's 2026 newsroom shows a functioning, partnership-led business -- EA (2025-10-23), a Universal Music Group strategic alliance (2025-10-30), Warner Music Group (2025-11-19), Stable Image Services on Amazon Bedrock, SOC 2 Type II and SOC 3, WPP investment, James Cameron on the board, and joining the Tech Coalition (2026-02-11) -- with **no layoff, funding-crisis or leadership-exit item anywhere in 2026**. What genuinely changed is direction: Stability is now an enterprise creative-tools and licensed-audio company rather than a consumer image-gen company. Latest model ship is **Stable Audio 3.0 (2026-05-20)**, open-weight and trained on fully licensed data. Licensing: the **Community License is free under $1M annual revenue** (covering the Stable Diffusion 3.5 Suite, SDXL Turbo, Stable Audio 3.0, Stable Fast 3D); above that you need an Enterprise License",
-      source: "Stability AI newsroom (stability.ai/news-updates), stability.ai/license, Brand Studio launch post (stability.ai/news-updates/brand-studio-by-stability-ai-creative-production-platform-for-brands); dreamstudio.ai 301 redirect verified 2026-08-03",
+      description: "Stability AI raised $76 million on August 25, 2026, which brings its total to $232 million. The new investors include Electronic Arts, Sony Music, Universal Music and Warner Music. That eases the old worry that the company might not survive. It also shows where the company is going. Its latest news is about music, games and tools for brands, and it has not announced a new image model in 2026.",
+      source: "Stability AI news (2026-08-25), re-checked 2026-12-03",
+      date: "2026-08-25",
+    },
+    {
+      description: "There is still no Stable Diffusion 4, as of December 3, 2026. The name spreads on sites that copy each other. It does not appear in Stability's news or on its licence page, which still lists the Stable Diffusion 3.5 Suite. SD 3.5 came out in October 2024 and is the newest image model from Stability. Treat any SD4 download link or benchmark as fake. The licence is free for people and companies that make under $1 million a year. Above that you need an Enterprise licence.",
+      source: "stability.ai/news-updates and stability.ai/license, first checked 2026-08-03, re-checked 2026-12-03",
       date: "2026-08-03",
     },
     {
-      description: "THERE IS NO 'STABLE DIFFUSION 4' (re-checked 2026-08-03, second sweep in a row): the name circulates widely on aggregator sites that cite each other and nothing else. It appears **nowhere** in Stability's newsroom (all 239 sitemap URLs enumerated), nowhere in their research index, and the licensing page still names the **Stable Diffusion 3.5 Suite** as the current image family alongside SDXL Turbo, Stable Audio 3.0 and Stable Fast 3D. SD 3.5 shipped October 2024 and remains the newest Stability image model. **Treat any 'SD4' benchmark table, feature list or download link as fabricated.** Recording this explicitly so a future refresh does not 'correct' the page by adding a model that does not exist",
-      source: "stability.ai/sitemap.xml + stability.ai/news-updates + stability.ai/license (all checked 2026-08-03)",
-      date: "2026-08-03",
+      description: "DreamStudio is gone, and its address now sends you to Brand Studio. Brand Studio launched on April 8, 2026 for company creative teams. It can train a custom model on a brand's photos, colours and logo. Producer Mode turns a prompt into a step-by-step plan, and Precision Inpainting edits small areas. Hobbyists should use a local app or the API instead.",
+      source: "Stability AI news (2026-04-08), dreamstudio.ai redirect re-checked 2026-12-03",
+      date: "2026-04-08",
     },
     {
       description: "Stability AI layoffs and leadership changes have raised concerns about long-term support",
@@ -75,8 +80,12 @@ export const stableDiffusion: ToolReview = {
   notFor: "Non-technical users who want a simple web app experience. If Terminal scares you, this isn't it.",
   verdict: "Stable Diffusion is the most powerful and flexible AI image generator -- if you're willing to put in the work. The local setup lets you generate unlimited images for free with zero restrictions. But it's not for everyone. If you just want to type a prompt and get an image, use DALL-E or Midjourney instead.",
 
-  lastReviewedDate: "2026-08-03",
+  lastReviewedDate: "2026-12-03",
   dataSources: [
+    { name: "Stability AI API pricing (1 credit = $0.01)", url: "https://docs.stability.ai/pricing", dateAccessed: "2026-12-03" },
+    { name: "Stability AI news index (newest item 2026-08-25)", url: "https://stability.ai/news-updates", dateAccessed: "2026-12-03" },
+    { name: "Stability AI: Series B announcement, $76M raised and $232M total (2026-08-25)", url: "https://stability.ai/news-updates/stability-ai-latest-funding-backed-by-entertainment-industry-biggest-names", dateAccessed: "2026-12-03" },
+    { name: "Stability AI licence page (SD 3.5 Suite, Community License under $1M)", url: "https://stability.ai/license", dateAccessed: "2026-12-03" },
     { name: "Stability AI official site", dateAccessed: "2026-03-26" },
     { name: "Reddit r/StableDiffusion", dateAccessed: "2026-03-26" },
     { name: "GitHub repository", dateAccessed: "2026-03-26" },
@@ -85,6 +94,6 @@ export const stableDiffusion: ToolReview = {
   affiliateUrl: "https://stability.ai",
   status: "active",
 
-  metaTitle: "Stable Diffusion Review 2026: The Free Open-Source AI Image Generator",
-  metaDescription: "Honest Stable Diffusion review. Free, open-source, and powerful -- but is it too technical? Scores, pricing, pros and cons. Updated March 2026.",
+  metaTitle: "Stable Diffusion Review 2026: Free Local AI Images",
+  metaDescription: "Stable Diffusion review: free to run on your own GPU, or $0.025 to $0.08 an image by API. Is it too technical? Scores, pros and cons.",
 };

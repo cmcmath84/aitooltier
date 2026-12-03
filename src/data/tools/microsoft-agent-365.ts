@@ -4,7 +4,7 @@ export const microsoftAgent365: ToolReview = {
   slug: "microsoft-agent-365",
   name: "Microsoft Agent 365",
   tagline:
-    "Microsoft's enterprise control plane for AI agents -- GA 2026-05-01, with nearly 50 million agents registered by 2026-09-30. Local-agent registry (public preview) plus Purview Audit for GitHub Copilot CLI, Claude Code, OpenAI Codex, and OpenClaw; registry sync GA for Amazon Bedrock, Google Cloud, Anthropic Claude, Databricks Genie, and Salesforce Agentforce. $15/user/month paid yearly, or included in Microsoft 365 E7 ($99/user/month)",
+    "**At Ignite on November 17, 2026, Agent 365 gained protection that can block attacks on AI agents running on Windows PCs, and started giving agents from other companies their own Microsoft identity.** It is Microsoft's tool for finding, controlling and securing every AI agent in a company. It costs $15 per user a month paid yearly, or comes with Microsoft 365 E7 at $99.",
   category: "ai-agent-orchestration",
   url: "https://learn.microsoft.com/en-us/microsoft-agent-365/overview",
 
@@ -24,7 +24,8 @@ export const microsoftAgent365: ToolReview = {
       period: "user/month, paid yearly",
       features: [
         "GA 2026-05-01; 'Agent 365 $15.00 user/month, paid yearly (Annual commitment)'",
-        "Unified agent registry for Microsoft-native and third-party agents, including local agents (public preview)",
+        "Unified agent registry for Microsoft and third-party agents, plus agents found on employee PCs (that registry view is in preview)",
+        "Needed for non-Microsoft agent insights and advanced security; basic usage insights for Microsoft agents now come with qualifying Microsoft 365 subscriptions",
         "Identity (Microsoft Entra), security posture and threat protection (Microsoft Defender), data security and compliance (Microsoft Purview)",
         "Registry sync GA: Amazon Bedrock, Google Cloud Gemini Enterprise Agent Platform, Anthropic Claude, Databricks Genie, Salesforce Agentforce (Snowflake, Oracle OCI, UiPath 'to follow soon')",
       ],
@@ -43,19 +44,32 @@ export const microsoftAgent365: ToolReview = {
   ],
 
   pros: [
-    "Shadow AI discovery is the big one -- local agents now appear in the Agent 365 registry (public preview since the June 2026 update) with publisher, detected device count, and last-scanned date, and Microsoft Purview Audit covers GitHub Copilot CLI, Claude Code, OpenAI Codex, and OpenClaw. The first credible IT answer to 'what AI is actually running in my org right now?'",
+    "Finding hidden agents is the big one. Microsoft Defender and Entra can now discover more than 60 local AI agents, such as Claude Code and GitHub Copilot CLI, and show them in the Agent 365 registry. Discovery in Defender is generally available (November 2026); the registry view is in preview",
+    "It can stop attacks, not only report them. Defender runtime protection for local agents is generally available on Windows and covers Claude Code, GitHub Copilot CLI, OpenClaw and ChatGPT Desktop (Chat)",
     "Registry sync goes well beyond Microsoft turf -- generally available for Amazon Bedrock, Google Cloud Gemini Enterprise Agent Platform, Anthropic Claude, Databricks Genie, and Salesforce Agentforce, with Snowflake, Oracle OCI, and UiPath to follow. Rare in Microsoft enterprise tooling and a real differentiator vs single-cloud competitors",
     "Policy-based runtime controls mean IT can block malicious or out-of-policy agent behavior in real time, not just after the fact in a SIEM. Pairs the discovery side with enforcement",
     "Central tools governance: Tools management (GA in the September 2026 update) applies tenant-wide allow or block controls across MCP servers, plugins, skills, and connectors, and cost management for usage-based AI spend is included with Microsoft cloud subscriptions",
-    "40+ ecosystem partner agents pre-integrated at GA: Zendesk, n8n, Kore.ai, plus Copilot Studio agents and the new Windows 365 for Agents secure environment (public preview). Microsoft reports nearly 50 million agents registered across tens of thousands of organizations by September 2026",
+    "40+ ecosystem partner agents pre-integrated at GA: Zendesk, n8n, Kore.ai, plus Copilot Studio agents and the Windows 365 for Agents secure environment (public preview). Microsoft reports more than 50 million agents registered as of November 2026",
   ],
   cons: [
     "$15/user/month (paid yearly) is meaningful at scale -- a 5,000-seat company is $900,000/year on the standalone tier before any Microsoft 365 E7 ($99/user/month) conversion math",
     "Locked to Microsoft 365 / Azure AD identity model -- if your org isn't already on the Microsoft enterprise stack, the integration cost gets real",
     "Enterprise-only positioning means there's no SMB or self-serve tier, even though small teams increasingly need agent governance too. Underserved gap below 250 users",
-    "Many headline capabilities are still public preview as of the September 2026 update -- the local-agent registry, AI mode for the registry, Agent Management Rules, and custom MCP server approval -- alongside Windows 365 for Agents. Plan rollout in waves",
+    "Many of the newest features are still previews as of November 2026: dynamic agent risk, multi-tenant management, blocking unapproved local agents, and Entra Agent ID for other platforms. Business Analytics is only in the Frontier program. Plan your rollout in waves",
   ],
   knownIssues: [
+    {
+      description:
+        "Ignite 2026 security and identity updates. On November 17, 2026, Defender runtime protection for local agents became generally available on Windows. It can block harmful instructions before an agent acts. Discovery of local agents in Defender is also generally available and covers more than 60 agents. Agents from Salesforce, Amazon, Google, Databricks, Snowflake, Anthropic, OpenAI and others are getting their own Microsoft Entra Agent ID; Microsoft says that rollout will finish in December. A single risk level for each agent, and one view for managing agents across several company accounts, are both in preview. Microsoft says more than 50 million agents are registered.",
+      source: "Microsoft Tech Community: What's new in Microsoft Agent 365: Ignite 2026 (2026-11-17), fetched 2026-12-03",
+      date: "2026-11-17",
+    },
+    {
+      description:
+        "Ignite 2026 licensing and cost updates. Basic usage insights for Microsoft-built agents are now included with qualifying Microsoft 365 subscriptions. You still need Agent 365 or Microsoft 365 E7 for insights on other companies' agents and for advanced security. The tools registry, and controls for plugins and skills, are generally available. A new Business Analytics view shows what AI costs and what it returns. It is rolling out to the Frontier program and needs at least one Microsoft 365 Copilot license. GitHub Copilot activity can also stream into Agent 365 for some GitHub Enterprise customers. Prices did not change: $15 alone, or $99 with Microsoft 365 E7.",
+      source: "Microsoft Tech Community: What's new in Microsoft Agent 365: Ignite 2026 (2026-11-17); GitHub Changelog: 2026-11-17-github-copilot-app-microsoft-ignite-releases; microsoft.com/en-us/microsoft-agent-365 (fetched 2026-12-03)",
+      date: "2026-11-17",
+    },
     {
       description:
         "SEPTEMBER 2026 UPDATE (posted 2026-09-30): 'Since launching Agent 365 in May 2026, nearly 50 million agents have been registered across tens of thousands of organizations.' 'Now generally available, Tools management in Agent 365 expands the centralized governance experience beyond MCP servers to include plugins, skills, and connectors.' Public previews: AI mode (natural-language registry search), Agent Management Rules (automatic blocking or policy actions), and custom MCP servers registered via the Agent 365 CLI and submitted for admin approval. The Azure API Management integration began rolling out September 30. Cost management (FinOps for AI) 'is included with Microsoft cloud subscriptions'",
@@ -98,14 +112,19 @@ export const microsoftAgent365: ToolReview = {
   notFor:
     "Solo developers, prosumers, and SMBs under ~250 users -- there's no self-serve tier and the per-seat pricing assumes enterprise-scale governance budget. Also not for orgs that have explicitly avoided Microsoft 365 / Azure AD: the identity-model lock-in is real.",
   verdict:
-    "Microsoft Agent 365's GA on 2026-05-01 was the first credible enterprise answer to 'what AI agents are actually running across my org, who's using them, and can I block one when it goes off the rails' -- and the six months since have filled in the promises. Local agents are now in the registry (public preview) with Purview Audit coverage for GitHub Copilot CLI, Claude Code, OpenAI Codex, and OpenClaw; registry sync is GA across Amazon Bedrock, Google Cloud, Anthropic Claude, Databricks Genie, and Salesforce Agentforce; and Tools management governs MCP servers, plugins, skills, and connectors from one pane. Microsoft says nearly 50 million agents were registered by September. The cost story is real ($15/user/month paid yearly is $900K/year at 5,000 seats), and much of the newest surface is still preview, but for any enterprise that has been quietly accumulating shadow AI agents, this is the cheapest path back to compliance. If you're on Microsoft 365 E7 ($99/user/month), Agent 365 is already included.",
+    "Agent 365 answers a question most big companies now have: which AI agents are running here, who owns them, and can we stop one that misbehaves? It finds agents from Microsoft, from other companies, and on employee PCs, and puts them in one list. Since November 2026 it can also block attacks on local agents on Windows. Microsoft says more than 50 million agents are registered. The cost is real: at $15 per user a month paid yearly, 5,000 people cost $900,000 a year. Many new features are still previews. It fits large organizations already on Microsoft 365 best. If you have Microsoft 365 E7 ($99 per user a month), Agent 365 is included.",
 
-  lastReviewedDate: "2026-11-02",
+  lastReviewedDate: "2026-12-03",
   dataSources: [
+    {
+      name: "Microsoft Tech Community: What's new in Microsoft Agent 365: Ignite 2026 (2026-11-17)",
+      url: "https://techcommunity.microsoft.com/blog/agent-365-blog/whats-new-in-microsoft-agent-365-ignite-2026/4571753",
+      dateAccessed: "2026-12-03",
+    },
     {
       name: "Microsoft Agent 365 product and pricing page",
       url: "https://www.microsoft.com/en-us/microsoft-agent-365",
-      dateAccessed: "2026-11-02",
+      dateAccessed: "2026-12-03",
     },
     {
       name: "Microsoft Security Blog: Agent 365 GA (2026-05-01)",
@@ -140,7 +159,7 @@ export const microsoftAgent365: ToolReview = {
   ],
   affiliateUrl: "https://learn.microsoft.com/en-us/microsoft-agent-365/overview",
   status: "active",
-  metaTitle: "Microsoft Agent 365 Review 2026: Enterprise Agent Governance + Shadow AI Discovery",
+  metaTitle: "Microsoft Agent 365 Review 2026: Find and Secure AI Agents",
   metaDescription:
-    "Microsoft Agent 365 review. GA 2026-05-01. Enterprise control plane for AI agents -- local-agent registry and Purview Audit for Copilot CLI, Claude Code, Codex, OpenClaw; registry sync for Bedrock, Google Cloud, Claude, Databricks, Salesforce. $15/user/mo or M365 E7.",
+    "Microsoft Agent 365 review. Find, control and protect every AI agent in a company. November 2026 Ignite updates explained. $15 per user a month, or with E7.",
 };

@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const notionAi: ToolReview = {
   slug: "notion-ai",
   name: "Notion AI",
-  tagline: "**Notion changed how Notion AI is paid for on 2026-10-19: Business and Enterprise seats now include 1,500 Standard credits a month for work where Notion picks the model and 500 Select credits for picking a model or running Custom Agents, and extra Notion credits cost $10 per 1,000 monthly or $13 per 1,000 annual. New customers are on it now and existing workspaces move on 2026-11-02. Seat prices stay at $10 Plus and $20 Business per seat a month billed yearly ($12 and $24 billed monthly).** **Notion's 2026-10-13 release lets Business and Enterprise members connect a ChatGPT Plus or Pro subscription to cover their Notion AI usage with no markup, adds a Skills API that syncs Skills to ChatGPT and Claude, column-level database permissions, admin controls for MCP-connected agents, rebuilt GitHub/Jira/Salesforce synced databases and seven new models including GPT-6.1 Sol and Opus 5.5.** **Notion 3.7 (2026-09-15)**: Agent skills for the whole team -- reusable instructions that teach Notion Agent how your team works, kept in a shared skills library and run with a slash command. **Model controls (2026-09-09)**: Business/Enterprise workspace owners can now pick which AI models Notion Agent and Custom Agents may use and set a default -- a cost and compliance lever the page lacked. Also new since July: suggest-edits mode (8/28), a model picker with scorecards (8/14), the Developer Portal in the sidebar (8/19), and AI Meeting Notes triggering Custom Agents (7/31). AI built into Notion -- Custom Agents exited beta 2026-05-04/05 with admin controls (per-agent spend caps, workspace caps, auto-pause on limit) and credit billing live at $10 / 1,000 credits (~$0.17-$0.33 per agent run) as an add-on to Business/Enterprise",
+  tagline: "AI inside Notion: an agent, Custom Agents, meeting notes and search. **On Dec 1, 2026, Notion launched Notion Notetaker, its renamed meeting notes tool for Business and Enterprise plans. It does not use credits for now.** Business is $20 a seat per month billed yearly, with 1,500 Standard and 500 Select credits per seat.",
   category: "ai-business-productivity",
   url: "https://notion.so",
 
@@ -19,13 +19,14 @@ export const notionAi: ToolReview = {
   pricing: [
     { plan: "Free", price: "$0", features: ["Limited trial of Notion AI", "Basic forms and sites", "Notion Calendar"] },
     { plan: "Plus", price: "$10", period: "seat/month billed yearly ($12 monthly)", features: ["Limited trial of Notion AI (Standard credits)", "Custom forms and sites, charts", "Basic connections"] },
-    { plan: "Business", price: "$20", period: "seat/month billed yearly ($24 monthly)", features: ["Notion Agent, Custom Agents, AI Meeting Notes, Enterprise Search", "1,500 Standard and 500 Select credits per seat each month, no rollover or pooling (existing workspaces from 2026-11-02)", "SAML SSO, granular database permissions"] },
+    { plan: "Business", price: "$20", period: "seat/month billed yearly ($24 monthly)", features: ["Notion Agent, Custom Agents, Notion Notetaker, Enterprise Search", "1,500 Standard and 500 Select credits per seat each month, no rollover or pooling", "Notion Notetaker and Database Autofill do not use credits for now (help page read 2026-12-03)", "SAML SSO, granular database permissions"] },
     { plan: "Enterprise", price: "Custom", features: ["Custom credit amounts", "Zero data retention with LLM providers", "SCIM, audit log, DLP and SIEM connections", "Bring your own key (private alpha)"] },
     { plan: "Notion credits (add-on)", price: "$10 / 1,000", period: "monthly credits ($13 / 1,000 annual)", features: ["Bought by admins for the workspace", "Covers usage past included Standard and Select credits, high credit consumption models such as Fable and Astra, and workspace-funded Custom Agents"] },
   ],
 
   pros: [
     "Since 2026-10-13 Business and Enterprise members with ChatGPT Plus or Pro can connect that plan to pay for Notion AI usage on GPT models with no Notion markup, and a Skills API keeps the same Skills in sync across Notion, ChatGPT and Claude",
+    "Notion Notetaker (Dec 1, 2026) turns calls into notes and tasks inside Notion, with no extra app and no credit charge for now",
     "Zero friction if you already use Notion -- AI is right there in your existing documents and databases",
     "Q&A across your workspace is genuinely useful for finding information buried in old pages",
     "Summarizing long meeting notes and project docs into action items works well and saves real time",
@@ -33,13 +34,23 @@ export const notionAi: ToolReview = {
   ],
   cons: [
     "The writing quality is generic ChatGPT-level output -- fine for first drafts but needs heavy editing",
-    "Credits now gate everything: Business seats include 1,500 Standard and 500 Select credits a month that do not roll over or pool, picking Fable or Astra draws on paid workspace credits ($10 per 1,000), and AI Meeting Notes start using Standard credits on 2026-12-01",
+    "Credits now gate everything: Business seats include 1,500 Standard and 500 Select credits a month that do not roll over or pool, and picking Fable or Astra draws on paid workspace credits ($10 per 1,000). Notion Notetaker is free of credits for now, but Notion says that may change",
     "External connectivity is young -- Database Sync, MCP connections, and External Agents (Notion 3.6) are new and still beta-grade in places",
     "Q&A sometimes confidently returns wrong answers based on outdated or irrelevant pages in your workspace",
   ],
   knownIssues: [
     {
-      description: "NEW CREDIT SYSTEM, A CHEAPER AUTO ROUTER AND CHATGPT GO SUPPORT (2026-10-19, vendor-primary): 'Business and Enterprise seats come with 1,500 Standard credits per month, for work where Notion picks the model, and 500 Select credits per month, for work where you pick the model or to run your Custom Agents.' Credits are per member, reset monthly and do not roll over or pool. Workspace Notion credits ($10 per 1,000 monthly, $13 per 1,000 annual) cover usage beyond that, high credit consumption models such as Fable and Astra, and workspace-funded Custom Agents, when an admin turns this on. 'The new system is live today for new customers. Existing customers move over on November 2'; Custom Agents created before November 2 keep drawing on shared workspace credits, and AI Meeting Notes start using Standard credits on 2026-12-01 (about 10 per one-hour meeting). Notion says its Auto router matched Opus 5.5 and Astra on 20+ common tasks at about 90% lower average cost (its help page says 87%). Also: agents get their own computer and browser for long tasks (the release says up to 24 hours, the blog more than 24), ChatGPT Plus, Pro or Go accounts can power the personal Notion Agent (Go is new since 10/13; not Custom Agents), BYOK is in alpha for Enterprise, and an AI Command Center is coming. Seat prices are unchanged; our old 'Plus + AI $18' and 'Business + AI $28' add-on rows were out of date and are replaced.",
+      description: "Notion Notetaker launched, and the planned meeting-notes charge did not start (2026-12-01, vendor-primary). Notion Notetaker records a call or in-person talk, writes a summary and lists action items. It works with every video-call tool, syncs with your calendar, and adds speaker names on Zoom and Google Meet. It replaces the name AI Meeting Notes and needs a Business or Enterprise plan. Notion had said meeting notes would use Standard credits from Dec 1. Its help page now says 'Database Autofill and Notion Notetaker do not currently reduce credit balance, but may in the future as functionality evolves.'",
+      source: "Notion releases (notion.com/releases/2026-12-01) + Notion help (notion.com/help/standard-select-and-notion-credits-eligible-features and /help/ai-meeting-notes) -- fetched 2026-12-03",
+      date: "2026-12-01",
+    },
+    {
+      description: "The new credit system is now the standard one (checked 2026-12-03). Notion set November 2 as the day existing workspaces would move to the new credits. We found no post that says the move finished. But the pricing page now says 'Every Business and Enterprise seat comes with two types of monthly credits for each seat', and the help pages describe no older system. The exception is Custom Agents made before November 2, which 'will continue to draw from shared workspace credits.' Seat prices are unchanged: Plus is $10 and Business is $20 a month billed yearly.",
+      source: "notion.com/pricing (Firecrawl), notion.com/help/how-ai-credits-work-for-custom-agents, notion.com/blog/notion-ai-more-for-less -- fetched 2026-12-03",
+      date: "2026-12-03",
+    },
+    {
+      description: "[Update 2026-12-03: meeting notes still use no credits; see the 2026-12-01 entry above.] NEW CREDIT SYSTEM, A CHEAPER AUTO ROUTER AND CHATGPT GO SUPPORT (2026-10-19, vendor-primary): 'Business and Enterprise seats come with 1,500 Standard credits per month, for work where Notion picks the model, and 500 Select credits per month, for work where you pick the model or to run your Custom Agents.' Credits are per member, reset monthly and do not roll over or pool. Workspace Notion credits ($10 per 1,000 monthly, $13 per 1,000 annual) cover usage beyond that, high credit consumption models such as Fable and Astra, and workspace-funded Custom Agents, when an admin turns this on. 'The new system is live today for new customers. Existing customers move over on November 2'; Custom Agents created before November 2 keep drawing on shared workspace credits, and AI Meeting Notes start using Standard credits on 2026-12-01 (about 10 per one-hour meeting). Notion says its Auto router matched Opus 5.5 and Astra on 20+ common tasks at about 90% lower average cost (its help page says 87%). Also: agents get their own computer and browser for long tasks (the release says up to 24 hours, the blog more than 24), ChatGPT Plus, Pro or Go accounts can power the personal Notion Agent (Go is new since 10/13; not Custom Agents), BYOK is in alpha for Enterprise, and an AI Command Center is coming. Seat prices are unchanged; our old 'Plus + AI $18' and 'Business + AI $28' add-on rows were out of date and are replaced.",
       source: "Notion releases (notion.com/releases/2026-10-19) + Notion blog (notion.com/blog/notion-ai-more-for-less, datePublished 2026-10-19) + Notion help (what-are-notion-credits, manage-your-ai-credits, how-ai-credits-work-for-custom-agents, auto) + notion.com/pricing (curl yearly view, Firecrawl monthly view), all fetched 2026-10-29",
       date: "2026-10-19",
     },
@@ -104,8 +115,13 @@ export const notionAi: ToolReview = {
   verdict:
     "Notion AI is convenient, not exceptional. If Notion is already your team's brain, the AI features add genuine value for summarization and workspace search. But the writing output is mediocre, the per-member pricing adds up fast, and you can get better AI writing from dedicated tools. It's a nice-to-have, not a must-have.",
 
-  lastReviewedDate: "2026-10-29",
+  lastReviewedDate: "2026-12-03",
   dataSources: [
+    { name: "Notion releases: Notion Notetaker (2026-12-01)", url: "https://www.notion.com/releases/2026-12-01", dateAccessed: "2026-12-03" },
+    { name: "Notion help: which features use Standard, Select and Notion credits", url: "https://www.notion.com/help/standard-select-and-notion-credits-eligible-features", dateAccessed: "2026-12-03" },
+    { name: "Notion help: Notion Notetaker", url: "https://www.notion.com/help/ai-meeting-notes", dateAccessed: "2026-12-03" },
+    { name: "Notion help: credits for Custom Agents", url: "https://www.notion.com/help/how-ai-credits-work-for-custom-agents", dateAccessed: "2026-12-03" },
+    { name: "Notion pricing (Plus $10, Business $20 per seat billed yearly)", url: "https://www.notion.com/pricing", dateAccessed: "2026-12-03" },
     { name: "Notion: More AI for less, new credit system (2026-10-19)", url: "https://www.notion.com/blog/notion-ai-more-for-less", dateAccessed: "2026-10-29" },
     { name: "Notion releases: October 19, 2026", url: "https://www.notion.com/releases/2026-10-19", dateAccessed: "2026-10-29" },
     { name: "Notion help: What are Notion credits ($10 per 1,000 monthly, $13 per 1,000 annual)", url: "https://www.notion.com/help/what-are-notion-credits", dateAccessed: "2026-10-29" },
@@ -125,6 +141,6 @@ export const notionAi: ToolReview = {
   ],
   affiliateUrl: "https://notion.so",
   status: "active",
-  metaTitle: "Notion AI Review 2026: New Credit System (1,500 Standard + 500 Select per Seat), ChatGPT Plans, Agents",
-  metaDescription: "Notion AI review. Since Oct 19, 2026 Business and Enterprise seats include 1,500 Standard and 500 Select AI credits a month, with extra credits at $10 per 1,000; existing workspaces switch Nov 2. Seats stay $10 Plus and $20 Business billed yearly. ChatGPT Plus, Pro or Go can power Notion Agent.",
+  metaTitle: "Notion AI Review 2026: Notetaker, Credits and Prices",
+  metaDescription: "Notion AI review, Dec 2026. Notion Notetaker launched Dec 1 and uses no credits for now. Business is $20 a seat with 1,500 Standard and 500 Select credits.",
 };

@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const museImage: ToolReview = {
   slug: "muse-image",
   name: "Meta Muse (Image + Video)",
-  tagline: "**Muse Image reached developers on the Meta Model API on 2026-08-25 at a flat $0.01 per image** (built-in web and image search included; failed or safety-filtered images are not billed), and Meta One's Core ($7.99/mo) and Premium ($19.99/mo) bundles (2026-09-15) add more Muse-powered image and video generation in Meta's apps. Meta Superintelligence Labs' first media-generation models (launched 2026-07-07) -- Muse Image is GA across the Meta AI app, Instagram, and WhatsApp (Arena #2 for text-to-image); Muse Video is in preview (Arena #3 for text-to-video). Instruction-faithful editing, multi-reference composition, tool use, and Content Seal provenance watermarking",
+  tagline: "**Muse Image makes and edits pictures for free in Meta's apps, and costs developers a flat $0.01 per image.** Muse Video still has no listed API price. Meta One Core ($7.99 a month) and Premium ($19.99 a month) give you more image and video making inside Meta's apps.",
   category: "ai-image-generators",
   url: "https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/",
 
@@ -57,7 +57,7 @@ export const museImage: ToolReview = {
     {
       description: "API + SUBSCRIPTIONS (2026-08-25 and 2026-09-15): **Muse Image is on the Meta Model API at $0.01 per image** (2026-08-25) -- a reasoning model that plans layout before drawing, with anchored composition (a small set of reference images keeps character, style and setting consistent across a series) and multi-part reasoning edits; its built-in web and image search is part of the per-image price, and images that fail or are removed by safety filtering are not billed. On 2026-09-15 Meta launched **Meta One** subscriptions: Core ($7.99/mo) and Premium ($19.99/mo) bundles include more image and video generation with Meta AI powered by Muse models; Meta AI stays free for everyday use.",
       source: "dev.meta.ai/resources/blog/build-with-muse-Image, dev.meta.ai/docs/pricing-rate-limits, about.fb.com/news/2026/09/introducing-meta-one-subscription-service-more-features-ai/",
-      date: "2026-10-17",
+      date: "2026-09-15",
     },
     {
       description: "FEATURE PULLED AFTER BACKLASH (~2026-07-10): Meta discontinued the Instagram feature that let users **generate AI images using photos from other people's public Instagram accounts**, days after it launched with the Muse rollout. The default was automatic opt-in, which drew immediate criticism from entertainment-industry figures and SAG-AFTRA ('Anything other than a clear and conspicuous opt-in for these types of uses of Instagram users' images is unacceptable'). Meta's statement: 'We've heard the feedback that this feature missed the mark, so it's no longer available.' IMPORTANT SCOPE: this kills only the public-photos remix feature -- **the Muse Image model itself remains live** in the Meta AI app, Instagram Stories, and WhatsApp. Worth knowing as a consent/provenance signal when evaluating Meta's media tools",
@@ -74,8 +74,9 @@ export const museImage: ToolReview = {
   notFor: "Developers who need a video API (only Muse Image is on the Meta Model API), teams that need production video today (Muse Video is preview-only), or anyone outside the launch regions. For a public API or top-of-Arena fidelity, use Nano Banana 2 or a dedicated provider.",
   verdict: "Meta Muse is a serious debut: a frontier lab's first image model landing at #2 on Arena across text-to-image and both editing tracks, free, and embedded directly in the apps where billions of people already share photos. The instruction-following and multi-reference composition are the features that make it useful beyond novelty, and shipping Content Seal provenance from day one is the right call. The caveats are real -- Muse Video is preview-only and has no API price (Muse Image is on the Meta Model API at a flat cent per image), and the rollout is region-gated -- so treat this as an excellent in-app consumer tool today rather than a production or developer platform. If you live in Instagram/WhatsApp, it's an easy default; if you need an API or the outright quality ceiling, look at Nano Banana 2.",
 
-  lastReviewedDate: "2026-10-17",
+  lastReviewedDate: "2026-12-03",
   dataSources: [
+    { name: "Meta Model API: Pricing and rate limits (Muse Image $0.01 per image confirmed unchanged; no Muse Video price)", url: "https://dev.meta.ai/docs/pricing-rate-limits", dateAccessed: "2026-12-03" },
     { name: "Meta AI Developers: Build with Muse Image on Meta Model API (2026-08-25)", url: "https://dev.meta.ai/resources/blog/build-with-muse-Image", dateAccessed: "2026-10-17" },
     { name: "Meta Model API: Pricing and rate limits", url: "https://dev.meta.ai/docs/pricing-rate-limits", dateAccessed: "2026-10-17" },
     { name: "Meta Newsroom: Introducing Meta One (2026-09-15)", url: "https://about.fb.com/news/2026/09/introducing-meta-one-subscription-service-more-features-ai/", dateAccessed: "2026-10-17" },
@@ -88,5 +89,5 @@ export const museImage: ToolReview = {
   affiliateUrl: "https://ai.meta.com/",
   status: "active",
   metaTitle: "Meta Muse Review (2026): Muse Image + Muse Video, Tested",
-  metaDescription: "Meta Muse review. Muse Image (July 7, 2026; Arena #2 text-to-image) is now on the Meta Model API at $0.01 per image (Aug 25) and in Meta One Core/Premium bundles; Muse Video in preview. Content Seal watermarking, capabilities, trade-offs.",
+  metaDescription: "Meta Muse review: Muse Image is free in Meta's apps and costs developers $0.01 per image. Muse Video has no API price. Strengths, limits and plans.",
 };

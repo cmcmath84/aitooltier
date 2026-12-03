@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const minimax: ToolReview = {
   slug: "minimax",
   name: "MiniMax M3",
-  tagline: "**MiniMax H3-Image (2026-11-10) is an open-weight image model that generates and edits at about 16 megapixels in six sampling steps; on the MiniMax API it costs $2.30 input text / $3.80 output image per 1M tokens, and its community licence does not cover the US, EU, UK or South Korea.** **MiniMax M3.1 Flash (2026-10-19) is a 428B-total, 23B-active multimodal MoE with a 1M-token context at $0.15 input / $0.60 output per 1M tokens ($0.015 cached) on the MiniMax API, M Plan and MiniMax Code. Its weights are now on Hugging Face under the minimax-community licence, which needs a visible Built with MiniMax M3.1-Flash notice for commercial use and written approval above $20M yearly revenue.** **MiniMax-H3's weights are public on Hugging Face (repo 2026-07-28, updated 2026-08-13) under a community licence whose open-weight grant excludes the US, EU, UK and South Korea**, and **MiniMax Music 3 (2026-08-07)** ships open weights for five-minute full-song generation with a prominent-attribution commercial clause. MiniMax's coding/agent flagship -- M3 (June 1 2026): 1M-token context, MSA sparse attention (>15x decoding speedup at long context), SWE-Bench Pro 59.0%, Terminal-Bench 66.0%. OPEN WEIGHTS LIVE on HuggingFace since June 12 (~428B total / ~23B active, native multimodal, minimax-community license)",
+  tagline: "**MiniMax makes low-cost open-weight models for coding, images, video and music.** M3.1 Flash costs $0.15 / $0.60 per 1M tokens, and M3 is now listed at a permanent half price of $0.30 / $1.20. H3-Image makes pictures of about 16 megapixels, and its 4K discount is still on the rate card after its planned end date.",
   category: "ai-local-models",
   url: "https://www.minimax.io",
 
@@ -37,23 +37,33 @@ export const minimax: ToolReview = {
       plan: "API (MiniMax H3-Image, 2026-11-10)",
       price: "$2.30 / $3.80",
       period: "per 1M tokens (input text / output image); input image $1.50",
-      features: ["Highspeed variant: $2.30 input text / $3.00 input image / $7.60 output image", "Vendor example totals, Standard text-to-image: $0.02179 at 1K, $0.02333 at 2K, $0.06879 at 4K", "50% off requests delivering at least 16,600,000 pixels until November 17, 2026, 16:00 UTC", "Open weights on Hugging Face under a community licence that excludes the US, EU, UK and South Korea and needs written authorization above $1M annualized revenue or for hosted services"],
+      features: ["Highspeed variant: $2.30 input text / $3.00 input image / $7.60 output image", "Vendor example totals, Standard text-to-image: $0.02179 at 1K, $0.02333 at 2K, $0.06879 at 4K", "50% off requests delivering at least 16,600,000 pixels. The rate card gave an end date of November 17, 2026, but on 2026-12-03 it still lists the offer with no end date", "Open weights on Hugging Face under a community licence that excludes the US, EU, UK and South Korea and needs written authorization above $1M annualized revenue or for hosted services"],
     },
     {
-      plan: "API (M2 / M2.5 reference, MiniMax / OpenRouter)",
-      price: "$0.30",
-      period: "per 1M input tokens",
-      features: ["M2: $0.30 in / $1.20 out", "192K+ context", "Native agentic + tool-use"],
+      plan: "API (MiniMax M3)",
+      price: "$0.30 / $1.20",
+      period: "per 1M tokens (input/output), up to 512K input tokens; cached $0.06",
+      features: [
+        "This is a permanent 50% discount from $0.60 / $2.40",
+        "Above 512K input tokens: $0.60 / $2.40, cached $0.12",
+        "Priority tier costs 1.5 times as much",
+      ],
     },
     {
-      plan: "API (M2.7)",
-      price: "Not yet published",
-      features: ["M2.7 per-token pricing not posted on platform.minimax.io/subscribe/token-plan as of 2026-04-27 -- verify before quoting in production planning"],
+      plan: "API (H3 video)",
+      price: "$0.13 / $0.08",
+      period: "per second of video at 2K / 768P",
+      features: [
+        "H3 Highspeed: $0.06 at 768P, $0.04 at 480P",
+        "H3 Lite: $0.04 at 768P, $0.025 at 480P",
+        "The M2 models, including M2.7, have no price on the rate card as of 2026-12-03",
+      ],
     },
   ],
 
   pros: [
-    "229B/10B-active MoE delivers Tier-1 agentic performance with the smallest active footprint in its class -- M2.7 hits 56.22% on SWE-Bench Pro and 57.0% on Terminal Bench 2",
+    "Low prices: M3.1 Flash costs $0.15 / $0.60 and M3 costs $0.30 / $1.20 per 1M tokens",
+    "The older M2.7 (229B total / 10B active) gives strong agent results with a small active size -- it scored 56.22% on SWE-Bench Pro and 57.0% on Terminal Bench 2",
     "Sparse MoE design: ~10B active params during inference means fast and cheap to run despite 229B total",
     "M2 / M2.5 (predecessors) carry true MIT licensing with zero commercial restrictions; M2.7 license needs verification (HF lists 'Other')",
     "Native agentic and tool-use training -- positioned as a 'self-evolving agent model'",
@@ -68,6 +78,11 @@ export const minimax: ToolReview = {
     "MiniMax as a lab is less well-known than Alibaba or DeepSeek -- some enterprise buyers hesitate",
   ],
   knownIssues: [
+    {
+      description: "The H3-Image 4K discount outlived its end date (planned end 2026-11-17, still live 2026-12-03). MiniMax first said the 50% discount on 4K images would end on November 17, 2026. On December 3 the rate card still shows it as a 'Limited-Time Offer' and gives no end date. A 4K text-to-image request costs $0.03439 instead of $0.06879. MiniMax may end the offer at any time, so do not plan long-term budgets around it. The same rate card lists M3 at a permanent 50% off, at $0.30 input and $1.20 output per 1M tokens. MiniMax has released no new models since H3-Image.",
+      source: "MiniMax API docs (platform.minimax.io/docs/pricing/overview and the models release notes) -- fetched 2026-12-03",
+      date: "2026-11-17",
+    },
     {
       description: "MINIMAX H3-IMAGE -- OPEN-WEIGHT 16-MEGAPIXEL IMAGE MODEL, ON THE API AT $2.30 / $3.80 PER 1M TOKENS, WITH A TERRITORY-RESTRICTED LICENCE (2026-11-10, vendor-primary): 'Today, we're releasing MiniMax H3-Image, an open-weight image generation model built on H3. It supports text-to-image generation, reference-based generation, and image editing.' MiniMax says it 'can generate a 4K (4096 x 4096) image in under 10 seconds' and takes up to 16 reference images. **Model card:** one checkpoint for generation and editing, 'about 16 megapixels at every aspect ratio, from 4096x4096 (1:1) to 6272x2688 (21:9), directly and without an upscaler', 'distilled to 6 sampling steps (6 NFEs) with no classifier-free guidance'; the diffusion transformer has 33.1B parameters and the repo is 68.65 GB in BF16, plus a 66.7 GB text encoder loaded from the MiniMax-H3 repo. An optional prompt expander, MiniMax-H3-Image-PE (17.9 GB, NVFP4), is a separate repo. Serving recipes are given for SGLang, vLLM-Omni, diffusers and ComfyUI. **API price (platform.minimax.io pricing, read 2026-11-11):** MiniMax-H3-Image $2.30 input text / $1.50 input image / $3.80 output image per 1M tokens; MiniMax-H3-Image-Highspeed $2.30 / $3.00 / $7.60. MiniMax's own example totals for text-to-image are $0.02179 at 1K, $0.02333 at 2K and $0.06879 at 4K on Standard. **Launch offer:** 'From now until November 17, 2026, at 16:00 UTC (exclusive), enjoy 50% off the total request cost' for both models when the delivered image has at least 16,600,000 pixels. It is also in MiniMax Code and Hailuo AI. **Licence -- read before you download:** the MiniMax-H3-Image Community License Agreement ('release date/License date: November 10, 2026') grants rights 'solely within the Applicable Territory', defined as 'worldwide, excluding the Excluded Territories', and the Excluded Territories are 'the European Union, the United Kingdom, the Republic of Korea and the United States of America'. Separate written authorization is required 'if the Annualized Revenue of you and/or your affiliates exceeds 1 Million USD, or, you provide Hosted Service(s) to any Third Parties', and commercial products must display the model name. **CORRECTION to this page:** the MiniMax-H3 video licence has the same clause, so our 9/17 entry had the geography backwards -- the open-weight grant does not cover the US, EU, UK or South Korea; users there must apply to MiniMax for a licence. The hosted API has no such limit. No benchmark numbers are published in the launch post.",
       source: "MiniMax (minimax.io/blog/minimax-h3-image, JSON-LD datePublished 2026-11-10); Hugging Face MiniMaxAI/MiniMax-H3-Image raw README.md and LICENSE (repo created 2026-11-03), MiniMaxAI/MiniMax-H3 LICENSE; platform.minimax.io/docs/guides/pricing-paygo -- all fetched 2026-11-11",
@@ -124,12 +139,13 @@ export const minimax: ToolReview = {
       date: "2026-03",
     },
   ],
-  bestFor: "Agentic coding and tool-use workflows on a budget. Best price-to-SWE-Bench ratio of any open-weights model in 2026.",
-  notFor: "Teams that prioritize polished English writing (Mistral Large 3 or Claude are better), or anyone who needs the deepest ecosystem support (Llama is still that).",
-  verdict: "MiniMax M2/M2.5 is the most cost-efficient frontier-tier open model in 2026. The 80.2% SWE-Bench Verified score is a genuine breakthrough -- matching Claude Opus 4.6 on real coding tasks at a tenth of the price. The sparse 10B-active MoE runs fast on moderate hardware. The main drawback is ecosystem: MiniMax has less Western infrastructure support than Alibaba or DeepSeek. If you're building an agentic product and want maximum value per token, M2.5 is an A-tier pick.",
+  bestFor: "Developers who want a cheap coding or agent model. M3.1 Flash and M3 both offer long context at a low price. It also suits people who want image, video and music models from one company.",
+  notFor: "Teams that need polished English writing (Claude or Mistral are better). Companies in the US, EU, UK or South Korea should not plan to self-host H3 or H3-Image, because the open licence excludes those places.",
+  verdict: "MiniMax offers a lot for the price. M3.1 Flash costs $0.15 / $0.60 per 1M tokens, and M3 costs $0.30 / $1.20. Both have public weights and take text, images and video. The catch is licensing: each model has its own rules, and the H3 licences exclude several regions. The company also has less Western support than Alibaba or DeepSeek. It is a strong pick if you want a low-cost coding or agent model and have read the licence.",
 
-  lastReviewedDate: "2026-11-11",
+  lastReviewedDate: "2026-12-03",
   dataSources: [
+    { name: "MiniMax API docs: pricing overview (M3, M3.1 Flash, H3 video, H3-Image)", url: "https://platform.minimax.io/docs/pricing/overview", dateAccessed: "2026-12-03" },
     { name: "MiniMax: MiniMax H3-Image -- bringing 4K image generation into the 10-second era (2026-11-10)", url: "https://www.minimax.io/blog/minimax-h3-image", dateAccessed: "2026-11-11" },
     { name: "Hugging Face: MiniMaxAI/MiniMax-H3-Image model card (33.1B DiT, 6 steps, 16 MP)", url: "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image/raw/main/README.md", dateAccessed: "2026-11-11" },
     { name: "Hugging Face: MiniMax-H3-Image Community License Agreement (Excluded Territories; $1M revenue clause)", url: "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image/raw/main/LICENSE", dateAccessed: "2026-11-11" },
@@ -185,5 +201,5 @@ export const minimax: ToolReview = {
     quirks: "Strong multimodal story; text-only quality is good but not class-leading versus DeepSeek or Qwen. Like other Chinese models, careful on domestic political topics.",
   },
   metaTitle: "MiniMax Review 2026: H3-Image Open Weights, M3.1 Flash",
-  metaDescription: "MiniMax review. H3-Image (Nov 10, 2026): open-weight 16 MP image model at $2.30/$3.80 per 1M tokens. M3.1 Flash costs $0.15/$0.60 with 1M context. Plus H3 and Music 3.",
+  metaDescription: "MiniMax review: M3.1 Flash costs $0.15/$0.60 and M3 $0.30/$1.20 per 1M tokens. H3-Image makes 16 MP pictures. H3 video prices and licence limits included.",
 };

@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const poe: ToolReview = {
   slug: "poe",
   name: "Poe",
-  tagline: "One subscription, every major AI model -- Quora's multi-model chatbot lets you switch between GPT-4, Claude, and more",
+  tagline: "One subscription for many AI models, made by Quora. Poe now leads with GPT-6.2 Astra, Claude Opus 5.5, Claude Fable 5.2 and Gemini 4. Plans start at $4.99 a month, and you spend a shared pool of points instead of a set number of messages.",
   category: "ai-chatbots",
   url: "https://poe.com",
 
@@ -20,38 +20,49 @@ export const poe: ToolReview = {
     {
       plan: "Free",
       price: "$0",
-      features: ["Limited daily messages", "Access to basic models", "Custom bot creation"],
+      features: ["Daily points that reset every 24 hours", "Points do not roll over", "Custom bot creation"],
     },
     {
-      plan: "Poe Subscriber",
+      plan: "Basic",
+      price: "$4.99",
+      period: "month ($49.99/yr)",
+      features: ["More points than Free", "Access to subscriber-only bots"],
+    },
+    {
+      plan: "Plus",
       price: "$19.99",
-      period: "month",
-      features: ["GPT-4, Claude 3.5, Gemini Pro", "Higher message limits", "Image generation", "Priority access"],
+      period: "month ($199.99/yr)",
+      features: ["A larger pool of points", "Image, video and audio bots", "Full context length on each bot"],
     },
     {
-      plan: "Annual",
-      price: "$199.99",
-      period: "year",
-      features: ["Same as monthly", "2 months free"],
+      plan: "Add-on points",
+      price: "$30",
+      period: "per 1M points (subscribers only)",
+      features: ["Usable for one year", "Works for chat and the Poe API"],
     },
   ],
 
   pros: [
-    "Access to GPT-4, Claude, Gemini, Llama, and others all in one place -- great for comparing responses side by side",
+    "GPT, Claude, Gemini, Grok, Kimi, Mistral and others all in one place, which is great for comparing answers side by side",
     "Custom bot builder lets you create specialized AI assistants with system prompts and specific model configs",
     "One subscription is cheaper than paying for ChatGPT Plus and Claude Pro separately if you use both regularly",
     "Clean, fast interface that works well on mobile -- the app is actually pleasant to use unlike some AI chat apps",
   ],
   cons: [
-    "Message limits on premium models are tighter than subscribing to those models directly -- you get less GPT-4 usage than ChatGPT Plus",
+    "Message limits on premium models are tighter than subscribing to those models directly -- top models use up your points quickly",
     "You're always one step removed from the source -- new features hit ChatGPT and Claude before they reach Poe",
     "Custom bots are neat but limited -- you can't do anything close to what OpenAI's GPTs or Claude's Projects offer",
     "The free tier is very restrictive, you'll hit the daily limit within a few conversations",
   ],
   knownIssues: [
     {
-      description: "MODEL LINEUP AND PRICING BOTH REFRESHED -- OUR COPY WAS TWO MODEL GENERATIONS STALE (checked 2026-08-03, vendor pages): Poe's own site now fronts, verbatim, '**GPT-5.6-Sol, Claude-Opus-5, Claude-Fable-5, Claude-Sonnet-5, Kimi-K3**, and thousands of others', with Poe's blog citing **200+** text, image, video and audio models. The pricing model is the part most people get wrong: **Poe bills in shared POINTS, not messages.** Every bot draws from one balance at its own per-bot rate (shown via a 'Rates' button in each chat), and Poe quotes pre-purchase at **$30 per 1M points**. Free users get a daily allowance that **resets every 24 hours and does not roll over**. The practical consequence: your effective message cap depends entirely on which models you pick -- a day of Opus 5 and a day of a cheap open-weights bot are not remotely the same allowance. Poe also now sells a **$4.99/mo Basic** tier ($49.99/yr) below the $19.99 Plus tier ($199.99/yr), so the old 'Poe is $20 or nothing' framing is out of date. NOT SHIPPED FOR LACK OF A SOURCE: a widely-repeated claim that Quora cut the Poe subsidy on 2026-04-20 could not be confirmed against any primary source this sweep (Poe's blog has no post after 2025-11-21 and the help centre says nothing) -- deliberately omitted rather than repeated",
-      source: "poe.com and poe.com/about (fetched 2026-08-03), Poe help centre (help.poe.com -- Poe FAQs and Poe Purchases FAQs), Apple App Store listing (Quora, Inc.)",
+      description: "Poe updated the models it features. On December 3, 2026 its front page named GPT-6.2 Astra, Claude Opus 5.5, Claude Fable 5.2, Gemini 4 Neon and Gemini 4 Hydrogen. It also listed Kimi K3.1 Pro, Grok 4.7, Mistral Large 4 and Claude Sonnet 5.5. Poe does not publish a date for each addition, so the date here is the day we checked. Some help pages are older and still mention GPT-5 and o3-mini.",
+      source: "poe.com front page and Poe help centre, checked 2026-12-03",
+      date: "2026-12-03",
+    },
+    {
+      description: "Poe bills in points, not messages. Every bot draws from one balance at its own rate, which you can see under Rates in a chat. So your real limit depends on which models you pick. Free users get points daily, and unused points do not roll over. Subscribers can buy more, starting at $30 per 1M points, and those last one year. The App Store lists Basic at $4.99 a month and Plus at $19.99. You can also share a plan by invite link, but anyone you add can use all of your points.",
+      source: "Poe help centre (Poe FAQs and Poe Purchases FAQs), Apple App Store listing (Quora, Inc.), re-checked 2026-12-03",
       date: "2026-08-03",
     },
     {
@@ -67,11 +78,14 @@ export const poe: ToolReview = {
   ],
   bestFor: "AI power users who want to try multiple models without managing separate subscriptions for each one.",
   notFor: "Anyone who primarily uses one model -- just subscribe to that model's native platform for better limits and features.",
-  verdict: "Poe's value proposition is simple: pay one price, get access to all the major AI models. And for people who regularly switch between GPT-4 and Claude depending on the task, it actually makes financial sense. The interface is clean and the custom bot feature is a nice bonus. But you're always getting a slightly diminished version of each model -- fewer messages, delayed feature rollouts, and less integration depth. If you're a model-hopper who likes variety, Poe is great. If you have a favorite model, subscribe to it directly.",
+  verdict: "Poe's value proposition is simple: pay one price, get access to all the major AI models. And for people who regularly switch between GPT, Claude and Gemini depending on the task, it actually makes financial sense. The $4.99 Basic plan makes it cheap to try. The interface is clean and the custom bot feature is a nice bonus. But you're always getting a slightly diminished version of each model -- fewer messages, delayed feature rollouts, and less integration depth. If you're a model-hopper who likes variety, Poe is great. If you have a favorite model, subscribe to it directly.",
 
-  lastReviewedDate: "2026-08-03",
+  lastReviewedDate: "2026-12-03",
   dataSources: [
-    { name: "Poe official site", dateAccessed: "2026-03-27" },
+    { name: "Poe front page (current featured models)", url: "https://poe.com/about", dateAccessed: "2026-12-03" },
+    { name: "Poe help centre: Purchases FAQs", url: "https://help.poe.com/hc/en-us/articles/19945140063636-Poe-Purchases-FAQs", dateAccessed: "2026-12-03" },
+    { name: "Poe help centre: Poe FAQs (points, Memory, group chats)", url: "https://help.poe.com/hc/en-us/articles/19944206309524-Poe-FAQs", dateAccessed: "2026-12-03" },
+    { name: "Apple App Store listing (Quora, Inc., Basic and Plus prices)", url: "https://apps.apple.com/us/app/poe-fast-ai-chat/id1640745955", dateAccessed: "2026-12-03" },
     { name: "Reddit r/Poe", dateAccessed: "2026-03-27" },
     { name: "Poe Community", dateAccessed: "2026-03-27" },
   ],
@@ -82,6 +96,6 @@ export const poe: ToolReview = {
     tone: "Whichever personality you picked. Poe is a router, not a model -- the voice depends on which bot you are chatting with (Claude, GPT, Gemini, Llama, or community-built bots).",
     quirks: "Usefulness comes from mid-conversation model-switching and side-by-side chats. Community bots add wildly different personalities, including less-filtered fine-tunes. The platform itself is neutral UX, not a persona.",
   },
-  metaTitle: "Poe Review 2026: One Sub for GPT-4, Claude, Gemini -- Worth It?",
-  metaDescription: "Poe review. Multi-model AI chatbot with GPT-4, Claude, Gemini access for $20/mo. But are the limits too tight? Honest scores, pricing. March 2026.",
+  metaTitle: "Poe Review 2026: One Plan for GPT, Claude and Gemini",
+  metaDescription: "Poe review: GPT-6.2, Claude Opus 5.5 and Gemini 4 in one app from $4.99 a month. How points work, scores, pros and cons.",
 };

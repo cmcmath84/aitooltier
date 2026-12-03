@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const crewai: ToolReview = {
   slug: "crewai",
   name: "CrewAI",
-  tagline: "Python framework for building multi-agent systems with role-based agents, tasks, and sequential or hierarchical processes",
+  tagline: "A Python framework for building teams of AI agents, each with its own role and tasks. Since November 2026 its default model is GPT-6 Luna. Update to version 1.15.31 or later, which fixed several security holes.",
   category: "ai-agent-orchestration",
   url: "https://www.crewai.com/",
 
@@ -28,14 +28,23 @@ export const crewai: ToolReview = {
       ],
     },
     {
-      plan: "CrewAI Enterprise",
+      plan: "Basic (hosted)",
+      price: "$0",
+      features: [
+        "50 workflow executions per month, with no paid overage",
+        "Visual editor and AI copilot",
+        "GitHub integration",
+      ],
+    },
+    {
+      plan: "Enterprise (hosted)",
       price: "Custom",
       period: "contact sales",
       features: [
-        "Hosted control plane",
+        "SSO, role-based access and policies",
+        "Run on CrewAI cloud, your own VPC or your own servers",
         "Observability and tracing",
-        "Team collaboration and RBAC",
-        "Priority support and SLAs",
+        "45-day onboarding",
       ],
     },
   ],
@@ -54,8 +63,33 @@ export const crewai: ToolReview = {
   ],
   knownIssues: [
     {
-      description: "SKILLS REPOSITORY IS GA, AND THE RELEASE CADENCE IS ~EVERY 2-3 DAYS (2026-07-17, vendor release notes): CrewAI promoted the **Skills Repository out of experimental status** in v1.15.4, release-note wording verbatim: 'Promote Skills Repository out of experimental status'. Skills are `SKILL.md` files -- YAML frontmatter plus a markdown body -- loaded by **progressive disclosure**: name and description are discovered at agent setup, full instructions load only when a request looks relevant, and resource directories load only on explicit call. That directly addresses the prompt-bloat problem: you can attach a large skill library without paying for it in every prompt. Skills publish to an org-scoped registry -- 'Published skills are always scoped to your organization -- like tools, only members of the publishing org can see and install them.' Follow-ons landed fast: progressive-disclosure refinements in 1.15.9 and skill usage telemetry in 1.15.10. **Current release is 1.15.10 (2026-07-31)** (verified against PyPI this sweep) -- note the framework ships every few days, so pin your version. License remains genuinely MIT. PRICING NOTE our page previously missed: the hosted platform has a **free but hard-capped Basic tier -- 50 workflow executions per month, no overage** -- below the custom-priced Enterprise tier",
-      source: "CrewAI changelog (docs.crewai.com/en/changelog), CrewAI docs Skills (docs.crewai.com/en/concepts/skills), CrewAI pricing (crewai.com/pricing), PyPI crewai 1.15.10 verified 2026-08-03",
+      description: "Version 1.15.48 came out on December 2, 2026. A chat flow can now pause and ask for your approval before it runs tools you have listed. CrewAI still ships a release every few days, so pin your version before you deploy. The code is still under the MIT licence.",
+      source: "CrewAI changelog, version 1.15.48",
+      date: "2026-12-02",
+    },
+    {
+      description: "Version 1.15.42 changed where CrewAI stores knowledge, on November 18, 2026. Knowledge now uses a local Qdrant database by default. ChromaDB is now an optional extra that you install yourself. If your project relies on ChromaDB, add that extra before you upgrade. The next day, version 1.15.44 let agents save files as shareable artifacts with version history.",
+      source: "CrewAI release notes on GitHub, 1.15.42 and 1.15.44",
+      date: "2026-11-18",
+    },
+    {
+      description: "CrewAI made GPT-6 Luna its default model on November 8, 2026, in version 1.15.38. If you never set a model, your agents may now run on a different one. That can change both your results and your bill. Set the model by name in your project to avoid surprises.",
+      source: "CrewAI release notes on GitHub, 1.15.38",
+      date: "2026-11-08",
+    },
+    {
+      description: "Version 1.15.31 fixed several security holes on October 27, 2026. The release notes list deserialization, SQL injection and path traversal problems. Another fix covers a path traversal hole in the output_file setting. If you run an older version, upgrade now.",
+      source: "CrewAI release notes on GitHub, 1.15.31",
+      date: "2026-10-27",
+    },
+    {
+      description: "CrewAI added a crewai eval command in version 1.15.28, on October 14, 2026. It helps show where a model went wrong in a run. Later releases let it run the crew itself and export the results. Two older features also left experimental status. Conversational flows became stable in 1.15.18 on August 27. AgentExecutor followed in 1.15.29 on October 23.",
+      source: "CrewAI release notes on GitHub, 1.15.18 to 1.15.29",
+      date: "2026-10-14",
+    },
+    {
+      description: "The Skills Repository left experimental status in version 1.15.4, on July 17, 2026. A skill is a SKILL.md file with instructions for an agent. The agent first reads only the name and description. It loads the full text when a request needs it, so a large skill library does not fill every prompt. Published skills are visible only inside your own organization.",
+      source: "CrewAI changelog (docs.crewai.com/en/changelog), CrewAI docs Skills",
       date: "2026-07-17",
     },
     {
@@ -73,14 +107,17 @@ export const crewai: ToolReview = {
   notFor: "Anyone looking for a persistent personal agent (use OpenClaw or Hermes) or a governance-layer orchestrator for existing agents (use Paperclip). Also wrong if you need complex dynamic graphs -- reach for LangGraph.",
   verdict: "CrewAI earned its place as the default 'multi-agent framework' name in 2026 because the role/task abstraction is the right one for 70% of use cases. It's productive, well-documented, and the ecosystem is real. Just don't reach for it when you don't have a 'crew' problem -- a lot of CrewAI projects would have been simpler as a single agent with good tools. Pick it when the workflow genuinely is a team, skip it when it isn't.",
 
-  lastReviewedDate: "2026-08-03",
+  lastReviewedDate: "2026-12-03",
   dataSources: [
-    { name: "CrewAI official site", url: "https://www.crewai.com/", dateAccessed: "2026-04-13" },
-    { name: "GitHub joaomdmoura/crewAI", url: "https://github.com/joaomdmoura/crewAI", dateAccessed: "2026-04-13" },
+    { name: "CrewAI changelog (current release 1.15.48, 2026-12-02)", url: "https://docs.crewai.com/en/changelog", dateAccessed: "2026-12-03" },
+    { name: "CrewAI pricing (Basic free, Enterprise custom)", url: "https://crewai.com/pricing", dateAccessed: "2026-12-03" },
+    { name: "CrewAI 1.15.31 release notes (security fixes, 2026-10-27)", url: "https://api.github.com/repos/crewAIInc/crewAI/releases/tags/1.15.31", dateAccessed: "2026-12-03" },
+    { name: "CrewAI official site", url: "https://www.crewai.com/", dateAccessed: "2026-12-03" },
+    { name: "CrewAI release notes on GitHub (crewAIInc/crewAI)", url: "https://api.github.com/repos/crewAIInc/crewAI/releases", dateAccessed: "2026-12-03" },
     { name: "Skywork: OpenClaw alternatives guide", url: "https://skywork.ai/skypage/en/ultimate-guide-alternatives-openclaw-ai-agent/2037090138300694528", dateAccessed: "2026-04-13" },
   ],
   affiliateUrl: "https://www.crewai.com/",
   status: "active",
   metaTitle: "CrewAI Review 2026: Python Multi-Agent Framework, Tested",
-  metaDescription: "CrewAI review. Python framework for role-based multi-agent systems. Scores, pricing, production trade-offs, and when to pick it over LangGraph or Paperclip. April 2026.",
+  metaDescription: "CrewAI review: a Python framework for teams of AI agents. Scores, pricing, recent security fixes, and when to pick it over LangGraph or Paperclip.",
 };

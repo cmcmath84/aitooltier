@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const characterAi: ToolReview = {
   slug: "character-ai",
   name: "Character.AI",
-  tagline: "**In Chapter 11 since Oct 12, 2026: Character.AI is running a court-supervised sale with Disney as stalking-horse bidder for certain assets, bids due Nov 24 and an auction set for Dec 1. The app stays online and subscriptions keep billing, but the company says the platform will be wound down if no workable bid emerges -- do not prepay for a year.** AI-character roleplay chat platform -- once 200M+ monthly visitors, now in a prolonged user exodus after the 2026-02-18 'Moderatedpocalypse' mass-delete and escalating TRAIGA-compliance restrictions. The alternatives market (Janitor AI, Chai, DreamGen) is now the real story",
+  tagline: "AI-character roleplay chat app. **On Dec 2, 2026, Character.AI said Smirks and Pangs Acquisition LLC won the bankruptcy auction for its app, brand and models with a bid of over $32 million. It says the app will keep running under the new owner.** The court still has to approve the sale at a hearing on Dec 7-8, so do not prepay for a year yet.",
   category: "ai-chatbots",
   url: "https://character.ai",
 
@@ -56,7 +56,7 @@ export const characterAi: ToolReview = {
       features: [
         "Shown on character.ai/subscribe against a struck-through $119.88 (save 21%)",
         "Same benefits as monthly, auto-renews yearly",
-        "Caution: the company is in Chapter 11 with a sale hearing set for Dec 3-4, 2026",
+        "Caution: the company is in Chapter 11. The court hearing on its sale is set for Dec 7-8, 2026",
       ],
     },
   ],
@@ -68,7 +68,8 @@ export const characterAi: ToolReview = {
     "Persistent memory across sessions for registered users",
   ],
   cons: [
-    "The company is in Chapter 11 (filed 2026-10-12) and its CEO left for Disney in September -- Character.AI itself says the platform will be wound down if the sale process produces no actionable bid, so the future of your Characters and chats depends on who buys what",
+    "The company is in Chapter 11 (filed 2026-10-12) and is about to change owners. Smirks and Pangs Acquisition LLC was announced as the auction winner on Dec 2, but the court has not approved the sale yet",
+    "Accounts of users under 18 are not part of the sale. Character.AI has not said what happens to them after closing, which it expects around Dec 31, 2026",
     "'Moderatedpocalypse' on 2026-02-18 -- an automated keyword + visual-signature sweep deleted entire fandom ecosystems (anime, celebrity-likeness, NSFW-adjacent bots) overnight. Users report Characters they built and trained over months wiped without notice",
     "TRAIGA (AI liability + copyright) enforcement layered on top of existing teen-safety restrictions -- the product is materially more restricted in 2026 than in 2024",
     "Traffic decline is real: Demandsage reports roughly 223M -> 153M monthly visits between Feb 2025 and Dec 2025, and the exodus has continued through Q1 2026",
@@ -77,7 +78,17 @@ export const characterAi: ToolReview = {
   ],
   knownIssues: [
     {
-      description: "CHAPTER 11 BANKRUPTCY + COURT-SUPERVISED SALE (filed 2026-10-12): Character Technologies, Inc. filed a voluntary Chapter 11 petition in the U.S. Bankruptcy Court for the District of Delaware (Case No. 26-11603) 'to facilitate a court-supervised sale of the company', citing 'significant legal, regulatory, and operational headwinds'. The company says the platform remains up, subscriptions remain active with billing unchanged for now, and users can export or delete their data -- but also: 'If such a bid is unavailable, however, the platform will be wound down.' On 2026-11-04 the court approved bidding procedures with **Disney Worldwide Services, Inc. as stalking-horse purchaser for certain assets** (agreement dated Oct 13; a transition services agreement with Disney dates to Sept 18). Key dates: sale objections due **Nov 18**, bids due **Nov 24**, auction **Dec 1**, sale hearing **Dec 3-4, 2026**. Character.AI expects the process to finish by the end of November or early December",
+      description: "Bankruptcy auction finished: a new owner is chosen, court approval is still pending (2026-12-02). Character.AI says Smirks and Pangs Acquisition LLC is the successful bidder for 'the Character.ai consumer platform, including the Character.ai brand, website and mobile applications, AI models and certain other Company assets with a bid of over $32 million in cash and other valuable consideration.' Disney won a separate package for $20 million: 'a non-exclusive, perpetual license of certain Company intellectual property and certain Company claims.' Immersive Holdings LLC is the backup bidder for the platform. A hearing is 'currently scheduled for December 7 and 8, 2026' (it was December 3-4), and closing is expected 'on or about December 31, 2026.'",
+      source: "Character.AI blog (blog.character.ai/character-ai-announces-successful-completion-of-section-363-sales-auction/, JSON-LD datePublished 2026-12-02T20:01Z) -- fetched 2026-12-03",
+      date: "2026-12-02",
+    },
+    {
+      description: "What the sale means for your account (2026-12-02). Character.AI says the buyer will keep the platform running. It says user data moves with it: 'user information is transferring with the platform so that existing users can continue to access their accounts, characters and chat histories without interruption.' Accounts of users under 18 do not move: 'No accounts of under-18 users, or their associated data, will be transferred to Smirks and Pangs under the terms of the transaction.' The post does not say what happens to those accounts after closing. It says the deal 'is not a sale of user data to a data buyer.' On 2026-12-03 character.ai loaded normally and its subscribe page was still selling plans.",
+      source: "Character.AI blog (blog.character.ai/character-ai-announces-successful-completion-of-section-363-sales-auction/, 2026-12-02); character.ai and character.ai/subscribe -- fetched 2026-12-03",
+      date: "2026-12-02",
+    },
+    {
+      description: "[Update 2026-12-03: the auction is done and the hearing moved to December 7-8; see the two entries above.] CHAPTER 11 BANKRUPTCY + COURT-SUPERVISED SALE (filed 2026-10-12): Character Technologies, Inc. filed a voluntary Chapter 11 petition in the U.S. Bankruptcy Court for the District of Delaware (Case No. 26-11603) 'to facilitate a court-supervised sale of the company', citing 'significant legal, regulatory, and operational headwinds'. The company says the platform remains up, subscriptions remain active with billing unchanged for now, and users can export or delete their data -- but also: 'If such a bid is unavailable, however, the platform will be wound down.' On 2026-11-04 the court approved bidding procedures with **Disney Worldwide Services, Inc. as stalking-horse purchaser for certain assets** (agreement dated Oct 13; a transition services agreement with Disney dates to Sept 18). Key dates: sale objections due **Nov 18**, bids due **Nov 24**, auction **Dec 1**, sale hearing **Dec 3-4, 2026**. Character.AI expects the process to finish by the end of November or early December",
       source: "Character.AI blog (blog.character.ai/an-update-on-character-ai/, 2026-10-13 UTC; blog.character.ai/chapter-11-update-and-transaction-notice/, 2026-11-05)",
       date: "2026-10-12",
     },
@@ -128,11 +139,14 @@ export const characterAi: ToolReview = {
     },
   ],
   bestFor: "Casual users on the free tier who just want to chat with pre-made Characters and aren't attached to the older, less-moderated version of the product. Also still reasonable if you're new to AI-roleplay chat and don't know what you're missing.",
-  notFor: "Anyone who needs a platform that will certainly exist in three months -- the company is mid-bankruptcy sale. Long-time users who built custom Characters pre-2026 and lost them in the Moderatedpocalypse. Also not for anyone who values creative latitude, NSFW-adjacent roleplay, or frontier response quality. The migration destinations (Janitor AI, Chai, DreamGen) cover those use cases better in 2026.",
-  verdict: "Character.AI in 2026 is a very different product from the one that hit 200M+ monthly visitors in 2023-2024. The 2026-02-18 mass-delete, layered TRAIGA restrictions, and resulting ~30%+ traffic decline leave the platform in an awkward middle: big enough to still dominate on Character catalog size, small enough to be actively losing ground every month to focused alternatives. If you're picking a Character-chat platform from scratch today, the honest answer is: try Character.AI's free tier first (network effect still counts), then immediately evaluate Janitor AI, Chai, and DreamGen based on your use case. The c.ai+ subscription is hard to justify -- it buys speed, not creative freedom. UPDATE November 2026: all of that now sits under a bigger question. Character.AI filed for Chapter 11 on October 12, its CEO has gone to Disney, and a court-supervised auction is scheduled for December 1 with Disney as stalking-horse bidder for certain assets. The service is still running, but the company's own FAQ says it will be wound down if no workable bid appears. Use the free tier if you enjoy it, export anything you care about, and do not buy an annual plan until the sale outcome is known.",
+  notFor: "Anyone who needs certainty about the platform. The bankruptcy sale to a new owner still needs court approval. Users under 18, whose accounts are not part of the sale. Long-time users who built custom Characters pre-2026 and lost them in the Moderatedpocalypse. Also not for anyone who values creative latitude, NSFW-adjacent roleplay, or frontier response quality. The migration destinations (Janitor AI, Chai, DreamGen) cover those use cases better in 2026.",
+  verdict: "Character.AI in 2026 is a very different product from the one that hit 200M+ monthly visitors in 2023-2024. The 2026-02-18 mass-delete, layered TRAIGA restrictions, and resulting ~30%+ traffic decline leave the platform in an awkward middle: big enough to still dominate on Character catalog size, small enough to be actively losing ground every month to focused alternatives. If you're picking a Character-chat platform from scratch today, the honest answer is: try Character.AI's free tier first (network effect still counts), then immediately evaluate Janitor AI, Chai, and DreamGen based on your use case. The c.ai+ subscription is hard to justify -- it buys speed, not creative freedom. UPDATE December 2026: the bankruptcy auction is over. Smirks and Pangs Acquisition LLC won the app, brand and models with a bid of over $32 million. Character.AI says the new owner will keep the service running. Disney won a license to some of the technology for $20 million. The court still has to approve both deals at a hearing on December 7-8, and closing is expected around December 31. Existing accounts, characters and chats are set to move to the new owner. Accounts of users under 18 are not. Use the free tier if you enjoy it, export anything you care about, and wait for the sale to close before buying an annual plan.",
 
-  lastReviewedDate: "2026-11-11",
+  lastReviewedDate: "2026-12-03",
   dataSources: [
+    { name: "Character.AI blog: Successful Completion of Section 363 Sales Auction (2026-12-02)", url: "https://blog.character.ai/character-ai-announces-successful-completion-of-section-363-sales-auction/", dateAccessed: "2026-12-03" },
+    { name: "Character.AI subscribe page ($94.99 a year against $119.88, unchanged)", url: "https://character.ai/subscribe", dateAccessed: "2026-12-03" },
+    { name: "Stretto: Character Technologies, Inc. case page, 26-11603 (BLS)", url: "https://cases.stretto.com/chartech", dateAccessed: "2026-12-03" },
     { name: "Character.AI blog: An Update on Character.ai (Chapter 11 filing)", url: "https://blog.character.ai/an-update-on-character-ai/", dateAccessed: "2026-11-11" },
     { name: "Character.AI blog: Chapter 11 Update and Transaction Notice (2026-11-05)", url: "https://blog.character.ai/chapter-11-update-and-transaction-notice/", dateAccessed: "2026-11-11" },
     { name: "Character.AI blog: The Next Chapter of Entertainment and Fandom (2026-09-18)", url: "https://blog.character.ai/the-next-chapter-of-entertainment-and-fandom/", dateAccessed: "2026-11-11" },
@@ -147,6 +161,6 @@ export const characterAi: ToolReview = {
   ],
   affiliateUrl: "https://character.ai",
   status: "active",
-  metaTitle: "Character.AI Review 2026: Chapter 11 Sale + Alternatives",
-  metaDescription: "Character.AI review 2026. In Chapter 11 since Oct 12 with a Dec 1 auction and Disney as stalking-horse bidder. What it means for users, plus alternatives.",
+  metaTitle: "Character.AI Review 2026: New Owner Picked at Auction",
+  metaDescription: "Character.AI was sold at a bankruptcy auction on Dec 2, 2026. Court hearing Dec 7-8. What happens to the app and your account, plus alternatives.",
 };

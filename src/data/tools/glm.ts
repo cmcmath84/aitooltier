@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const glm: ToolReview = {
   slug: "glm",
   name: "GLM / Z.ai (Zhipu AI)",
-  tagline: "**GLM 5.2 has a named production deployment at Perplexity: on 2026-09-21 Perplexity disclosed that Perplexity Computer sessions are served by GLM 5.2, post-trained by Perplexity on real user sessions** (21.2% relative cut in live tool-call failures). **GLM-5.3 and GLM-5.3-Flash released 2026-08-25** (weights on Hugging Face): 5.3 is a post-training-only upgrade of the 5.2 base that Z.ai calls 'the most capable open-weights model for coding' (Terminal Bench 2.1 88.2, DeepSWE 66.9, CyberGym 84.5) but moves from MIT to a custom licence; 5.3-Flash (320B/18B active, multimodal) stays MIT at $0.15/$0.50 per 1M.",
+  tagline: "**GLM-5.4 launched on 2026-11-23 as the new flagship from Z.ai, at the same API price as GLM-5.3.** Z.ai says it plans to release the weights, but they are not public yet. The newest GLM weights you can download are GLM-5.3 (custom licence) and GLM-5.3-Flash (MIT).",
   category: "ai-local-models",
   url: "https://z.ai",
 
@@ -23,22 +23,41 @@ export const glm: ToolReview = {
       features: ["Licence now depends on the model: GLM-5.2 and GLM-5.3-Flash are MIT (no MAU clauses); the GLM-5.3 flagship ships under a custom 'glm-5.3' licence -- read it before commercial deployment", "Full weights on Hugging Face", "Commercial use fully permitted on the MIT models"],
     },
     {
-      plan: "API (Z.ai / OpenRouter, GLM-5.2)",
-      price: "$0.60+",
-      period: "per 1M input tokens",
-      features: ["GLM-5.2 (launched 2026-06-13): ~753B MoE, 1M context, IndexShare architecture", "GLM-5.1 (2026-04-07): 744B MoE / 40B active, $0.60 in / $2.20 out (still available)", "GLM-4.6V (vision): tiered", "VentureBeat: ~1/6 the cost of GPT-5.5 on long-horizon coding"],
+      plan: "API (Z.ai, GLM-5.4)",
+      price: "$1.40 / $4.40",
+      period: "per 1M input / output tokens (cached input $0.26)",
+      features: [
+        "GLM-5.4: 1M context, 128K output, accepts text, images, video and files",
+        "GLM-5.3 and GLM-5.2: same $1.40 / $4.40 price",
+        "GLM-5.3-Flash: $0.15 / $0.50 (cached $0.03). GLM-5.3-FlashX: $0.37 / $1.25",
+        "Older models: GLM-5.1 $1.40 / $4.40, GLM-4.6 $0.60 / $2.20, GLM-4.6V (vision) $0.30 / $0.90",
+        "Mistral Cloud also hosts GLM-5.4 at $1.40 / $4.40 (cached $0.14)",
+      ],
+    },
+    {
+      plan: "GLM Coding Plan (Lite / Pro / Max)",
+      price: "$18 / $80 / $168",
+      period: "month ($12.60 / $56 / $117.60 per month on the yearly plan)",
+      features: [
+        "Lite includes 10,000 credits a week. Pro is 6x Lite and Max is 14x Lite",
+        "Every plan supports GLM-5.4, GLM-5.3 and GLM-5.3-Flash",
+        "Weekly quota goes 1.5 times as far on GLM-5.4 as on GLM-5.3. Off-peak use counts at half the standard rate",
+        "GLM-5.3-Flash counts at half quota from 2026-11-24 to 2026-12-24",
+        "Team plans: Standard $88 per seat, Premium $188 per seat",
+      ],
     },
   ],
 
   pros: [
-    "Named production deployment at scale: Perplexity disclosed (2026-09-21) that Perplexity Computer sessions are served by GLM 5.2 post-trained on real user sessions -- the clearest public evidence that the MIT-licensed 5.2 base is good enough to run a flagship Western consumer agent",
+    "Proven in a real product: Perplexity said on 2026-09-21 that Perplexity Computer sessions ran on a version of GLM 5.2 it trained further. In November 2026 Perplexity moved its default Light setting to GPT-6.2 Sol",
     "GLM-5.1 (2026-04-07) topped SWE-Bench Pro at 58.4 -- beating GPT-5.4, Claude Opus 4.6, and every other open-weight model on that benchmark. The result is externally verified and is the strongest agentic-coding signal from any Chinese open-weight model in 2026",
     "First frontier model trained entirely on 100,000 Huawei Ascend 910B chips with zero Nvidia in the training stack -- a genuine proof point that non-Nvidia training pipelines can reach frontier quality, with big implications for US-China compute strategy",
     "GLM-5.2 and the new GLM-5.3-Flash are true MIT -- among the few frontier-tier open weights with zero commercial restrictions (note the GLM-5.3 flagship moved to a custom licence on 2026-08-25)",
     "GLM-5.1 is SOTA among open models for agentic tool-use and function calling; GLM-4.6V is #1 open-source on MMBench, MathVista, OCRBench among multimodal models",
-    "200K context window handles long documents reliably. Strong Chinese + English performance (unlike DeepSeek which is English-biased)",
+    "GLM-5.4 takes up to 1M tokens of context and accepts text, images, video and files. GLM models are strong in both Chinese and English",
   ],
   cons: [
+    "GLM-5.4 weights are not public yet. Z.ai also says the model can get stuck in very long thinking loops, and you cannot turn its thinking off",
     "Smaller Western community than Qwen or DeepSeek -- fewer tutorials, quants, fine-tunes",
     "English tone is noticeably more stilted than Claude or Mistral for creative writing",
     "PRC content filters apply to politically sensitive topics",
@@ -46,12 +65,17 @@ export const glm: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "GLM-5.4 is the new flagship, but its weights are not out yet (2026-11-23). Z.ai calls it its first loop transformer. It reuses 28 layers of the GLM-5 base for two passes, at about 750B parameters. It takes video, image, text and file input, with 1M context and 128K output. It launched in the GLM Coding Plan, ZCode and Z.ai Chat. The API followed at $1.40 input and $4.40 output per 1M tokens. Z.ai says it plans to open the weights 'after completing necessary safety hardening' and gives no date. It also admits the model can fall into 'marathon thinking' loops. On December 2, Mistral added GLM-5.4 to Mistral Cloud.",
+      source: "Z.ai (z.ai/blog/glm-5.4, dated 2026-11-23; docs.z.ai/guides/llm/glm-5.4; docs.z.ai pricing page); Mistral (mistral.ai news, RSS 2026-12-02); Hugging Face zai-org list checked 2026-12-03, newest repos dated 2026-08-25 -- fetched 2026-12-03",
+      date: "2026-11-23",
+    },
+    {
       description: "NAMED PRODUCTION DEPLOYMENT -- PERPLEXITY COMPUTER RUNS ON GLM 5.2, POST-TRAINED BY PERPLEXITY (disclosed 2026-09-21, third-party vendor-primary; recorded here 2026-09-28): Perplexity's research post 'Learning from real-world experience' describes post-training 'a Perplexity Computer model' with rejection-sampling fine-tuning plus hint-guided self-distillation on real sessions, and discloses that Computer sessions are served by **GLM 5.2** with the trained checkpoint offered as a model option in Computer; in live use the later checkpoint reduced tool-call failures by 21.2% relative (2.24% to 1.77%, statistically significant) with no significant change in user dissatisfaction. Why it matters for this page: it is the first time a major Western consumer AI product has publicly named a Z.ai model as the engine behind a flagship agent, and it validates the MIT-licensed 5.2 base (not the custom-licensed 5.3) as the version enterprises can post-train and ship. Perplexity's Portable Computer, by contrast, runs Qwen 3.8 27B or Perplexity's own PPLX 27B locally (9/24), not GLM.",
       source: "Perplexity (perplexity.ai/hub/blog/learning-from-real-world-experience, hub index date 'Sep 21, 2026') -- fetched 2026-09-28 via curl with browser UA; see perplexity.ts and perplexity-computer.ts",
       date: "2026-09-21",
     },
     {
-      description: "STALENESS CATCH-UP -- GLM-5.3 AND GLM-5.3-FLASH SHIPPED 2026-08-25, AND THE FLAGSHIP'S LICENCE CHANGED FROM MIT TO A CUSTOM ONE (vendor-primary via Z.ai's Hugging Face model cards and API pricing page; this page was last reviewed 2026-07-09 and still describes GLM-5.2 as current): **(1) GLM-5.3** -- 'uses the same base model as GLM-5.2 -- every gain comes from post-training.' Z.ai's claims: 'the most capable open-weights model for coding, with a 50% improvement over GLM-5.2 on our in-house Z.ai Code Bench', open-source SOTA on Terminal Bench 3.0 and Agents' Last Exam, and -- stated unusually plainly -- '**Emergent Cyber Capability**: As we scaled post-training, cyber capability developed faster than we expected. GLM-5.3 is state of the art on CyberGym for vulnerability discovery, and its gains are largest further up the exploitation chain, where it more than doubles GLM-5.2 on exploitation benchmarks.' **Vendor benchmark table (GLM-5.3 / GLM-5.2 / Kimi K3 / DeepSeek-V4-Pro-0813 / Qwen3.8-Max / Opus 4.8 / Fable 5 / GPT-5.6 Sol):** Terminal Bench 2.1 **88.2** / 81.0 / 88.3 / 87.9 / 86.6 / 85.0 / 88.0 / 88.8; Terminal Bench 3.0 **28.3** / 4.6 / 17.4 / - / - / 21.1 / 33.7 / 34.6; DeepSWE v1.1 **66.9** / 46.2 / 67.5 / 62.7 / 56.6 / 58.0 / 69.7 / 72.7; CyberGym **84.5** (highest in the table) / 77.2 / 80.0 / 83.3 / 78.5 / 78.1 / 83.8 / 83.6; ExploitBench 54.4 / 24.4 / 32.2 / - / 28.8 / 40.0 / 78.0 / 76.5; Toolathlon Verified 73.0; AutomationBench **48.2** (highest); HLE w/ tools 62.5; GDPval-AA v2 **1769** (highest, evaluated by Artificial Analysis). So on Z.ai's own numbers 5.3 is at parity with Kimi K3 and DeepSeek V4-Pro among open weights and still 3-6 points behind Fable 5 / Sol on the hardest agentic suites, while leading everyone on CyberGym and GDPval. **LICENCE: GLM-5.3 ships under a custom 'glm-5.3' licence, not MIT** -- a change from GLM-5.2's MIT and the reason the 'MIT licensed' claim in this page's tagline no longer applies to the flagship. **API price $1.40 input / $4.40 output per 1M, cache read $0.26**, same as 5.2 (limited-time free cache write). **(2) GLM-5.3-Flash** -- 'the first natively multimodal model in the GLM-5 series', **320B total / 18B active**, a newly trained base with a **hybrid sparse + linear attention** architecture and Manifold-Constrained Hyper-Connections, 30T-token multimodal corpus; Z.ai says it 'outperforms GLM-5.2 across benchmarks and real-world workloads at one-tenth the price, while approaching Claude Opus 4.8 on coding and agentic benchmarks.' **MIT licensed. API $0.15 / $0.50 per 1M, cache read $0.03.** `reasoning_effort` low/high/max (defaults to max). **THE CYBER DISCLOSURE DESERVES A SECOND LOOK:** Z.ai is openly publishing exploitation-chain benchmark gains on a downloadable model, three weeks after OpenAI's 'Defender's Window' post warned of an open-weight cyber model 'a few months behind the frontier' -- GLM-5.3's ExploitBench 54.4 is well below Fable 5's 78.0 and Sol's 76.5, so it is not frontier-level, but it is the strongest open-weight cyber result any vendor has published. **Also 8/25:** BF16 builds of both. **Why this was missed:** z.ai/blog now 404s to plain fetches; the Hugging Face zai-org index by createdAt is the reliable enumeration path.",
+      description: "**Date correction (2026-12-03):** Z.ai release notes date GLM-5.3 to 2026-08-18 and GLM-5.3-Flash to 2026-08-26. The Hugging Face weights for both were posted on 2026-08-25. STALENESS CATCH-UP -- GLM-5.3 AND GLM-5.3-FLASH WEIGHTS SHIPPED 2026-08-25, AND THE FLAGSHIP'S LICENCE CHANGED FROM MIT TO A CUSTOM ONE (vendor-primary via Z.ai's Hugging Face model cards and API pricing page; this page was last reviewed 2026-07-09 and still describes GLM-5.2 as current): **(1) GLM-5.3** -- 'uses the same base model as GLM-5.2 -- every gain comes from post-training.' Z.ai's claims: 'the most capable open-weights model for coding, with a 50% improvement over GLM-5.2 on our in-house Z.ai Code Bench', open-source SOTA on Terminal Bench 3.0 and Agents' Last Exam, and -- stated unusually plainly -- '**Emergent Cyber Capability**: As we scaled post-training, cyber capability developed faster than we expected. GLM-5.3 is state of the art on CyberGym for vulnerability discovery, and its gains are largest further up the exploitation chain, where it more than doubles GLM-5.2 on exploitation benchmarks.' **Vendor benchmark table (GLM-5.3 / GLM-5.2 / Kimi K3 / DeepSeek-V4-Pro-0813 / Qwen3.8-Max / Opus 4.8 / Fable 5 / GPT-5.6 Sol):** Terminal Bench 2.1 **88.2** / 81.0 / 88.3 / 87.9 / 86.6 / 85.0 / 88.0 / 88.8; Terminal Bench 3.0 **28.3** / 4.6 / 17.4 / - / - / 21.1 / 33.7 / 34.6; DeepSWE v1.1 **66.9** / 46.2 / 67.5 / 62.7 / 56.6 / 58.0 / 69.7 / 72.7; CyberGym **84.5** (highest in the table) / 77.2 / 80.0 / 83.3 / 78.5 / 78.1 / 83.8 / 83.6; ExploitBench 54.4 / 24.4 / 32.2 / - / 28.8 / 40.0 / 78.0 / 76.5; Toolathlon Verified 73.0; AutomationBench **48.2** (highest); HLE w/ tools 62.5; GDPval-AA v2 **1769** (highest, evaluated by Artificial Analysis). So on Z.ai's own numbers 5.3 is at parity with Kimi K3 and DeepSeek V4-Pro among open weights and still 3-6 points behind Fable 5 / Sol on the hardest agentic suites, while leading everyone on CyberGym and GDPval. **LICENCE: GLM-5.3 ships under a custom 'glm-5.3' licence, not MIT** -- a change from GLM-5.2's MIT and the reason the 'MIT licensed' claim in this page's tagline no longer applies to the flagship. **API price $1.40 input / $4.40 output per 1M, cache read $0.26**, same as 5.2 (limited-time free cache write). **(2) GLM-5.3-Flash** -- 'the first natively multimodal model in the GLM-5 series', **320B total / 18B active**, a newly trained base with a **hybrid sparse + linear attention** architecture and Manifold-Constrained Hyper-Connections, 30T-token multimodal corpus; Z.ai says it 'outperforms GLM-5.2 across benchmarks and real-world workloads at one-tenth the price, while approaching Claude Opus 4.8 on coding and agentic benchmarks.' **MIT licensed. API $0.15 / $0.50 per 1M, cache read $0.03.** `reasoning_effort` low/high/max (defaults to max). **THE CYBER DISCLOSURE DESERVES A SECOND LOOK:** Z.ai is openly publishing exploitation-chain benchmark gains on a downloadable model, three weeks after OpenAI's 'Defender's Window' post warned of an open-weight cyber model 'a few months behind the frontier' -- GLM-5.3's ExploitBench 54.4 is well below Fable 5's 78.0 and Sol's 76.5, so it is not frontier-level, but it is the strongest open-weight cyber result any vendor has published. **Also 8/25:** BF16 builds of both. **Why this was missed:** z.ai/blog now 404s to plain fetches; the Hugging Face zai-org index by createdAt is the reliable enumeration path.",
       source: "Hugging Face model cards zai-org/GLM-5.3 (created 2026-08-25, license glm-5.3, full benchmark table) and zai-org/GLM-5.3-Flash (created 2026-08-25, license mit); Z.ai API pricing (docs.z.ai/guides/overview/pricing: GLM-5.3 $1.4 / $0.26 cache / $4.4; GLM-5.3-Flash $0.15 / $0.03 / $0.50) -- all fetched 2026-09-14",
       date: "2026-08-25",
     },
@@ -81,12 +105,18 @@ export const glm: ToolReview = {
       date: "2026-02",
     },
   ],
-  bestFor: "Teams that need frontier-class open weights for agentic coding: GLM-5.3-Flash (MIT, 320B/18B active, multimodal) for clean licensing at low cost, GLM-5.3 (custom licence) when you want the strongest open coding scores. Also strong for vision (GLM-4.6V).",
+  bestFor: "Coding teams that want a strong model at a low price. Use GLM-5.4 through the API or the GLM Coding Plan. Use GLM-5.3-Flash (MIT) or GLM-5.3 (custom licence) if you need to run the weights yourself.",
   notFor: "Consumer-facing English content generation (Mistral or Claude write better), or ultra-low-resource deployment (use Gemma 4 or Phi-4 instead).",
-  verdict: "Update 2026-09-14: GLM-5.3 (Aug 25) improves on 5.2 through post-training alone -- parity with Kimi K3 and DeepSeek V4-Pro on Z.ai's own table and the top open-weight CyberGym score -- but it drops MIT for a custom licence; GLM-5.3-Flash (320B/18B, multimodal, MIT, $0.15/$0.50) is now the clean-licence pick. Original verdict: With GLM-5.2 (June 13, 2026), Z.ai has the strongest MIT-licensed open-weights model of 2026 -- a ~753B MoE with a 1M context, SWE-Bench Pro 62.1, and the top spot on Artificial Analysis's open-weights index, which VentureBeat says edges GPT-5.5 on long-horizon coding at a fraction of the cost. The true MIT license puts it ahead of Llama 4 on licensing, and the agentic tool-use performance beats most of its open-weight peers. GLM-4.6V is legitimately the best open multimodal model on several benchmarks. The weakness is purely ecosystem: fewer Western fine-tunes and less Ollama coverage. If you're building an agent or multimodal product and want clean licensing, GLM is the pick.",
+  verdict: "GLM is one of the best value coding families. GLM-5.4 (November 23, 2026) is the new flagship and costs the same as GLM-5.3. Its weights are not public, so for now it is a hosted model. If you need to self-host, GLM-5.3 is the stronger download but has a custom licence. GLM-5.3-Flash is MIT and costs only $0.15 / $0.50 per 1M on the API. The main weakness is the ecosystem: there are fewer Western fine-tunes and tutorials than for Qwen or DeepSeek.",
 
-  lastReviewedDate: "2026-09-28",
+  lastReviewedDate: "2026-12-03",
   dataSources: [
+    { name: "Z.ai: GLM-5.4: Toward Generalized Coding with Our First Loop Transformer (2026-11-23)", url: "https://z.ai/blog/glm-5.4", dateAccessed: "2026-12-03" },
+    { name: "Z.ai docs: GLM-5.4 model guide", url: "https://docs.z.ai/guides/llm/glm-5.4", dateAccessed: "2026-12-03" },
+    { name: "Z.ai API pricing (GLM-5.4 $1.40 / $0.26 / $4.40)", url: "https://docs.z.ai/guides/overview/pricing", dateAccessed: "2026-12-03" },
+    { name: "Z.ai release notes (GLM-5.3 2026-08-18, GLM-5.3-Flash 2026-08-26)", url: "https://docs.z.ai/release-notes/new-released", dateAccessed: "2026-12-03" },
+    { name: "Z.ai: GLM Coding Plan prices", url: "https://z.ai/subscribe", dateAccessed: "2026-12-03" },
+    { name: "Mistral: GLM-5.4 on Mistral Cloud (2026-12-02)", url: "https://mistral.ai/news/glm-5-4/", dateAccessed: "2026-12-03" },
     { name: "Perplexity: Learning from real-world experience (2026-09-21) -- Computer sessions served by GLM 5.2, post-trained checkpoint, 21.2% fewer tool-call failures", url: "https://www.perplexity.ai/hub/blog/learning-from-real-world-experience", dateAccessed: "2026-09-28" },
     { name: "Hugging Face: zai-org/GLM-5.3 model card -- post-training upgrade of the 5.2 base, benchmark table, custom GLM-5.3 licence (created 2026-08-25)", url: "https://huggingface.co/zai-org/GLM-5.3", dateAccessed: "2026-09-14" },
     { name: "Hugging Face: zai-org/GLM-5.3-Flash model card -- 320B/18B active, natively multimodal, MIT (created 2026-08-25)", url: "https://huggingface.co/zai-org/GLM-5.3-Flash", dateAccessed: "2026-09-14" },
@@ -152,6 +182,6 @@ export const glm: ToolReview = {
     tone: "Academic and structured. GLM-4.6's instruction-tuned chat tends toward outlined, bullet-heavy responses and leans on established phrasing rather than casual voice.",
     quirks: "Strong on multilingual and tool use, weaker at playful conversation. Smaller community fine-tuning ecosystem than Llama or Qwen, so fewer 'flavored' checkpoints to pick from -- most deployments run the base instruction-tune.",
   },
-  metaTitle: "GLM-5.3 Review 2026: Z.ai's Open-Weight Coding Flagship + GLM-5.3-Flash (MIT, 320B/18B)",
-  metaDescription: "GLM-5.3 review (Aug 25 2026). Post-training upgrade of the GLM-5.2 base: Terminal Bench 2.1 88.2, DeepSWE 66.9, CyberGym 84.5, custom licence, $1.40/$4.40 per 1M. GLM-5.3-Flash stays MIT at $0.15/$0.50. Perplexity disclosed on Sept 21 that Perplexity Computer runs on GLM 5.2 post-trained on real sessions -- a named production deployment.",
+  metaTitle: "GLM-5.4 Review 2026: Price, Open Weights, Coding Plan",
+  metaDescription: "GLM-5.4 review: Z.ai's Nov 23, 2026 flagship costs $1.40/$4.40 per 1M tokens. Weights are not public yet. GLM Coding Plan prices and GLM-5.3 compared.",
 };

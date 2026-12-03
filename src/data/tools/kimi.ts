@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const kimi: ToolReview = {
   slug: "kimi",
   name: "Kimi K3.1 Pro / K3 (Moonshot)",
-  tagline: "**Kimi K3.1 Pro (launched 2026-10-24, weights on Hugging Face from 2026-11-02) is the new flagship: a post-trained K3 on the same 2.8T total / 104B active MoE with 1M context, shipped as quantization-aware MXFP4 weights under a new Kimi K3.1 Pro License, at $2 / $10 per 1M tokens on the Kimi API, a third below K3. A Highspeed variant runs 2-3x faster at $4 / $20. The K2 series closed to new API users on 2026-10-31 and is due to retire by the end of December.** Moonshot's 2.8T-parameter Kimi K3 (launched 2026-07-16/17) is the largest open-weight model ever released -- 1M context, multimodal, $3/$15 per 1M via API, ranked best-available on Arena.AI at launch. WEIGHTS SHIPPED ~2026-07-26/27 on Hugging Face (2.8T total / 104B activated, safetensors) under a custom Kimi K3 License, not the Modified MIT of the K2 line",
+  tagline: "**Kimi K3.1 Pro is the current flagship from Moonshot, with open weights and an API price of $2 / $10 per 1M tokens.** The older K2 models are due to retire by the end of December 2026. The Kimi app has a free plan and four paid plans from $19 to $199 a month.",
   category: "ai-local-models",
   url: "https://www.moonshot.cn",
 
@@ -18,6 +18,22 @@ export const kimi: ToolReview = {
   hasFreeTier: true,
   pricing: [
     {
+      plan: "Kimi app -- Free",
+      price: "$0",
+      features: ["One agent task at a time"],
+    },
+    {
+      plan: "Kimi app -- Plus / Pro / Max / Ultra",
+      price: "$19 / $39 / $99 / $199",
+      period: "month ($15 / $31 / $79 / $159 a month when paid yearly)",
+      features: [
+        "Pro adds K3.1 Pro Highspeed",
+        "Max adds up to 1M tokens of context",
+        "Ultra adds 10x agent credits",
+        "Kimi warns that K3.1 Pro requests may queue or fail at launch",
+      ],
+    },
+    {
       plan: "API (Kimi K3.1 Pro)",
       price: "$2 / $10",
       period: "per 1M tokens (input/output)",
@@ -27,7 +43,7 @@ export const kimi: ToolReview = {
       plan: "API (Kimi K3)",
       price: "$3 / $15",
       period: "per 1M tokens (input/output)",
-      features: ["K3 (launched 2026-07-16): 2.8T-param open-weight multimodal reasoning model", "$0.30 cached input per 1M (rate card checked 2026-11-05)", "1M token context window", "Live on kimi.com, Kimi app and the Moonshot API"],
+      features: ["K3 (launched 2026-07-16): 2.8T-param open-weight multimodal reasoning model", "$0.30 cached input per 1M (rate card checked 2026-12-03)", "1M token context window", "Live on kimi.ai, the Kimi app and the Kimi API"],
     },
     {
       plan: "Self-hosted (Free -- K2.6/K2.7 line)",
@@ -38,14 +54,13 @@ export const kimi: ToolReview = {
       plan: "API (Moonshot direct, K2 series -- retiring)",
       price: "$0.95",
       period: "per 1M input tokens",
-      features: ["K2.6: $0.95 in / $4.00 out / $0.16 cached per 1M; K2.7 Code $0.95 / $4.00, Highspeed $1.90 / $8.00 (rate card checked 2026-11-05; K2.6 was $0.60 / $2.50 in April)", "262,144-token context", "Closed to newly registered API users since 2026-10-31; Moonshot plans to retire all K2 models by the end of December 2026", "Native video input (mp4/mov/avi/webm)"],
+      features: ["K2.6: $0.95 in / $4.00 out / $0.16 cached per 1M; K2.7 Code $0.95 / $4.00, Highspeed $1.90 / $8.00 (rate card checked 2026-12-03; K2.6 was $0.60 / $2.50 in April)", "262,144-token context", "Closed to newly registered API users since 2026-10-31; Moonshot plans to retire all K2 models by the end of December 2026", "Native video input (mp4/mov/avi/webm)"],
     },
   ],
 
   pros: [
     "K3.1 Pro posts a vendor-reported 65.7% on Terminal-Bench 4.0, within a point of Claude Opus 5.5 (66.4%) and ahead of GPT-6 Astra (58.2%), at $2 / $10 per 1M",
     "Frontier-tier performance -- Elo 1309 on GDPval-AA, behind only OpenAI and Anthropic flagships",
-    "Beats Claude Opus 4.5 on several coding benchmarks per community testing",
     "Unified thinking + non-thinking modes in one model (no need to swap)",
     "1M-token context on the K3 line (the retiring K2 line stays at 256K)",
     "Weights are genuinely downloadable -- K2.6/K2.7-Code under Modified MIT, and K3 under its own Kimi K3 License (check its terms before commercial use)",
@@ -72,7 +87,7 @@ export const kimi: ToolReview = {
       date: "2026-10-24",
     },
     {
-      description: "K2 SERIES CLOSES TO NEW API USERS (2026-10-31) AND RETIRES BY THE END OF DECEMBER 2026, AND ITS PRICE ROSE (vendor-primary, Kimi API rate card checked 2026-11-05): 'starting October 31, 2026, K2 series models will no longer be available to newly registered users; existing users are not affected. We plan to retire all K2 series models by the end of December 2026, please prepare your migration in advance.' The rate card now lists **K2.6 at $0.95 / $4.00 / $0.16 cached** per 1M and **K2.7 Code at $0.95 / $4.00 (Highspeed $1.90 / $8.00)**, both with a 262,144-token context -- above the $0.60 / $2.50 K2.6 rate this page recorded in April. Moonshot points migrations at the K3.1 Pro quickstart. The K2.6 and K2.7 Code weights stay on Hugging Face under Modified MIT, so self-hosters are not affected by the API retirement.",
+      description: "**Checked again on 2026-12-03:** the K2 notice is unchanged, and all API prices are the same. If you call K2.6 or K2.7 Code, move to K3.1 Pro or K3 this month. K2 SERIES CLOSES TO NEW API USERS (2026-10-31) AND RETIRES BY THE END OF DECEMBER 2026, AND ITS PRICE ROSE (vendor-primary, Kimi API rate card checked 2026-11-05): 'starting October 31, 2026, K2 series models will no longer be available to newly registered users; existing users are not affected. We plan to retire all K2 series models by the end of December 2026, please prepare your migration in advance.' The rate card now lists **K2.6 at $0.95 / $4.00 / $0.16 cached** per 1M and **K2.7 Code at $0.95 / $4.00 (Highspeed $1.90 / $8.00)**, both with a 262,144-token context -- above the $0.60 / $2.50 K2.6 rate this page recorded in April. Moonshot points migrations at the K3.1 Pro quickstart. The K2.6 and K2.7 Code weights stay on Hugging Face under Modified MIT, so self-hosters are not affected by the API retirement.",
       source: "Kimi API Platform (platform.kimi.ai/docs/pricing/chat, rendered via Firecrawl 2026-11-05)",
       date: "2026-10-31",
     },
@@ -134,10 +149,13 @@ export const kimi: ToolReview = {
   ],
   bestFor: "Agentic coding workflows, tool-use agents, long-horizon repository work (1M context), and teams who want near-frontier quality at a fraction of frontier pricing -- K3.1 Pro is $10 per 1M output tokens.",
   notFor: "Solo developers or hobbyists who want to run models locally -- the K3 weights are public now, but 2.8T parameters is datacenter territory, far beyond consumer hardware. Use Qwen3-Coder-Next or DeepSeek for self-hosting today.",
-  verdict: "Update 2026-11-05: Kimi K3.1 Pro (API 2026-10-24, weights 2026-11-02) is now the Kimi model to evaluate -- the same 2.8T / 104B architecture, a third cheaper than K3 at $2 / $10, vendor-reported within a point of Claude Opus 5.5 on Terminal-Bench 4.0, and under its own Kimi K3.1 Pro License. Kimi K3 (July 16-17, 2026) vaulted Moonshot from 'best open-weights value' to genuine frontier contention: 2.8T parameters, 1M context, multimodal, ranked best-available on Arena.AI at launch, and priced at $3/$15 per 1M -- a fifth of Anthropic's Fable 5 output rate. The launch rattled markets enough to be called a second DeepSeek shock. The open-weight promise has since been kept: the weights landed on Hugging Face around July 26-27 at 2.8T total / 104B activated, though under a bespoke Kimi K3 License rather than the Modified MIT of the K2 line, so read the terms before commercial use. Early August settled the distribution question too -- K3 is now selectable inside GitHub Copilot (hosted on Fireworks AI) and Perplexity (US-hosted), which lets Western teams use it without touching Moonshot's API. Remaining caveats: vendor benchmark claims still await third-party verification, the Moonshot API is visibly capacity-strained, and at 2.8T parameters self-hosting is datacenter work, not a laptop project. If you want maximum capability per dollar, K3 is the first model to test -- via Copilot or Perplexity if jurisdiction is a concern, via the Moonshot API if it isn't.",
+  verdict: "Kimi K3.1 Pro is the Kimi model to test. It costs $2 / $10 per 1M tokens, which is a third less than K3. Moonshot reports a Terminal-Bench 4.0 score within a point of Claude Opus 5.5, but outside tests are still pending. The weights are public under the Kimi K3.1 Pro License, so read the terms before commercial use. At 2.8T parameters the model needs a data center, so most people should use the API or the Kimi app. Western teams can also use K3 inside GitHub Copilot or Perplexity. If you still use a K2 model, move before the end of December 2026.",
 
-  lastReviewedDate: "2026-11-11",
+  lastReviewedDate: "2026-12-03",
   dataSources: [
+    { name: "Kimi API Platform: pricing (K3.1 Pro $2 / $10, K2 retirement notice)", url: "https://platform.kimi.ai/docs/pricing/chat", dateAccessed: "2026-12-03" },
+    { name: "Kimi: membership plans and prices", url: "https://www.kimi.ai/membership/pricing", dateAccessed: "2026-12-03" },
+    { name: "Kimi API Platform: platform changelog", url: "https://platform.kimi.ai/docs/platform-changelog.md", dateAccessed: "2026-12-03" },
     { name: "Hugging Face: nvidia/Kimi-K3.1-Pro-NVFP4 model card (NVIDIA quantization, created 2026-11-11)", url: "https://huggingface.co/nvidia/Kimi-K3.1-Pro-NVFP4/raw/main/README.md", dateAccessed: "2026-11-11" },
     { name: "Hugging Face: moonshotai/Kimi-K3.1-Pro model card (repo created 2026-11-02; Kimi K3.1 Pro License, architecture, vendor benchmarks)", url: "https://huggingface.co/moonshotai/Kimi-K3.1-Pro", dateAccessed: "2026-11-05" },
     { name: "Moonshot AI: Kimi K3.1 Pro Tech Blog (dated 2026-10-24 on the kimi.ai blog index)", url: "https://www.kimi.ai/blog/kimi-k3-1-pro", dateAccessed: "2026-11-05" },
@@ -187,6 +205,6 @@ export const kimi: ToolReview = {
     tone: "Careful and document-focused. Kimi K2.5 shines when you dump a long document in -- replies read as summary-and-citation rather than open chat, leaning on the source material rather than the model's opinions.",
     quirks: "Context handling is the whole pitch. Without a document to anchor to, replies feel plainer than Qwen or DeepSeek. Native Chinese quality is very strong; English is decent but not class-leading.",
   },
-  metaTitle: "Kimi K3.1 Pro Review 2026: Open Weights, $2/$10 API, 1M Context, K2 Retiring",
-  metaDescription: "Kimi K3.1 Pro review. Moonshot's post-trained K3 launched Oct 24, 2026, with weights on Hugging Face from Nov 2 under the new Kimi K3.1 Pro License: 2.8T total / 104B active, 1M context, $2/$10 per 1M (Highspeed $4/$20). The K2 series closed to new users Oct 31 and retires by end of December. Vendor benchmarks, licence terms, Copilot and Perplexity status.",
+  metaTitle: "Kimi K3.1 Pro Review 2026: Price, Plans, Open Weights",
+  metaDescription: "Kimi K3.1 Pro review: $2/$10 per 1M tokens, open weights and 1M context. Kimi app plans run from free to $199 a month. K2 models retire by end of December.",
 };

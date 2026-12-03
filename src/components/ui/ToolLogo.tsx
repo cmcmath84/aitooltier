@@ -80,6 +80,7 @@ const logoMap: Record<string, string> = {
   heygen: "/logos/heygen.png",
   "kling-ai": "/logos/kling.png",
   veo: "/logos/veo.png",
+  genie: "/logos/gemini.png",
   luma: "/logos/luma.png",
   "opus-clip": "/logos/opus-clip.png",
   "invideo-ai": "/logos/invideo.png",

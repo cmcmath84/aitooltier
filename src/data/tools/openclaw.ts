@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const openclaw: ToolReview = {
   slug: "openclaw",
   name: "OpenClaw",
-  tagline: "**Now stewarded by the OpenClaw Foundation, an independent US 501(c)(3) formed in July 2026, with desktop apps for macOS, Windows and Linux and a Multiplayer mode (Nov 5) for shared team sessions. Its own security page counts 722 fixed and published advisories since January 2026, 14 of them confirmed critical and all fixed.** Open-source personal AI agent you talk to through WhatsApp, Telegram, Discord, Slack, Signal or iMessage. It holds real credentials and has a long advisory history -- stay on current releases and verify hardening before running anywhere sensitive",
+  tagline: "**OpenClaw can now keep its data in a PostgreSQL database, a beta feature explained on Dec 3; SQLite stays the default.** OpenClaw is a free, open-source personal AI agent from the non-profit OpenClaw Foundation that you message through WhatsApp, Telegram, Discord, Slack, Signal or iMessage. It holds your real passwords and keys, so stay on the current release.",
   category: "ai-personal-agents",
   url: "https://openclaw.ai/",
 
@@ -21,7 +21,7 @@ export const openclaw: ToolReview = {
       plan: "Self-Hosted (MIT)",
       price: "$0",
       features: [
-        "Free and open source -- the Foundation states there is no enterprise edition and no paid version",
+        "Free and open source. The Foundation says there is no enterprise edition and no paid version; the separate OpenClaw Enterprise project is also free",
         "Runs on your own machine; desktop apps for macOS, Windows and Linux or a one-line installer",
         "Bring your own LLM API key",
         "All messaging integrations included",
@@ -42,7 +42,7 @@ export const openclaw: ToolReview = {
 
   pros: [
     "Messaging-first interface is genuinely better than a chat window -- you can assign tasks from your phone, on the go, in the same app you already use",
-    "Community momentum is real and it keeps compounding -- 394,367 GitHub stars as of 2026-11-11, near-daily releases, and since July a non-profit foundation with a paid core team behind it",
+    "Community momentum is real and it keeps compounding -- 395,601 GitHub stars as of 2026-12-03, near-daily releases, and since July a non-profit foundation with a paid core team behind it",
     "Fully LLM-agnostic: point it at Claude, GPT, DeepSeek, or any OpenAI-compatible endpoint, swap providers without rewriting anything",
     "Runs locally, so your context, credentials, and skills stay on your machine -- no vendor lock-in and no cloud surveillance",
   ],
@@ -54,12 +54,27 @@ export const openclaw: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "OpenClaw can now store its data in PostgreSQL, a database that runs on a separate server. The feature first shipped in v2026.11.5 and is a beta. It helps companies that run OpenClaw in containers or already have a database team. It is generally slower than SQLite, which stays the default, so people on one computer have no reason to switch. Only one OpenClaw gateway can own each data store, and there is no automatic failover. If the database goes down, OpenClaw stops instead of switching back to SQLite. The macOS app is experimental on PostgreSQL, and iOS and iPad are not supported yet. The newest stable release is v2026.12.1 (December 2).",
+      source: "OpenClaw blog (openclaw.ai/blog/openclaw-runs-on-postgres, 2026-12-03), GitHub releases",
+      date: "2026-12-03",
+    },
+    {
+      description: "OpenClaw and its partners published ShellBench, a test of how well AI agents do everyday office work. It ran 12 models in 5 agent programs on 100 tasks, for 53,100 graded runs. The best model, GPT-6 Astra, passed 62.5% of tasks on average. Claude Fable 5.2 passed 61.9% and GPT-6.1 Sol passed 61.4%. Across all runs, 15.7% failed at least one safety check. OpenClaw and Pi were effectively tied for the best agent program, and the gap from top to bottom was only 2.36 points. Remember that the OpenClaw Foundation helped build this test, so it is not a neutral ranking.",
+      source: "OpenClaw blog (openclaw.ai/blog/shellbench, 2026-11-24)",
+      date: "2026-11-24",
+    },
+    {
+      description: "OpenClaw Enterprise is a separate, free project for companies. It was announced on September 29, 2026, and this page missed it. It gives IT teams one place to control many agents, with hard walls between teams, rules on what agents can do, and an audit trail. It began at OpenAI, was donated to the OpenClaw Foundation, and is now built with Red Hat and NVIDIA. You host it yourself, and the Foundation says it will always be free. It is not finished: the Foundation calls it usable for internal pilots and plans version 1.0 later this year. OpenClaw's home page still says there is no enterprise edition and no paid version, so do not read this as a paid tier.",
+      source: "OpenClaw blog (openclaw.ai/blog/openclaw-enterprise, 2026-09-29)",
+      date: "2026-09-29",
+    },
+    {
       description: "CORRECTION (2026-11-11): this page led with '9 CVEs in March 2026 including a CVSS 9.9' and '135,000+ exposed instances', sourced to third-party coverage. Those specific figures could not be matched to any OpenClaw-published page and have been removed from the tagline, cons and meta. What OpenClaw itself publishes (openclaw.ai/security, updated Sep 11, 2026): **1,799 reports filed since January 2026; 58% closed with no advisory; 722 fixed and published, 39 of which carry a CVE; 14 confirmed critical, all fixed and disclosed** (of 137 filed as critical, 123 were invalid, duplicate or out of scope); 239 of the 722 fixes are in add-ons; 'No known compromise of OpenClaw infrastructure or of the official install and update channels'. The GitHub advisories API returned 120 advisories in our sample, all published in June and September 2026, the highest scored CVSS 8.8. Also corrected: 'No GUI' (desktop apps now ship for macOS, Windows and Linux) and '60k+ stars' (394,367 on 2026-11-11). Licence re-verified as MIT, copyright OpenClaw Foundation. The Anthropic billing entries below rest on press coverage and were not re-verified against an Anthropic page in this pass",
       source: "OpenClaw security page (openclaw.ai/security), GitHub API (api.github.com/repos/openclaw/openclaw, /security-advisories, LICENSE), openclaw.ai home page, all fetched 2026-11-11",
       date: "2026-11-11",
     },
     {
-      description: "MULTIPLAYER + MODEL CATALOG (2026-11-05 / 11-06): **OpenClaw Multiplayer** lets a team share one gateway -- sessions several people can open and steer, live presence, and commits credited to the people behind them. A day later, OpenClaw began learning about new models from a hosted catalog, your provider account and your installed Codex, so a model launch no longer waits for an OpenClaw release. Current stable release is v2026.11.3 (2026-11-10)",
+      description: "MULTIPLAYER + MODEL CATALOG (2026-11-05 / 11-06): **OpenClaw Multiplayer** lets a team share one gateway -- sessions several people can open and steer, live presence, and commits credited to the people behind them. A day later, OpenClaw began learning about new models from a hosted catalog, your provider account and your installed Codex, so a model launch no longer waits for an OpenClaw release. The stable release at the time was v2026.11.3 (2026-11-10)",
       source: "OpenClaw blog (openclaw.ai/blog/shattering-silos-with-openclaw-multiplayer, openclaw.ai/blog/use-new-models-in-openclaw-without-an-update), GitHub releases",
       date: "2026-11-06",
     },
@@ -98,8 +113,15 @@ export const openclaw: ToolReview = {
   notFor: "Non-technical users, anyone running untested versions, anyone exposing instances to the public internet. Hermes Agent remains a reasonable alternative if you want a smaller security surface. Pair OpenClaw with Paperclip if you need multi-agent orchestration.",
   verdict: "OpenClaw was the viral entry that defined the messaging-first personal agent category, and its UX ideas are broadly correct. But the spring 2026 wave of vulnerability disclosures and reports of exposed public instances revealed that the project's rapid growth outran its security engineering. Developer migration to Hermes Agent has been visible on r/LocalLLaMA and Hacker News throughout March and April. UPDATE November 2026: the project did respond. It now sits under an independent non-profit foundation with a paid core team, publishes its own advisory numbers (722 fixed and published since January, 14 confirmed critical, all fixed), completed an outside security audit in September, and ships desktop apps and near-daily releases. That is a materially better posture than the one this verdict was written against, though the sheer advisory count is its own warning: run current releases, keep it off the public internet, and give it only the credentials it needs.",
 
-  lastReviewedDate: "2026-11-11",
+  lastReviewedDate: "2026-12-03",
   dataSources: [
+    { name: "OpenClaw home page (Foundation statement, no paid version)", url: "https://openclaw.ai/", dateAccessed: "2026-12-03" },
+    { name: "OpenClaw blog: OpenClaw can now run on Postgres (2026-12-03)", url: "https://openclaw.ai/blog/openclaw-runs-on-postgres", dateAccessed: "2026-12-03" },
+    { name: "OpenClaw blog: Introducing ShellBench (2026-11-24)", url: "https://openclaw.ai/blog/shellbench", dateAccessed: "2026-12-03" },
+    { name: "OpenClaw blog: OpenClaw Enterprise (2026-09-29)", url: "https://openclaw.ai/blog/openclaw-enterprise", dateAccessed: "2026-12-03" },
+    { name: "OpenClaw security page (still updated Sep 11, 2026)", url: "https://openclaw.ai/security", dateAccessed: "2026-12-03" },
+    { name: "GitHub API: openclaw/openclaw releases (v2026.12.1, 2026-12-02)", url: "https://api.github.com/repos/openclaw/openclaw/releases?per_page=15", dateAccessed: "2026-12-03" },
+    { name: "GitHub API: openclaw/openclaw repo stats (395,601 stars)", url: "https://api.github.com/repos/openclaw/openclaw", dateAccessed: "2026-12-03" },
     { name: "OpenClaw security page (advisory numbers, updated Sep 11, 2026)", url: "https://openclaw.ai/security", dateAccessed: "2026-11-11" },
     { name: "OpenClaw blog: Introducing the OpenClaw Foundation (2026-07-08)", url: "https://openclaw.ai/blog/introducing-openclaw-foundation", dateAccessed: "2026-11-11" },
     { name: "OpenClaw blog: Shattering Silos with OpenClaw Multiplayer (2026-11-05)", url: "https://openclaw.ai/blog/shattering-silos-with-openclaw-multiplayer", dateAccessed: "2026-11-11" },
@@ -107,7 +129,6 @@ export const openclaw: ToolReview = {
     { name: "GitHub API: openclaw/openclaw releases (v2026.11.3, 2026-11-10)", url: "https://api.github.com/repos/openclaw/openclaw/releases?per_page=30", dateAccessed: "2026-11-11" },
     { name: "The Decoder: Anthropic backs off unpopular billing overhaul (reinstatement-via-credit-pool PAUSED before 6/15)", url: "https://the-decoder.com/anthropic-backs-off-unpopular-billing-overhaul-as-price-war-with-openai-looms/", dateAccessed: "2026-06-18" },
     { name: "VentureBeat: Anthropic reinstates OpenClaw + third-party agent usage (original announcement, later paused)", url: "https://venturebeat.com/technology/anthropic-reinstates-openclaw-and-third-party-agent-usage-on-claude-subscriptions-with-a-catch", dateAccessed: "2026-05-26" },
-    { name: "openclaw.ai official site", url: "https://openclaw.ai/", dateAccessed: "2026-11-11" },
     { name: "GitHub openclaw/openclaw", url: "https://github.com/openclaw/openclaw", dateAccessed: "2026-04-17" },
     { name: "The New Stack: Persistent AI agents compared (post-CVE analysis)", url: "https://thenewstack.io/persistent-ai-agents-compared/", dateAccessed: "2026-04-17" },
     { name: "KDnuggets explainer", url: "https://www.kdnuggets.com/openclaw-explained-the-free-ai-agent-tool-going-viral-already-in-2026", dateAccessed: "2026-04-17" },
@@ -115,6 +136,6 @@ export const openclaw: ToolReview = {
   ],
   affiliateUrl: "https://openclaw.ai/",
   status: "active",
-  metaTitle: "OpenClaw Review Nov 2026: Foundation, Multiplayer, Security",
-  metaDescription: "OpenClaw review. Now run by the non-profit OpenClaw Foundation, MIT licensed, with desktop apps and Multiplayer. 722 published security fixes in 2026.",
+  metaTitle: "OpenClaw Review Dec 2026: Postgres, Foundation, Security",
+  metaDescription: "OpenClaw review. Free open-source AI agent run by a non-profit. PostgreSQL storage in beta, ShellBench results, and 722 published security fixes.",
 };

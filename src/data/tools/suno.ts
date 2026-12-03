@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const suno: ToolReview = {
   slug: "suno",
   name: "Suno",
-  tagline: "Type a sentence, get a full song back -- vocals, instruments, and all. **Nov 4: Pro and Premier subscribers can start a song from a MIDI file on the Create page and choose how closely Suno follows the notes.** **Speech (beta) opened to everyone on 2026-10-01: Suno's first audio model that generates a spoken voice and original background music as one track -- type a poem or script, describe the voice and musical style, and get a scored reading; it is explicitly a beta (accents can wander) and no pricing or credit cost is stated.** **Suno v6 launched 2026-09-09**: the first model generation developed with industry partners (Warner Music Group, BMG, Believe), in three variants -- **v6** (Pro/Premier), **v6-wild** (Pro/Premier, more varied) and **v6-mini** (everyone, now the free model). Section-level edits, mashups and sampling by plain-language prompt; text/audio/image/video input. **All previous models (v4-v5.5) will be retired as v6 rolls out.** Download caps and a new ToS took effect 2026-09-03: Free 7 lifetime trial downloads, Pro 20/month, Premier 60/month (unlimited via Suno Studio), retroactive",
+  tagline: "Type a sentence and get a full song with vocals and instruments. **On Nov 17, 2026, Suno added Visuals, which makes images and short videos for your songs. Visual credits are sold separately, from $14.99.** **A new Platinum plan costs $120 a month, or $100 a month billed yearly.** Downloads stay limited: 20 a month on Pro, 60 on Premier and 120 on Platinum.",
   category: "ai-music-generators",
   url: "https://suno.com",
 
@@ -52,24 +52,62 @@ export const suno: ToolReview = {
         "Access to Suno Studio 2.0 (MIDI, effects, automation, custom plugins)",
         "Commercial use rights for new songs made",
         "3 stem separation types; upload up to 30 min of audio; custom models",
+        "Suno Bridge (beta) for Ableton Live 12 on a Mac (since 2026-11-13)",
         "10 concurrent generations, priority queue",
+      ],
+    },
+    {
+      plan: "Platinum (seen on the pricing page 2026-12-03)",
+      price: "$120",
+      period: "month",
+      features: [
+        "$100/mo billed annually ($1,200 a year)",
+        "15,000 song credits and 20,000 visual credits a month",
+        "120 song downloads per month",
+        "Suno Studio, v6 and v6-wild, 3 stem separation types, upload up to 30 min of audio",
+      ],
+    },
+    {
+      plan: "Visual credit packs (Visuals, since 2026-11-17)",
+      price: "$14.99",
+      period: "2,500 visual credits (one-time)",
+      features: [
+        "5,500 for $29.99, 20,000 for $99.99, 40,000 for $199.99",
+        "Separate from song credits and cannot be swapped for them",
       ],
     },
   ],
 
   pros: [
+    "Visuals (Nov 17, 2026) makes lyric videos, album art and lip-synced clips of up to 15 seconds from your own songs",
     "Absurdly easy to use -- type a prompt or paste lyrics and you get a full song in under a minute",
     "Vocal quality is surprisingly good for AI, especially on pop, folk, and hip-hop styles",
     "The free tier is generous enough to actually experiment and decide if it's worth paying for",
     "Covers a huge range of genres -- from country to death metal to lo-fi beats, it handles most styles",
   ],
   cons: [
+    "Visual credits are sold apart from song credits, so making videos adds to the cost of a plan unless you pay $120 a month for Platinum",
     "Lyrics frequently have pronunciation issues or odd phrasing that breaks the illusion",
     "You have very limited control over arrangement -- can't say 'add a guitar solo at the bridge'",
     "Songs tend to follow predictable structures and rarely surprise you musically",
     "Audio quality tops out around demo-level -- don't expect anything you'd put on a commercial release without heavy post-production",
   ],
   knownIssues: [
+    {
+      description: "Visuals: images and videos for your songs (2026-11-17, vendor-primary). Visuals makes lyric videos, album art and clips that follow a song's structure and lip sync to the lyrics. You drag a song into the Visuals tab and 'make clips up to 15 seconds long', then extend or edit them with text. It is on web, iOS and Android. 'Visual credits are purchased separately from song credits', and packs start at $14.99 for 2,500. Suno blocks prompts and uploads that try to show specific artists, public figures or copyrighted works. It adds embedded watermarks before a clip can be shared outside Suno.",
+      source: "Suno (suno.com/blog/introducing-visuals, JSON-LD datePublished 2026-11-17; suno.com/pricing/visuals) -- fetched 2026-12-03",
+      date: "2026-11-17",
+    },
+    {
+      description: "New top plan: Platinum at $120 a month (seen 2026-12-03). Suno's pricing page now lists a fourth plan above Premier. Platinum costs $120 a month, or $100 a month billed yearly at $1,200. It includes 15,000 song credits, 20,000 visual credits and 120 song downloads each month, plus Suno Studio. Suno's tagline for it is 'Our most powerful plan, with visuals for your songs plus the most credits and downloads.' The page is undated, so this is the day we saw it, not the launch day. Free, Pro ($10) and Premier ($30) prices are unchanged.",
+      source: "Suno pricing page (suno.com/pricing) -- fetched 2026-12-03",
+      date: "2026-12-03",
+    },
+    {
+      description: "Suno Bridge (beta): use Suno inside Ableton Live (2026-11-13, vendor-primary). Bridge is a separate Mac app that runs next to Ableton Live 12. You set a loop range, type a prompt, and Suno makes new instrument or vocal parts that fit the tempo, key and groove of your session. The clips drop straight onto the timeline. To do this, Bridge uploads your session files to Suno. It is 'included with all Premier subscriptions'. Suno says it plans to add more operating systems and music programs later, with no dates.",
+      source: "Suno (suno.com/blog/introducing-bridge, JSON-LD datePublished 2026-11-13; suno.com/bridge) -- fetched 2026-12-03",
+      date: "2026-11-13",
+    },
     {
       description: "MIDI AS A STARTING POINT ON THE CREATE PAGE (2026-11-04, vendor-primary): 'You can now start a song on Suno from a MIDI file, by dragging and dropping the file onto the Create page or choosing MIDI from the + menu.' Because a MIDI file holds 'the exact notes and timing of a musical part', you can ask the model to 'play your notes exactly as you wrote them, or it can take a motif from the file and develop it into something new'. 'This feature is available to all Pro and Premier subscribers.' Until now MIDI on Suno lived in Studio 2.0 (Premier tier, 2026-08-13); this brings MIDI-led generation to the main Create flow and down to Pro.",
       source: "Suno (suno.com/blog/MIDI-in-create, JSON-LD datePublished 2026-11-04) -- fetched 2026-11-05",
@@ -176,10 +214,14 @@ export const suno: ToolReview = {
   notFor:
     "Serious musicians who want fine-grained control over arrangement, mixing, and mastering.",
   verdict:
-    "Update 2026-09-14: v6 (Sept 9) is the industry-partnered generation Suno promised, and the first time the free tier gets a current-generation model (v6-mini); the editing, mashup and sampling prompts address the control complaint below head-on, but they are vendor claims until independently tested, and the v4-v5.5 retirement is now in motion. Original verdict: Suno is the fastest way to go from an idea to a full song, and for casual use it's genuinely fun. But the lack of editing control and the inconsistent vocal quality mean it's better suited for content creators and hobbyists than anyone trying to produce polished tracks. The free tier is worth trying -- just don't expect studio quality.",
+    "Update 2026-12-03: Suno is growing past songs. Visuals makes short videos for your music, and Bridge puts Suno inside Ableton Live. Both cost extra: Visuals needs its own credits and Bridge needs the $30 Premier plan. Update 2026-09-14: v6 (Sept 9) is the industry-partnered generation Suno promised, and the first time the free tier gets a current-generation model (v6-mini); the editing, mashup and sampling prompts address the control complaint below head-on, but they are vendor claims until independently tested, and the v4-v5.5 retirement is now in motion. Original verdict: Suno is the fastest way to go from an idea to a full song, and for casual use it's genuinely fun. But the lack of editing control and the inconsistent vocal quality mean it's better suited for content creators and hobbyists than anyone trying to produce polished tracks. The free tier is worth trying -- just don't expect studio quality.",
 
-  lastReviewedDate: "2026-11-05",
+  lastReviewedDate: "2026-12-03",
   dataSources: [
+    { name: "Suno: Introducing Visuals (2026-11-17)", url: "https://suno.com/blog/introducing-visuals", dateAccessed: "2026-12-03" },
+    { name: "Suno: Introducing Suno Bridge (2026-11-13)", url: "https://suno.com/blog/introducing-bridge", dateAccessed: "2026-12-03" },
+    { name: "Suno pricing: Free, Pro, Premier and Platinum", url: "https://suno.com/pricing", dateAccessed: "2026-12-03" },
+    { name: "Suno: visual credit packs", url: "https://suno.com/pricing/visuals", dateAccessed: "2026-12-03" },
     { name: "Suno: Use MIDI as a starting point to music creation on Suno (2026-11-04)", url: "https://suno.com/blog/MIDI-in-create", dateAccessed: "2026-11-05" },
     { name: "Suno: Introducing Speech (beta) (2026-10-01) -- voice plus original music in one track, beta open to everyone, no pricing stated", url: "https://suno.com/blog/introducing-speech-beta", dateAccessed: "2026-10-02" },
     { name: "Suno blog: Introducing v6 -- v6 / v6-wild / v6-mini, industry-partnered generation, prior models to be retired as it rolls out (2026-09-09)", url: "https://suno.com/blog/introducing-v6", dateAccessed: "2026-09-14" },
@@ -208,6 +250,6 @@ export const suno: ToolReview = {
   ],
   affiliateUrl: "https://suno.com",
   status: "active",
-  metaTitle: "Suno Review 2026: Speech (Beta) Adds Spoken Audio With Music, v6 Models, Download Limits",
-  metaDescription: "Suno review. Speech (beta, Oct 1 2026) generates a spoken voice and original background music as one track from a poem or script, open to everyone with no price stated. Suno v6 (Sept 9) is the industry-partnered generation: v6 and v6-wild for Pro/Premier, v6-mini free. Download limits since Sept 3: Free 7 lifetime, Pro 20/mo, Premier 60/mo. Plus the GEMA ruling.",
+  metaTitle: "Suno Review 2026: v6 Songs, Visuals and Platinum Plan",
+  metaDescription: "Suno review, December 2026. v6 songs, new Visuals videos (packs from $14.99), a $120 Platinum plan and monthly download limits on every plan.",
 };

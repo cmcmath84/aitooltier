@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const stableAudio: ToolReview = {
   slug: "stable-audio",
   name: "Stable Audio",
-  tagline: "Stability AI's music + sound-effects model family -- Stable Audio 3.0 (2026-05-20) ships open weights on its small/medium models, generates full 6-minute compositions, and is trained on fully licensed Warner + Universal data. **A Stable Audio DAW plugin (macOS AU/VST3, Logic and Ableton, tempo-synced) and a multi-track web editor shipped in beta on 2026-08-18**, and Stability closed a **$76M Series B on 2026-08-25** ($232M total) with EA, Sony Music, Universal and Warner Music investing",
+  tagline: "Stability AI's music and sound-effects maker, trained on licensed music. In November 2026 it got a new workspace with Generate and Sampler apps. Plans run from free to $199 a month, and the smaller models have open weights.",
   category: "ai-music-generators",
   url: "https://stableaudio.com",
 
@@ -18,22 +18,55 @@ export const stableAudio: ToolReview = {
   hasFreeTier: true,
   pricing: [
     {
-      plan: "Open Weights (Small SFX, Small, Medium)",
+      plan: "Free (StableAudio.com)",
       price: "$0",
       features: [
-        "Small SFX + Small (459M) and Medium (1.4B) released with open weights",
+        "50 credits a month, about 12 full mixes or 8 multi-track pieces",
+        "Web app and DAW plugin",
+        "Commercial license",
+      ],
+    },
+    {
+      plan: "Solo",
+      price: "$12",
+      period: "month",
+      features: ["660 credits a month, about 165 full mixes", "Any length up to 6 minutes", "Commercial license"],
+    },
+    {
+      plan: "Session",
+      price: "$30",
+      period: "month",
+      features: ["1,800 credits a month, about 450 full mixes", "Commercial license"],
+    },
+    {
+      plan: "Producer",
+      price: "$90",
+      period: "month",
+      features: ["6,000 credits a month, about 1,500 full mixes", "Commercial license"],
+    },
+    {
+      plan: "Studio",
+      price: "$199",
+      period: "month",
+      features: ["14,000 credits a month, about 3,500 full mixes", "Commercial license"],
+    },
+    {
+      plan: "Open Weights (Small SFX, Small Music, Medium)",
+      price: "$0",
+      features: [
+        "Small SFX, Small Music (433M each) and Medium (1.4B) have open weights",
         "Small variants generate up to ~2 minutes and are light enough for on-device use",
         "Self-host and fine-tune; commercial use is subject to Stability's licensing terms",
       ],
     },
     {
       plan: "API / Large (2.7B)",
-      price: "Usage-based",
-      period: "via API partners",
+      price: "$0.08",
+      period: "per generation (8 credits)",
       features: [
-        "The Large model is API-only (via partners such as fal.ai) or paid self-hosting",
-        "Generates full compositions up to 6 min 20 sec that hold musical structure",
-        "Per-token / per-second pricing not disclosed at launch",
+        "Stable Audio 3.0 on the Stability AI API, with 25 free credits to start",
+        "Large is offered through the API, or by enterprise license",
+        "Generates full compositions up to 6 min 20 sec",
       ],
     },
     {
@@ -51,15 +84,31 @@ export const stableAudio: ToolReview = {
     "Trained on FULLY LICENSED data (Warner Music + Universal Music partnerships) -- the cleanest copyright story in AI music while Suno and Udio fight UMG/Sony litigation",
     "Open weights on the Small + Medium tiers means you can self-host and fine-tune -- rare in AI music, where Suno, Udio, and ElevenMusic are all closed",
     "Medium and Large generate full ~6:20 compositions that maintain structure and melodic tone, not just short loops",
-    "Small variants (459M) are light enough to run on-device, opening up local/offline SFX and music generation",
+    "Small models (433M) can run on a CPU without a graphics card, so you can make sounds offline",
+    "Every plan includes a commercial license, even the free one",
   ],
   cons: [
     "The best model (Large 2.7B) is API-only -- the open-weight story doesn't extend to the flagship",
     "No vocal/lyric generation like Suno or Udio -- this is instrumental music plus sound effects, not 'type lyrics, get a sung song'",
-    "Brand new (2026-05-20) -- independent quality benchmarking against established Suno/Udio output isn't available yet",
+    "Unused credits do not roll over, and the free plan only covers about 12 full mixes a month",
     "Companies over $1M in revenue need a paid enterprise license even for the open-weight models -- 'open' comes with commercial strings",
   ],
   knownIssues: [
+    {
+      description: "Stability published a guide to choosing a Stable Audio 3.0 model on November 24, 2026. Large is the best for detailed music and custom training, and the guide lists it as API only. Medium has open weights, makes both music and sound effects, and runs on consumer hardware. Small Music and Small SFX make clips up to two minutes and do not need a graphics card. Stability says Stable Audio 3 is the top independent open-weights model on Music Arena's instrumental ranking. That ranking covers instrumental music only.",
+      source: "Stability AI: Stable Audio 3.0 Model Comparison Guide (2026-11-24)",
+      date: "2026-11-24",
+    },
+    {
+      description: "Stable Audio got a new workspace on November 4, 2026. Your apps, projects and sounds now sit in one window. Generate is a new place to make a track or sound effect, then trim, extend or replace parts of it. Sampler makes packs of short samples and has a step sequencer. Sessions, the multi-track editor, moved to a new area called Labs. It is still in beta, so its features may change.",
+      source: "Stability AI: What's new in Stable Audio, November 2026 release notes",
+      date: "2026-11-04",
+    },
+    {
+      description: "Stable Audio has published prices that our page was missing. We found them on December 3, 2026, and Stability does not say when they began. The plans are Free, Solo $12, Session $30, Producer $90 and Studio $199 a month. All include the web app, the DAW plugin and a commercial license. On the API, one Stable Audio 3.0 generation costs 8 credits, which is $0.08. Companies that make over $1 million a year need an enterprise license to run the models themselves.",
+      source: "stableaudio.com/pricing and docs.stability.ai/pricing, checked 2026-12-03",
+      date: "2026-12-03",
+    },
     {
       description: "STABILITY AI CLOSES A $76M SERIES B -- EA, SONY MUSIC, UMG AND WARNER MUSIC ALL INVEST, TOTAL FUNDING $232M (2026-08-25, vendor-primary; unrecorded until 2026-09-17): Stability announced 'a Series B fundraise of $76M in new capital', bringing total funding under CEO Prem Akkaraju to **$232M** 'inclusive of two equity rounds and convertible notes'. **New investors: Electronic Arts, Sony Music Group, Universal Music Group, Warner Music Group, AMD Ventures and Pacific Alliance Ventures**; Coatue, Greycroft, Kadmos, Sean Parker and Eric Schmidt re-up. Coatue co-founder Thomas Laffont joins a board that already includes James Cameron and Sean Parker. **What it means for Stable Audio:** all three majors now hold equity in the vendor whose music model is trained on licensed Warner and Universal catalogues -- the licensing relationship recorded on this page is now also an ownership relationship, which cuts both ways (deeper catalogue access; less likelihood of an adversarial rights posture, but also less independence). Stability describes itself in the release as 'the leader in purpose-built AI products for professional creatives across music, gaming, and entertainment' -- the image-model-first identity of the SD3.5 era is gone from the positioning.",
       source: "Stability AI (stability.ai/news-updates/stability-ai-latest-funding-backed-by-entertainment-industry-biggest-names, JSON-LD datePublished 2026-08-25, on-page 'August 25, 2026', by Louisa Marshall) -- rendered via Firecrawl 2026-09-17",
@@ -72,26 +121,24 @@ export const stableAudio: ToolReview = {
     },
     {
       description:
-        "Stable Audio 3.0 launched 2026-05-20 as a family of four models: Small SFX and Small (459M), Medium (1.4B), and Large (2.7B). Medium and Large produce full compositions up to 6 minutes 20 seconds; the small models target up to ~2 minutes and on-device use. Small SFX, Small, and Medium ship with open weights; Large is restricted to API access, paid self-hosting, and enterprise licensing. Stability states the models are built on fully licensed data, backed by previously announced Warner Music Group and Universal Music Group partnerships. No public pricing was disclosed at launch",
+        "Stable Audio 3.0 launched 2026-05-20 as a family of four models: Small SFX and Small Music (433M each, per Stability's November 2026 guide), Medium (1.4B), and Large (2.7B). Medium and Large produce full compositions up to 6 minutes 20 seconds; the small models target up to ~2 minutes and on-device use. Small SFX, Small, and Medium ship with open weights; Large is restricted to API access, paid self-hosting, and enterprise licensing. Stability states the models are built on fully licensed data, backed by previously announced Warner Music Group and Universal Music Group partnerships. No public pricing was disclosed at launch",
       source: "TechCrunch (2026-05-20), The Decoder",
       date: "2026-05-20",
-    },
-    {
-      description:
-        "As a brand-new release, third-party quality comparisons vs Suno v5 / Udio are not yet available -- vendor demos look strong on structure and licensing is the headline differentiator, but independent evaluation is pending. Treat output-quality scoring here as preliminary",
-      source: "AIToolTier editorial note",
-      date: "2026-05",
     },
   ],
   bestFor:
     "Developers and music/SFX creators who want a copyright-clean, license-backed AI audio model -- especially anyone who needs to self-host or fine-tune (Small/Medium open weights), or who is wary of the UMG/Sony litigation hanging over Suno and Udio.",
   notFor:
-    "Anyone who wants to type lyrics and get a finished vocal song -- Suno and Udio are built for that. Also not for users who need the top-quality model open-weight (Large is API-only) or a polished one-click consumer app over a developer-leaning toolset.",
+    "Anyone who wants to type lyrics and get a finished vocal song -- Suno and Udio are built for that. Also not for users who need the top-quality model open-weight (Large is API-only) or a plan whose unused credits carry over.",
   verdict:
-    "Stable Audio 3.0 is the most interesting AI music release of the moment for one reason: it's built on fully licensed data and ships open weights on three of its four models -- the opposite of the closed, litigation-shadowed approach of Suno and Udio. Medium and Large generating coherent 6-minute compositions is a real step up from loop-length generation, and on-device-capable small models open up local workflows. The catches are that the flagship Large model stays API-only, there's no vocal-song generation, and as a brand-new release it hasn't been independently benchmarked yet. If copyright cleanliness, self-hosting, or fine-tuning matter to you, it's an immediate A-list option; if you want one-click vocal songs, stick with Suno.",
+    "Stable Audio 3.0 is the most interesting AI music release of the moment for one reason: it's built on fully licensed data and ships open weights on three of its four models -- the opposite of the closed, litigation-shadowed approach of Suno and Udio. Medium and Large generating coherent 6-minute compositions is a real step up from loop-length generation, and on-device-capable small models open up local workflows. The catches are that the flagship Large model stays API-only and there's no vocal-song generation. Since November 2026 the web app is a proper workspace, and paid plans start at $12 a month. If copyright cleanliness, self-hosting, or fine-tuning matter to you, it's an immediate A-list option; if you want one-click vocal songs, stick with Suno.",
 
-  lastReviewedDate: "2026-09-17",
+  lastReviewedDate: "2026-12-03",
   dataSources: [
+    { name: "Stable Audio pricing (Free, Solo, Session, Producer, Studio)", url: "https://stableaudio.com/pricing", dateAccessed: "2026-12-03" },
+    { name: "Stability AI API pricing (Stable Audio 3.0 at 8 credits)", url: "https://docs.stability.ai/pricing", dateAccessed: "2026-12-03" },
+    { name: "Stability AI: Stable Audio November 2026 release notes (2026-11-04)", url: "https://stability.ai/guides/whats-new-in-stable-audio-november-2026-release-notes", dateAccessed: "2026-12-03" },
+    { name: "Stability AI: Stable Audio 3.0 Model Comparison Guide (2026-11-24)", url: "https://stability.ai/guides/stable-audio-3-model-comparison-guide", dateAccessed: "2026-12-03" },
     { name: "Stability AI: The Entertainment Industry's Biggest Names Back Stability AI in Latest Funding Round -- $76M Series B, $232M total, EA/Sony/UMG/WMG (2026-08-25)", url: "https://stability.ai/news-updates/stability-ai-latest-funding-backed-by-entertainment-industry-biggest-names", dateAccessed: "2026-09-17" },
     { name: "Stability AI: Sharing a new way to work with Stable Audio -- DAW plugin (macOS AU/VST3) and multi-track web editor, beta (2026-08-18)", url: "https://stability.ai/news-updates/sharing-a-new-way-to-work-with-stable-audio", dateAccessed: "2026-09-17" },
     { name: "TechCrunch: Stability AI releases a new audio model that can create six-minute songs (2026-05-20)", url: "https://techcrunch.com/2026/05/20/stability-ai-release-a-new-audio-model-that-can-create-six-minute-songs/", dateAccessed: "2026-05-26" },
@@ -100,7 +147,7 @@ export const stableAudio: ToolReview = {
   ],
   affiliateUrl: "https://stableaudio.com",
   status: "active",
-  metaTitle: "Stable Audio 3.0 Review 2026: DAW Plugin Beta, $76M Series B Backed by UMG, Warner, Sony and EA",
+  metaTitle: "Stable Audio 3.0 Review 2026: Plans, Plugin and Limits",
   metaDescription:
-    "Stable Audio 3.0 review. Stability AI's licensed, open-weight audio family (459M-2.7B, 6-minute compositions) now has a macOS DAW plugin and multi-track web editor in beta (Aug 18, 2026), and the three major labels plus EA invested in its $76M Series B (Aug 25). Scores, pricing, what the plugin can and cannot do.",
+    "Stable Audio 3.0 review: licensed AI music, six-minute tracks, open weights on the smaller models. Free to $199 a month. Scores, pros and cons.",
 };

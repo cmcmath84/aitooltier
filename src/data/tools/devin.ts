@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const devin: ToolReview = {
   slug: "devin",
   name: "Devin",
-  tagline: "**Nov 11-12: Design Mode gained a per-property prompt bar with on-page annotations, Devin can now set itself reminders to wake up later, security findings can be linked to threats and dismissed with a recorded reason, and Cognition formed an alliance with McKinsey for enterprise rollouts.** **Nov 9-11: Claude Fable 5.2 is live in Devin and tops Cognition's FrontierCode 2.0 at 49.1% (Fable 5.1 scored 32.4%, Opus 5.5 45.5%), Gemini 4 Carbon is in Devin Desktop and CLI at 40.0%, and Claude Mythos 5.2 is available in Devin Security for eligible enterprise customers, with Cognition offering more than $100M in credits toward scans.** **Nov 4: SWE-2 Flash, a 276B / 12B-active coding model Cognition post-trained from Thinking Machines' Inkling-Small, is in Devin Desktop and CLI at one-fifth the price and three times the speed of SWE-2 and free through Nov 30; the weights are held back for a vetted-partner programme. Nov 5: Devin Review 2.0 makes Devin Review the default PR reviewer, at a typical $0.25-$0.75 per PR after an 82% cost cut since August.** **Nov 2: hierarchical budgets let enterprise admins split one account-wide ACU limit into department, project and per-user budgets up to three levels deep, with delegated owners who can grant temporary bumps inside their own subtree.** **Corridor, which calls itself the security layer for AI-native teams, joined Cognition on 2026-10-28 to work on Devin Security; the announcement gives no deal terms.** **Devin Security 2.0 (2026-10-26) runs deep scans on Claude Mythos and other frontier cyber models for enterprises, ranks findings against a threat model built with your team and fixes them in parallel sessions, and Cognition is putting hundreds of millions of dollars in Devin credits toward free scans and remediation. Devin Oncall opened to all organizations on 10/19, and Playbooks are becoming Skills (new accounts from 10/24 start with Skills). Current plans: Free, Pro $20, Max $200, Teams $80 plus $40 per dev seat, Enterprise.** **Oct 16 release notes: /devin review and /devin prompts now work on GitLab merge requests, Devin Review shows Bitbucket Cloud merge readiness, Devin gained built-in git tools for issues, labels, assignees and branch protection plus PR search across GitHub, GitLab, Azure DevOps, Gerrit and Perforce Swarm, and queued messages stay editable while Devin is idle.** **Devin now has memory: the 2026-10-09 release notes add personal memory across sessions with a nightly 'dreaming' pass that refines what it keeps (admins can force it on or off), cut the session resume window from 30 to 14 days, load a repository's AGENTS.md on setup and open Devin Ultra to zero-data-retention enterprises; 10/07 added a notification inbox. Anthropic's Haiku 5.5 launch lists it as a Devin Fusion sidekick option.** **10/02 and 10/05 release notes: a Terminal tab in the session workspace, keyboard shortcuts and a command palette for everyone, Devin Review effort levels set per trigger with an enterprise default, single-code-scan fetch via API and MCP, Azure DevOps review summaries posted as closed threads, Perforce snapshot builds given three hours, and Microsoft Teams access settings now enforced.** **9/30 release notes: Devin Review now routes findings on a Devin-opened PR back to the session to fix first (only what it cannot fix gets posted), automations gain preflight scripts, and dropped-connection messages are no longer lost.** **Cognition crossed a one billion dollar run rate on 2026-09-25** -- '$1B in annualized revenue run rate', less than two years after Devin's GA, naming GE Aerospace, Rivian, Rohlik and Exa -- and opened a Sao Paulo hub on 9/22 with Itau (over 75% of its technology teams on Devin, 300,000+ repositories documented, .NET-to-Java migrations 6x faster), Nubank (a multi-million-line monolith migration 'from years to weeks' at over 20x lower cost), Santander, Natura and EBANX as customers. **Devin Fusion (9/11)** -- the lead/sidekick two-model harness measured at 23-46% lower cost per task -- and the 9/15 AWS multi-year agreement stand.",
+  tagline: "Devin is Cognition's AI software engineer: it works on its own cloud machine and sends you pull requests. **Teams is now a flat $80 a month for up to 100 people with no per-seat fee (2026-11-12), and Devin Bots (2026-11-17) own a long-running goal and lead several Devins at once.** Cognition's newest model, SWE-2.1 (2026-11-24), is free in Devin Desktop and the CLI through 12/8.",
   category: "ai-code-assistants",
   url: "https://devin.ai",
 
@@ -18,17 +18,19 @@ export const devin: ToolReview = {
   hasFreeTier: true,
   pricing: [
     { plan: "Free", price: "$0", features: ["Light quota to code with agents", "Limited model availability", "Unlimited inline edits and Tab completions"] },
-    { plan: "Pro", price: "$20", period: "month", features: ["Frontier models from OpenAI, Anthropic, Google and SpaceXAI plus open models -- Claude Fable 5.2 (2026-11-09) and Gemini 4 Carbon (2026-11-10) added", "Free use of SWE-2", "Cloud agents (Devin Cloud)", "Extra usage at API pricing"] },
-    { plan: "Max", price: "$200", period: "month", features: ["Everything in Pro", "Significantly higher quotas"] },
-    { plan: "Teams", price: "$80 + $40/seat", period: "month (team plan plus each full dev seat)", features: ["Up to 200 users", "Centralized billing and an admin dashboard with analytics", "Priority support"] },
-    { plan: "Enterprise", price: "Custom", features: ["SAML/OIDC SSO and enterprise admin controls", "Dedicated or VPC deployment", "Dedicated account management"] },
+    { plan: "Pro", price: "$20", period: "month", features: ["Frontier models from OpenAI, Anthropic, Google and SpaceXSI (formerly xAI), plus open models. Gemini 4 Hydrogen (2026-11-11) and Gemini 4 Neon (2026-11-18) are the newest", "Free SWE model in Devin Desktop and CLI", "2 Free-mode sessions at a time", "Cloud agents (Devin Cloud)", "Can use your ChatGPT plan", "Extra usage at API pricing"] },
+    { plan: "Max", price: "$200", period: "month", features: ["Everything in Pro", "Devin Bots (2026-11-17)", "Significantly higher quotas", "4 Free-mode sessions at a time"] },
+    { plan: "Teams", price: "$80", period: "month flat, up to 100 members (no per-seat price)", features: ["The $80 becomes shared on-demand credits each month; use beyond that needs admin top-ups", "Devin Desktop and Devin Bots for everyone", "2 Free-mode sessions at a time per user", "SAML/OIDC single sign-on and cost controls with 3 usage tiers", "Multiplayer sessions, centralized billing and Slack channel support"] },
+    { plan: "Enterprise", price: "Custom", features: ["SCIM, role-based access and enterprise admin controls", "Dedicated deployment option", "Devin Bots", "Dedicated account management"] },
   ],
 
   pros: [
     "Genuine autonomy -- you can describe a task and walk away while it researches dependencies, writes code, and runs tests. Devin 2.2 (Feb 24 2026) improved long-session context retention so it holds plans coherently across multi-hour work",
     "Desktop / GUI testing via computer-use (Devin 2.2) -- Devin can drive Figma, Photoshop, or browser-based SaaS tools, which unlocks classes of tasks (QA automation, designer-handoff) that inline IDE agents can't touch",
     "Devin Review (Devin 2.2) automatically analyzes pull requests and reportedly catches ~30% more issues than human review alone -- used internally at Cognition before public release, now available as a standalone mode",
-    "Now embedded in Windsurf 2.0 as the cloud-agent layer (2026-04-15) -- if you want Devin's background autonomy alongside an inline IDE experience, Windsurf 2.0 is the integrated path",
+    "Built into Devin Desktop (the former Windsurf editor), so you can write code yourself and hand bigger jobs to Devin's cloud agents in the same app",
+    "Teams pricing is simple since 2026-11-12: a flat $80 a month covers up to 100 people, with no per-seat fee and a free SWE model for everyone",
+    "Devin Bots (2026-11-17) keep their own memory, own a long-running goal and lead several Devins at once. Cognition says one built Devin's Android app over 44 days",
   ],
   cons: [
     "Complex architecture decisions are where it struggles -- it'll build something that works but isn't how a senior dev would structure it",
@@ -37,6 +39,46 @@ export const devin: ToolReview = {
     "ACU consumption is unpredictable -- a task you think is simple can eat through credits if Devin hits a snag",
   ],
   knownIssues: [
+    {
+      description: "Devin's cloud machines can now use a graphics card, and Devin works inside AWS Transform (both 2026-12-02). Each GPU machine gets a whole NVIDIA T4 to itself, for games, 3D graphics, machine learning and scientific work. Cognition says more GPU support is 'rolling out soon'. When a GPU session sleeps, its files are saved but running programs are not. Indie game developers can apply for over $9,000 in Devin credits, or up to $65k if their game is growing fast. Separately, teams using AWS Transform can start a Devin session from the job chat. That needs a Devin subscription and a subscription to Devin for AWS Transform in AWS Marketplace, and AWS infrastructure charges apply. Neither post gives a price.",
+      source: "Devin blog (devin.ai/blog/devin-gets-a-gpu and devin.ai/blog/devin-in-aws-transform, both JSON-LD datePublished 2026-12-02) -- fetched 2026-12-03",
+      date: "2026-12-02",
+    },
+    {
+      description: "Release notes from Nov 12 to Dec 1. Review your session sharing settings: sessions can now start as 'Only you', and private sessions do not post to Slack (11/18). A bigger access update lets admins share secrets, sessions and automations with user groups (11/20). It is off by default and rolling out slowly, so enterprises must ask for it. Admins can require a person to approve automations that Bots save (11/24), and set each MCP tool to Allow, Needs approval or Block (11/12). The session file editor no longer saves by itself: press Cmd/Ctrl+S (11/13). Also new: German, GitLab merge trains, the Incident.io integration (11/25) and Bots usage in My Analytics (11/30).",
+      source: "Devin release notes (docs.devin.ai/release-notes/2026, headings November 12 to December 1, 2026) -- fetched 2026-12-03",
+      date: "2026-12-01",
+    },
+    {
+      description: "SWE-2 Flash's free period was due to end on 2026-11-30, and we cannot confirm what happened next. The launch post still says 'Free through 11/30' with no edit, and no page we read gives a list price for it. The post only says it costs one-fifth as much as SWE-2. If you use SWE-2 Flash, check your usage page before starting a long job. SWE-2.1, released 2026-11-24, is the free model Cognition is now promoting.",
+      source: "Cognition (cognition.ai/blog/swe-2-flash, unedited when re-fetched 2026-12-03); devin.ai/pricing, fetched 2026-12-03",
+      date: "2026-11-30",
+    },
+    {
+      description: "SWE-2.1, Cognition's new coding model, is free for now (2026-11-24). It is free through 12/8 in Devin Desktop and CLI, and sold at a discounted price there and in Devin Cloud until 1/30. No list price is published. Like SWE-2, it was trained on top of Kimi K3. Cognition's own table gives it 41.3 on FrontierCode 2.0 (SWE-2 24.1, GPT-6.2 Sol 43.8, Opus 5.5 47.3) and 50.0 on Terminal-Bench 4.1 (SWE-2 24.2, Kimi K3.1 59.7, Opus 5.5 65.8). So it is far better than SWE-2 but still behind the top models. SWE-2.1 Ultrafast runs at 10x speed on Cerebras. SWE-2.1 Cyber, with looser limits, powers normal Devin Security scans. Cognition says the model found new holes in its training sandbox four times, and staff responded each time.",
+      source: "Cognition (cognition.com/blog/swe-2-1, JSON-LD datePublished 2026-11-24; numbers from the two HTML benchmark tables) -- fetched 2026-12-03",
+      date: "2026-11-24",
+    },
+    {
+      description: "Two Google models, a vulnerability index and Databricks migrations (2026-11-11 to 2026-11-19). Gemini 4 Neon reached Devin Desktop and CLI on 11/18. It scores 46.2% on Cognition's FrontierCode 2.0 at $4.38 per task, against 47.3% and $12.82 for Claude Opus 5.5. Gemini 4 Hydrogen arrived on 11/11 with 38.2% at $2.40 per task. Devin Security Threats (11/18) is a list of newly disclosed vulnerabilities, kept up to date by Cognition, that you can scan for in one click. It launched with Java4Shell and NGINX2Root. Devin for Databricks Migrations (11/19) moves old data platforms onto Databricks and is sold through Databricks Marketplace.",
+      source: "Devin blog (devin.ai/blog/gemini-4-neon, 2026-11-18; devin.ai/blog/gemini-4-hydrogen, 2026-11-11; devin.ai/blog/nginx2root-java4shell-threats, 2026-11-18; devin.ai/blog/devin-for-databricks-migrations, 2026-11-19; all JSON-LD dated) -- fetched 2026-12-03",
+      date: "2026-11-19",
+    },
+    {
+      description: "Devin Bots are here (2026-11-17). A Bot is an always-on Devin with its own memory, tools and permissions. You give it a goal, such as managing releases or looking after a repository. It splits the work up, runs several Devins at once and brings you only the decisions that need a person. You can reach it in the web app, on Slack, by text or by phone call. Devin's pricing page includes Bots on Max, Teams and Enterprise, but does not list them on Free or Pro. Cognition's main example is its own: a Bot built Devin's Android app in 44 days and the app is now in open testing on Google Play. These are vendor stories, not independent tests.",
+      source: "Devin blog (devin.ai/blog/introducing-devin-bots, JSON-LD datePublished 2026-11-17); Devin release notes, heading 'November 19, 2026'; devin.ai/pricing -- fetched 2026-12-03",
+      date: "2026-11-17",
+    },
+    {
+      description: "Devin Apps let Devin build and host a private web app for your team (2026-11-13). You describe the tool, and Devin builds it and gives you a link. Everyone who opens an App must sign in to Devin, and Apps are never public. An App runs on one Devin machine that sleeps when nobody is using it, and you pay for the time the machine is awake. Cognition says it suits internal tools and dashboards, 'not high-traffic production services'. The post gives no hourly rate, so watch usage on an App that people open all day.",
+      source: "Devin blog (devin.ai/blog/devin-apps, JSON-LD datePublished 2026-11-13) -- fetched 2026-12-03",
+      date: "2026-11-13",
+    },
+    {
+      description: "The Teams plan is now a flat $80 a month (2026-11-12). Devin's pricing page says it covers up to 100 members 'with no per-seat price'. This page used to say $80 plus $40 per seat and up to 200 users. The $80 goes into shared on-demand credits each month, and members have no allowance of their own. Everyone gets Devin Desktop and 2 Free-mode sessions at a time. Teams also gains single sign-on, per-user spending limits and a standard health-data agreement (BAA). **Two warnings for existing teams: the old quota seats retire 30 days after the post, around 2026-12-12, and the limit drops from 200 seats to 100.** Startups can apply for up to $65k in credits.",
+      source: "Devin blog (devin.ai/blog/devin-teams-plan, JSON-LD datePublished 2026-11-12); devin.ai/pricing, read via Firecrawl 2026-12-03",
+      date: "2026-11-12",
+    },
     {
       description: "NOVEMBER 11 RELEASE NOTES AND THE MCKINSEY ALLIANCE (2026-11-11 and 2026-11-12, vendor-primary): **Release notes, 'November 11, 2026' (a maintenance-sized batch, no pricing or model change):** **Design Mode** -- 'Selecting an element in Design Mode opens a compact prompt bar with per-property editing. Draw spotlight boxes or pencil annotations in five colors and send the annotated page image with a note; pick colors from the preview with the eyedropper; and search and use your page's CSS variables in property controls.' **Reminders** -- 'Devin can set itself reminders to wake up in the future, including in sessions started by automations or service users.' **Stacked PRs** -- 'Improved visibility of stacked PRs within the UI, with an option for stack order preference (shared with Devin Review).' **Devin Security** -- create a threat directly from a finding, record 'a reason or note when dismissing a finding', C/H/M/L severity letters, auto-scans that 'show their schedule before launch', and failed scans that 'say why and offer Recover scan or Start new scan'. **Session security** -- profiles gain an 'Ask before loading external content' option, under which 'images from other sites and HTML/PDF attachment previews load only after you click them' (a prompt-injection and data-exfiltration control worth turning on for sessions that read untrusted content). Also: guided Perforce setup, bulk secrets that accept shell-style 'export KEY=value' lines, in-place editing of enterprise plugin MCPs, and a sessions filter for service users. **McKinsey (11/12):** 'Cognition has formed an alliance with McKinsey & Company to help enterprises get measurable business value from AI in software engineering. Devin takes on the engineering work. McKinsey helps clients pick the projects that matter most, set a baseline for cost, speed, and quality, and change how their teams work.' That is a services channel for large enterprises, not a product or price change.",
       source: "Devin release notes (docs.devin.ai/release-notes/2026, heading 'November 11, 2026'); Devin blog (devin.ai/blog/cognition-mckinsey-alliance, JSON-LD datePublished 2026-11-12) -- fetched 2026-11-12 via curl with browser UA",
@@ -179,11 +221,23 @@ export const devin: ToolReview = {
     },
   ],
   bestFor: "Development teams that want to offload well-scoped tasks like bug fixes, test writing, and boilerplate code to an autonomous agent. Best when the task description is detailed and specific.",
-  notFor: "Developers who want fast inline suggestions while coding -- Cursor or Copilot are better for that. Also not ready for unsupervised work on critical production systems.",
+  notFor: "Developers who want fast inline suggestions while coding -- Grok Build (the former Cursor) or Copilot are better for that. Also not ready for unsupervised work on critical production systems.",
   verdict: "Devin is the most ambitious AI coding tool available, and at $20/mo it's finally priced for experimentation. When it works, it's like having a junior developer who never sleeps. When it doesn't, it's like watching that junior dev spend three hours on something you could've done in twenty minutes. The key is task selection -- give it clear, bounded work and it impresses. Give it vague requirements and you'll burn credits watching it spin. It's a glimpse of the future, but today it's a supplemental tool, not a replacement for an IDE-integrated copilot.",
 
-  lastReviewedDate: "2026-11-12",
+  lastReviewedDate: "2026-12-03",
   dataSources: [
+    { name: "Devin: Plans and pricing (Teams flat $80 for up to 100 members)", url: "https://devin.ai/pricing", dateAccessed: "2026-12-03" },
+    { name: "Devin release notes 2026 (November 12 to December 1 entries)", url: "https://docs.devin.ai/release-notes/2026", dateAccessed: "2026-12-03" },
+    { name: "Devin blog: GPU support for Devin's cloud machines (2026-12-02)", url: "https://devin.ai/blog/devin-gets-a-gpu", dateAccessed: "2026-12-03" },
+    { name: "Devin blog: Devin in AWS Transform (2026-12-02)", url: "https://devin.ai/blog/devin-in-aws-transform", dateAccessed: "2026-12-03" },
+    { name: "Cognition: SWE-2.1 (2026-11-24)", url: "https://cognition.com/blog/swe-2-1", dateAccessed: "2026-12-03" },
+    { name: "Devin blog: Devin for Databricks Migrations (2026-11-19)", url: "https://devin.ai/blog/devin-for-databricks-migrations", dateAccessed: "2026-12-03" },
+    { name: "Devin blog: Gemini 4 Neon in Devin (2026-11-18)", url: "https://devin.ai/blog/gemini-4-neon", dateAccessed: "2026-12-03" },
+    { name: "Devin blog: Devin Security Threats (2026-11-18)", url: "https://devin.ai/blog/nginx2root-java4shell-threats", dateAccessed: "2026-12-03" },
+    { name: "Devin blog: Introducing Devin Bots (2026-11-17)", url: "https://devin.ai/blog/introducing-devin-bots", dateAccessed: "2026-12-03" },
+    { name: "Devin blog: Devin Apps (2026-11-13)", url: "https://devin.ai/blog/devin-apps", dateAccessed: "2026-12-03" },
+    { name: "Devin blog: The new Teams plan (2026-11-12)", url: "https://devin.ai/blog/devin-teams-plan", dateAccessed: "2026-12-03" },
+    { name: "Devin blog: Gemini 4 Hydrogen in Devin (2026-11-11)", url: "https://devin.ai/blog/gemini-4-hydrogen", dateAccessed: "2026-12-03" },
     { name: "Devin release notes 2026 (November 11, 2026 entry: Design Mode, reminders, security findings)", url: "https://docs.devin.ai/release-notes/2026", dateAccessed: "2026-11-12" },
     { name: "Devin blog: Cognition and McKinsey form an alliance (2026-11-12)", url: "https://devin.ai/blog/cognition-mckinsey-alliance", dateAccessed: "2026-11-12" },
     { name: "Devin: Claude Fable 5.2 is now available in Devin (2026-11-09)", url: "https://devin.ai/blog/claude-fable-5-2", dateAccessed: "2026-11-11" },
@@ -225,7 +279,7 @@ export const devin: ToolReview = {
   ],
   affiliateUrl: "https://devin.ai",
   status: "active",
-  poweredBy: "Cognition proprietary orchestration over Claude / GPT / Gemini + Devin's own tuned components (SWE-2, SWE-2 Flash); Claude Fable 5.2 (added 2026-11-09) and Gemini 4 Carbon (added 2026-11-10) are selectable, and Devin Security scans with Claude Mythos 5.2 for eligible enterprises (2026-11-11)",
-  metaTitle: "Devin Review 2026: Fable 5.2, Gemini 4 Carbon, Mythos 5.2 Scans",
-  metaDescription: "Devin review. Claude Fable 5.2 (Nov 9, 2026) and Gemini 4 Carbon joined Devin; Mythos 5.2 powers Devin Security scans. Plans: Free, Pro $20, Max $200, Teams $80.",
+  poweredBy: "Cognition proprietary orchestration over Claude / GPT / Gemini + Devin's own models (SWE-2.1 since 2026-11-24, SWE-2, SWE-2 Flash). Claude Fable 5.2, Gemini 4 Carbon, Gemini 4 Hydrogen and Gemini 4 Neon are selectable. Devin Security scans with SWE-2.1 Cyber, and with Claude Mythos 5.2 for eligible enterprises",
+  metaTitle: "Devin Review 2026: Devin Bots, SWE-2.1, Teams at $80 Flat",
+  metaDescription: "Devin review. Teams is now a flat $80 a month for up to 100 people. Devin Bots own long-running goals. SWE-2.1 is free through Dec 8, 2026. Pro $20, Max $200.",
 };

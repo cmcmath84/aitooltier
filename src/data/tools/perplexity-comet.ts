@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const perplexityComet: ToolReview = {
   slug: "perplexity-comet",
   name: "Perplexity Comet",
-  tagline: "Perplexity's AI browser -- free download on Mac, Windows, iOS, and Android. Launched as a limited release on 2025-07-09, free worldwide since 2025-10-02, and on iOS since the 2026-03-26 changelog. The browser is free but the Comet Assistant browser agent needs Pro or Max, per the plan table updated 2026-10-29",
+  tagline: "Comet is a free AI browser from Perplexity for Mac, Windows, iOS and Android. The browser is free, but the Comet Assistant agent needs a Pro or Max plan. If you want to keep your own browser, a Perplexity extension now brings Computer to Chrome, Edge and Brave.",
   category: "ai-personal-agents",
   url: "https://www.perplexity.ai/comet",
 
@@ -34,7 +34,8 @@ export const perplexityComet: ToolReview = {
       features: [
         "Browser Agent (Comet Assistant) queries: 'Monthly limits (average use)'",
         "Expanded Computer access, 4,000 bonus credits, Deep research, top AI models with model selection",
-        "Monthly-billing price not surfaced on the pricing page in this review",
+        "Computer use every week since 2026-11-25, on the Light setting",
+        "Paid monthly, Pro costs $20. A full year costs $200",
       ],
     },
     {
@@ -70,9 +71,15 @@ export const perplexityComet: ToolReview = {
     "Still primarily a Perplexity-ecosystem browser -- search results, chat, and agent behavior all lean into Perplexity's own models and indexes. If you want Google search + agent behavior, use Google's own AI Mode instead",
     "'Free' covers the browser, not the agent: Perplexity's plan table lists Browser Agent (Comet Assistant) queries as 'No' on the Free plan, so the multi-step agent features that make Comet interesting require Pro, Max, or Enterprise",
     "Comet Plus (premium publisher content) was announced as a $5 standalone subscription included with Pro and Max, but it is not listed on Perplexity's current pricing page -- confirm availability before counting on it",
-    "Browser extension + app surface area is still maturing. Expect some UX rough edges, especially on the newer mobile apps",
+    "You may not need Comet at all. Since November 2026 the Perplexity extension lets Computer act in Chrome, Edge or Brave",
+    "The apps are still maturing. Expect some rough edges, especially on the newer mobile apps",
   ],
   knownIssues: [
+    {
+      description: "Perplexity now offers its agent outside Comet (2026-11-24). An updated Perplexity extension works in Chrome, Edge, Brave and other Chromium browsers. It lets Computer do tasks on sites where you are already signed in, and it adds a side panel beside any page. You can set permissions for each site. This means you can try a Perplexity browser agent without switching browsers. The Comet Assistant limits did not change: the plan table, last modified December 1, still shows none on the Free plan.",
+      source: "Perplexity changelog (perplexity.ai/changelog/multiagent-teammates-on-mobile-and-chrome-extension, dated 11/24/26); Perplexity Help Center plan table (last modified 2026-12-01) -- fetched 2026-12-03",
+      date: "2026-11-24",
+    },
     {
       description: "CORRECTION (2026-11-02 sweep): earlier versions of this page said Comet went 'FREE on all platforms as of 2026-03-18' after being '$200/mo Max-only'. That history was wrong. Vendor-primary dates: limited release on July 9, 2025 (the 2025-10-02 post says 'We first launched Comet to limited release on July 9'); Perplexity's post 'The Internet is Better on Comet' (publishedAt 2025-10-02) says 'Today we are releasing the Comet browser to the world, for free'; the changelog dated 03/26/26 says 'This week, Perplexity launched Comet to all iOS users. With this release, Comet is now available on all major platforms: iOS, Android, Mac, and Windows.' Do not revert to the 2026-03-18 framing",
       source: "Perplexity blog: comet-is-now-available-to-everyone-worldwide (publishedAt 2025-10-02); Perplexity changelog: what-we-shipped--march-27-2026 (dated 03/26/26)",
@@ -93,8 +100,11 @@ export const perplexityComet: ToolReview = {
   notFor: "Users committed to Google Search workflows -- Perplexity's results skew toward its own index and chatbot. Also not the right pick if you want agentic browsing without paying: the Free plan does not include Comet Assistant agent queries. And not for anyone who wants a browser that stays out of the way -- Comet is opinionated about AI-everywhere.",
   verdict: "Perplexity Comet is a free download on Mac, Windows, iOS, and Android -- free worldwide since 2025-10-02 after a limited release in July 2025, with iOS added in March 2026. The catch is that 'free' means the browser: Perplexity's own plan table gives Free users no Comet Assistant agent queries, so the agentic features that define Comet come with Pro ($17/mo billed annually), Max ($167/mo billed annually), or Enterprise. For existing Perplexity subscribers it is a no-extra-cost addition; for everyone else it is a free browser with a paid agent. Compare against ChatGPT Atlas, Arc, Dia, and Opera Neon.",
 
-  lastReviewedDate: "2026-11-02",
+  lastReviewedDate: "2026-12-03",
   dataSources: [
+    { name: "Perplexity changelog: Multiagent, teammates on mobile, Chrome extension (11/24/26)", url: "https://www.perplexity.ai/changelog/multiagent-teammates-on-mobile-and-chrome-extension", dateAccessed: "2026-12-03" },
+    { name: "Perplexity Help Center: plan table (last modified 2026-12-01)", url: "https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you", dateAccessed: "2026-12-03" },
+    { name: "Perplexity pricing page", url: "https://www.perplexity.ai/hub/pricing", dateAccessed: "2026-12-03" },
     { name: "Perplexity Comet product page", url: "https://www.perplexity.ai/comet", dateAccessed: "2026-11-02" },
     { name: "Perplexity blog: The Internet is Better on Comet (worldwide free release, 2025-10-02)", url: "https://www.perplexity.ai/hub/blog/comet-is-now-available-to-everyone-worldwide", dateAccessed: "2026-11-02" },
     { name: "Perplexity changelog: Comet iOS launch (dated 03/26/26)", url: "https://www.perplexity.ai/changelog/what-we-shipped--march-27-2026", dateAccessed: "2026-11-02" },
@@ -105,5 +115,5 @@ export const perplexityComet: ToolReview = {
   affiliateUrl: "https://www.perplexity.ai/comet",
   status: "active",
   metaTitle: "Perplexity Comet Review 2026: Free AI Browser, Paid Agent",
-  metaDescription: "Perplexity Comet review. Free AI browser on Mac, Windows, iOS, Android (free worldwide since Oct 2025). Comet Assistant agent queries need Pro or Max. vs ChatGPT Atlas, Arc, Dia.",
+  metaDescription: "Perplexity Comet review: a free AI browser for Mac, Windows, iOS and Android. Its agent needs Pro or Max. A Chrome extension is now an alternative.",
 };

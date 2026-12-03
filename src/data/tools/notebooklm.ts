@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const notebookLm: ToolReview = {
   slug: "notebooklm",
   name: "Gemini Notebook (formerly NotebookLM)",
-  tagline: "**Gemini Notebook added hundreds of free textbooks as sources on 2026-10-29 (OpenStax, Open Textbook Library and S Chand Publishing, for students in the US and India), and since 2026-10-19 lets you review and adjust an outline before it renders Slide Decks and Video Overviews.** Google's free research assistant that turns your documents into an AI you can query -- and a podcast you can listen to. **Renamed from NotebookLM to Gemini Notebook on 2026-07-16**, still a standalone product, now with in-notebook code execution and syncing across the Gemini app and Search. **Expert Intelligence (2026-08-27) makes purchased Play Books ebooks a first-class source**; compute-weighted usage limits took effect 2026-09-02 -- they refresh every 5 hours **but sit under an undisclosed weekly cap**, with AI Plus at 2x standard, AI Pro 4x and AI Ultra 5x or 20x above Pro (Google's help pages still read prospectively and still publish the old daily table -- no delay announced)",
+  tagline: "Google's free research assistant, called NotebookLM until July 2026. It answers questions from your own documents and can turn them into a podcast. **Since November 16 it can also turn your sources into an interactive website when you type 'make me a site'.**",
   category: "ai-chatbots",
   url: "https://notebooklm.google.com",
 
@@ -20,12 +20,30 @@ export const notebookLm: ToolReview = {
     {
       plan: "Free",
       price: "$0",
-      features: ["Unlimited notebooks", "50 sources per notebook", "Audio Overviews", "Full AI chat"],
+      features: ["100 notebooks", "50 sources per notebook", "Audio Overviews", "AI chat", "Standard usage limits, which refresh every 5 hours up to a weekly limit"],
+    },
+    {
+      plan: "Google AI Plus",
+      price: "$4.99",
+      period: "month",
+      features: ["200 notebooks", "100 sources per notebook", "2x the standard usage limits"],
+    },
+    {
+      plan: "Google AI Pro",
+      price: "$19.99",
+      period: "month",
+      features: ["500 notebooks", "300 sources per notebook", "4x the standard usage limits"],
+    },
+    {
+      plan: "Google AI Ultra",
+      price: "From $99.99",
+      period: "month ($99.99 or $199.99)",
+      features: ["500 notebooks", "500 sources per notebook (20 TB plan) or 600 (30 TB plan)", "5x or 20x the limits of AI Pro"],
     },
   ],
 
   pros: [
-    "Completely free with no catch -- no credit limits, no trials, no paywalls hiding the good features",
+    "Free to use with the main features included, though there are usage limits",
     "Audio Overview feature is genuinely unique -- it generates surprisingly listenable podcast-style summaries of your sources",
     "Grounded in your documents only, so it doesn't hallucinate from general knowledge -- every answer cites your sources",
     "Great for students and researchers who need to synthesize information from multiple PDFs, articles, or notes",
@@ -33,10 +51,21 @@ export const notebookLm: ToolReview = {
   cons: [
     "Limited to your uploaded sources -- it can't pull in general knowledge, so it's useless without documents loaded",
     "Audio Overviews still have a slightly robotic cadence that gives away they're AI-generated",
-    "50-source limit per notebook is restrictive on the free tier (Education Plus and Workspace Teaching & Learning add-on lift it; standalone free is the constraint)",
+    "Free notebooks stop at 50 sources each. Paid plans raise that to between 100 and 600",
+    "Google does not publish the weekly usage limit for any plan",
     "Collaboration is improving via the new Notebooks-in-Gemini integration but team workflows are still thinner than in dedicated research tools",
   ],
   knownIssues: [
+    {
+      description: "Google's help pages now agree on the limits (checked 2026-12-03): Our September entries warned that two Google help pages gave different limits. That is fixed. The limits page no longer says 'Starting on September 2, 2026', and the plans page no longer shows the old daily counts. Limits refresh every 5 hours until you reach a weekly limit, which Google still does not publish. **Correction:** this page said free users get unlimited notebooks. Google lists 100 notebooks and 50 sources each on the free plan. Plus gets 200 notebooks and 100 sources, and Pro gets 500 and 300. Ultra gets 500 notebooks with 500 or 600 sources.",
+      source: "Google Support: Manage your Gemini Notebook usage limits (answer/17670842) and Learn about Gemini Notebook's plans (answer/16213268) -- fetched 2026-12-03",
+      date: "2026-12-03",
+    },
+    {
+      description: "Turn your sources into an interactive website (2026-11-16): Type 'make me a site' in the chat and describe what you want. Gemini Notebook builds it from your sources. Google's examples are a timeline for exam study, a sales dashboard and a project tracker. You can open the site in a new tab or share it. It is rolling out worldwide on the web for users 18 and over, including Google Workspace accounts. The mobile app is 'coming soon'. Google did not mention a plan requirement.",
+      source: "Google (blog.google/innovation-and-ai/products/gemini-notebook/interactive-sites/, RSS pubDate 2026-11-16) -- fetched 2026-12-03",
+      date: "2026-11-16",
+    },
     {
       description: "FREE TEXTBOOKS AS SOURCES, AND CO-CREATED SLIDES AND VIDEO OVERVIEWS (2026-10-19 and 2026-10-29, vendor-primary): **(1) Textbooks (10/29):** 'Students can now access hundreds of textbooks from providers in the U.S. and India including OpenStax, Open Textbook Library, and S Chand Publishing, right in Gemini Notebook at no charge.' **(2) Co-creation (10/19):** a new Review toggle shows 'Review outline notes' for Slide Decks and 'Review producer notes' for Video Overviews so you can adjust the plan before generation; 'rolling out globally to all Gemini Notebook users over the upcoming week.'",
       source: "blog.google: Gemini Notebook adds hundreds of textbooks (JSON-LD 2026-10-29T16:00Z) + How to shape your slides and videos with Gemini Notebook (JSON-LD 2026-10-19T17:00Z), fetched 2026-10-29",
@@ -111,10 +140,14 @@ export const notebookLm: ToolReview = {
   ],
   bestFor: "Students researching papers, professionals who need to quickly digest long documents, and anyone who wants to turn a pile of PDFs into something they can query and listen to.",
   notFor: "People who want a general-purpose AI chatbot -- NotebookLM deliberately won't answer questions outside your uploaded sources. Also not for teams needing shared workspaces.",
-  verdict: "NotebookLM is the rare Google product that's both free and genuinely useful. The source-grounded approach means you can trust the answers more than a general chatbot, and Audio Overviews are a legitimately novel feature. The limitations are real -- the 50-source cap, no collaboration, and no general knowledge -- but for individual research and document synthesis, nothing else is this good at this price (free). It feels like Google's loss leader for Workspace AI, so enjoy it while it lasts.",
+  verdict: "NotebookLM is the rare Google product that's both free and genuinely useful. The source-grounded approach means you can trust the answers more than a general chatbot, and Audio Overviews are a legitimately novel feature. The limitations are real -- the 50-source cap on the free plan, usage limits that Google does not spell out, and no general knowledge -- but for individual research and document synthesis, nothing else is this good at this price (free). It feels like Google's loss leader for Workspace AI, so enjoy it while it lasts.",
 
-  lastReviewedDate: "2026-10-29",
+  lastReviewedDate: "2026-12-03",
   dataSources: [
+    { name: "Google: Gemini Notebook turns sources into interactive sites (2026-11-16)", url: "https://blog.google/innovation-and-ai/products/gemini-notebook/interactive-sites/", dateAccessed: "2026-12-03" },
+    { name: "Google Support: Manage your Gemini Notebook usage limits (read 2026-12-03)", url: "https://support.google.com/gemininotebook/answer/17670842", dateAccessed: "2026-12-03" },
+    { name: "Google Support: Learn about Gemini Notebook's plans (read 2026-12-03)", url: "https://support.google.com/gemininotebook/answer/16213268", dateAccessed: "2026-12-03" },
+    { name: "Google: Gemini subscriptions and plan prices", url: "https://gemini.google/subscriptions/", dateAccessed: "2026-12-03" },
     { name: "Google: Gemini Notebook makes hundreds of textbooks available (2026-10-29)", url: "https://blog.google/innovation-and-ai/products/gemini-notebook/new-access-textbooks/", dateAccessed: "2026-10-29" },
     { name: "Google Support: Manage your Gemini Notebook usage limits -- 5-hourly refresh under a weekly limit, plan multipliers (still reads 'Starting on September 2, 2026' on 2026-09-07)", url: "https://support.google.com/gemininotebook/answer/17670842", dateAccessed: "2026-09-07" },
     { name: "Google Support: Upgrade Gemini Notebook -- still publishing the superseded flat daily caps table", url: "https://support.google.com/gemininotebook/answer/16213268", dateAccessed: "2026-09-07" },
@@ -136,6 +169,6 @@ export const notebookLm: ToolReview = {
     tone: "Careful and citation-only. NotebookLM only answers from the documents you upload -- if the source does not say it, NotebookLM will not make it up, and it will tell you when the corpus is silent.",
     quirks: "Refuses to speculate beyond your notebook, which makes it the least 'personality'-driven chatbot on this list. The Audio Overview feature is genuinely different though -- two synthetic podcast hosts summarize your docs with real banter.",
   },
-  metaTitle: "Gemini Notebook (formerly NotebookLM) Review 2026: Rename, Expert Intelligence + New Usage Limits",
-  metaDescription: "Gemini Notebook review -- NotebookLM was renamed on 2026-07-16. Free source-grounded research AI with Audio Overviews, now with code execution, Expert Intelligence ebook sources, and compute-weighted limits in effect since 2026-09-02 that refresh every 5 hours under an undisclosed weekly cap (AI Plus 2x, Pro 4x, Ultra 5x-20x above Pro).",
+  metaTitle: "Gemini Notebook (formerly NotebookLM) Review 2026",
+  metaDescription: "Gemini Notebook (formerly NotebookLM) review. Free AI research on your own documents, with Audio Overviews and interactive sites. Plans, sources and limits.",
 };

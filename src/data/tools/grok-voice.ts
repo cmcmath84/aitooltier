@@ -3,9 +3,9 @@ import { ToolReview } from "@/lib/types";
 export const grokVoice: ToolReview = {
   slug: "grok-voice",
   name: "Grok Speech (STT + TTS APIs)",
-  tagline: "**Grok Voice 3.0, xAI's new speech-to-speech model, shipped 2026-10-14 at the same $0.08 per minute as 2.0, which xAI's rate card now flags as on its way out; grok-voice-latest switched over automatically, and xAI cites a #1 score of 86.9 on Artificial Analysis' Speech-to-Speech Index.** xAI's standalone voice APIs. **Grok Voice Transcribe 2.0 shipped 2026-09-18** -- xAI calls it twice as accurate as 1.0 at the same $0.10/hr batch and $0.20/hr streaming, ranks it first for accuracy among 32 streaming models on Artificial Analysis, and has already made it the default STT model; **1.0 is being retired in the coming weeks, so pin grok-voice-transcribe-1.0 if you need it**. **PRICE CORRECTION: text-to-speech is $15.00 per 1M characters on xAI's live rate card (verified 2026-09-21), not the $4.20 this page carried since April.** Speech-to-speech agent $0.08/min, 26 flagship voices, ~1-minute voice cloning, no-code Voice Agent Builder",
+  tagline: "Voice APIs from SpaceX Super Intelligence (SpaceXSI, formerly xAI) for voice agents, transcription and speech. **Grok Voice 3.0 (2026-10-14) is the current voice-agent model at $0.08 per minute, and every voice price was unchanged on 2026-12-03.** Transcription costs $0.10 per hour and now runs on Transcribe 2.0, because requests for version 1.0 are sent to 2.0 at the same price.",
   category: "ai-voice-audio",
-  url: "https://x.ai/news/grok-stt-and-tts-apis",
+  url: "https://grok.com/news/grok-stt-and-tts-apis",
 
   scores: {
     easeOfUse: 7,
@@ -21,14 +21,16 @@ export const grokVoice: ToolReview = {
       plan: "Voice Agent API (Grok Voice 3.0, 2026-10-14)",
       price: "$0.08",
       period: "per minute ($4.80/hr) + $0.004 per text input",
-      features: ["grok-voice-3.0; grok-voice-latest moved to it automatically on launch day", "Same price as grok-voice-2.0, which the docs pricing table now labels Deprecated", "Sub-second latency claimed; powers Grok in Tesla vehicles, Grok Bot voice mode and Starlink support lines"],
+      features: ["grok-voice-3.0; grok-voice-latest moved to it automatically on launch day", "grok-voice-2.0 costs the same but is marked Deprecated, with no removal date; if you pin it, SpaceXSI says to move to grok-voice-3.0", "Price re-checked 2026-12-03 on docs.grok.com", "Sub-second latency claimed; powers Grok in Tesla vehicles, Grok Bot voice mode and Starlink support lines"],
     },
     {
       plan: "Speech to Text (batch)",
       price: "$0.10",
       period: "per hour",
       features: [
-        "Grok Voice Transcribe 2.0 (2026-09-18) is now the default model; pin grok-voice-transcribe-1.0 to stay on the original during its retirement window",
+        "Runs on Grok Voice Transcribe 2.0 (2026-09-18). Pinning 1.0 no longer keeps the old model: those requests go to 2.0 at the same price (end of life dated 2026-10-02)",
+        "38+ languages, with automatic language detection",
+        "Optional redaction of personal, payment-card and health data (pii, pci, phi)",
         "Key term biasing (up to 100 terms per request), filler-word removal, smart turn detection, up to 8 channels",
         "REST API for large audio files",
         "Word-level timestamps",
@@ -45,7 +47,7 @@ export const grokVoice: ToolReview = {
         "Lowest-latency WebSocket API",
         "Real-time speaker ID",
         "Same accuracy as batch",
-        "Supports 25+ languages seamlessly",
+        "38+ languages on Transcribe 2.0 (the April launch listed 25)",
       ],
     },
     {
@@ -53,7 +55,7 @@ export const grokVoice: ToolReview = {
       price: "$15.00",
       period: "per 1M characters",
       features: [
-        "Verified 2026-09-21 on docs.x.ai/docs/pricing and x.ai/api (model grok-tts); this page previously listed $4.20, which no vendor page now supports",
+        "Re-checked 2026-12-03 on docs.grok.com/developers/pricing: still $15.00. This page listed $4.20 before 2026-09-21, which no vendor page supports",
         "Natural expressive voices (ARA voice etc.)",
         "Speech tags: [laugh], [sigh], [whisper], <emphasis>, <slow>, <pause>",
         "REST + WebSocket streaming",
@@ -63,7 +65,7 @@ export const grokVoice: ToolReview = {
   ],
 
   pros: [
-    "Grok Voice 3.0 (2026-10-14) upgraded the voice agent at no extra cost: still $0.08 per minute, with xAI citing #1 on Artificial Analysis' Speech-to-Speech Index (86.9, as of 10/13) and 74% on ServiceNow's EVA-Bench",
+    "Grok Voice 3.0 (2026-10-14) upgraded the voice agent at no extra cost: still $0.08 per minute, with its maker citing #1 on Artificial Analysis' Speech-to-Speech Index (86.9, as of 10/13) and 74% on ServiceNow's EVA-Bench",
     "Published word-error-rate benchmark puts Grok STT ahead of ElevenLabs, Deepgram, and AssemblyAI across phone calls, meetings, podcasts, and telephony (6.9% overall WER vs. ElevenLabs 9.0%, Deepgram 11.0%, AssemblyAI 12.9%)",
     "STT pricing is aggressive and has not moved across two model generations -- $0.10/hr batch and $0.20/hr streaming for Transcribe 2.0, the same as 1.0, with diarization, timestamps and key terms included rather than billed as add-ons",
     "Speech tags ([laugh], [sigh], [whisper], <emphasis>, <slow>, <pause>) give expressive TTS control without SSML -- genuinely closer to ElevenLabs v3's emotional range than anything else at this price point",
@@ -71,23 +73,33 @@ export const grokVoice: ToolReview = {
   ],
   cons: [
     "Text-to-speech is $15.00 per 1M characters on the current rate card -- no longer a price advantage over ElevenLabs on TTS, and this page carried a $4.20 figure for five months that no vendor page now supports, so re-check the rate card before budgeting",
-    "xAI's post-SpaceX-acquisition status (SpaceX bought xAI, announced 2026-02-02) means procurement teams at US-regulated orgs may need to re-run vendor-approval workflows. Bring that up early with your security team if you're enterprise",
-    "No consumer web UI -- this is API-only. ElevenLabs' Creator/Studio web apps remain easier for one-off podcast or audiobook work",
+    "The vendor has changed names twice since SpaceX bought xAI (announced 2026-02-02): xAI, then SpaceXAI, now SpaceX Super Intelligence. Teams at regulated companies may need to redo vendor approval, so ask your security team early",
+    "Old model names do not stay put: requests for Transcribe 1.0 are sent to 2.0, so you cannot hold an integration on the older model",
     "Still API/console-first -- no polished consumer web app for one-off podcast or audiobook production the way ElevenLabs Studio offers, even with the new no-code Voice Agent Builder",
   ],
   knownIssues: [
+    {
+      description: "Prices confirmed and the maker has a new name (checked 2026-12-03). SpaceXSI's price page lists grok-voice-3.0 at $0.08 per minute ($4.80 per hour) plus $0.004 for each text input. Transcription is $0.10 per hour by REST and $0.20 per hour streaming. Text to speech is $15.00 per 1M characters. None of these moved. **Correction: an older entry on this page said '$0.004 per 1M text input'. The docs say $0.004 per text input.** The docs also say Transcribe 2.0 handles 38+ languages, where this page said 25+. xAI is now called SpaceX Super Intelligence, and docs.x.ai redirects to docs.grok.com. The API address is still api.x.ai.",
+      source: "SpaceXSI Docs (docs.grok.com/developers/pricing, Voice Pricing table; docs.grok.com/developers/model-capabilities/audio/speech-to-text; .../speech-to-speech) -- fetched 2026-12-03",
+      date: "2026-12-03",
+    },
     {
       description: "GROK VOICE 3.0 -- NEW SPEECH-TO-SPEECH MODEL AT THE SAME $0.08/MIN, 2.0 MARKED DEPRECATED, AND `grok-voice-latest` ALREADY MOVED (2026-10-14, vendor-primary): xAI announced 'Grok Voice 3.0, the world's most intelligent speech-to-speech model', 'available today in the API at the same price as its predecessor'. **Price:** 'available today in the Voice Agent API at $0.08 / min ($4.80 / hr), the same price as Grok Voice 2.0. Agents using grok-voice-latest have already been switched over automatically, with no changes needed.' docs.x.ai/docs/pricing (fetched 10/15) lists 'Speech to Speech (grok-voice-3.0) $0.08 / min ($4.80 / hr) $0.004 / text input' and **'Speech to Speech (grok-voice-2.0) Deprecated'** at the same rate -- no removal date given, so pin 2.0 only knowing it is on the way out. Unlike the 8/05 repoint (a 1.6x increase, entry below), this alias move does not change the bill. **Claims:** #1 on Artificial Analysis' Speech-to-Speech Index at **86.9** ('Source: Artificial Analysis, October 13, 2026' -- a dated third-party snapshot as reported by xAI); **97% on Full Duplex Bench**; **71.6% on tau-Voice**, 'comparable with GPT-Live-1 (Astra), but at 40% lower latency'; **74% accuracy on ServiceNow's EVA-Bench**, the highest; lower cost per task than GPT-Live-1 (Astra, Medium) and GPT-Realtime-2.1 on AA's Big Bench Audio run (chart only). **Deployment:** 'millions of conversations a day' in Tesla vehicles and Grok Bot voice mode; Starlink call centres take 20,000 calls a day with ~70% resolved without a human. Leaderboard positions decay -- treat the AA rank as of 2026-10-13.",
       source: "xAI / SpaceXSI (x.ai/news/grok-voice-3, JSON-LD datePublished 2026-10-14) + docs.x.ai/docs/pricing (Voice API table) -- fetched 2026-10-15 via curl with browser UA",
       date: "2026-10-14",
     },
     {
-      description: "GROK VOICE TRANSCRIBE 2.0 -- TWICE THE ACCURACY AT THE SAME PRICE, ALREADY THE DEFAULT, AND 1.0 IS ON ITS WAY OUT (2026-09-18, vendor-primary): xAI released its next speech-to-text model, 'one of the most accurate transcription models available today and **twice as accurate as Grok Voice Transcribe 1.0, at the same price**'. It is built on the audio foundation model behind Grok Voice and trained 'on a unique dataset of live, noisy, multilingual audio'. **Claims, and where they come from:** on the public **Artificial Analysis leaderboard it 'ranks first for accuracy among 32 streaming models'** (third-party, but the ranking is a dated snapshot -- as of 2026-09-18); on four **internal** production sets (customer-support telephony, Grok conversations, spoken credentials such as account codes and emails, short voice commands in 19 languages) it beats 1.0 on all four and 'on telephony it leads every model we tested' -- vendor-run, no table published. The one hard number: on xAI's short-phrase set **word error rate drops from 20.6% to 6.8%**. Multilingual accuracy is 'its largest improvement': dozens of languages, automatic detection, mid-recording language switches in a single pass. **API features:** batch and streaming; word-level timestamps with confidence scores; **speaker diarization at no additional cost**; up to 8-channel multichannel; **key term biasing up to 100 terms per request**; written-form formatting of numbers, dates, currencies, phone numbers and emails; filler-word removal; smart turn detection for voice agents. **PRICING IS IDENTICAL TO 1.0:** $0.10 per hour batch, $0.20 per hour streaming -- confirmed against xAI's live model catalogue, where both models carry the same per-audio-second rate. **MIGRATION:** existing integrations 'get the accuracy improvement with no code changes'; the post says 2.0 'will soon be the default' and that **1.0 'will be deprecated in the coming weeks'** -- and by 2026-09-21 the STT docs already list **grok-voice-transcribe-2.0 as 'Default when model is omitted'** and 1.0 as 'Original model. Pin this slug to keep it.' So the default flip has effectively executed; only 1.0's removal date is open. Atlassian is named as a customer: Loom now uses Transcribe 2.0, with a workflow that pipes Loom transcripts into Cursor.",
+      description: "You can no longer hold on to Transcribe 1.0 (end of life dated 2026-10-02). The developer release notes say grok-voice-transcribe-1.0 'is deprecated and reaches end of life on October 2, 2026. All requests to that slug are routed to grok-voice-transcribe-2.0 at the same price, with higher accuracy.' The note still reads in the present tense, so SpaceXSI has not separately said it is done. The speech-to-text docs no longer mention 1.0 at all. This page used to advise pinning 1.0 to keep the older model. That advice is out of date. Test your transcripts against 2.0 instead.",
+      source: "SpaceXSI Docs release notes (docs.grok.com/developers/release-notes, October section, 'grok-voice-transcribe-1.0 end of life') + docs.grok.com/developers/model-capabilities/audio/speech-to-text -- fetched 2026-12-03",
+      date: "2026-10-02",
+    },
+    {
+      description: "GROK VOICE TRANSCRIBE 2.0 -- TWICE THE ACCURACY AT THE SAME PRICE, ALREADY THE DEFAULT, AND 1.0 IS ON ITS WAY OUT (2026-09-18, vendor-primary): xAI released its next speech-to-text model, 'one of the most accurate transcription models available today and **twice as accurate as Grok Voice Transcribe 1.0, at the same price**'. It is built on the audio foundation model behind Grok Voice and trained 'on a unique dataset of live, noisy, multilingual audio'. **Claims, and where they come from:** on the public **Artificial Analysis leaderboard it 'ranks first for accuracy among 32 streaming models'** (third-party, but the ranking is a dated snapshot -- as of 2026-09-18); on four **internal** production sets (customer-support telephony, Grok conversations, spoken credentials such as account codes and emails, short voice commands in 19 languages) it beats 1.0 on all four and 'on telephony it leads every model we tested' -- vendor-run, no table published. The one hard number: on xAI's short-phrase set **word error rate drops from 20.6% to 6.8%**. Multilingual accuracy is 'its largest improvement': dozens of languages, automatic detection, mid-recording language switches in a single pass. **API features:** batch and streaming; word-level timestamps with confidence scores; **speaker diarization at no additional cost**; up to 8-channel multichannel; **key term biasing up to 100 terms per request**; written-form formatting of numbers, dates, currencies, phone numbers and emails; filler-word removal; smart turn detection for voice agents. **PRICING IS IDENTICAL TO 1.0:** $0.10 per hour batch, $0.20 per hour streaming -- confirmed against xAI's live model catalogue, where both models carry the same per-audio-second rate. **MIGRATION:** existing integrations 'get the accuracy improvement with no code changes'; the post says 2.0 'will soon be the default' and that **1.0 'will be deprecated in the coming weeks'** -- and by 2026-09-21 the STT docs already list **grok-voice-transcribe-2.0 as 'Default when model is omitted'** and 1.0 as 'Original model. Pin this slug to keep it.' So the default flip has effectively executed. (Update 2026-12-03: 1.0 was given an end-of-life date of 2026-10-02 -- see the entry above.) Atlassian is named as a customer: Loom now uses Transcribe 2.0, with a workflow that pipes Loom transcripts into Cursor.",
       source: "SpaceXAI (x.ai/news/grok-voice-transcribe-2, JSON-LD datePublished 2026-09-18); xAI STT docs (docs.x.ai/developers/model-capabilities/audio/speech-to-text -- 2.0 'Default when model is omitted'); xAI models catalogue (docs.x.ai/docs/models, per-audio-second pricing identical for 1.0 and 2.0) -- all fetched 2026-09-21 via curl with browser UA",
       date: "2026-09-18",
     },
     {
-      description: "PRICE CORRECTION -- TEXT-TO-SPEECH IS $15.00 PER 1M CHARACTERS ON XAI'S LIVE RATE CARD, NOT $4.20 (verified 2026-09-21): while checking Transcribe 2.0 we re-read xAI's pricing page and API landing page, and both state '**Text to Speech $15.00 / 1M characters**'; the machine-readable model catalogue prices `grok-tts` at 150,000 per character in the same units that give $0.10/hr for batch STT, which also works out to $15.00 per 1M. **This page had carried $4.20 per 1M characters since the 2026-04-17 launch.** We re-fetched that launch post today: its text states the STT rates ($0.10 and $0.20 per hour) in words but presents TTS cost only as a chart titled 'Cost per million characters', so **the $4.20 figure cannot be re-verified against any vendor page** -- either xAI raised the rate at some point between April and September without an announcement we found, or the original figure was read off a chart incorrectly. We ship the number the vendor publishes today and flag the history honestly. **Consequence for the comparison:** at $15 per 1M characters Grok TTS is no longer cheaper than ElevenLabs' effective rates on most tiers, so the 'undercuts ElevenLabs on price' framing in this review's April narrative applied to STT only; the pro and con lines have been corrected. The speech-to-speech agent rate ($0.08/min, $4.80/hr, plus $0.004 per 1M text input) and both STT rates are unchanged.",
+      description: "PRICE CORRECTION -- TEXT-TO-SPEECH IS $15.00 PER 1M CHARACTERS ON XAI'S LIVE RATE CARD, NOT $4.20 (verified 2026-09-21): while checking Transcribe 2.0 we re-read xAI's pricing page and API landing page, and both state '**Text to Speech $15.00 / 1M characters**'; the machine-readable model catalogue prices `grok-tts` at 150,000 per character in the same units that give $0.10/hr for batch STT, which also works out to $15.00 per 1M. **This page had carried $4.20 per 1M characters since the 2026-04-17 launch.** We re-fetched that launch post today: its text states the STT rates ($0.10 and $0.20 per hour) in words but presents TTS cost only as a chart titled 'Cost per million characters', so **the $4.20 figure cannot be re-verified against any vendor page** -- either xAI raised the rate at some point between April and September without an announcement we found, or the original figure was read off a chart incorrectly. We ship the number the vendor publishes today and flag the history honestly. **Consequence for the comparison:** at $15 per 1M characters Grok TTS is no longer cheaper than ElevenLabs' effective rates on most tiers, so the 'undercuts ElevenLabs on price' framing in this review's April narrative applied to STT only; the pro and con lines have been corrected. The speech-to-speech agent rate ($0.08/min, $4.80/hr, plus $0.004 per text input) and both STT rates are unchanged.",
       source: "xAI docs pricing page (docs.x.ai/docs/pricing -- 'Text to Speech $15.00 / 1M chars'), x.ai/api ('Text to Speech $15.00 / 1M characters'), docs.x.ai/docs/models (grok-tts perCharacter 150000), and x.ai/news/grok-stt-and-tts-apis (launch post re-read: TTS price appears only in a chart) -- all fetched 2026-09-21 via curl with browser UA",
       date: "2026-09-21",
     },
@@ -122,12 +134,17 @@ export const grokVoice: ToolReview = {
       date: "2026-04",
     },
   ],
-  bestFor: "Developers building voice agents, real-time transcription tools, accessibility features, or high-volume TTS workloads where the cost per hour of audio actually matters at scale. Strong fit for phone-call and meeting transcription use cases where xAI's published WER advantage (5.0% on phone-call entities vs. ElevenLabs 12.0%) compounds quickly.",
+  bestFor: "Developers building voice agents, real-time transcription tools, accessibility features, or high-volume TTS workloads where the cost per hour of audio actually matters at scale. Strong fit for phone-call and meeting transcription use cases. The vendor's April launch benchmark showed a 5.0% word error rate on phone-call entities vs. 12.0% for ElevenLabs.",
   notFor: "Consumer creators who want a polished web studio with voice presets and style sliders -- ElevenLabs Creator/Studio is still easier for one-off podcast or audiobook work. Enterprises in highly-regulated verticals should confirm the post-acquisition (SpaceX) vendor pathway works for them before committing.",
-  verdict: "Grok Speech is xAI's clearest 'we are a platform, not just a chatbot' shot at the voice-API category, and on day-one pricing alone it's a credible threat to ElevenLabs, Deepgram, and AssemblyAI for production STT workloads. The published WER numbers are aggressive but plausible given the Tesla / Starlink deployment footprint. TTS at $15 per 1M characters (the rate xAI publishes as of 2026-09-21; this review previously said $4.20) no longer undercuts ElevenLabs on price, though the expressive tags still narrow the quality gap. With Transcribe 2.0 (2026-09-18) xAI held the STT price flat while claiming a 2x accuracy gain and a first-place Artificial Analysis streaming rank, so STT is where the value case lives. The open questions are (1) how it handles long-tail accents and non-English quality in practice, (2) whether the post-SpaceX procurement pathway slows enterprise adoption, and (3) how ElevenLabs responds on price. For new voice-API buyers shipping in Q2 2026, Grok Speech is now a first-call option alongside ElevenLabs and Deepgram.",
+  verdict: "Grok Speech is a strong, cheap choice for transcription and voice agents. Transcribe 2.0 (2026-09-18) kept the $0.10 per hour price while its maker, SpaceXSI (formerly xAI), claimed twice the accuracy and first place among 32 streaming models on Artificial Analysis as of that date. Voice 3.0 did the same for voice agents at $0.08 per minute. Text to speech at $15 per 1M characters no longer undercuts ElevenLabs, though the expressive tags narrow the quality gap. Open questions remain: how well it handles less common accents, and whether the ownership and name changes slow down company approvals. For new voice projects, test it next to ElevenLabs and Deepgram.",
 
-  lastReviewedDate: "2026-10-15",
+  lastReviewedDate: "2026-12-03",
   dataSources: [
+    { name: "SpaceXSI Docs: API pricing -- Voice 3.0 $0.08/min, STT $0.10/$0.20 per hour, TTS $15.00/1M characters (re-verified)", url: "https://docs.grok.com/developers/pricing", dateAccessed: "2026-12-03" },
+    { name: "SpaceXSI Docs: release notes -- grok-voice-transcribe-1.0 end of life 2026-10-02; Grok Voice 2.0 deprecation", url: "https://docs.grok.com/developers/release-notes", dateAccessed: "2026-12-03" },
+    { name: "SpaceXSI Docs: Speech to Text -- Transcribe 2.0, 38+ languages, redaction", url: "https://docs.grok.com/developers/model-capabilities/audio/speech-to-text", dateAccessed: "2026-12-03" },
+    { name: "SpaceXSI Docs: Speech to Speech -- grok-voice-latest = grok-voice-3.0", url: "https://docs.grok.com/developers/model-capabilities/audio/speech-to-speech", dateAccessed: "2026-12-03" },
+    { name: "Grok: Speech to Text and Text to Speech APIs (x.ai address redirects here)", url: "https://grok.com/news/grok-stt-and-tts-apis", dateAccessed: "2026-12-03" },
     { name: "xAI: Introducing Grok Voice 3.0 (2026-10-14) -- $0.08/min, grok-voice-latest switched, AA S2S Index 86.9", url: "https://x.ai/news/grok-voice-3", dateAccessed: "2026-10-15" },
     { name: "xAI docs pricing -- grok-voice-3.0 $0.08/min; grok-voice-2.0 marked Deprecated; TTS $15/1M chars; STT $0.10/$0.20 per hr (verified 2026-10-15)", url: "https://docs.x.ai/docs/pricing", dateAccessed: "2026-10-15" },
     { name: "SpaceXAI: Introducing Grok Voice Transcribe 2.0 (2026-09-18) -- same $0.10/$0.20 per hour, AA #1 of 32 streaming models, 1.0 retiring", url: "https://x.ai/news/grok-voice-transcribe-2", dateAccessed: "2026-09-21" },
@@ -142,8 +159,8 @@ export const grokVoice: ToolReview = {
     { name: "xAI TTS docs", url: "https://docs.x.ai/developers/model-capabilities/audio/text-to-speech", dateAccessed: "2026-04-18" },
     { name: "xAI joins SpaceX announcement", url: "https://x.ai/news/xai-joins-spacex", dateAccessed: "2026-04-18" },
   ],
-  affiliateUrl: "https://x.ai/news/grok-stt-and-tts-apis",
+  affiliateUrl: "https://grok.com/news/grok-stt-and-tts-apis",
   status: "active",
-  metaTitle: "Grok Speech Review 2026: Grok Voice 3.0 at $0.08/min, Transcribe 2.0 at $0.10/hr, TTS $15 per 1M Characters",
-  metaDescription: "Grok Speech review. Grok Voice 3.0 (Oct 14, 2026) replaces 2.0 in xAI's voice agent API at the same $0.08 per minute, with grok-voice-latest switched automatically and a #1 Artificial Analysis speech-to-speech score claimed. Grok Voice Transcribe 2.0 costs $0.10/hr batch, $0.20/hr streaming; text-to-speech is $15.00 per 1M characters.",
+  metaTitle: "Grok Speech Review 2026: Voice 3.0, Transcribe 2.0, Prices",
+  metaDescription: "Grok Speech review. Grok Voice 3.0 costs $0.08 per minute, Transcribe 2.0 $0.10 per hour, text to speech $15 per 1M characters. Prices checked Dec 3, 2026.",
 };

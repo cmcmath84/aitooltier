@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const leonardoAi: ToolReview = {
   slug: "leonardo-ai",
   name: "Leonardo AI",
-  tagline: "Versatile AI image generator with fine-tuned models and a generous free tier",
+  tagline: "A Canva-owned AI image and video studio with more than 80 models and a free daily allowance. In November 2026 it added GPT Image 2.6, Recraft V4.1 and MAI Image 2.7. The remove.bg API is also moving to Leonardo.",
   category: "ai-image-generators",
   url: "https://leonardo.ai",
 
@@ -20,24 +20,42 @@ export const leonardoAi: ToolReview = {
     {
       plan: "Free",
       price: "$0",
-      features: ["150 tokens/day", "Basic models", "Community features"],
+      features: ["150 fast tokens per day", "Auto model choice only", "Your images are public"],
     },
     {
-      plan: "Apprentice",
+      plan: "Essential",
       price: "$12",
       period: "month",
-      features: ["8,500 tokens/mo", "All models", "Private generations"],
+      features: ["8,500 fast tokens per month", "80+ models", "Private generations", "Leo Agent"],
     },
     {
-      plan: "Artisan",
+      plan: "Premium",
       price: "$30",
       period: "month",
-      features: ["25,000 tokens/mo", "Priority processing", "API access"],
+      features: ["25,000 fast tokens per month", "Unlimited relaxed image generation on select models", "20 personal AI models"],
+    },
+    {
+      plan: "Ultimate",
+      price: "$60",
+      period: "month",
+      features: ["60,000 fast tokens per month", "Unlimited relaxed image and video generation on select models", "50 personal AI models"],
+    },
+    {
+      plan: "Team",
+      price: "$72",
+      period: "month for Starter ($24 per seat)",
+      features: ["75,000 shared tokens on Starter", "Growth is $144 a month ($48 per seat) with 180,000 shared tokens", "Unlimited relaxed images and video on select models"],
+    },
+    {
+      plan: "API",
+      price: "Pay as you go",
+      period: "billed in US dollars, separate from web plans",
+      features: ["Up to 10 concurrent generations", "remove.bg background removal", "API credit does not expire"],
     },
   ],
 
   pros: [
-    "Genuinely useful free tier -- 150 tokens daily is enough to experiment",
+    "Useful free tier. 150 fast tokens a day is enough to experiment, though you cannot pick the model",
     "Great web UI with real-time canvas, image-to-image, and inpainting",
     "Fine-tuned models for specific styles (photorealism, anime, game assets)",
     "Training your own models on custom datasets is straightforward",
@@ -50,8 +68,18 @@ export const leonardoAi: ToolReview = {
   ],
   knownIssues: [
     {
-      description: "PLAN RENAME + A NEW TOP TIER -- OUR OLD PLAN NAMES NO LONGER EXIST (checked 2026-08-03, vendor pricing page): the Apprentice and Artisan tiers are gone. Solo tiers are now **Free / Essential $12 / Premium $30 / Ultimate $60** per month (ex. tax), with annual billing up to 20% off. The $12 and $30 price points survived the rename but the allowances are now explicit: **8,500 / 25,000 / 60,000 fast tokens per month** against token banks of 25,500 / 75,000 / 180,000, and 10 / 20 / 50 personal AI models. **Premium and above get unlimited relaxed-pace image generation; only Ultimate gets unlimited relaxed-pace video.** Team plans start at **Starter $72/mo ($24/seat)** and **Growth $144/mo ($48/seat)**, plus a separate API tier. One thing the page now states plainly: **Essential is 'Included with Canva Business'** -- Leonardo is a Canva property, so if your organisation already pays for Canva Business you may already have this",
-      source: "Leonardo AI pricing page (leonardo.ai/pricing)",
+      description: "Leonardo added several outside models this autumn. MAI Image 2.7 from Microsoft arrived on November 18, 2026, and it can make cut-outs with no background. Recraft V4.1 came on November 12 and GPT Image 2.6 on November 9. Nano Banana 2.1 and FLUX 3 Image came in October, and GPT Image 2.5 in September. Third-party models need a paid plan. They always cost tokens, because unlimited relaxed generation covers only a short list of models.",
+      source: "Leonardo.Ai news (2026-09-09 to 2026-11-18), Leonardo.Ai pricing page",
+      date: "2026-11-18",
+    },
+    {
+      description: "The remove.bg background removal API is moving to Leonardo, announced August 28, 2026. Both belong to Canva. If you use that API, you need a new Leonardo account and a new key, because your old ones do not carry over. Leonardo bills its API in US dollars, separately from web plans. The standard limit is 100 images a minute, down from 500 on remove.bg. Background removal is not part of the unlimited web plans.",
+      source: "Leonardo.Ai news (2026-08-28)",
+      date: "2026-08-28",
+    },
+    {
+      description: "Leonardo renamed its plans, and the old Apprentice and Artisan names are gone. Today's plans are Free, Essential $12, Premium $30 and Ultimate $60 a month before tax. Paying yearly saves up to 20%. They include 8,500, 25,000 and 60,000 fast tokens a month. Unused tokens roll over up to 25,500, 75,000 and 180,000. Premium and Ultimate add unlimited relaxed images on select models. Ultimate and team plans add unlimited relaxed video. In August the page said Essential came with Canva Business, but that line is gone today. Check with Canva before you count on it.",
+      source: "Leonardo AI pricing page (leonardo.ai/pricing), first checked 2026-08-03, re-checked 2026-12-03",
       date: "2026-08-03",
     },
     {
@@ -64,8 +92,12 @@ export const leonardoAi: ToolReview = {
   notFor: "If you only care about the absolute best image quality and don't mind paying, Midjourney still edges it out.",
   verdict: "Leonardo AI hits a sweet spot that most competitors miss. The free tier is genuinely useful, the web interface is polished, and the fine-tuned models give you more control than DALL-E. It's not quite Midjourney quality, but it's close -- and you can actually try it before paying.",
 
-  lastReviewedDate: "2026-08-03",
+  lastReviewedDate: "2026-12-03",
   dataSources: [
+    { name: "Leonardo.Ai pricing (solo, team and API plans re-checked)", url: "https://leonardo.ai/pricing", dateAccessed: "2026-12-03" },
+    { name: "Leonardo.Ai news: MAI Image 2.7 (2026-11-18)", url: "https://leonardo.ai/news/mai-image-2-7-now-on-leonardo", dateAccessed: "2026-12-03" },
+    { name: "Leonardo.Ai news index", url: "https://leonardo.ai/news", dateAccessed: "2026-12-03" },
+    { name: "Leonardo.Ai news: remove.bg API moving to Leonardo (2026-08-28)", url: "https://leonardo.ai/news/removebg-api-leonardo", dateAccessed: "2026-12-03" },
     { name: "Leonardo AI official site", dateAccessed: "2026-03-26" },
     { name: "G2 Reviews", dateAccessed: "2026-03-26" },
     { name: "Reddit r/leonardoai", dateAccessed: "2026-03-26" },
@@ -74,5 +106,5 @@ export const leonardoAi: ToolReview = {
   affiliateUrl: "https://leonardo.ai",
   status: "active",
   metaTitle: "Leonardo AI Review 2026: Best Free AI Image Generator?",
-  metaDescription: "Leonardo AI review with real scores and pricing. Generous free tier, fine-tuned models, and solid quality. Updated March 2026.",
+  metaDescription: "Leonardo AI review: Canva-owned image and video studio with 80+ models. Free daily tokens, then $12 to $60 a month. Scores, pros and cons.",
 };

@@ -2,8 +2,8 @@ import { ToolReview } from "@/lib/types";
 
 export const maiImage2: ToolReview = {
   slug: "mai-image-2",
-  name: "Microsoft MAI-Image-2.6",
-  tagline: "**MAI-Image-2.7 entered preview on 2026-10-27 as an image editing model, No. 3 on Arena Edit and No. 2 on Artificial Analysis image editing at launch (ranks as stated by Microsoft that day), on Arena, Artificial Analysis and MAI Playground, with text-to-image to follow. The same day Microsoft said MAI-Image-2.6 and 2.6 Flash are generally available in Foundry.** Rank history below is dated; read each rank as of its date. Microsoft's in-house image model -- **MAI-Image-2.6 launched 2026-08-10: No. 2 on Arena text-to-image (+79 Elo over 2.5, text rendering +91), and as of 2026-09-04 back to **No. 2 on Arena image editing** as well, plus No. 2 text-to-image and No. 1 image editing on Artificial Analysis -- ahead of Google's Nano Banana family and Meta's Muse Image. **On 2026-09-04 it reached Microsoft Foundry for developers alongside a new MAI-Image-2.6-Flash** (2.8x faster than GPT-Image-2-Medium at 72% greater efficiency), both adding multi-image reference editing, web grounding and dynamic aspect ratios.** The prior MAI-Image-2.5 launched 2026-06-02 at Build (#2 image editing, #3 text-to-image on Arena, surpassing Nano Banana Pro's Arena score; +75 overall vs MAI-Image-2). Live in PowerPoint + OneDrive, on Azure Foundry, MAI Playground, and OpenRouter. Ultra-efficient MAI-Image-2.5-Flash now LIVE in Foundry ($1.75/$1.75/$19.50 per 1M). Original MAI-Image-2 shipped 2026-04-02",
+  name: "Microsoft MAI-Image-2.7",
+  tagline: "**MAI Image 2.7 and 2.7 Flash opened to developers on November 17, 2026, at about $35 and $10 per 1,000 images.** Microsoft says 2.7 ranked No. 1 for image editing on Artificial Analysis as of November 16. Both are in public preview, can create and edit images, and can make transparent backgrounds.",
   category: "ai-image-generators",
   url: "https://ai.azure.com/catalog/models/MAI-Image-2",
 
@@ -18,13 +18,34 @@ export const maiImage2: ToolReview = {
   hasFreeTier: true,
   pricing: [
     {
-      plan: "MAI-Image-2.7 (preview, 2026-10-27)",
-      price: "Not published",
+      plan: "MAI Image 2.7 (public preview, 2026-11-17)",
+      price: "About $35",
+      period: "per 1,000 images",
       features: [
-        "Image editing first; text-to-image 'coming soon'",
-        "Try it on Arena, Artificial Analysis and MAI Playground; no Foundry, Copilot or Bing availability stated",
-        "At launch: No. 3 on Arena Edit and No. 2 on Artificial Analysis image editing (Microsoft, 2026-10-27)",
-        "Beats 2.6 in all 10 use cases and all 7 editing actions in Microsoft's evaluation",
+        "Creates and edits images, with transparent backgrounds",
+        "Available through Microsoft Foundry, fal, Genspark, OpenRouter and Vercel",
+        "No. 1 on Artificial Analysis image editing as of 2026-11-16 (Microsoft)",
+        "Azure's Foundry Models price page had no 2.7 row on 2026-12-03, so the per-token rate is not published",
+      ],
+    },
+    {
+      plan: "MAI Image 2.7 Flash (public preview, 2026-11-17)",
+      price: "About $10",
+      period: "per 1,000 images",
+      features: [
+        "Faster, cheaper version for large batches",
+        "Available through Microsoft Foundry, fal, Genspark, OpenRouter and Vercel",
+        "Runs the new Canvas workspace in MAI Labs",
+        "Transparent backgrounds",
+      ],
+    },
+    {
+      plan: "MAI Labs (free to try, limited preview)",
+      price: "$0",
+      features: [
+        "Try MAI Image 2.7 and 2.7 Flash in the browser after signing in with Microsoft",
+        "For personal, non-commercial use only; you must be 18 or older",
+        "Up to five reference images",
       ],
     },
     {
@@ -44,7 +65,7 @@ export const maiImage2: ToolReview = {
         "No. 2 on the Arena text-to-image leaderboard at launch; **+79 Elo over MAI-Image-2.5** overall, with gains in every text-to-image category",
         "**Text rendering +91 Elo** vs 2.5 -- the single largest category gain",
         "Update 2026-08-18: **No. 3 on Arena image editing**, up from No. 5, **+19 points** vs 2.5 -- biggest gains Text Rendering (+43) and Product, Branding & Commercial Design (+38)",
-        "Status: Microsoft AI's 2.6 post was updated 2026-10-27 to say 2.6 and 2.6 Flash are generally available in Microsoft Foundry, but the Foundry catalog card still showed Lifecycle Preview on 2026-10-29 and Azure lists no 2.6 price",
+        "Status: Microsoft AI's 2.6 post was updated 2026-10-27 to say 2.6 and 2.6 Flash are generally available in Microsoft Foundry, but the Foundry catalog card still showed Lifecycle Preview on 2026-10-29 and Azure lists no 2.6 price (checked again 2026-12-03)",
       ],
     },
     {
@@ -82,14 +103,16 @@ export const maiImage2: ToolReview = {
       plan: "Bundled (Copilot / Bing Image Creator / PowerPoint)",
       price: "Included",
       features: [
-        "Existing Microsoft 365 Copilot subscriptions use MAI-Image-2 under the hood",
-        "Bing Image Creator is the consumer-facing surface",
+        "MAI Image has been the default model family in Bing Image Creator since June 2026",
+        "Microsoft has not said which MAI Image version Bing Image Creator runs",
         "No separate pricing or config required for existing Microsoft customers",
       ],
     },
   ],
 
   pros: [
+    "MAI Image 2.7 is strong at editing. Microsoft says it scored 1,215 Elo on Artificial Analysis image editing as of 2026-11-16, 4 Elo ahead of GPT Image 2.6 Sunburst (max), at one-fifth of the price",
+    "Simple pricing at last: about $35 per 1,000 images for 2.7 and about $10 per 1,000 for 2.7 Flash",
     "Debuted #3 on the Arena.ai image model families leaderboard at launch -- a genuinely competitive result against Nano Banana 2, Midjourney, and Flux without Microsoft having shipped an image model before 2026",
     "32K-token text input means richer prompts than Nano Banana 2's standard input window -- good for detailed commercial design briefs and multi-element compositions",
     "Azure Foundry native -- Microsoft enterprise customers get a first-party image option without an OpenAI dependency, same pattern as MAI-Voice-1 and MAI-Transcribe-1",
@@ -97,11 +120,17 @@ export const maiImage2: ToolReview = {
   ],
   cons: [
     "Photorealism-first diffusion approach. **The 'Nano Banana wins on text rendering' line no longer holds as of MAI-Image-2.6 (2026-08-10): text rendering gained +91 Elo on text-to-image and +43 on editing, and Microsoft places 2.6 ahead of the Nano Banana family on the Arena editing board.** Midjourney still wins on stylized artistic output. Flux still wins on fine-grained open-source control",
-    "Not yet available as a consumer web tool -- Bing Image Creator is the closest consumer surface but it has its own UX constraints and limits",
+    "No full consumer app. MAI Labs lets anyone 18 or older try 2.7 in a browser, but only for personal, non-commercial use. Bing Image Creator is the other consumer option",
     "Azure Foundry token-based pricing ($33/M image output tokens) requires computing effective per-image cost at your resolution. Comparing directly to Nano Banana 2's $0.067/image at 1K is not one-to-one",
-    "Multi-image reference editing only arrived with 2.6 on Foundry (2026-09-04), and the newest model (2.7) is editing-only and unpriced, so brand teams still cannot plan costs for Microsoft's best image model",
+    "2.7 and 2.7 Flash are still public previews, and Microsoft's per-1,000-image prices are approximate. Azure's price page had no 2.6 or 2.7 rows on 2026-12-03, so exact costs are hard to plan",
+    "Microsoft's No. 1 editing rank is narrow: the lead over GPT Image 2.6 Sunburst (max) was 4 Elo, and Microsoft ranked 2.7 No. 4 for creating images from text (2026-11-17)",
   ],
   knownIssues: [
+    {
+      description: "MAI Image 2.7 and 2.7 Flash reach developers. On November 17, 2026, Microsoft put both models in public preview on Microsoft Foundry and on fal, Genspark, OpenRouter and Vercel. 2.7 costs about $35 per 1,000 images and Flash costs about $10. Both now create images from text as well as edit them, and both support transparent backgrounds. Microsoft says 2.7 was No. 1 on Artificial Analysis image editing as of November 16, with 1,215 Elo, and No. 4 for text-to-image. A new Canvas workspace in MAI Labs lets you edit parts of an image. MAI Labs is the new name for MAI Playground, and it is for personal use only. Azure's price page does not list 2.6 or 2.7 yet.",
+      source: "Microsoft AI: Introducing MAI Image 2.7 (microsoft.ai/news/introducing-mai-image-2-7/) and Microsoft Ignite 2026 (microsoft.ai/news/microsoft-ignite-2026/), both 2026-11-17; microsoft.ai/models/mai-image-2-7/; Azure Foundry Models pricing (fetched 2026-12-03)",
+      date: "2026-11-17",
+    },
     {
       description: "MAI-IMAGE-2.7 PREVIEW, 2.6 CALLED GA, AND A 2.5-PRO MODEL WE NEVER RECORDED (2026-10-27, with a 2026-07-23 catch-up, vendor-primary): **(1) 2.7 (10/27):** 'It launches in preview at No. 3 on Arena Edit, making Microsoft AI the No. 2 lab, and No. 2 on Artificial Analysis's image editing leaderboard.' Available to try on Arena, Artificial Analysis and MAI Playground; 'We're starting with editing, with text-to-image generation coming soon.' Microsoft says it beats 2.6 in all 10 use cases and all 7 editing actions. No price and no Foundry, Copilot or Bing availability. **(2) 2.6 status:** the August 2.6 post now carries 'Updated as of October 27th, 2026: MAI Image 2.6 and MAI Image 2.6 Flash are now generally available in Microsoft Foundry.' The Foundry catalog card still read Lifecycle Preview on 2026-10-29 and Azure's Foundry Models pricing page has no 2.6 rows, so the price remains unpublished. **(3) Rank decay:** 2.6's 'No. 2 image editing' (as of 2026-09-04) is a dated snapshot; with 2.7 at No. 3 on Arena Edit, treat 2.6's current editing rank as unknown. **(4) Catch-up, 2026-07-23:** MAI-Image-2.5-Pro entered public preview 'priced at $5 per 1M text input tokens, $8 per 1M image input tokens, and $106 per 1M image output tokens'; Azure lists MAI-Image-2.5 Pro Global at the same rates. Separately (10/27) Microsoft shipped MAI Cyber 1.1 Flash to verified customers through MDASH ('18% less per scan' than MAI Cyber 1 Flash, no price); we have no MAI-Cyber page.",
       source: "Microsoft AI: MAI Image 2.7 debut (microsoft.ai/news/mai-image-2-7-debut/, JSON-LD 2026-10-27) + MAI-Image-2.6 post with the October 27 update + Introducing MAI-Image-2.5-Pro and MAI-Voice-2-Flash (JSON-LD 2026-07-23) + MAI Cyber 1.1 Flash (2026-10-27) + Azure Foundry Models pricing page, fetched 2026-10-29",
@@ -133,12 +162,16 @@ export const maiImage2: ToolReview = {
       date: "2026-04",
     },
   ],
-  bestFor: "Microsoft shops already on Azure or M365 Copilot who need a first-party image model without an OpenAI dependency. Also good for any high-volume programmatic image workflow (ad creative, product photography variations) where MAI-Image-2-Efficient's 4x cost efficiency materially changes the economics.",
-  notFor: "Text-heavy commercial design (use Nano Banana 2). Stylized artistic work (use Midjourney). Open-weight self-hosting requirements (use FLUX.2 [klein]). Consumer creators who want a simple web UI -- the Foundry workflow is developer-facing.",
-  verdict: "MAI-Image-2.5 (2026-06-02) is the version bump that closes the gap. Where MAI-Image-2 debuted #3 on Arena as a surprise, 2.5 now ranks #2 for image editing and #3 for text-to-image, with an overall Arena score Microsoft says surpasses Nano Banana Pro -- and the +107-point text-rendering jump directly targets the one area where Nano Banana used to win. The new fine-grained localized editing and face/identity consistency make it genuinely competitive for commercial work, and being live in PowerPoint + OneDrive means most Microsoft 365 users already have it. For Azure customers this is now a first-tier image option, not just a no-OpenAI-dependency fallback. Midjourney still wins on stylized art and Flux on open-weight control, but the gap is much smaller than it was in April. The cheaper MAI-Image-2.5-Flash is now live in Foundry for high-volume use.",
+  bestFor: "Microsoft shops already on Azure or M365 Copilot who need a first-party image model without an OpenAI dependency. Also good for any high-volume programmatic image workflow (ad creative, product photography variations) where MAI Image 2.7 Flash's price of about $10 per 1,000 images matters.",
+  notFor: "Stylized artistic work (use Midjourney). Open-weight self-hosting (use FLUX.2 [klein]). Teams that need a generally available model with an exact price sheet: 2.7 is a public preview with approximate prices. Work projects in the free MAI Labs site, which is for personal, non-commercial use only.",
+  verdict: "MAI Image 2.7 is now a serious choice for image editing. Microsoft says it was No. 1 on Artificial Analysis image editing as of November 16, 2026, though only 4 Elo ahead of GPT Image 2.6 Sunburst (max). At about $35 per 1,000 images, Microsoft puts it at one-fifth of that model's price. Flash costs about $10 per 1,000 and suits large batches. Microsoft ranks 2.7 fourth for creating images from text, so it is not the leader there. Both models are public previews, and Azure's price page does not list them yet. Midjourney still wins on stylized art, and Flux wins if you need open weights. The older 2.5 models remain the ones with full published per-token prices.",
 
-  lastReviewedDate: "2026-10-29",
+  lastReviewedDate: "2026-12-03",
   dataSources: [
+    { name: "Microsoft AI: Introducing MAI Image 2.7 and 2.7 Flash (2026-11-17)", url: "https://microsoft.ai/news/introducing-mai-image-2-7/", dateAccessed: "2026-12-03" },
+    { name: "Microsoft AI: Microsoft Ignite 2026 (2026-11-17)", url: "https://microsoft.ai/news/microsoft-ignite-2026/", dateAccessed: "2026-12-03" },
+    { name: "Microsoft AI: MAI Image 2.7 model page (MAI Labs)", url: "https://microsoft.ai/models/mai-image-2-7/", dateAccessed: "2026-12-03" },
+    { name: "Microsoft Azure: Foundry Models pricing (Microsoft models)", url: "https://azure.microsoft.com/en-us/pricing/details/ai-foundry-models/microsoft/", dateAccessed: "2026-12-03" },
     { name: "Microsoft AI: MAI Image 2.7 debut, preview (2026-10-27)", url: "https://microsoft.ai/news/mai-image-2-7-debut/", dateAccessed: "2026-10-29" },
     { name: "Microsoft AI: Introducing MAI-Image-2.5-Pro and MAI-Voice-2-Flash (2026-07-23)", url: "https://microsoft.ai/news/introducing-mai-image-2-5-pro-and-mai-voice-2-flash/", dateAccessed: "2026-10-29" },
     { name: "Microsoft AI: MAI Cyber 1.1 Flash (2026-10-27)", url: "https://microsoft.ai/news/mai-cyber-1-1-flash/", dateAccessed: "2026-10-29" },
@@ -153,6 +186,6 @@ export const maiImage2: ToolReview = {
   ],
   affiliateUrl: "https://ai.azure.com/catalog/models/MAI-Image-2",
   status: "active",
-  metaTitle: "MAI-Image Review 2026: MAI-Image-2.7 Editing Preview, 2.6 GA in Foundry, 2.5-Pro at $106/M Output",
-  metaDescription: "Microsoft MAI-Image review. MAI-Image-2.7 entered preview Oct 27, 2026 as an editing model, No. 3 on Arena Edit and No. 2 on Artificial Analysis image editing at launch, with no price yet. Microsoft says 2.6 and 2.6 Flash are GA in Foundry; 2.5-Pro costs $5/$8/$106 per 1M tokens.",
+  metaTitle: "MAI Image 2.7 Review 2026: $35 per 1,000 Images, Flash $10",
+  metaDescription: "Microsoft MAI Image 2.7 review. Public preview since Nov 17, 2026, at about $35 per 1,000 images (Flash about $10). No. 1 in image editing as of Nov 16.",
 };

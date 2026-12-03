@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const granite: ToolReview = {
   slug: "granite",
   name: "IBM Granite 4.2",
-  tagline: "IBM's enterprise-focused open-weight family. Granite 4.2 (2026-08-25) is IBM's first dense reasoning family: 3B, 8B and 30B with thinking, non-thinking and low-effort modes, native tool calling, 128K native context extendable to 512K, Apache 2.0. Granite 4.0 keeps the hybrid Mamba-2 models, including Nano 350M for CPU. IBM's Granite AI management system holds ISO 42001 certification",
+  tagline: "**IBM released Granite Vision 5.0 on 2026-11-30, a small free model that reads documents, charts and tables.** Granite 4.2 is still the current family for chat and reasoning, at 3B, 8B and 30B. All of these models are Apache 2.0, and IBM aims them at companies with strict rules.",
   category: "ai-local-models",
   url: "https://www.ibm.com/granite",
 
@@ -24,6 +24,7 @@ export const granite: ToolReview = {
         "Apache 2.0 license, unrestricted commercial use",
         "Weights on Hugging Face, Ollama and LM Studio; hosted on watsonx.ai, OpenRouter and Replicate",
         "Granite 4.2 dense reasoning: 3B, 8B, 30B (GGUF, FP8, MXFP4, NVFP4 and MLX builds published)",
+        "Granite Vision 5.0 4B (2026-11-30), Granite Speech 5.0 2B (2026-10-20) and Granite Docling V2 2B, all Apache 2.0",
         "Granite 4.0 hybrid Mamba-2: Nano 350M / 1.5B, 3B, 3B Vision, 7B, 32B",
         "First open model family with ISO 42001 AI management system certification",
       ],
@@ -46,7 +47,7 @@ export const granite: ToolReview = {
     "Granite 4.0's hybrid Mamba-2 + transformer architecture delivers 70-80% memory reduction versus pure transformer at the same quality tier -- the practical result is that Granite 4.0 3B fits inside memory budgets that older 7B transformers needed, and Granite 32B fits where 70B would have",
     "Granite 4.0 Nano (350M and 1.5B) is genuinely runnable on CPU with 8-16GB RAM -- no GPU required. One of the few open-weight options that realistically runs inside a browser via WebGPU or on a laptop without heat issues",
     "First open model family with ISO 42001 AI management system certification -- matters significantly for regulated industries (healthcare, finance, government) where an audit trail on AI governance is a procurement requirement",
-    "Granite 4.0 3B Vision (2026-04-01) adds multimodality to the lineup at a size where consumer GPUs can actually run it. Apache 2.0 on the vision variant too",
+    "Granite Vision 5.0 4B (November 30, 2026) reads documents, charts and tables, and pulls chart data in 12 languages. It is Apache 2.0 and small enough for a consumer GPU",
   ],
   cons: [
     "Granite does not top absolute-quality open-weight benchmarks -- DeepSeek V3.2, Qwen 3.6, GLM-5.1, and Llama 4 all outscore it at the flagship tier. Granite competes on efficiency / governance / enterprise-fit, not on raw-model leaderboard position",
@@ -55,6 +56,11 @@ export const granite: ToolReview = {
     "IBM brand is polarizing in open-source -- some developers are enthusiastic about having a US enterprise incumbent in the open-weight game, others assume enterprise = stodgy and skip it entirely. Evaluate the models, not the logo",
   ],
   knownIssues: [
+    {
+      description: "New Granite models for images, speech and documents (2026-11-30). IBM released Granite Vision 5.0 4B, which reads documents, charts and tables. On the same day it released Granite-Embedding-748M-Vision-R2, a search model. Granite Speech 5.0 2B came earlier, on October 20. It turns speech into text and translates English, French, German, Spanish, Portuguese and Japanese. Granite Docling V2 2B, which turns page images into structured text, appeared on Hugging Face on November 23. All four are Apache 2.0. The 5.0 number covers only vision and speech. There is no Granite 5.0 language model yet, so Granite 4.2 is still current.",
+      source: "Hugging Face model cards: ibm-granite/granite-vision-5.0-4b and granite-embedding-748m-vision-r2 (release date November 30, 2026), granite-speech-5.0-2b (October 20, 2026), granite-docling-v2-2b (repo created 2026-11-23); ibm.com/granite -- fetched 2026-12-03",
+      date: "2026-11-30",
+    },
     {
       description: "VERSION BUMP: Granite 4.2 released 2026-08-25 as IBM's first family of dense, decoder-only reasoning models (3B, 8B, 30B), post-trained from Granite 4.1 base models, Apache 2.0. Context is 128K native with long-context extension to 512K. The hybrid Mamba-2 architecture described on this page applies to Granite 4.0 only; Granite 4.1 (2026-04-29) and Granite 4.2 are dense transformers",
       source: "Hugging Face: Granite 4.2 blog and granite-4.2-8b model card; ibm.com/granite",
@@ -71,12 +77,17 @@ export const granite: ToolReview = {
       date: "2025-12",
     },
   ],
-  bestFor: "Regulated-industry enterprises (healthcare, finance, government) who need Apache 2.0 open-weight models with ISO 42001 certification. Also ideal for edge deployments where Granite Nano (350M / 1.5B) is one of the few open models that runs realistically on CPU. And for Granite 4.0 Mamba-hybrid research or low-memory production use where the 70-80% memory reduction actually changes the economics. Granite 4.2 8B and 30B add an Apache 2.0 reasoning option for on-prem agentic and tool-calling work.",
+  bestFor: "Regulated-industry enterprises (healthcare, finance, government) who need Apache 2.0 open-weight models with ISO 42001 certification. Also ideal for edge deployments where Granite Nano (350M / 1.5B) is one of the few open models that runs realistically on CPU. And for Granite 4.0 Mamba-hybrid research or low-memory production use where the 70-80% memory reduction actually changes the economics. Granite 4.2 8B and 30B add an Apache 2.0 reasoning option for on-prem agentic and tool-calling work. Granite Vision 5.0 suits teams that read many documents and charts.",
   notFor: "Teams chasing absolute raw quality -- DeepSeek V3.2, GLM-5.1, Qwen 3.6 are all stronger on general benchmarks. Also not for users who want a rich community ecosystem and extensive third-party fine-tunes -- Llama or Qwen wins on that axis.",
-  verdict: "IBM Granite is the best open-weight option in 2026 for enterprise procurement, edge deployment, and any workflow where Granite 4.0's Mamba-2 hybrid memory savings materially change what hardware you need. Granite 4.2 (August 2026) adds dense 3B, 8B and 30B reasoning models with thinking modes and native tool calling. The ISO 42001 certification is a genuinely differentiating feature for regulated industries -- nothing else in the open-weight category has it. The tradeoff is absolute-quality: Granite is not trying to beat DeepSeek or GLM on benchmarks, it is trying to be the model your compliance team can actually approve. If that matters, Granite is the pick. If it doesn't, you have other options that score higher.",
+  verdict: "IBM Granite is the best open-weight option in 2026 for enterprise procurement, edge deployment, and any workflow where Granite 4.0's Mamba-2 hybrid memory savings materially change what hardware you need. Granite 4.2 (August 2026) adds dense 3B, 8B and 30B reasoning models with thinking modes and native tool calling. Granite Vision 5.0 (November 2026) adds a small model for documents and charts. The ISO 42001 certification is a genuinely differentiating feature for regulated industries -- nothing else in the open-weight category has it. The tradeoff is absolute-quality: Granite is not trying to beat DeepSeek or GLM on benchmarks, it is trying to be the model your compliance team can actually approve. If that matters, Granite is the pick. If it doesn't, you have other options that score higher.",
 
-  lastReviewedDate: "2026-10-29",
+  lastReviewedDate: "2026-12-03",
   dataSources: [
+    { name: "Hugging Face: ibm-granite/granite-vision-5.0-4b model card (2026-11-30)", url: "https://huggingface.co/ibm-granite/granite-vision-5.0-4b", dateAccessed: "2026-12-03" },
+    { name: "Hugging Face: ibm-granite/granite-embedding-748m-vision-r2 model card (2026-11-30)", url: "https://huggingface.co/ibm-granite/granite-embedding-748m-vision-r2", dateAccessed: "2026-12-03" },
+    { name: "Hugging Face: ibm-granite/granite-docling-v2-2b model card", url: "https://huggingface.co/ibm-granite/granite-docling-v2-2b", dateAccessed: "2026-12-03" },
+    { name: "Hugging Face: ibm-granite/granite-speech-5.0-2b model card (2026-10-20)", url: "https://huggingface.co/ibm-granite/granite-speech-5.0-2b", dateAccessed: "2026-12-03" },
+    { name: "IBM Granite home page (Granite 4.2 still the flagship)", url: "https://www.ibm.com/granite", dateAccessed: "2026-12-03" },
     { name: "IBM Granite page (Granite 4.2, benchmarks, ISO footnote)", url: "https://www.ibm.com/granite", dateAccessed: "2026-10-29" },
     { name: "Hugging Face blog: Granite 4.2 LLMs, How They're Built (2026-08-25)", url: "https://huggingface.co/blog/ibm-granite/granite-4-2", dateAccessed: "2026-10-29" },
     { name: "Hugging Face: ibm-granite models", url: "https://huggingface.co/ibm-granite", dateAccessed: "2026-10-29" },
@@ -112,6 +123,6 @@ export const granite: ToolReview = {
       notes: "ISO 42001 certified, enterprise-grade governance",
     },
   ],
-  metaTitle: "IBM Granite 4.2 Review 2026: Dense Reasoning Models, Apache 2.0, ISO 42001 Certified",
-  metaDescription: "IBM Granite review. Granite 4.2 (Aug 2026) adds dense reasoning models at 3B, 8B and 30B with up to 512K context. Granite 4.0 hybrid Mamba-2 and Nano 350M for CPU remain. Apache 2.0, ISO 42001.",
+  metaTitle: "IBM Granite Review 2026: Granite 4.2 and Vision 5.0",
+  metaDescription: "IBM Granite review: Granite 4.2 reasoning models (3B, 8B, 30B) plus Granite Vision 5.0 for documents and charts (Nov 30, 2026). All Apache 2.0.",
 };

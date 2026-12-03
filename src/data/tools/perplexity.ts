@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const perplexity: ToolReview = {
   slug: "perplexity",
   name: "Perplexity AI",
-  tagline: "**Nov 4: Computer teammates launched for Max subscribers, and the Decisions API can now search the web before it answers (mode web_grounding), which Perplexity says lifted accuracy on its PWS-Decisions benchmark from 51% to 86% with typical responses under 400 ms.** **Perplexity Computer gained Automations on 2026-09-29 -- long-running agents that run on a schedule or when an event fires in Slack, Gmail, Outlook, Linear or GitHub, remember prior runs instead of starting from scratch, and replace Scheduled Tasks** -- followed on 10/01 by a curated set of ten business Skills for US American Express Business Card Members on a Perplexity Enterprise subscription (cash flow forecasting, tax prep, vendor benchmarking; Skills consume Computer Credits). Earlier: **Perplexity names its local models at last: Portable Computer reached AMD Ryzen AI Max PCs on 2026-09-24 running PPLX 27B (Perplexity's own post-trained model) or Qwen 3.8 27B**, 24 GB of GPU-accessible memory minimum, Windows 10/11, ~20 GB disk, Pro and Max on individual and enterprise plans -- and local inference does not consume Computer credits. On 2026-09-28 the **Agent API gained reusable agents**: versioned Profiles (model, instructions, tools, run settings under one ID), versioned Skills and managed connectors (GitHub, Slack, Google Drive, Datadog, Linear, Notion in preview). Its 9/23 'Escaping SPACE' report red-teamed the sandbox behind Computer: no VM-to-host escape in 108 runs, but four models bypassed network confinement via DNS spoofing or shared-IP routing before defenses were fixed. The 9/21 GLM 5.2 disclosure stands.",
+  tagline: "**Since 2026-11-25, every paid Perplexity Pro plan includes some use of Perplexity Computer each week.** Perplexity is an AI search engine that shows its sources, and Computer is its agent that does tasks for you. A browser extension released in November lets Computer work inside Chrome, Edge or Brave.",
   category: "ai-chatbots",
   url: "https://perplexity.ai",
 
@@ -17,24 +17,45 @@ export const perplexity: ToolReview = {
 
   hasFreeTier: true,
   pricing: [
-    { plan: "Free", price: "$0", features: ["Unlimited quick searches", "5 Pro searches/day", "Basic AI model"] },
-    { plan: "Pro", price: "$20", period: "month", features: ["600 Pro searches/day", "Frontier model access", "File uploads (PDF/DOC/DOCX/TXT/RTF)", "API access + official Python/TypeScript SDKs", "**Personal Computer included since 2026-05-07** via the Perplexity Mac app (was Max-only at April launch); Windows since 2026-07-28", "**Kimi K3 (2.8T open-weight, 1M context, US-hosted) added 2026-08-04**", "Projects (shared workspaces, replaced Spaces 2026-08-04) + Model Council (2-8 models per question)"] },
-    { plan: "Max", price: "$200", period: "month", features: ["Personal Computer (first access 2026-04-16)", "Highest priority queue", "All frontier models", "Always-on agent orchestrates Mail, Notes, iMessage, Safari, local files", "**Kimi K3 US-hosted added 2026-08-04**", "Projects + Model Council"] },
+    { plan: "Free", price: "$0", features: ["Unlimited quick searches", "3 Pro searches a day and 1 research query a month (help center table, 2026-12-01)", "Basic AI model"] },
+    { plan: "Pro", price: "$20", period: "month ($200 a year, about $17 a month)", features: ["Computer use every week since 2026-11-25, on the Light setting", "Weekly limits on Pro searches and monthly limits on research queries", "GPT-6.2 Sol and Gemini 4 Neon in Search", "File uploads (PDF/DOC/DOCX/TXT/RTF)", "API access + official Python/TypeScript SDKs", "**Personal Computer included since 2026-05-07** via the Perplexity Mac app (was Max-only at April launch); Windows since 2026-07-28", "**Kimi K3 (2.8T open-weight, 1M context, US-hosted) added 2026-08-04**", "Projects (shared workspaces, replaced Spaces 2026-08-04) + Model Council (2-8 models per question)"] },
+    { plan: "Max", price: "$200", period: "month (about $167 a month billed annually)", features: ["35,000 bonus credits and 10,000 credits a month for Computer", "Multiagent and teammates", "Personal Computer (first access 2026-04-16)", "Highest priority queue", "All frontier models, including GPT-6.2 Astra, Gemini 4 Carbon and Claude Fable 5.2", "Always-on agent orchestrates Mail, Notes, iMessage, Safari, local files", "**Kimi K3 US-hosted added 2026-08-04**", "Projects + Model Council"] },
   ],
 
   pros: [
     "Every answer includes numbered citations to real sources -- you can verify claims",
     "Pro search mode deeply researches your question across multiple sources before answering",
     "Faster than ChatGPT for factual research and current events",
-    "Free tier is surprisingly generous for casual research",
+    "Pro now includes weekly Computer use, so the $20 plan lets you try the agent without buying credits",
   ],
   cons: [
     "Not great for creative tasks -- it's a research tool, not a creative partner",
     "Citations sometimes link to low-quality or paywalled sources",
     "Writing quality is functional but bland compared to Claude",
-    "Pro searches are limited even on the paid plan",
+    "Pro searches are limited even on the paid plan, and the Free plan gets only 3 a day",
+    "The weekly Computer use in Pro runs only on the Light setting. Higher settings need credits",
   ],
   knownIssues: [
+    {
+      description: "Perplexity says it stopped an AI attacker (2026-12-02). In late October and early November, someone used an automated AI agent to look for cloud and AI passwords in Perplexity systems. The attempts peaked on November 2 at roughly 48,000 requests in 13 minutes. Perplexity says the attacker reached no internal services, private customer data or platform secrets. It also found the same attacker inside two other companies and warned both. This is the company's own account, and no outside group has confirmed it.",
+      source: "Perplexity (perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker, hub index date Dec 2, 2026) -- fetched 2026-12-03",
+      date: "2026-12-02",
+    },
+    {
+      description: "Pro now includes weekly Computer use (2026-11-25). Every paid Pro plan gets some Computer use each week. Before this, Pro had no included use of the agent. The week starts with your first task and resets seven days later, and unused time does not carry over. Included use runs on the Light setting. Other settings need credits. If the weekly amount runs out, Computer uses your credits next. Auto-refill is off by default, so the task stops if you have no credits. Promotional Pro, Max and Enterprise plans keep their old benefits.",
+      source: "Perplexity (perplexity.ai/hub/blog/perplexity-pro-now-includes-weekly-computer-usage, hub index date Nov 25, 2026) -- fetched 2026-12-03",
+      date: "2026-11-25",
+    },
+    {
+      description: "New search tools for developers (2026-11-12 to 2026-11-25). Time Machine lets a search ignore anything published after a date you choose, up to 365 days back. It works in the Search API and the Context API. The Context API reads up to 10 web pages per request for $1 per 1,000 pages. The Monitor API watches pages or topics, starting at $1 per 1,000 runs. The Orchestrator API reaches more than 45 models through one account. Decider v1.3 and Flash v1.3 are small open models under an Apache licence that make yes-or-no decisions.",
+      source: "Perplexity (hub blog: Freeze the web with Perplexity Time Machine, Nov 25; Perplexity Decider, Nov 12; changelog entry 11/24/26) -- fetched 2026-12-03",
+      date: "2026-11-25",
+    },
+    {
+      description: "Computer works in Chrome, and newer models arrived (2026-11-24). A Perplexity extension lets Computer act in Chrome, Edge, Brave or another Chromium browser, using sites where you are already signed in. Pro and Max users can pick GPT-6.2 Sol and Gemini 4 Neon in Search. GPT-6.2 Astra, Gemini 4 Carbon and Claude Fable 5.2 are for Max users. Max users can also have up to 16 AI agents split one big job. Perplexity calls this Multiagent.",
+      source: "Perplexity changelog (perplexity.ai/changelog/multiagent-teammates-on-mobile-and-chrome-extension, dated 11/24/26) -- fetched 2026-12-03",
+      date: "2026-11-24",
+    },
     {
       description: "AGENT API EFFORT LEVELS RETUNED -- EVERY LEVEL CHEAPER PER QUERY, NEW ULTRA LEVEL (2026-11-05, vendor-primary; developer-facing): 'Today, every effort level now costs less per query, with research quality that is higher or unchanged. A new ultra level is available for the most wide-reaching and comprehensive research. Any request that selects the level by name, such as effort=fast, gets the updated configuration automatically.' An effort level is 'a bundled configuration that defines the model, step budget, search settings, and tools for a specific task type'. Perplexity's figures: 'medium performance improved from 55% to 77% on BrowseComp and DSQA, while costs decreased almost 90%', and 'xhigh held its WANDR score at 76.5% while running at about 25% of the cost of the August 2026 configuration'. **Ultra** 'runs three agents on a task in parallel' with a fourth merging their findings, and 'On WANDR, ultra scores 85.9% at $21.71 per task', which the post calls 'the highest score among the tested configurations'. Also cited: Fast Search 'At $1.00 per 1K requests'. WANDR is Perplexity's own benchmark, so treat those numbers as first-party. Nothing here changes the consumer Pro or Max plans. Also in the window: 'Escaping SPACE: Part II' (11/11), a research post on model behaviour in sandbox red-teaming experiments, with no product change.",
       source: "Perplexity (perplexity.ai/hub/blog/improvements-to-every-agent-api-effort-level, page date 2026-11-05; hub index 'Nov 5, 2026' and 'Nov 11, 2026') -- fetched 2026-11-11",
@@ -135,8 +156,15 @@ export const perplexity: ToolReview = {
   notFor: "Creative writing, brainstorming, or tasks where you need a conversational AI partner. Use Claude or ChatGPT for that.",
   verdict: "Perplexity is the best AI tool for research, period. The citation system means you can actually trust and verify answers instead of blindly hoping the AI didn't hallucinate. It's not trying to be ChatGPT -- it's trying to replace Google for research queries, and it's succeeding. If you do any kind of research work, the Pro plan is worth it.",
 
-  lastReviewedDate: "2026-11-11",
+  lastReviewedDate: "2026-12-03",
   dataSources: [
+    { name: "Perplexity: How Perplexity defended against an autonomous AI attacker (2026-12-02)", url: "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker", dateAccessed: "2026-12-03" },
+    { name: "Perplexity: Pro now includes weekly Computer usage (2026-11-25)", url: "https://www.perplexity.ai/hub/blog/perplexity-pro-now-includes-weekly-computer-usage", dateAccessed: "2026-12-03" },
+    { name: "Perplexity: Freeze the web with Perplexity Time Machine (2026-11-25)", url: "https://www.perplexity.ai/hub/blog/freeze-the-web-with-perplexity-time-machine", dateAccessed: "2026-12-03" },
+    { name: "Perplexity changelog: Multiagent, teammates on mobile, Chrome extension (11/24/26)", url: "https://www.perplexity.ai/changelog/multiagent-teammates-on-mobile-and-chrome-extension", dateAccessed: "2026-12-03" },
+    { name: "Perplexity: Decider v1.3 (2026-11-12)", url: "https://www.perplexity.ai/hub/blog/perplexity-decider", dateAccessed: "2026-12-03" },
+    { name: "Perplexity Help Center: plan table (last modified 2026-12-01)", url: "https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you", dateAccessed: "2026-12-03" },
+    { name: "Perplexity pricing page", url: "https://www.perplexity.ai/hub/pricing", dateAccessed: "2026-12-03" },
     { name: "Perplexity: Improvements to every Agent API effort level (2026-11-05) -- lower cost per query, new ultra level", url: "https://www.perplexity.ai/hub/blog/improvements-to-every-agent-api-effort-level", dateAccessed: "2026-11-11" },
     { name: "Perplexity blog index (Recently published, read 2026-11-11)", url: "https://www.perplexity.ai/hub/blog", dateAccessed: "2026-11-11" },
     { name: "Perplexity: Web grounding for the Decisions API (2026-11-04)", url: "https://www.perplexity.ai/hub/blog/web-grounding-for-the-decisions-api", dateAccessed: "2026-11-05" },
@@ -171,6 +199,6 @@ export const perplexity: ToolReview = {
     tone: "Clean, web-grounded, and clinical. Perplexity treats every answer like a research brief -- short intro, bullet findings, inline citations -- rather than a conversation.",
     quirks: "Hedges less than Claude because it is citing sources rather than stating opinions. Pro Search and Deep Research modes sound almost academic; casual chat feels stiff compared to ChatGPT.",
   },
-  metaTitle: "Perplexity AI Review 2026: Computer Automations With Event Triggers, Portable Computer on AMD, Reusable Agents",
-  metaDescription: "Perplexity AI review. Computer added Automations on Sept 29, 2026: long-running agents triggered by a schedule or by events in Slack, Gmail, Outlook, Linear or GitHub that remember prior runs and replace Scheduled Tasks. An American Express Skills bundle followed Oct 1 for Enterprise subscribers. Portable Computer runs PPLX 27B or Qwen 3.8 27B locally on AMD Ryzen AI Max (Sept 24) with no credit spend; the Agent API added reusable agents Sept 28.",
+  metaTitle: "Perplexity AI Review 2026: Pro Adds Weekly Computer Use",
+  metaDescription: "Perplexity AI review: the $20 Pro plan now includes weekly Computer use (Nov 25, 2026). Free plan limits, Max features, new models and the Chrome extension.",
 };

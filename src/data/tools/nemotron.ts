@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const nemotron: ToolReview = {
   slug: "nemotron",
   name: "Nemotron (Nvidia)",
-  tagline: "Nvidia's open-weights family -- hybrid Mamba-Transformer MoE architecture, optimized for efficient reasoning on Nvidia hardware. Nemotron 3 Ultra (550B total / 55B active) shipped 2026-06-04 as the family flagship, joining Super (120B/12B, March) and Nano",
+  tagline: "Nvidia's family of open-weight AI models, built to run fast on Nvidia chips. Nemotron 3.5 Super VL arrived in October 2026 and can read text, images and video. Smaller Bolt models can run on your own PC, and Nemotron 4 is planned for early 2027.",
   category: "ai-local-models",
   url: "https://www.nvidia.com/en-us/ai-data-science/foundation-models/nemotron/",
 
@@ -20,7 +20,7 @@ export const nemotron: ToolReview = {
     {
       plan: "Self-hosted (Free)",
       price: "$0",
-      features: ["NVIDIA Open Model License", "Commercial use permitted", "Weights on Hugging Face and NGC"],
+      features: ["Nemotron 3.5 uses the OpenMDW-1.1 license", "Earlier models use the NVIDIA Open Model License", "Commercial use allowed on both", "Weights on Hugging Face"],
     },
     {
       plan: "API (build.nvidia.com)",
@@ -35,18 +35,44 @@ export const nemotron: ToolReview = {
     "Nemotron 3 Super activates only 12B of 120B params with a 1M-token context -- hybrid Mamba keeps long-context memory cost unusually low",
     "Nvidia-optimized inference: first-class TensorRT-LLM, vLLM, and NIM deployment",
     "Llama-Nemotron 70B scores MMLU 88.4% -- within a point of GPT-4o on a model you can run locally",
-    "Permissive Nvidia Open Model License allows commercial deployment",
+    "Licenses allow commercial use: OpenMDW-1.1 on Nemotron 3.5 and the Nvidia Open Model License on earlier models",
+    "Wide range of sizes, from Bolt E4B in a 4GB version to Ultra at 550B",
   ],
   cons: [
     "Mamba inference ecosystem is still catching up -- Ollama and llama.cpp support is partial",
     "Not the absolute frontier on benchmarks -- DeepSeek, Qwen, Kimi outscore on most leaderboards",
     "Smaller community than Llama/Qwen -- fewer fine-tunes available",
-    "Release cadence is slow compared to Chinese labs",
+    "Nvidia's own table shows Super VL behind some rivals on coding. It scores 71.10 on SWE-bench Verified, against 79.10 for GLM-5.3-Flash",
+    "Names and sizes are confusing, with Ultra, Super VL, Lightning, Bolt and several speech and search models",
   ],
   knownIssues: [
     {
       description:
-        "NVIDIA HAS AGREED TO ACQUIRE HUGGING FACE FOR $12,930,300,000 (announced 2026-09-03 by Jensen Huang on NVIDIA's own blog, confirmed the same day by Hugging Face on its homepage) -- THE OWNER OF NEMOTRON NOW ALSO OWNS THE HUB NEMOTRON IS DISTRIBUTED ON. This is the most consequential corporate fact in the open-weights ecosystem this year, and it is stated first-party by both sides, so it is not rumour: NVIDIA's post is by-lined Jensen Huang and gives an exact figure, and huggingface.co carries a banner reading 'We are happy to share our intention to join forces with **NVIDIA**' linking to it. **SCALE OF WHAT IS BEING BOUGHT, PER NVIDIA:** more than **18 million developers, researchers and creators**, more than **3 million models, 500,000 datasets and 1 million applications**, and more than **200,000 companies** using the platform. **THE COMMITMENTS NVIDIA MADE IN WRITING, WHICH ARE THE PART THAT MATTERS TO ANYONE RELYING ON THE HUB:** 'Hugging Face will remain an open platform for the entire AI ecosystem'; developers 'will choose the models they want, the frameworks they want, the clouds and inference service providers they want and the computing platforms they want'; and, explicitly, **'NVIDIA compute will not be required to build on or deploy through Hugging Face'**, with continued support for **multi-cloud and multi-accelerator development and deployment** and for open models 'from every model builder'. **NVIDIA'S STATED STANDING IN THE ECOSYSTEM:** it calls itself 'the largest contributor of open models and data to Hugging Face', citing **more than 500 models and more than 250 open datasets** released there -- Nemotron among them. **READ THE CONFLICT OF INTEREST HONESTLY RATHER THAN EITHER DISMISSING IT OR OVERSTATING IT.** The neutrality commitments above are unusually specific and were made unprompted, which is meaningful. But the structural fact is unchanged: the company that sells the accelerators, and that publishes Nemotron in competition with every other open-weights family on the hub, now controls the **default distribution and discovery surface** for all of them -- including model cards, search ranking and the download path. None of the commitments are time-bound or externally enforceable. **WHAT IS NOT KNOWN, AND DO NOT LET AN AGGREGATOR FILL IT IN:** NVIDIA's post is an intention-to-acquire announcement and contains **no closing date, no regulatory-approval language and no customary-conditions clause**. The deal is agreed, not closed. Treat any reported completion date as unsourced until NVIDIA or Hugging Face says so",
+        "Nvidia announced Nemotron 4 at its GTC Washington event, in a post dated December 1, 2026. It is meant for long coding jobs and business agents. The first model, Nemotron 4 Super, is planned for early 2027, so you cannot use it yet. Nvidia also announced Nemotron 3.5 Decision, which helps agents make fast choices. Nvidia says it will be available on December 15, 2026.",
+      source: "NVIDIA blog: Kari Briski on open models at GTC Washington, D.C. (2026-12-01)",
+      date: "2026-12-01",
+    },
+    {
+      description:
+        "Nemotron 3.5 Transcribe came out on October 28, 2026. It turns speech into text in 40 languages and handles recordings up to one hour long. Nvidia reports a 4.71% average word error rate across nine English test sets. Two search models also joined the family: Embed 8B on October 20 and Rerank 1B on November 30. All three use the OpenMDW-1.1 license. A separate research model, Nemotron-Labs-Image, is for non-commercial use only.",
+      source: "NVIDIA model cards on Hugging Face (Transcribe, Embed, Rerank, Nemotron-Labs-Image)",
+      date: "2026-10-28",
+    },
+    {
+      description:
+        "Nvidia released Nemotron 3.5 Super VL and Bolt 74B on October 15, 2026. Super VL has 120B parameters, with 12B active at a time. It reads text, images and video and takes up to 1M tokens. Bolt 74B has 9B active, and a 24GB version is made for a local PC with an Nvidia RTX card. Bolt E4B followed on October 23 in a 4GB version for voice and device helpers. It builds on Google's Gemma 4. Nvidia's own table gives Super VL 71.10 on SWE-bench Verified and 51.78 on SWE-bench Pro. These are vendor numbers.",
+      source: "NVIDIA blog (2026-10-15), NVIDIA model cards on Hugging Face",
+      date: "2026-10-15",
+    },
+    {
+      description:
+        "Nemotron 3.5 Lightning was released on August 11, 2026, according to its model card. It has 30B parameters with 3B active, and it handles up to 1M tokens of text. Nvidia aims it at fast, high-volume jobs. It is text only and uses the OpenMDW-1.1 license.",
+      source: "NVIDIA model card on Hugging Face (Nemotron 3.5 Lightning 30B-A3B)",
+      date: "2026-08-11",
+    },
+    {
+      description:
+        "Nvidia agreed to buy Hugging Face for $12,930,300,000, announced September 3, 2026. Nvidia's post gave no closing date. We found no closing notice on that post when we checked on December 3, so treat the deal as agreed, not closed. Nvidia promised that Hugging Face will stay open to all models, clouds and chips, and that Nvidia hardware will not be required. Those promises have no end date and no outside enforcement. Nvidia would own the main site where its own models and rival models are found and downloaded. Nvidia says the site has more than 18 million developers and 3 million models.",
       source: "NVIDIA blog (blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/, JSON-LD datePublished 2026-09-03, by Jensen Huang); Hugging Face homepage announcement banner (huggingface.co) -- both fetched 2026-09-07",
       date: "2026-09-03",
     },
@@ -61,7 +87,7 @@ export const nemotron: ToolReview = {
       date: "2026-04",
     },
     {
-      description: "NEMOTRON COALITION: Announced at GTC March 2026, Nvidia leads an open-frontier coalition with Black Forest Labs, Cursor, LangChain, Mistral, Perplexity, Reflection AI, Sarvam, and Thinking Machines. Nemotron 4 (the first coalition model) has no public release date yet. Nemotron 3 rollout since completed: Nano first, Super 2026-03-11, Ultra 2026-06-04",
+      description: "NEMOTRON COALITION: Announced at GTC March 2026, Nvidia leads an open-frontier coalition with Black Forest Labs, Cursor, LangChain, Mistral, Perplexity, Reflection AI, Sarvam, and Thinking Machines. Nemotron 4 had no release date then; in December 2026 Nvidia said Nemotron 4 Super is planned for early 2027. Nemotron 3 rollout since completed: Nano first, Super 2026-03-11, Ultra 2026-06-04",
       source: "Nvidia press release, Nemotron Coalition announcement",
       date: "2026-03",
     },
@@ -76,13 +102,23 @@ export const nemotron: ToolReview = {
       date: "2026-03",
     },
   ],
-  bestFor: "Teams running on Nvidia hardware (TensorRT-LLM, NIM) who need efficient long-context reasoning. Nemotron 3 Super is a standout for its 8 GB VRAM footprint with strong reasoning.",
+  bestFor: "Teams running on Nvidia hardware (TensorRT-LLM, NIM) who need efficient long-context reasoning. Nemotron 3.5 Super VL suits company servers that need text and image understanding in one model. Bolt 74B suits a PC with a 24GB Nvidia card.",
   notFor: "Apple Silicon / AMD GPU users -- Mamba hybrid kernels are Nvidia-first. Also not ideal if you want maximum community support (use Llama or Qwen).",
-  verdict: "Nemotron is Nvidia's bet that architecture innovation (hybrid Mamba-Transformer MoE) beats pure scale. The bet largely pays off: Nemotron 3 Super runs on a gaming GPU while posting reasoning scores that rival much larger dense models. If you're deployed on Nvidia hardware and need efficient long-context inference, Nemotron is the natural pick. If you're not on Nvidia or need absolute frontier quality, Qwen3 or DeepSeek are stronger options.",
+  verdict: "Nemotron is Nvidia's bet that architecture innovation (hybrid Mamba-Transformer MoE) beats pure scale. The bet largely pays off: the 3.5 family now runs from a 4GB Bolt model on a PC to Super VL on a server with several GPUs. It is not the top scorer, and Nvidia's own tables show rivals ahead on coding. If you're deployed on Nvidia hardware and need efficient long-context inference, Nemotron is the natural pick. If you're not on Nvidia or need absolute frontier quality, Qwen3 or DeepSeek are stronger options.",
 
-  lastReviewedDate: "2026-09-07",
+  lastReviewedDate: "2026-12-03",
   dataSources: [
-    { name: "NVIDIA blog: NVIDIA to Acquire Hugging Face (2026-09-03, by Jensen Huang)", url: "https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/", dateAccessed: "2026-09-07" },
+    { name: "NVIDIA blog: Kari Briski at GTC Washington, Nemotron 4 and Nemotron 3.5 Decision (2026-12-01)", url: "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/", dateAccessed: "2026-12-03" },
+    { name: "NVIDIA blog: Nemotron 3.5 Super VL and Bolt (2026-10-15)", url: "https://blogs.nvidia.com/blog/nemotron-3-5-super-vl/", dateAccessed: "2026-12-03" },
+    { name: "NVIDIA developer blog: Nemotron 3.5 Super VL (2026-10-15)", url: "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-super-vl-powers-specialized-agents-with-multimodal-reasoning/", dateAccessed: "2026-12-03" },
+    { name: "Hugging Face model card: Nemotron 3.5 Super VL 120B-A12B", url: "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16", dateAccessed: "2026-12-03" },
+    { name: "Hugging Face model card: Nemotron 3.5 Bolt 74B-A9B", url: "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-BF16", dateAccessed: "2026-12-03" },
+    { name: "Hugging Face model card: Nemotron 3.5 Bolt E4B", url: "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16", dateAccessed: "2026-12-03" },
+    { name: "Hugging Face model card: Nemotron 3.5 Transcribe 30B-A4B", url: "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B", dateAccessed: "2026-12-03" },
+    { name: "Hugging Face model card: Nemotron 3.5 Embed 8B", url: "https://huggingface.co/nvidia/Nemotron-3.5-Embed-8B-BF16", dateAccessed: "2026-12-03" },
+    { name: "Hugging Face model card: Nemotron 3.5 Rerank 1B", url: "https://huggingface.co/nvidia/Nemotron-3.5-Rerank-1B-BF16", dateAccessed: "2026-12-03" },
+    { name: "Hugging Face model card: Nemotron 3.5 Lightning 30B-A3B (2026-08-11)", url: "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16", dateAccessed: "2026-12-03" },
+    { name: "NVIDIA blog: NVIDIA to Acquire Hugging Face, re-checked for closing news", url: "https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/", dateAccessed: "2026-12-03" },
     { name: "Hugging Face homepage -- announcement banner confirming intention to join forces with NVIDIA", url: "https://huggingface.co/", dateAccessed: "2026-09-07" },
     { name: "Nvidia developer blog: Nemotron 3 Ultra launch", url: "https://developer.nvidia.com/blog/nvidia-nemotron-3-ultra-powers-faster-more-efficient-reasoning-for-long-running-agents/", dateAccessed: "2026-07-05" },
     { name: "Nvidia developer blog: Introducing Nemotron 3 Super", url: "https://developer.nvidia.com/blog/introducing-nemotron-3-super-an-open-hybrid-mamba-transformer-moe-for-agentic-reasoning/", dateAccessed: "2026-07-05" },
@@ -107,6 +143,24 @@ export const nemotron: ToolReview = {
     lastUpdated: "2026-04-13",
   },
   systemRequirements: [
+    {
+      variant: "Nemotron 3.5 Super VL (120B total, 12B active, text, image and video)",
+      min: "Multi-GPU Nvidia server",
+      max: "4x H100 for up to 1M context",
+      notes: "The 4x H100 setup is the one listed on Nvidia's model card",
+    },
+    {
+      variant: "Nemotron 3.5 Bolt 74B-A9B (9B active, up to 256K context)",
+      min: "24GB version with native 2-bit quantization",
+      max: "Full-precision weights on larger Nvidia GPUs",
+      notes: "The 24GB version is made for Nvidia RTX and DGX Spark",
+    },
+    {
+      variant: "Nemotron 3.5 Bolt E4B (8B total, 4B effective, up to 64K context)",
+      min: "4GB version",
+      max: "Full-precision weights",
+      notes: "Made for GeForce RTX, Jetson and DGX Spark",
+    },
     {
       variant: "Nemotron 3 Super (120B total, 12B active Mamba-MoE, 1M context)",
       min: "Multi-GPU or high-memory workstation (Q4)",
@@ -136,6 +190,6 @@ export const nemotron: ToolReview = {
     tone: "Polished, safe, and aimed at business use. Nemotron responses feel engineered -- consistent length, clear structure, little snark -- like it was optimized for predictability rather than personality.",
     quirks: "Heavy RLHF for workplace-friendly outputs. Great for enterprise deployment; less interesting for open-ended chat. Runs best on Nvidia stacks, which is the whole point -- you pay (or don't) for that optimization.",
   },
-  metaTitle: "Nvidia Nemotron Review 2026: Nemotron 3 Ultra 550B + Nvidia Buys Hugging Face",
-  metaDescription: "Nvidia Nemotron review. Nemotron 3 Ultra (550B/55B active, June 2026) + Super (120B/12B, 1M context), hybrid Mamba-Transformer MoE. Plus Nvidia's agreement to acquire Hugging Face for $12.93B (September 3 2026) and what its open-platform commitments do and do not guarantee.",
+  metaTitle: "Nvidia Nemotron Review 2026: Super VL, Bolt and Ultra",
+  metaDescription: "Nvidia Nemotron review: open models from Bolt E4B to Ultra 550B, with Nemotron 3.5 Super VL for text and images. Scores, hardware, pros and cons.",
 };

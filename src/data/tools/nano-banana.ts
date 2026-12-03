@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const nanoBanana: ToolReview = {
   slug: "nano-banana",
   name: "Nano Banana 2.1 (Gemini Nano Banana 2.1, formerly Nano Banana 2)",
-  tagline: "**Nano Banana 2.1 went GA on the Gemini API on 2026-10-06 as the update to Nano Banana 2, with better visual quality, prompt adherence, multi-turn character consistency and text rendering, new 1:4 to 8:1 panoramic ratios, and a lower price -- $0.0336 per 1K image versus $0.067 -- while Google is retiring gemini-3.1-flash-image in its favour (no end date yet).** Google's Gemini 3.1 Flash Image model -- the best-in-class text-in-image renderer, now the default across the Gemini app",
+  tagline: "Google's image maker, known for putting clear, correctly spelled text in pictures. **Nano Banana 2.1 costs $0.0336 per 1K image in the Gemini API, half the price of Nano Banana 2.** The first Nano Banana model (gemini-2.5-flash-image) is set to leave the API on March 15, 2027.",
   category: "ai-image-generators",
   url: "https://gemini.google.com/",
 
@@ -21,9 +21,17 @@ export const nanoBanana: ToolReview = {
       plan: "Gemini Free",
       price: "$0",
       features: [
-        "Nano Banana 2 on Gemini app Fast tier",
-        "Rate-limited daily generations",
-        "Basic multi-reference support",
+        "Image generation with Nano Banana 2 in the Gemini app",
+        "Standard usage limits, which refresh every 5 hours up to a weekly limit",
+      ],
+    },
+    {
+      plan: "Google AI Plus",
+      price: "$4.99",
+      period: "month",
+      features: [
+        "2x the usage limits of Free",
+        "Redo images with Nano Banana Pro",
       ],
     },
     {
@@ -31,20 +39,19 @@ export const nanoBanana: ToolReview = {
       price: "$19.99",
       period: "month",
       features: [
-        "Gemini Thinking tier with Nano Banana 2",
-        "Higher generation limits",
-        "Multi-reference up to 6 images",
+        "4x the usage limits of Free",
+        "Redo images with Nano Banana Pro",
+        "Higher access to Nano Banana in Search",
       ],
     },
     {
       plan: "Google AI Ultra",
-      price: "$249.99",
-      period: "month",
+      price: "From $99.99",
+      period: "month ($99.99 for 5x AI Pro limits, $199.99 for 20x)",
       features: [
-        "Gemini 3.1 Pro with maximum limits",
-        "Veo 3.1 video generation included",
-        "Project Mariner (10 parallel agentic browser tasks)",
-        "30 TB cloud storage, YouTube Premium",
+        "Highest usage limits",
+        "Redo images with Nano Banana Pro",
+        "Storage starting at 20 TB and YouTube Premium Family (varies by country)",
       ],
     },
     {
@@ -65,7 +72,7 @@ export const nanoBanana: ToolReview = {
       features: [
         "Standard: $0.045 (512px) / $0.067 (1K) / $0.101 (2K) / $0.151 (4K)",
         "Batch: $0.022 (512px) / $0.034 (1K) / $0.050 (2K) / $0.076 (4K)",
-        "$0.50/1M input tokens, $3/1M text output, $60/1M image output tokens (rate card checked 2026-10-12)", "Deprecated 2026-10-06 with no shutdown date -- Google says migrate to gemini-nano-banana-2.1",
+        "$0.50/1M input tokens, $3/1M text output, $60/1M image output tokens (rate card checked 2026-12-03)", "Deprecated 2026-10-06 with no shutdown date -- Google says migrate to gemini-nano-banana-2.1",
         "Commercial use rights",
       ],
     },
@@ -84,6 +91,11 @@ export const nanoBanana: ToolReview = {
     "API cost still adds up at volume: Nano Banana 2.1 halves the 1K price to $0.0336 but input tokens cost three times Nano Banana 2's ($1.50 vs $0.50 per 1M), so reference-image-heavy edits narrow the saving, and open-weight FLUX models remain cheaper to self-host",
   ],
   knownIssues: [
+    {
+      description: "The first Nano Banana model has an API end date (checked 2026-12-03): Google's deprecations page lists gemini-2.5-flash-image, the original Nano Banana, for removal on **March 15, 2027**. It suggests gemini-3.1-flash-lite-image as the replacement. Nano Banana 2 (gemini-3.1-flash-image) still has no end date, and API prices on this page have not changed. In the Gemini app, Google's help page still says images use Nano Banana 2, with Nano Banana Pro for redoing images on paid plans. It does not mention 2.1. We also fixed the AI Ultra price here. It is $99.99 or $199.99 a month, not $249.99.",
+      source: "Gemini API deprecations and pricing (aistudio.google.com/docs); Gemini Apps Help limits page; gemini.google/subscriptions -- fetched 2026-12-03",
+      date: "2026-12-03",
+    },
     {
       description: "NANO BANANA 2.1 IS GA AND NANO BANANA 2 IS DEPRECATED (2026-10-06, vendor-primary): the Gemini API changelog: 'Released Gemini Nano Banana 2.1 (gemini-nano-banana-2.1), the latest high-efficiency image generation and conversational editing model. An update to Nano Banana 2 (gemini-3.1-flash-image), it maintains Flash-level speed and cost efficiency while delivering significant improvements in visual quality, prompt adherence, multi-turn character consistency, text rendering, and wide and panoramic aspect ratio generation (1:4, 4:1, 1:8, 8:1) across 1K, 2K, and 4K resolutions.' Same day: **'The gemini-3.1-flash-image model is deprecated (no shutdown date announced). Migrate to gemini-nano-banana-2.1.'** **Rate card (ai.google.dev pricing, Standard per 1M tokens): $1.50 input (text/image/video), $7.50 text and thinking output, $30 image output = $0.0336 per 1K image, $0.0504 per 2K, $0.113 per 4K (1,120 / 1,680 / 3,780 tokens per image); Batch half ($0.0168 / $0.0252 / $0.0567).** That puts 2.1's 1K image at the same price as Nano Banana 2 Lite and half of Nano Banana 2's $0.067, though its input rate is three times higher. No free API tier. **Corrections made on this page in the same pass (it was last reviewed 2026-07-04):** Nano Banana 2's input rate on the rate card is $0.50 per 1M, not the $0.25 this page carried; the Lite 1K price is listed as $0.0336 (rounded to $0.034 earlier). Google published no blog post for 2.1 in the blog.google feed for 10/06; the Gemini API changelog and model page are the launch record, and this page does not yet confirm which Gemini app tier uses 2.1.",
       source: "Gemini API changelog (ai.google.dev/gemini-api/docs/changelog, 'October 6, 2026' entry) and Gemini API pricing (ai.google.dev/gemini-api/docs/pricing, 'Gemini Nano Banana 2.1' and 'Gemini 3.1 Flash Image' sections) -- both fetched 2026-10-12 via Firecrawl (maxAge 0)",
@@ -114,8 +126,13 @@ export const nanoBanana: ToolReview = {
   notFor: "Pure artistic or stylized image generation -- Midjourney's aesthetic wins there. Also not for anyone deeply in the open-weight camp; FLUX.2 [klein] is free to self-host and almost as good for text-free images with better control.",
   verdict: "Nano Banana 2 earned its viral branded search volume honestly -- it's the best commercial-use image model in 2026 for any workflow that requires readable text or consistent branding across multiple images. Google's decision to roll it into the default Gemini app experience (instead of shipping yet another product) is smart: it puts best-in-class image gen in front of everyone with a Gemini account with zero onboarding. The honest read: for design and marketing work in 2026, Nano Banana 2 is the default answer. For artistic exploration, stick with Midjourney.",
 
-  lastReviewedDate: "2026-10-12",
+  lastReviewedDate: "2026-12-03",
   dataSources: [
+    { name: "Gemini API deprecations: Nano Banana models (read 2026-12-03)", url: "https://aistudio.google.com/docs/deprecations", dateAccessed: "2026-12-03" },
+    { name: "Gemini API pricing: Nano Banana rate cards (read 2026-12-03)", url: "https://aistudio.google.com/docs/pricing", dateAccessed: "2026-12-03" },
+    { name: "Gemini Apps Help: limits and features by plan", url: "https://support.google.com/gemini/answer/16275805?hl=en", dateAccessed: "2026-12-03" },
+    { name: "Google: Gemini subscriptions and plan prices", url: "https://gemini.google/subscriptions/", dateAccessed: "2026-12-03" },
+    { name: "Google DeepMind: Nano Banana page", url: "https://deepmind.google/models/gemini-image/", dateAccessed: "2026-12-03" },
     { name: "Gemini API changelog -- Oct 6, 2026: Nano Banana 2.1 GA, gemini-3.1-flash-image deprecated", url: "https://ai.google.dev/gemini-api/docs/changelog", dateAccessed: "2026-10-12" },
     { name: "Gemini API pricing -- Nano Banana 2.1, Nano Banana 2 and Nano Banana 2 Lite rate cards", url: "https://ai.google.dev/gemini-api/docs/pricing", dateAccessed: "2026-10-12" },
     { name: "Google Blog: Nano Banana 2 Lite + Gemini Omni Flash (2026-06-30)", url: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni-flash-nano-banana-2-lite/", dateAccessed: "2026-07-04" },
@@ -127,6 +144,6 @@ export const nanoBanana: ToolReview = {
   ],
   affiliateUrl: "https://gemini.google.com/",
   status: "active",
-  metaTitle: "Nano Banana 2.1 Review 2026: Google's New Gemini Image Model at $0.0336 per Image (Nano Banana 2 Deprecated)",
-  metaDescription: "Nano Banana 2.1 review. Google's Gemini Nano Banana 2.1 went GA on Oct 6, 2026: better text rendering, prompt adherence and character consistency, panoramic ratios up to 8:1, and $0.0336 per 1K image (half Nano Banana 2's $0.067). Nano Banana 2 (Gemini 3.1 Flash Image) is deprecated. Gemini app plans, API pricing and Lite variant compared.",
+  metaTitle: "Nano Banana 2.1 Review 2026: $0.0336 per Image",
+  metaDescription: "Nano Banana 2.1 review. Google's image model costs $0.0336 per 1K image in the API, half of Nano Banana 2. Gemini app plans, prices and limits compared.",
 };

@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const jasper: ToolReview = {
   slug: "jasper",
   name: "Jasper",
-  tagline: "**Nov 2026 pricing check: Jasper now sells two plans -- Pro at $69/month ($59 billed yearly, one seat, 7-day free trial) and custom-priced Business -- and has spent the summer shipping a GEO Agent and GEO Hub for AI-search visibility, Product IQ, and a Claude connector.** AI writing platform for marketing teams -- now agentic with Grid (Q1 2026 spreadsheet-style content pipelines), Optimization Agent (Jan 2026 SEO/AEO/GEO scoring per Google SQR Guidelines), and Autonomous Research/Personalization Agents on top of templates and Brand Voice",
+  tagline: "AI writing and agent platform for marketing teams. **Jasper named Alex Rindels its new CEO on Nov 23, 2026. Timothy Young, CEO for three years, was set to leave on Nov 27.** Pro costs $69 a month for one seat ($59 billed yearly). Business pricing is custom.",
   category: "ai-writing-tools",
   url: "https://jasper.ai",
 
@@ -43,6 +43,16 @@ export const jasper: ToolReview = {
     "Quality of output without templates isn't much better than just using ChatGPT directly",
   ],
   knownIssues: [
+    {
+      description: "Jasper has a new CEO (2026-11-23, vendor-primary). Jasper appointed Alex Rindels as Chief Executive Officer. He joined in 2022 as the company's first lawyer and was most recently Vice President of Business Operations and General Counsel. He 'succeeds Timothy Young, who has accepted a new role and will leave Jasper on November 27 after three years as CEO.' Guhan Venguswamy was promoted to Chief Strategy Officer and Christian Freitas to Chief Revenue Officer. Jasper says the company 'nearly doubled its enterprise annual recurring revenue' in a year. No price or plan changed: Pro is still $69, or $59 billed yearly.",
+      source: "Jasper blog (jasper.ai/blog/alex-rindels-as-ceo-to-lead-next-phase-of-applied-ai-for-enterprise-marketing, datePublished Nov 23, 2026); jasper.ai/pricing -- fetched 2026-12-03",
+      date: "2026-11-23",
+    },
+    {
+      description: "GEO Hub adds regions and a record of what changed (2026-11-04, vendor-primary). GEO Hub tracks how AI search tools talk about your brand. You can now give each analysis one of nine regions and compare them all in one table. Key events mark model updates, page edits and settings changes on the score chart. The GEO Agent can run your own Task Agents, and the Jasper API and MCP now return GEO data. These are for Business customers. Setting a region does not change the price, but changing it triggers a new run that costs credits.",
+      source: "Jasper blog (jasper.ai/blog/new-in-jasper-geo-hub-november-2026, datePublished Nov 04, 2026) -- fetched 2026-12-03",
+      date: "2026-11-04",
+    },
     {
       description: "CORRECTION (2026-11-11): this page listed a 'Creator' plan at $49/month, a five-seat Pro plan at $69, and said Jasper has no free trial. Jasper's live pricing page says 'There are two plans to choose from': **Pro at $59/month billed yearly or $69/month billed monthly** (one user -- 'Need more than 1 user on Pro? Contact Jasper's sales team') and **Business** at custom pricing. A 7-day free trial of Pro is offered. There is no Creator plan and no $49 price on the page. The 'mostly GPT-4 with templates' con was also outdated -- Jasper's own posts name GPT-6 and Claude Opus 5.5 models in Agent Studio. Do not restore the Creator / $49 row",
       source: "Jasper pricing page (jasper.ai/pricing, fetched 2026-11-11)",
@@ -88,8 +98,11 @@ export const jasper: ToolReview = {
   notFor: "Solo creators, freelancers, or anyone on a budget. You can get 90% of the same results from ChatGPT for $20/mo.",
   verdict: "Jasper was revolutionary when it launched -- it was one of the first AI writing tools. But ChatGPT caught up fast, and now Jasper's main selling point is its marketing-specific templates and team features. At $59-69/mo for a single Pro seat, with the agent and GEO features reserved for custom-priced Business, it's a tough sell unless your team is producing high volumes of marketing content and needs the workflow tools. For everyone else, save your money.",
 
-  lastReviewedDate: "2026-11-11",
+  lastReviewedDate: "2026-12-03",
   dataSources: [
+    { name: "Jasper: Alex Rindels appointed CEO (2026-11-23)", url: "https://www.jasper.ai/blog/alex-rindels-as-ceo-to-lead-next-phase-of-applied-ai-for-enterprise-marketing", dateAccessed: "2026-12-03" },
+    { name: "Jasper: New in GEO Hub (2026-11-04)", url: "https://www.jasper.ai/blog/new-in-jasper-geo-hub-november-2026", dateAccessed: "2026-12-03" },
+    { name: "Jasper plans and pricing (unchanged)", url: "https://www.jasper.ai/pricing", dateAccessed: "2026-12-03" },
     { name: "Jasper plans and pricing", url: "https://www.jasper.ai/pricing", dateAccessed: "2026-11-11" },
     { name: "Jasper blog: Introducing Jasper GEO Agent and GEO Hub (2026-06-16)", url: "https://www.jasper.ai/blog/geo-agent-and-geo-hub", dateAccessed: "2026-11-11" },
     { name: "Jasper blog: What's New in July 2026", url: "https://www.jasper.ai/blog/july-2026-product-update", dateAccessed: "2026-11-11" },
@@ -107,5 +120,5 @@ export const jasper: ToolReview = {
   affiliateUrl: "https://jasper.ai",
   status: "active",
   metaTitle: "Jasper AI Review 2026: Is It Worth $69/Month?",
-  metaDescription: "Honest Jasper AI review. Pro is $69/mo ($59 annual) for one seat; agents and GEO tools need Business. Worth it when ChatGPT costs $20? November 2026.",
+  metaDescription: "Honest Jasper AI review. Pro is $69/mo ($59 annual) for one seat; agents and GEO tools need Business. Worth it when ChatGPT costs $20? December 2026.",
 };

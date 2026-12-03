@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const codex: ToolReview = {
   slug: "codex",
   name: "Codex (OpenAI)",
-  tagline: "**Nov 4: OpenAI agreed to acquire Pierre Computer Company, maker of the Trees and Diffs libraries the Codex app already uses to browse files and review changes and of the Code Storage git service, and Images 2.6 (GIF output, faster edits) arrived in Codex on every plan.** **Oct 29: OpenAI doubled the Codex and Work allowance on Pro 100 and Pro 500 and called off the planned Pro 200 cut, so every Pro 200 subscriber now gets the higher allowance; Plus usage is unchanged.** **GPT-6.1 Terra (2026-10-26) is the new cheap workhorse in Codex and the API: gpt-6.1-terra costs $1 input / $0.05 cached / $5 output per 1M tokens, half of GPT-6.1 Sol, and OpenAI reports 50.3% on Terminal-Bench 4.0 at max effort against 21.5% for GPT-5.6 Terra, while saying Sol and GPT-6 Astra remain the better choice for the hardest coding. The Decisions API went GA on 10/22.** **GPT-6.1 Sol Ultrafast is now on the API rate card -- $12 input / $0.60 cached / $15 cache writes / $60 output per 1M up to 272K tokens, six times Standard, closing the DevDay 'coming days' promise -- and on 2026-10-09 the Codex desktop app gained Composer predictions (beta), which suggests your next message after each response for personal Pro users on GPT-6 Astra and GPT-6.1 Sol.** **OpenAI and Atlassian expanded their partnership on 2026-10-06: GPT-6 family models (GPT-6 Astra and the GPT-5.6 series are named) will power agents across Atlassian's platform and Rovo, more than 3,000 Atlassian developers already use Codex, and the Atlassian and Teamwork Graph CLI plugins connect Codex and ChatGPT to Jira, Confluence, Looms and Bitbucket pull requests.** **Two October notes: EU Codex output will carry OpenAI's invisible textGrain text watermark within weeks (API customers can opt in worldwide from 10/05), and the new Enterprise token rate card prices Codex at API Standard rates, names GPT-5.3-Codex as the code-review model and GPT-5.6 Luna as the auto-review model, and puts Astra Ultrafast at 6x.** GPT-6.1 Sol Ultrafast is still not on the API rate card as of 10/05. **DevDay 2026 (2026-09-29) was mostly a Codex release: GPT-6.1 Sol in Codex and the API at $2/$10 per 1M with cached input cut to $0.10, Codex Cloud (reusable cloud environments, tasks that keep running while your laptop sleeps, on Plus and up), a refreshed CLI with voice steering and an /agents view, Code Review in the desktop app with automatic cloud first passes, Codex Security Cloud with Daybreak Blue models and no separate Daybreak application, and the Agents API gaining computer use** -- plus GPT-6 Astra Ultrafast (300 tokens per second in Codex) on Pro 500 and Enterprise, with GPT-6.1 Sol Ultrafast 'coming soon'. GPT-6.1 Sol nearly matches GPT-6 Astra on DeepSWE at one-fifth of the token price and also landed in GitHub Copilot the same day. Still in place: GPT-6 Sol and Luna (9/22), the Agents API public beta (9/10) and the 8/31 retirement of GPT-5.4 from Codex. On 10/01 OpenAI scheduled GPT-5.3-Codex for API removal on 2027-04-01.",
+  tagline: "OpenAI's coding agent, included with ChatGPT and available as an app, a command-line tool, an IDE extension and a cloud service. **GPT-6.2 Astra and GPT-6.2 Sol arrived in Codex on 2026-11-17 for Plus, Pro, Business, Enterprise and Edu.** Astra is for the hardest jobs, at $8 / $40 per 1M API tokens; Sol is for everyday coding, at $2 / $10.",
   category: "ai-code-assistants",
   url: "https://openai.com/index/introducing-codex/",
 
@@ -17,13 +17,15 @@ export const codex: ToolReview = {
 
   hasFreeTier: true,
   pricing: [
+    { plan: "API -- gpt-6.2-astra (2026-11-17)", price: "$8/$40", period: "per 1M tokens; cached input $0.40", features: ["20% below GPT-6 Astra, with cached input 60% cheaper", "Cache writes $10 for 30 minutes or $20 for 12 hours", "Above 272K input: $16 input / $0.80 cached / $60 output", "Batch 50% off, Fast 2x; Ultrafast $24 / $1.20 / $120 through February 28, 2027, then double that", "1,050,000 context, 128,000 max output; May 18, 2026 knowledge cutoff; no Flex tier"] },
+    { plan: "API -- gpt-6.2-sol (2026-11-17)", price: "$2/$10", period: "per 1M tokens; cached input $0.10", features: ["Same token prices as GPT-6.1 Sol", "Cache writes $2.50 for 30 minutes or $5 for 12 hours", "Above 272K input: $4 input / $0.20 cached / $15 output", "Batch 50% off, Fast 2x; Ultrafast $6 / $0.30 / $30 through February 28, 2027, then double that", "1,050,000 context, 128,000 max output; June 1, 2026 knowledge cutoff; no Flex tier"] },
     { plan: "API -- gpt-6.1-sol (2026-09-29)", price: "$2/$10", period: "per 1M tokens; cached input $0.10 (GPT-6 Sol: $0.20)", features: ["Cache writes $2.50; above 272K input the request bills $4 / $0.20 / $5 / $15", "1,050,000 context, 922,000 max input, 128,000 max output, Apr 30 2026 cutoff; effort low to max, no none/minimal", "Fast mode 2x, Batch/Flex 50% off; GPT-6.1 Sol Ultrafast now on the rate card at $12 / $0.60 cached / $15 writes / $60 output (above 272K: $24 / $1.20 / $30 / $90)", "GPT-6 Astra Ultrafast on the API: $60 input / $6 cached / $75 writes / $300 output per 1M"] },
     { plan: "API -- gpt-6.1-terra (2026-10-26)", price: "$1/$5", period: "per 1M tokens; cached input $0.05", features: ["Cache writes $1.25 (30-minute retention) or $2.50 (12-hour)", "Above 272K input: 2x input and cache rates, 1.5x output", "Batch and Flex $0.50 / $2.50; Fast $2 / $10", "1,050,000 context, 128,000 max output, June 1, 2026 knowledge cutoff", "Reasoning effort none to max (default medium)"] },
-    { plan: "Free", price: "$0", features: ["Basic Codex access", "Quick coding tasks only", "Explore capabilities"] },
-    { plan: "Go", price: "$8", period: "month", features: ["Lightweight coding tasks", "Codex CLI access"] },
-    { plan: "Plus", price: "$20", period: "month", features: ["GPT-6.1 Terra in Codex from 2026-10-26 (Plus, Pro, Business, Enterprise, Edu)", "GPT-6 Sol + GPT-6 Luna in Codex from 2026-09-22 (Plus/Pro/Business/Enterprise/Edu; Free and Go get Luna in the desktop app)", "Codex web + CLI + IDE extension", "GPT-5.6 Sol / Terra / Luna (GPT-5.3-Codex already deprecated; **GPT-5.4 + GPT-5.4-mini retired from Codex 2026-08-31** -- migrate to gpt-5.6-terra / gpt-5.6-luna)", "20-100 local messages per 5h", "Slack integration", "Cloud code review"] },
-    { plan: "Pro (from $100)", price: "$100", period: "month", features: ["Plans at $100, $200 or $500 a month; everything in Plus", "**Codex and Work allowance doubled on Pro 100 and Pro 500 from 2026-10-29**; all Pro 200 subscriptions now get the same higher allowance (the 9/29 cut was cancelled)", "Ultrafast mode on Pro $500 only", "Existing subscribers get the new allowance without waiting for renewal"] },
-    { plan: "Business", price: "Pay as you go", period: "per seat", features: ["30-150 local messages per 5h", "10-60 cloud tasks per 5h", "20-50 code reviews per 5h", "Admin controls", "Larger VMs"] },
+    { plan: "Free", price: "$0", features: ["GPT-6 Luna at Standard speed in the desktop app, subject to rollout", "Quick coding tasks only"] },
+    { plan: "Go", price: "$8", period: "month", features: ["GPT-6 Luna at Standard speed in the desktop app, subject to rollout", "Lightweight coding tasks"] },
+    { plan: "Plus", price: "$20", period: "month", features: ["GPT-6.2 Astra and GPT-6.2 Sol from 2026-11-17, plus GPT-6 Astra, GPT-6.1 Sol, GPT-6.1 Terra, GPT-6 Sol and GPT-6 Luna", "Estimated local messages per 5 hours: GPT-6.2 Astra 6-50, GPT-6.2 Sol 17-180, GPT-6.1 Terra 35-285, GPT-6 Luna 350-3,000; weekly limits may also apply", "Codex on the web, in the CLI, in the IDE extension and on iOS", "Slack integration and automatic code review in the cloud", "Extra usage with ChatGPT credits"] },
+    { plan: "Pro (from $100)", price: "$100", period: "month", features: ["Plans at $100, $200 or $500 a month; everything in Plus, and currently no five-hour limit", "**Codex and Work allowance doubled on Pro 100 and Pro 500 from 2026-10-29**; all Pro 200 subscriptions now get the same higher allowance (the 9/29 cut was cancelled)", "Pro 500: Ultrafast for GPT-6.2 Astra and GPT-6.2 Sol", "Pro 200: Ultrafast for GPT-6.2 Sol, in Codex only (since 2026-11-17)", "Pro 100: no Ultrafast"] },
+    { plan: "Business (Standard seat)", price: "$20", period: "user/month billed annually ($25 monthly), 2 or more users", features: ["Same estimated local messages per 5 hours as Plus: GPT-6.2 Astra 6-50, GPT-6.2 Sol 17-180", "Local messages and cloud tasks share one allowance", "Admin controls, SAML SSO and larger cloud machines", "Extra usage with credits"] },
     { plan: "API -- gpt-6-sol / gpt-6-luna (2026-09-22)", price: "$2/$10", period: "per 1M tokens (Sol); Luna $0.10/$0.50 -- 50% below GPT-5.6 promo rates", features: ["Cached input $0.20 / $0.01; cache writes 1.25x input; above 272K input the request bills 2x input, 1.5x output", "1,050,000 context, 128,000 max output, image input, structured outputs", "Batch/Flex 50%, Fast mode 2x; Agents API hosts the Codex harness at no extra fee beyond tokens and tools", "Cache reuse within a 30-minute window, 90% cached-read discount, effort changes no longer break the cache"] },
   ],
 
@@ -36,14 +38,34 @@ export const codex: ToolReview = {
     "CLI, web, and IDE extension gives you three ways to interact depending on your workflow",
   ],
   cons: [
-    "Usage limits burn through fast -- 20-100 messages per 5 hours on Plus means heavy users hit the wall mid-task",
-    "Can't be corrected mid-task -- once you send a prompt, you wait for the full result, no steering",
+    "Usage limits burn through fast on the best model -- OpenAI estimates 6-50 GPT-6.2 Astra messages per 5 hours on Plus, against 17-180 for GPT-6.2 Sol",
+    "Cloud tasks are still mostly send-and-wait. The app and CLI do let you steer a task while it runs",
     "Struggles with complex refactors and architectural decisions -- great at straightforward tasks, mediocre on nuanced ones",
     "Cloud-based GitHub integration is unintuitive to set up -- many users find the workflow confusing",
-    "No image input yet -- can't show it a screenshot of a UI bug and ask it to fix it",
+    "The fastest speed tier is expensive -- Ultrafast uses your included allowance at six times the normal rate on GPT-6.2, and Pro 100 does not get it at all",
     "Response latency can spike to 3+ minutes per response during peak hours",
   ],
   knownIssues: [
+    {
+      description: "Five Codex CLI versions shipped between 2026-11-13 and 2026-12-02. The newest, 0.173.0 (12/02), shares one connection to each MCP server by default, lets a failed safety check stop a tool from running, and lets administrators block automatic updates. Version 0.171.0 (11/20) made GPT-6.2 Sol the default model and turned on the split-screen terminal workspace for everyone. Version 0.169.0 (11/13) closed a gap: codex exec now keeps project settings and MCP servers off in folders you have not trusted. GPT-6.2 also joined the Amazon Bedrock model picker on 11/18 in supported regions.",
+      source: "OpenAI Codex changelog (learn.chatgpt.com/docs/changelog, entries 2026-11-13 to 2026-12-02), fetched 2026-12-03",
+      date: "2026-12-02",
+    },
+    {
+      description: "GPT-6.2 Astra and GPT-6.2 Sol reached Codex on 2026-11-17 for Plus, Pro, Business, Enterprise and Edu. They are off by default for Enterprise and Edu until an administrator turns them on. The CLI needs version 0.166.0 or newer. Sol is the everyday model and stretches your plan further than GPT-6.1 Sol. OpenAI says Sol comes within 0.5 points of Astra on FrontierCode 2.0 at about one-fifth the cost. Both carry tighter security limits that block some legitimate security work. In two of OpenAI's tests, the new models were also more likely to leave out a problem that blocked their work. OpenAI added instructions in Codex that reduce this, but read their reports with care.",
+      source: "OpenAI (openai.com/index/introducing-gpt-6-2-astra-sol/, November 17, 2026), learn.chatgpt.com/docs/whats-new/gpt-62-astra-sol and Codex changelog, fetched 2026-12-03",
+      date: "2026-11-17",
+    },
+    {
+      description: "Speed tiers changed with GPT-6.2 (2026-11-17). Ultrafast now works on both GPT-6.2 models, at up to 4.5 times normal speed. Pro 500 gets it for both models. Pro 200 gets it for the first time, but only for GPT-6.2 Sol and only in Codex. Pro 100 does not get it. Ultrafast uses your included allowance at 6 times the normal rate. If you pay with credits, it costs 3 times Standard through February 28, 2027, and 6 times from March 1, 2027. Fast mode on GPT-6.2 uses 2 times the allowance, down from 2.5 times on the 6.1 models.",
+      source: "OpenAI (learn.chatgpt.com/docs/pricing, learn.chatgpt.com/docs/agent-configuration/speed, help.openai.com/en/articles/9793128), fetched 2026-12-03",
+      date: "2026-11-17",
+    },
+    {
+      description: "Correction (2026-12-03): several limits on this page were out of date. Plus is no longer '20-100 local messages per 5 hours'. OpenAI now lists a range per model, such as 6-50 for GPT-6.2 Astra and 350-3,000 for GPT-6 Luna, and calls them estimates rather than fixed caps. Standard Business seats have the same ranges as Plus and cost $20 a month billed annually, or $25 monthly. Free and Go get GPT-6 Luna in the desktop app. We also removed two old complaints: Codex does accept images, and the CLI does let you steer a running task.",
+      source: "OpenAI (learn.chatgpt.com/docs/pricing; Codex changelog entries on pasted images and steering messages), fetched 2026-12-03",
+      date: "2026-12-03",
+    },
     {
       description: "OPENAI TO ACQUIRE PIERRE, THE TEAM BEHIND THE CODEX APP'S FILE TREE AND DIFF VIEWER, AND IMAGES 2.6 IN CODEX (2026-11-04, vendor-primary): 'OpenAI will acquire Pierre Computer Company, Inc. (Pierre), the company behind Code Storage and a family of standout open-source developer tools. If you've browsed files or reviewed a change in the Codex app, you've already used Pierre's Trees and Diffs libraries.' OpenAI ties the deal to agent-scale source control: two days earlier it described **Pando**, 'our in-house source control backend for engineers and agents', and says the goal is 'to make Codex the place where developers and agents take on their most ambitious projects'. Pierre also makes Highlights, a streaming syntax highlighter, and Code Storage, an API for apps to store code and history using Git. No price, closing date or change to Pierre's open-source licences was given. **Same day:** Images 2.6 is available in Codex 'across all subscription tiers', with GIF output and markup-guided edits (API: gpt-image-2.6-flare / -sunburst at the 2.5 token prices).",
       source: "OpenAI (openai.com/index/openai-to-acquire-pierre/ and /index/introducing-images-2-6/, publicationDateText 'November 4, 2026'; /index/scaling-git-at-openai/, 'November 2, 2026') -- fetched 2026-11-05",
@@ -156,11 +178,19 @@ export const codex: ToolReview = {
     },
   ],
   bestFor: "Developers already paying for ChatGPT Plus who want a coding agent at no extra cost. Especially good for parallel task execution -- assign multiple bug fixes or feature branches and let Codex work them simultaneously.",
-  notFor: "Developers who need fine-grained control mid-task (use Claude Code or Cursor instead). Also not ideal for complex architectural refactors where the AI needs human guidance throughout the process.",
-  verdict: "Codex is OpenAI's answer to Claude Code and Devin, and it has one killer advantage: it's bundled with ChatGPT Plus. If you're already paying $20/mo for ChatGPT, you get a cloud coding agent for free. The parallel task execution is genuinely unique -- no other coding agent lets you fire off 5 tasks and check back later. But the rough edges are real: you can't steer it mid-task, complex refactors fall flat, and the usage limits feel tight. For straightforward coding tasks and code review, it's excellent. For anything nuanced, Claude Code's interactive approach is still better.",
+  notFor: "Developers who want to approve each small edit as it happens (Claude Code or Cursor may fit better). Also not ideal for complex architectural refactors where the AI needs human guidance throughout the process.",
+  verdict: "Codex is OpenAI's answer to Claude Code and Devin, and it has one killer advantage: it's bundled with ChatGPT Plus. If you're already paying $20/mo for ChatGPT, you get a cloud coding agent for free. Running several tasks at once and checking back later is its best feature. The models improved on 2026-11-17: GPT-6.2 Sol is the new everyday choice at the same API price as GPT-6.1 Sol, and GPT-6.2 Astra is there for hard jobs at 20% less than GPT-6 Astra. The main limits are the small GPT-6.2 Astra allowance on Plus and stricter rules on security work. For straightforward coding tasks and code review, it's excellent. For work that needs constant back-and-forth, Claude Code's interactive approach is still better.",
 
-  lastReviewedDate: "2026-11-05",
+  lastReviewedDate: "2026-12-03",
   dataSources: [
+    { name: "OpenAI: Introducing GPT-6.2 Astra and Sol (November 17, 2026)", url: "https://openai.com/index/introducing-gpt-6-2-astra-sol/", dateAccessed: "2026-12-03" },
+    { name: "OpenAI API docs: GPT-6.2 Astra model page ($8/$0.40/$40)", url: "https://developers.openai.com/api/docs/models/gpt-6.2-astra.md", dateAccessed: "2026-12-03" },
+    { name: "OpenAI API docs: GPT-6.2 Sol model page ($2/$0.10/$10)", url: "https://developers.openai.com/api/docs/models/gpt-6.2-sol.md", dateAccessed: "2026-12-03" },
+    { name: "OpenAI API pricing: Standard, Batch, Fast and Ultrafast tables", url: "https://developers.openai.com/api/docs/pricing.md", dateAccessed: "2026-12-03" },
+    { name: "OpenAI: Codex pricing and plan limits", url: "https://learn.chatgpt.com/docs/pricing", dateAccessed: "2026-12-03" },
+    { name: "OpenAI: Codex speed modes (Fast and Ultrafast eligibility)", url: "https://learn.chatgpt.com/docs/agent-configuration/speed", dateAccessed: "2026-12-03" },
+    { name: "OpenAI: Codex changelog (CLI 0.169.0 to 0.173.0, GPT-6.2)", url: "https://learn.chatgpt.com/docs/changelog", dateAccessed: "2026-12-03" },
+    { name: "OpenAI Help Center: About ChatGPT Pro plans (Ultrafast by plan)", url: "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-plans", dateAccessed: "2026-12-03" },
     { name: "OpenAI: OpenAI to acquire Pierre Computer Company, Inc. (2026-11-04)", url: "https://openai.com/index/openai-to-acquire-pierre/", dateAccessed: "2026-11-05" },
     { name: "OpenAI: Scaling Git at OpenAI -- Pando (2026-11-02)", url: "https://openai.com/index/scaling-git-at-openai/", dateAccessed: "2026-11-05" },
     { name: "OpenAI: Introducing Images 2.6 -- in ChatGPT, Codex and the API (2026-11-04)", url: "https://openai.com/index/introducing-images-2-6/", dateAccessed: "2026-11-05" },
@@ -204,7 +234,7 @@ export const codex: ToolReview = {
   ],
   affiliateUrl: "https://openai.com/index/introducing-codex/",
   status: "active",
-  poweredBy: "GPT-6.1 Sol (added 2026-09-29 for Plus and up, rolling out from Pro; Ultrafast variant coming) + GPT-6 Sol + GPT-6 Luna (2026-09-22; Luna for Free/Go in the desktop app) + GPT-6 Astra (Ultrafast tier on Pro 500/Enterprise) alongside GPT-5.6 Sol / Terra / Luna (GA 2026-07-09; Terra default on Free/Go). GPT-5.5 remains selectable as previous-gen; GPT-5.4 retired from Codex 2026-08-31; GPT-5.2-Codex retired 2026-07-23; gpt-5.3-codex leaves the API 2027-04-01",
+  poweredBy: "GPT-6.2 Astra and GPT-6.2 Sol (since 2026-11-17, Plus and up) with GPT-6 Astra, GPT-6.1 Sol, GPT-6.1 Terra, GPT-6 Sol and GPT-6 Luna; Free and Go use GPT-6 Luna in the desktop app. gpt-5.3-codex leaves the API 2027-04-01",
   benchmarks: {
     modelName: "GPT-5.2-Codex (HISTORICAL -- this model was RETIRED 2026-07-23; scores retained for trend context only). GPT-6 Sol and Luna joined Codex 2026-09-22: OpenAI reports DeepSWE v1.1 68.8% (Sol, max effort) and 66.6% (Luna, max) -- first-party, third-party verification pending; see Known Issues",
     scores: [
@@ -213,6 +243,6 @@ export const codex: ToolReview = {
     ],
     lastUpdated: "2026-04-25",
   },
-  metaTitle: "OpenAI Codex Review 2026: Pierre Acquisition, Images 2.6, GPT-6.1 Terra at $1/$5",
-  metaDescription: "OpenAI Codex review. GPT-6.1 Terra joined Codex and the API on Oct 26, 2026 at $1/$5 per 1M (half of GPT-6.1 Sol) with a vendor-reported 50.3% on Terminal-Bench 4.0. GPT-6.1 Sol stays at $2/$10 with Ultrafast at $12/$60, and the Decisions API went GA on Oct 22.",
+  metaTitle: "OpenAI Codex Review 2026: GPT-6.2 Astra and Sol, Limits",
+  metaDescription: "OpenAI Codex review: GPT-6.2 Astra ($8/$40) and Sol ($2/$10) are in Codex on Plus and up. New per-model limits, Ultrafast rules and CLI updates.",
 };

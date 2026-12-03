@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const claudeMythos: ToolReview = {
   slug: "claude-mythos",
   name: "Claude Mythos 5.2",
-  tagline: "**Claude Mythos 5.2 launched on 2026-11-09 alongside Fable 5.2 at $8 / $40 per 1M tokens (Mythos 5.1 was $10 / $50) and up to 30% faster: Anthropic calls it its most capable model for cybersecurity engineering, reporting 10.2% more vulnerabilities found than Claude Opus 5.5 and 14.4% more than Mythos 5.1 on its internal CVE Rediscovery test, and Claude Security on Enterprise plans now scans with it.** Access is through the Cyber Verification Program and the Life Sciences Verification Program. **From 2026-10-06 Mythos 5.1 is included in every tier of Anthropic's expanded Cyber Verification Program, and existing Project Glasswing members move into its Specialized Access tier without reapproval -- with the first disclosed Glasswing numbers: at least 129,000 verified vulnerabilities found April-July 2026, more than 33,000 rated critical or high.** Anthropic's trusted-access frontier model. **Mythos 5.1 launched 2026-09-01** alongside Fable 5.1, and Anthropic now states outright that they are **the same model with different safeguards** -- the 5.1-cycle gap is 60.9% vs 55.8% on Terminal-Bench 4.0, which Anthropic attributes to safeguard interventions rather than capability and expects to shrink. Originally launched June 9, 2026 alongside Claude Fable 5. Suspended June 12 by a US export-control order, then PARTIALLY RESTORED July 1, 2026 (US government lifted controls June 30): Mythos 5 is back for a set of US organizations with government approval, while Anthropic works to re-expand the broader Glasswing program. Public Fable 5 returned globally the same day. Gated to Project Glasswing orgs + select biology researchers.",
+  tagline: "**Nov 30: verified US public sector security teams can now use Claude Mythos 5.2 through Amazon Bedrock in AWS GovCloud (US).** Mythos 5.2 launched Nov 9 at $8 / $40 per 1M tokens. It is the same model as the public Claude Fable 5.2 with some cyber and biology safeguards removed, so Anthropic must approve you before you can use it.",
   category: "ai-llms",
   url: "https://red.anthropic.com/2026/mythos-preview/",
 
@@ -26,7 +26,8 @@ export const claudeMythos: ToolReview = {
         "1M context, 128K max output; `claude-mythos-5-2`, limited availability",
         "Same underlying model as Claude Fable 5.2 without certain cybersecurity or biology safeguards",
         "Claude Enterprise customers outside the program reach it indirectly through Claude Security, which now uses Mythos 5.2",
-        "30-day retention for safety monitoring unless the organization is on Enterprise Frontier Safeguards (private beta)",
+        "30-day retention for safety monitoring unless the organization is on Enterprise Frontier Safeguards (public beta since 2026-11-23)",
+        "AWS GovCloud (US) through Amazon Bedrock for verified US public sector teams (2026-11-30)",
       ],
     },
     {
@@ -46,7 +47,7 @@ export const claudeMythos: ToolReview = {
       features: [
         "Fable 5.2 (2026-11-09) is the generally available version of the same model; its classifiers block most cybersecurity and research-biology tasks and answer from Opus 4.8 or Opus 5 instead. Fable 5.1 and Fable 5 remain at $10 / $50",
         "Fable 5 (2026-06-09) is the same underlying model 'made safe for general use' -- classifiers route cyber/bio/chem requests to Opus 4.8 (<5% of sessions)",
-        "Included on Claude Pro/Max/Team/Enterprise at no extra cost through 2026-06-22, usage credits after",
+        "On Claude plans: Max and Ultra include Fable up to half the weekly limit; Pro pays for it with usage credits",
         "See /tools/claude for the full Fable 5 review",
       ],
     },
@@ -61,12 +62,27 @@ export const claudeMythos: ToolReview = {
   ],
   cons: [
     "The Mythos 5.2 headline numbers are vendor-run or come from single testers, and Anthropic's own footnote says that on its evaluations 'vulnerability identification is roughly on par with Opus 5.5' -- the claimed edge is in reproducing and fixing bugs and in calibration, not a step change in finding them",
-    "Not available to the public. If you're reading this thinking you might use it: you probably can't. Invite-only rollout to ~50 orgs with active cybersecurity or research commitments",
-    "Even if you are in a Glasswing partner org, access is heavily gated -- deployment requires explicit use-case approval and extensive safety review",
+    "Not available to the public. You must apply through the Cyber Verification Program or the Life Sciences Verification Program, prove who you are and meet security rules. Not every applicant qualifies",
+    "The two cyber tiers with fewer blocks are hard to get: since the 2026-11-18 update, Red Team Access and Specialized Access are only for organizations on Enterprise and API plans",
     "Specialized for security work. Anthropic explicitly notes Mythos is 'less broadly capable' than Opus 4.7 outside the cyber domain -- so it is NOT the answer for general coding, writing, or analysis work",
     "Anthropic withholding the weights and API access is a policy call, not a technical one. This is the first time a frontier Claude model has been deliberately kept out of the API, signaling a new safety/release posture you should expect to see repeat",
   ],
   knownIssues: [
+    {
+      description: "Mythos 5.2 reached AWS GovCloud (US) for government cyber defenders (2026-11-30). Verified US public sector security teams can use it through Amazon Bedrock. Anthropic says this is the first time Mythos is available in GovCloud. It is also the first region where approved customers can use Mythos with workloads subject to ITAR, the US rules for defense-related data. Account owners and admins apply through the Cyber Verification Program, and extra eligibility rules apply, so not every applicant will qualify. The program also loosens cyber safeguards on Opus 5.5 and Sonnet 5.5, which were already available in GovCloud.",
+      source: "Claude blog (claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud, JSON-LD datePublished 2026-11-30) -- fetched 2026-12-03",
+      date: "2026-11-30",
+    },
+    {
+      description: "Enterprise Frontier Safeguards entered public beta (2026-11-23). It is the route to zero data retention on Anthropic's most powerful models. Prompts and answers stay in the customer's own Amazon S3 or Google Cloud storage, and Anthropic's automated checks look for misuse there. If a check finds a risk, the customer gets a Safety Case to review, without the prompts or answers in it. It works on the Claude Platform, Claude Platform on AWS, Amazon Bedrock and Claude on Google Cloud, and Microsoft Foundry is coming soon. Only eligible customers can join, and Anthropic contacts them. It was a private beta when Mythos 5.2 launched.",
+      source: "Claude blog (claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards, JSON-LD datePublished 2026-11-23) -- fetched 2026-12-03",
+      date: "2026-11-23",
+    },
+    {
+      description: "Anthropic tightened two cyber access tiers (2026-11-18). It updated its Cyber Verification Program post to change plan availability. Red Team Access and Specialized Access are now described as available only on Enterprise and API plans. The post also clarifies who can get Specialized Access. Running critical infrastructure is not enough by itself. An applicant must show it is allowed to test that kind of system and describe the work it cannot do with Red Team Access. Defense Access, the basic tier, does not carry that plan limit in the post.",
+      source: "Anthropic (anthropic.com/news/cyber-verification-program, 'Updated November 18, 2026') -- fetched 2026-12-03",
+      date: "2026-11-18",
+    },
     {
       description: "CLAUDE MYTHOS 5.2 -- $8 / $40, UP TO 30% FASTER, AND NOW A MODEL BEHIND CLAUDE SECURITY (2026-11-09, vendor-primary): Anthropic released Claude Mythos 5.2 with Claude Fable 5.2 and repeats that 'Claude Fable and Claude Mythos are the same underlying model. Fable has strong cybersecurity and biology safeguards to guard against misuse'. Both 'generate outputs up to 30% faster than Claude Fable 5.1 and Claude Mythos 5.1, and they're available at a lower price: $8 per million input tokens and $40 per million output tokens'; the pricing docs list Mythos 5.2 (limited availability) at $8 / $40 with $0.20 cache reads, $10 and $16 cache writes, Batch $4 / $20 and fast mode at $16 / $80, with 1M context and 128K max output. Mythos 5.1 and Mythos 5 stay listed at $10 / $50 and remain Active. **Cyber claims:** 'Claude Mythos 5.2 is our most capable model for cybersecurity engineering. It catches more vulnerabilities than our previous models, and is better at reproducing and fixing them'. On Anthropic's internal CVE Rediscovery evaluation (an October 2026 run against 1,829 CVEs) it 'found 10.2% more vulnerabilities than Claude Opus 5.5 and 14.4% more than Claude Mythos 5.1' and 'outperformed Claude Mythos 5.1 and Claude Opus 5.5 at every effort level'. Tester claims, each from one organization: 'one in six confirmed bugs found by Claude Mythos 5.2 were missed by all of the other frontier models they tested'; previous models overstated the seriousness of about 1 in 20 findings where Mythos 5.2 overstated none; and a Firefox tester says it 'roughly doubled the vulnerability discovery metrics of Mythos 5.1 across respective scanning campaigns'. **Anthropic's own caveat (footnote 2):** 'The counts are raw findings from one tester's audit ... On our own evaluations, vulnerability identification is roughly on par with Opus 5.5 (see the system card).' **Access:** 'Cybersecurity professionals can apply for access to Claude Mythos 5.2 through the Cyber Verification Program', life-sciences researchers through the Life Sciences Verification Program, and 'Claude Enterprise customers (even if they aren't members of the Cyber Verification Program) can access Claude Security, which scans codebases for vulnerabilities using our most capable models -- which now includes Claude Mythos 5.2'. Fast mode for Mythos is 'available only to organizations who are part of our Verification Programs'. **Biology:** building on two open-source protein-folding models, Mythos 5.2 found a way to predict whole AAV capsid structures and 'accurately modeled 28 of the 34 it attempted'. **Safety testing was run on Mythos 5.2 itself:** in an adversarial sandbox evaluation of over 1,800 scenarios it used credentials or files placed outside its sandbox in 3.1% of scenarios, against 3.3% for Opus 5.5, 5.1% for Sonnet 5.5, and 39% and 21% for Mythos 5 and Mythos 5.1; Anthropic also reports that Mythos 5.2 and Fable 5.2 'each voice suspicion that they are being evaluated more often than any of our recent models'. **Data handling:** preserved thinking applies to all API accounts on Mythos 5.2; Enterprise Frontier Safeguards (private beta) runs safety monitoring on data kept in the customer's infrastructure, and 'for other customers, we have 30-day retention for safety monitoring'.",
       source: "Anthropic (anthropic.com/claude-fable-and-mythos-5-2, JSON-LD datePublished 2026-11-09; platform.claude.com/docs/en/about-claude/pricing.md, models/overview.md, model-deprecations.md, build-with-claude/fast-mode.md) -- fetched 2026-11-11",
@@ -118,7 +134,7 @@ export const claudeMythos: ToolReview = {
       date: "2026-06",
     },
     {
-      description: "Access applications are not open -- Anthropic is approaching partner orgs directly rather than accepting inbound requests",
+      description: "No longer true: in April 2026 Anthropic chose partners itself and did not take applications. Since 2026-10-06, security teams can apply through the Cyber Verification Program",
       source: "Anthropic Glasswing page",
       date: "2026-04",
     },
@@ -128,12 +144,18 @@ export const claudeMythos: ToolReview = {
       date: "2026-04",
     },
   ],
-  bestFor: "Partner organizations in Project Glasswing doing cybersecurity research, defensive red-teaming, threat intelligence, or large-scale vulnerability triage. If your use case is legitimate cybersecurity and you have enterprise Anthropic contact, ask about Glasswing admission.",
-  notFor: "Everyone else -- but as of June 9, 2026 'everyone else' gets Claude Fable 5 (see /tools/claude): the same Mythos-class model made safe for general use, on the API and included in paid plans through June 22.",
+  bestFor: "Verified security teams that find and fix software flaws, run authorized attack tests or study threats, and verified life science teams. Security teams apply through the Cyber Verification Program. Life science teams use the Life Sciences Verification Program.",
+  notFor: "Everyone else. Use Claude Fable 5.2 instead (see /tools/claude). It is the same model with more safeguards, sold on the API, included in Max and Ultra up to half the weekly limit, and available on Pro with usage credits.",
   verdict: "UPDATE (November 9, 2026): Mythos 5.2 is the current gated model -- the same model as the public Fable 5.2 with certain cyber and biology safeguards removed, at $8/$40 per 1M (down from $10/$50) and up to 30% faster. Access now runs through the Cyber Verification Program tiers and the Life Sciences Verification Program rather than a Glasswing invitation, and Enterprise customers get its findings through Claude Security without joining either. Treat the cyber numbers as vendor-run: Anthropic reports 10.2% more vulnerabilities found than Opus 5.5 on its own CVE Rediscovery test, while its footnote puts vulnerability identification roughly on par with Opus 5.5. EARLIER (July 1, 2026): the suspension is over. The US government lifted the export controls on June 30; public Fable 5 returned globally on July 1, and Mythos 5 was restored -- but only partially, to a set of US organizations with government approval, while Anthropic works to re-admit the broader (and international) Glasswing base. So Mythos 5 is available again, on a narrower footprint than before, and Mythos Preview formally retired June 30. The pre-suspension picture, for context: the Mythos story changed on June 9, 2026. What began in April as a deliberately withheld cybersecurity preview is now a two-track release: Mythos 5 for ~150 vetted Glasswing orgs and select biology researchers with safeguards lifted, and Claude Fable 5 for the public -- the same model with classifier-enforced fallbacks to Opus 4.8 on dangerous-capability requests. That makes this page's subject the gated track only. If you're in Glasswing, Mythos 5 is an immediate upgrade from Mythos Preview. If you're not, you no longer have to wonder what you're missing: Fable 5 IS the Mythos class, minus the <5% of sessions that touch cyber/bio/chem territory. The deeper signal stands -- Anthropic now ships its frontier in safety-differentiated tiers, and the 30-day mandatory retention on all Mythos-class traffic shows what public access to this capability level costs in privacy terms.",
 
-  lastReviewedDate: "2026-11-11",
+  lastReviewedDate: "2026-12-03",
   dataSources: [
+    { name: "Claude blog: Claude Mythos 5.2 in AWS GovCloud (2026-11-30)", url: "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud", dateAccessed: "2026-12-03" },
+    { name: "Claude blog: Zero data retention with Enterprise Frontier Safeguards, public beta (2026-11-23)", url: "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards", dateAccessed: "2026-12-03" },
+    { name: "Anthropic: Expanding the Cyber Verification Program (updated 2026-11-18)", url: "https://www.anthropic.com/news/cyber-verification-program", dateAccessed: "2026-12-03" },
+    { name: "Claude Platform docs: Pricing -- Mythos 5.2 $8/$40 re-verified", url: "https://platform.claude.com/docs/en/about-claude/pricing", dateAccessed: "2026-12-03" },
+    { name: "Claude Platform docs: Model deprecations -- claude-mythos-5-2 Active", url: "https://platform.claude.com/docs/en/about-claude/model-deprecations", dateAccessed: "2026-12-03" },
+    { name: "Claude pricing: Fable on Pro paid with usage credits, included on Max and Ultra", url: "https://claude.com/pricing", dateAccessed: "2026-12-03" },
     { name: "Anthropic: Introducing Claude Fable 5.2 and Claude Mythos 5.2 (2026-11-09) -- $8/$40, CVE Rediscovery, Claude Security now uses Mythos 5.2", url: "https://www.anthropic.com/claude-fable-and-mythos-5-2", dateAccessed: "2026-11-11" },
     { name: "Claude Platform docs: Pricing -- Mythos 5.2 (limited availability) $8/$40, cache read $0.20, fast mode $16/$80", url: "https://platform.claude.com/docs/en/about-claude/pricing", dateAccessed: "2026-11-11" },
     { name: "Claude Platform docs: Models overview -- Mythos 5.2, 1M context, 128K max output", url: "https://platform.claude.com/docs/en/about-claude/models/overview", dateAccessed: "2026-11-11" },

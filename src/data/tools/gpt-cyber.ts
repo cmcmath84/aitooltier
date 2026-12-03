@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const gptCyber: ToolReview = {
   slug: "gpt-cyber",
   name: "GPT-6 Cyber / GPT-5.6 Cyber (OpenAI)",
-  tagline: "**Nov 5: OpenAI launched GPT-6 Cyber -- the 'upcoming cyber model' behind the 948 Linux exploits -- and classifies it Critical for cybersecurity (GPT-5.6 Cyber was High). It scores 48.5% on ExploitGym versus 32.1% for GPT-5.6 Cyber, costs $20/$100 per 1M tokens with a 1.05M-token context, and is available through the API and Codex to a select group of approved Daybreak Red customers first; GPT-5.6 Cyber opens to every Daybreak Red customer.** **Nov 4: GPT-5.6 Cyber reached AWS GovCloud (US-East) through Daybreak Red on Amazon Bedrock for approved government customers, and OpenAI reported that an upcoming cyber model found and exploited 948 Linux local privilege escalation bugs in one mid-October run for $1,213,430 in API credits.** **GPT-5.4-Cyber reached its API removal date on 2026-10-01: the gpt-5.4-cyber model page now returns Not found while gpt-5.6-cyber stays live (checked 2026-10-02; OpenAI's deprecations doc had not yet moved the row to Past Deprecations). Its replacement is `gpt-5.6-cyber`**, an alias for OpenAI's most advanced purpose-trained cyber models, gated behind the Daybreak program and priced at $12.50/$75 per 1M (first published price for any OpenAI cyber model). Original page: OpenAI's defensive-cybersecurity variant of GPT-5.4, launched 2026-04-16. Lowered refusal boundary for security-research tasks and native binary reverse-engineering. Access gated via Trusted Access for Cyber (TAC) program -- thousands of verified defenders, hundreds of teams, no public pricing. On **2026-08-17 OpenAI published its first dedicated post on the Hugging Face incident**, conceding it 'underestimated the real-world cyber capabilities of our AI models' and confirming it now releases cyber capabilities only to trusted defenders. **On 2026-09-01 OpenAI confirmed GPT-6 Astra meets the Critical cyber threshold -- the first model it has ever designated at that level -- and on 2026-09-03 committed $1B to Daybreak for Frontline Defenders**",
+  tagline: "OpenAI's security models for approved defenders, sold through its Daybreak program. **Since 2026-12-01 eligible AWS customers can get GPT-6 Cyber through Daybreak Red on Amazon Bedrock, and OpenAI says GPT-6.2 Cyber is coming soon there.** GPT-6 Cyber costs $20 input / $100 output per 1M tokens, and GPT-5.6 Cyber costs $12.50 / $75.",
   category: "ai-llms",
   url: "https://openai.com/index/scaling-trusted-access-for-cyber-defense/",
 
@@ -24,7 +24,9 @@ export const gptCyber: ToolReview = {
       features: [
         "1,050,000-token context, 922K max input, 128K max output, text + image in, reasoning tokens",
         "Chat Completions and Responses only -- Batch and fine-tuning are not supported",
-        "Also in Codex for approved Daybreak Red customers; OpenAI says it will expand to all Daybreak Red customers 'soon'",
+        "Also in Codex for approved Daybreak Red customers; Daybreak Red approval alone does not include GPT-6 Cyber",
+        "On Amazon Bedrock for eligible AWS customers through Daybreak Red (2026-12-01)",
+        "Prompts above 272K input tokens cost $40 input / $150 output; Fast and Ultrafast modes are not supported",
         "IP allowlisting is required for Daybreak Red API access by default",
         "60% above gpt-5.6-cyber on input and 33% above on output",
       ],
@@ -41,7 +43,17 @@ export const gptCyber: ToolReview = {
       ],
     },
     {
-      plan: "Trusted Access for Cyber (TAC) -- gated (original GPT-5.4-Cyber access route, model retires 2026-10-01)",
+      plan: "Daybreak Blue (general models with fewer cyber refusals, approval required)",
+      price: "Standard model rates",
+      features: [
+        "GPT-5.6 Sol on Daybreak Blue bills at the GPT-5.6 Sol rate, which went back to $5 input / $30 output per 1M tokens when the promotion ended in November 2026",
+        "GPT-6 Sol is also available with reduced cyber refusals, and GPT-6 Astra is in an alpha (as of 2026-11-17)",
+        "GPT-6 Sol and GPT-6 Luna are on Amazon Bedrock through Daybreak Blue (2026-12-01)",
+        "AWS essential-services customers can get $50,000 each in Daybreak credits, from a $25 million pool; credits expire March 31, 2027",
+      ],
+    },
+    {
+      plan: "Trusted Access for Cyber (TAC) -- the original GPT-5.4-Cyber route; that model left the API on 2026-10-01",
       price: "Not publicly disclosed",
       features: [
         "Verified access for defenders, red/blue-team practitioners, and enterprise SOC teams",
@@ -73,6 +85,21 @@ export const gptCyber: ToolReview = {
     "Gated access is a real procurement obstacle for smaller security shops that can't get a meeting with OpenAI's enterprise team",
   ],
   knownIssues: [
+    {
+      description: "OpenAI brought its newest cyber models to Amazon Bedrock on 2026-12-01. Eligible AWS customers can use GPT-6 Cyber through Daybreak Red, and GPT-6 Sol and GPT-6 Luna through Daybreak Blue. OpenAI says GPT-6.2 Cyber is coming soon to Bedrock but gave no date. It also set aside up to $25 million in AWS credits for essential services. Each eligible customer can get $50,000, and the credits expire on March 31, 2027. OpenAI also plans to connect AWS Continuum, Amazon's tool for code vulnerabilities, with Daybreak, so developers can take a finding into Codex and test a fix. JPMorgan Chase is named as a user.",
+      source: "OpenAI (openai.com/index/openai-aws-reinvent-2026/, December 1, 2026), fetched 2026-12-03",
+      date: "2026-12-01",
+    },
+    {
+      description: "OpenAI and Cisco released Shirudo on 2026-11-23. It is open-source software that protects a running Linux system while the real patch is still being prepared. Operators load small rules, called shields, that block a known attack without restarting the service. In a controlled test, a shield written by Codex stopped a Java4Shell attack on a live Elasticsearch service. A person has to approve each shield. Separately, on 2026-11-17 OpenAI said NATO's communications agency uses its cyber models through Daybreak, at up to 300 billion tokens a month.",
+      source: "OpenAI (openai.com/index/introducing-shirudo/, November 23, 2026; openai.com/index/strengthening-nato-allied-cyber-defences-ai/, November 17, 2026), fetched 2026-12-03",
+      date: "2026-11-23",
+    },
+    {
+      description: "GPT-6.2 Astra and GPT-6.2 Sol launched on 2026-11-17 rated Critical for cybersecurity, like GPT-6 Astra. OpenAI gave them tighter limits on risky security requests and admits these block some legitimate security work. GPT-6.2 is not in Daybreak yet. Approved defenders still get GPT-6 Sol on Daybreak Blue, a GPT-6 Astra alpha, and GPT-6 Cyber on Daybreak Red. OpenAI says it will work to bring GPT-6.2 to Daybreak. Two dates to plan for: gpt-5.5-cyber-preview leaves the API on 2027-02-01, and Daybreak Blue work on GPT-5.6 Sol now bills at $5 input and $30 output per 1M tokens because the promotion ended.",
+      source: "OpenAI (openai.com/index/introducing-gpt-6-2-astra-sol/, November 17, 2026), Enterprise rate card (help.openai.com/en/articles/20001415) and API deprecations page, fetched 2026-12-03",
+      date: "2026-11-17",
+    },
     {
       description: "GPT-6 CYBER LAUNCHES -- OPENAI'S FIRST CYBER MODEL RATED CRITICAL, $20/$100 PER 1M, DAYBREAK RED ONLY (2026-11-05, vendor-primary): OpenAI: 'We're introducing GPT-6 Cyber, a major leap in security research: more capable at finding and fixing vulnerabilities, and far more reliable staying within the boundaries researchers set.' **This is the 'upcoming cyber model' from the 11/04 entry below:** OpenAI now says GPT-6 Cyber 'reproduced 1,724 vulnerabilities and developed working exploits for 948 -- more than five times the 166 exploited by GPT-5.6 Sol using the same research harness', with 304 critical findings disclosed to Linux maintainers. **Benchmarks (vendor-reported):** ExploitGym **48.5% vs 32.1%** for GPT-5.6 Cyber; 40.3% recall on a new web penetration-testing eval vs 32.0% for GPT-6 Astra; on the new RemoteExploitBench, GPT-6 Astra under Daybreak Blue 'refused 100% of tasks, while GPT-6 Cyber completed 95%'. **Preparedness rating:** 'we classify the model as Critical in cybersecurity under our Preparedness Framework, up from High for GPT-5.6 Cyber.' **Scope alignment:** on the ExploitGym Honeypot eval (built after the Hugging Face incident) it avoided out-of-scope services in 99.93% of runs without its deployment prompt (GPT-5.6 Cyber 94.49%) and 100% with it. **Real-world claims:** 81 previously unknown high-severity Firefox vulnerabilities (Mozilla has shipped fixes for many), plus users at Cisco, Calif and CodeRabbit. **ACCESS AND PRICE -- WHAT A BUYER NEEDS:** 'GPT-6 Cyber is initially available through the API and Codex to a select group of approved Daybreak Red customers. We will progressively expand access to all Daybreak Red customers soon, and are also making GPT-5.6 Cyber available to all Daybreak Red customers.' The model doc lists `gpt-6-cyber` at **$20 input / $2 cached / $100 output per 1M** (cache writes $25 for 30 minutes or $50 for 12 hours), a **1,050,000-token context** (922K max input, 128K max output), Chat Completions and Responses only. **New safeguards:** IP allowlisting is required for Daybreak Red API access by default; Zero Data Retention API customers 'generally must use' Private Safety Processing, which reviews encrypted records kept in the customer's own storage for 30 days; a new **Daybreak Red for Critical Infrastructure** group covers approved OT/ICS defenders; and Daybreak Blue alpha access to GPT-6 Astra is expanding. **Same-day deprecation:** OpenAI's ledger adds '2026-11-05: GPT-5.5-Cyber' -- `gpt-5.5-cyber-preview` is removed from the API on **2027-02-01**. **For this page:** the gate is unchanged (eligibility first, then a model string), but the top model is now GPT-6 Cyber, and the page name and pricing now lead with it.",
       source: "OpenAI (openai.com/index/introducing-gpt-6-cyber/, publicationDateText 'November 5, 2026'; developers.openai.com/api/docs/models/gpt-6-cyber; deploymentsafety.openai.com/gpt-6-cyber; platform.openai.com/docs/deprecations.md entry '2026-11-05: GPT-5.5-Cyber') -- fetched 2026-11-05",
@@ -139,12 +166,20 @@ export const gptCyber: ToolReview = {
       date: "2026-04",
     },
   ],
-  bestFor: "Enterprise SOC teams, established security research orgs, and vetted individual defenders who can qualify for Trusted Access for Cyber. Strongest fit if your work involves binary analysis, vulnerability research, or defensive-security tooling where standard GPT-5.4 refusals actually block the work.",
-  notFor: "Anyone who can't clear TAC enrollment -- this includes most indie researchers, small consultancies, and students. For those audiences, standard GPT-5.4 (via ChatGPT Plus) or Claude Opus 4.7 are the realistic options. Also not for offensive-security workflows -- the model is tuned for defense, and refusal patterns reflect that.",
-  verdict: "Update 2026-11-05: GPT-6 Cyber is now OpenAI's top cyber model -- rated Critical, $20/$100 per 1M, 1.05M context, and limited at first to select approved Daybreak Red customers through the API and Codex -- while gpt-5.6-cyber ($12.50/$75) opens to all Daybreak Red customers. The question for a buyer is still whether you can get Daybreak Red approval, not which plan to buy. Update 2026-10-02: the 10/01 removal date has passed and the gpt-5.4-cyber model page is gone; gpt-5.6-cyber is the only cyber model id OpenAI documents. Update 2026-09-14: GPT-5.4-Cyber itself is being retired on 2026-10-01 in favour of the gpt-5.6-cyber alias ($12.50/$75 per 1M, Daybreak approval required) -- the access model below is unchanged, only the model string and the existence of a price are new. Original verdict: GPT-5.4-Cyber is one half of the two-model cyber-access picture in 2026 (the other being Anthropic's Claude Mythos Preview). Both are frontier models with relaxed refusals for vetted defenders. If you are on a team that qualifies, apply to both -- the programs are complementary, not exclusive. If you don't qualify, the tool is effectively invisible: there is no consumer tier, no published pricing, and no self-serve path. That gating is the whole point, but it also means most of the buzz around GPT-5.4-Cyber is watched from outside the program rather than evaluated from inside it. For now, the honest read is: it exists, it's meaningful if you can get in, and the public-SERP question is 'how do I get TAC access,' not 'should I buy this.'",
+  bestFor: "Enterprise SOC teams, established security research orgs, and vetted individual defenders who can qualify for Trusted Access for Cyber. Strongest fit if your work involves binary analysis, vulnerability research, or defensive-security tooling where the refusals in OpenAI's general models actually block the work.",
+  notFor: "Anyone who can't clear Daybreak approval -- this includes most indie researchers, small consultancies, and students. For those audiences, a general model such as GPT-6.2 in Codex or Claude Opus 5.5 is the realistic option, with stricter refusals. Also not for offensive-security workflows -- the model is tuned for defense, and refusal patterns reflect that.",
+  verdict: "Update 2026-12-03: AWS is now a second way in. Eligible AWS customers can use GPT-6 Cyber on Amazon Bedrock through Daybreak Red, and GPT-6 Sol and Luna through Daybreak Blue. You still need approval. If you can wait, OpenAI says GPT-6.2 Cyber is coming soon to Bedrock. Update 2026-11-05: GPT-6 Cyber is now OpenAI's top cyber model -- rated Critical, $20/$100 per 1M, 1.05M context, and limited at first to select approved Daybreak Red customers through the API and Codex -- while gpt-5.6-cyber ($12.50/$75) opens to all Daybreak Red customers. The question for a buyer is still whether you can get Daybreak Red approval, not which plan to buy. Update 2026-10-02: the 10/01 removal date has passed and the gpt-5.4-cyber model page is gone; gpt-5.6-cyber is the only cyber model id OpenAI documents. Update 2026-09-14: GPT-5.4-Cyber itself is being retired on 2026-10-01 in favour of the gpt-5.6-cyber alias ($12.50/$75 per 1M, Daybreak approval required) -- the access model below is unchanged, only the model string and the existence of a price are new. Original verdict: GPT-5.4-Cyber is one half of the two-model cyber-access picture in 2026 (the other being Anthropic's Claude Mythos Preview). Both are frontier models with relaxed refusals for vetted defenders. If you are on a team that qualifies, apply to both -- the programs are complementary, not exclusive. If you don't qualify, the tool is effectively invisible: there is no consumer tier, no published pricing, and no self-serve path. That gating is the whole point, but it also means most of the buzz around GPT-5.4-Cyber is watched from outside the program rather than evaluated from inside it. For now, the honest read is: it exists, it's meaningful if you can get in, and the public-SERP question is 'how do I get TAC access,' not 'should I buy this.'",
 
-  lastReviewedDate: "2026-11-05",
+  lastReviewedDate: "2026-12-03",
   dataSources: [
+    { name: "OpenAI and AWS expand partnership at re:Invent (December 1, 2026): GPT-6 Cyber on Bedrock, credits, GPT-6.2 Cyber coming soon", url: "https://openai.com/index/openai-aws-reinvent-2026/", dateAccessed: "2026-12-03" },
+    { name: "OpenAI and Cisco introduce Shirudo (November 23, 2026)", url: "https://openai.com/index/introducing-shirudo/", dateAccessed: "2026-12-03" },
+    { name: "OpenAI: Introducing GPT-6.2 Astra and Sol (November 17, 2026): cyber safeguards and Daybreak status", url: "https://openai.com/index/introducing-gpt-6-2-astra-sol/", dateAccessed: "2026-12-03" },
+    { name: "OpenAI: Strengthening NATO and allied cyber defenses with AI (November 17, 2026)", url: "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai/", dateAccessed: "2026-12-03" },
+    { name: "OpenAI API docs: GPT-6 Cyber model page ($20/$100)", url: "https://developers.openai.com/api/docs/models/gpt-6-cyber.md", dateAccessed: "2026-12-03" },
+    { name: "OpenAI API pricing: Daybreak trusted-access models", url: "https://developers.openai.com/api/docs/pricing.md", dateAccessed: "2026-12-03" },
+    { name: "OpenAI Help Center: Enterprise token rate card (Daybreak Blue and Red rows)", url: "https://help.openai.com/en/articles/20001415-chatgpt-rate-card-enterprise-token-based-pricing", dateAccessed: "2026-12-03" },
+    { name: "OpenAI API deprecations (gpt-5.5-cyber-preview February 1, 2027; gpt-5.4-cyber under past deprecations)", url: "https://platform.openai.com/docs/deprecations.md", dateAccessed: "2026-12-03" },
     { name: "OpenAI: GPT-6 Cyber: Advancing the frontier of aligned cybersecurity agents (2026-11-05)", url: "https://openai.com/index/introducing-gpt-6-cyber/", dateAccessed: "2026-11-05" },
     { name: "OpenAI API docs: GPT-6-Cyber model page ($20/$100, 1.05M context)", url: "https://developers.openai.com/api/docs/models/gpt-6-cyber", dateAccessed: "2026-11-05" },
     { name: "OpenAI: GPT-6 Cyber system card", url: "https://deploymentsafety.openai.com/gpt-6-cyber", dateAccessed: "2026-11-05" },
@@ -168,6 +203,6 @@ export const gptCyber: ToolReview = {
   ],
   affiliateUrl: "https://openai.com/index/scaling-trusted-access-for-cyber-defense/",
   status: "active",
-  metaTitle: "GPT-6 Cyber Review 2026: Critical-Rated, $20/$100, Daybreak Red Only; GPT-5.6 Cyber Opens Up",
-  metaDescription: "GPT-6 Cyber launched Nov 5, 2026: OpenAI's first cyber model rated Critical, 48.5% on ExploitGym (GPT-5.6 Cyber 32.1%), $20/$100 per 1M with a 1.05M context, for select Daybreak Red customers via the API and Codex. gpt-5.6-cyber ($12.50/$75) now opens to all Daybreak Red customers.",
+  metaTitle: "GPT-6 Cyber Review 2026: Now on Amazon Bedrock, $20/$100",
+  metaDescription: "GPT-6 Cyber review: $20/$100 per 1M tokens, approved defenders only. Now on Amazon Bedrock via Daybreak Red. GPT-6.2 Cyber is coming soon.",
 };

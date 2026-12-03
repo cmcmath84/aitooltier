@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const perplexityComputer: ToolReview = {
   slug: "perplexity-computer",
   name: "Perplexity Computer",
-  tagline: "**Nov 4: teammates launched for Perplexity Max on the web (iOS soon) -- long-running personal agents inside Computer that own ongoing projects, remember goals and past runs, coordinate Computer sessions and other teammates, and take requests in Slack.** **Since 2026-10-20 Computer can run fully local on Mac (Pro, Max and Enterprise; 36 GB or more recommended) on Qwen 3.6 or PPLX Pro, a post-trained Qwen, and through Valarian it deploys inside institutions' own servers, including air-gapped networks.** **On 2026-10-15 Perplexity open-sourced SPACE, the in-house VM sandbox that has run every Computer session since July (millions of sandbox creations a day), with Akamai, Crusoe and CoreWeave offering it to their customers.** Perplexity's general-purpose digital worker -- operates real software like you do, runs for hours or months, **and since 2026-09-29 runs on its own: Automations replace Scheduled Tasks with schedule- or event-triggered agents (Slack, Gmail, Outlook, Linear, GitHub) that remember prior runs and can flag missed deadlines, with per-action review gates and admin-scoped connector permissions.** and since 2026-09-21 is documented as served by GLM 5.2 rather than a frontier council: Perplexity disclosed that Computer sessions run on Z.ai's open-weight GLM 5.2, post-trained on real user sessions, with the trained checkpoint offered as a model option (21.2% fewer live tool-call failures). **Portable Computer** runs the whole thing on your own hardware -- NVIDIA RTX since 8/25, Windows since 9/14, AMD Ryzen AI Max since 9/24 -- on PPLX 27B or Qwen 3.8 27B with 24 GB of GPU memory, and local inference does not consume Computer credits. Included on Pro ($20) since 5/07, not only Max ($200).",
+  tagline: "**Perplexity Computer is an AI agent that does tasks on a computer for you, and since 2026-11-25 paid Pro plans include some use each week.** The included use runs on the Light setting, and higher settings need credits. Max users also get teammates they can call by phone and Multiagent, which puts up to 16 agents on one job.",
   category: "ai-personal-agents",
   url: "https://www.perplexity.ai/hub/blog/introducing-perplexity-computer",
 
@@ -22,7 +22,9 @@ export const perplexityComputer: ToolReview = {
       price: "$20",
       period: "month",
       features: [
-        "Now includes Personal Computer on the Mac app (expanded from Max-only on 2026-05-07)",
+        "Computer use every week since 2026-11-25, on the Light setting. Higher settings need credits",
+        "The week starts with your first task and resets seven days later. Unused use does not carry over",
+        "Works in the Mac, Windows and mobile apps, and through the browser extension",
         "Deep Research",
         "Comet browser (Mac, Windows, iOS, Android)",
       ],
@@ -32,8 +34,9 @@ export const perplexityComputer: ToolReview = {
       price: "$200",
       period: "month",
       features: [
-        "Perplexity Computer access",
-        "Model Council (Opus 4.6, GPT-5.2, Gemini, Grok, Veo 3.1)",
+        "35,000 bonus credits and 10,000 credits a month for Computer",
+        "Multiagent: up to 16 agents on different models work on one job",
+        "Teammates on web, Mac, iOS and Android, with voice calls",
         "Unlimited Deep Research",
         "Advanced Comet browser",
         "Long-running workflows (hours to months)",
@@ -52,18 +55,28 @@ export const perplexityComputer: ToolReview = {
   ],
 
   pros: [
-    "Best-in-class model routing -- it uses Opus 4.6 for reasoning, Gemini for deep research, GPT-5.2 for long-context recall, Grok for speed, Veo 3.1 for video -- no single open-source agent gets this",
+    "You choose how hard it works. Light uses GPT-6.2 Sol and High uses GPT-6.2 Astra, and a Custom setting lets you pick Gemini 4 Carbon or Claude Fable 5.2",
     "Truly long-running -- workflows can run for hours or months across restarts, which is the feature that separates 'agent' from 'chatbot with tools' in 2026",
     "Zero infrastructure, zero sandboxing to configure -- the Max subscription replaces what would otherwise be a weekend of OpenClaw setup plus a VPS bill",
     "Operates real applications through a browser/desktop layer, not just API calls, so it handles web apps that OpenAI-style tool use cannot reach",
   ],
   cons: [
-    "Personal Computer is on the $20 Pro tier since 2026-05-07, but the full long-running product and highest limits still sit on the $200 Max tier -- and cloud sessions burn Computer credits, which is why Perplexity keeps pushing Portable Computer (local inference is credit-free but needs a 24 GB GPU for Portable Computer, or a Mac with 36 GB or more recommended for local Computer on Mac since 2026-10-20)",
+    "Pro includes only Light-setting use each week, and the best features sit on the $200 Max plan. Running models on your own machine uses no credits, but Portable Computer needs a 24 GB GPU and local Mac use works best with 36 GB of memory or more",
     "Closed-source and fully hosted -- your data, your workflows, your credentials live on Perplexity's infrastructure with no self-hosted escape hatch",
     "Sibling product Comet has a documented prompt-injection-to-phishing exploit (March 2026) -- Computer uses the same agentic infrastructure, treat it as an active security surface",
-    "Perplexity disclosed on 2026-09-21 that Computer sessions are served by GLM 5.2 post-trained on user sessions -- an open-weight Chinese model rather than the frontier Opus/GPT council the launch marketing implied; capable, but not what the Model Council pitch suggested, and per-task routing is a black box either way",
+    "Perplexity changes the models behind Computer often. In September 2026 it said sessions ran on GLM 5.2, and in November it moved the Light and High settings to GPT-6.2 models. You can check the setting, but you cannot see every helper model it uses",
   ],
   knownIssues: [
+    {
+      description: "Paid Pro plans now include weekly Computer use (2026-11-25). A meter in the app shows how much you have left and when it resets. The week starts with your first task, and unused use does not carry over. Included use runs on the Light setting only. Other settings need credits and use up the weekly amount faster. When the amount runs out, Computer spends your credits next. If you have none and auto-refill is off, the task stops. Max, Enterprise and promotional Pro plans keep their old benefits.",
+      source: "Perplexity (perplexity.ai/hub/blog/perplexity-pro-now-includes-weekly-computer-usage, hub index date Nov 25, 2026) -- fetched 2026-12-03",
+      date: "2026-11-25",
+    },
+    {
+      description: "Multiagent, phone calls and a browser extension (2026-11-24). Multiagent is a new setting above Ultra. A lead agent splits a big job across up to 16 agents that run on different models. It is for Max and Enterprise Max. Max users can call teammates from iOS, Android and CarPlay, and manage them in the Mac app. A new extension lets Computer work in Chrome, Edge or Brave with your signed-in sites. Brain can now write personal skills on its own. It is on by default for eligible US Max users. Light now runs GPT-6.2 Sol and High runs GPT-6.2 Astra.",
+      source: "Perplexity changelog (perplexity.ai/changelog/multiagent-teammates-on-mobile-and-chrome-extension, dated 11/24/26); hub blog: Work with teammates on mobile with voice mode (Nov 18, 2026) -- fetched 2026-12-03",
+      date: "2026-11-24",
+    },
     {
       description: "TEAMMATES -- LONG-RUNNING AGENTS THAT OWN ONGOING WORK, MAX ONLY AT LAUNCH (2026-11-04, vendor-primary): 'Today, we're launching teammates, personal agents that can take on that long-running work. They plan and coordinate projects, switch gears as priorities change, and present results for review.' Teammates 'work inside Computer with all of your tools and files', coordinate Computer sessions and other teammates, 'remember project goals, task history, and shared files across runs', monitor work and follow up without a fresh query, can be added to a Slack channel, and can hand work to each other. They build on Projects, skills, memory and automations. **Isolation:** 'Each teammate runs in a separate environment, with browser sessions separate from other teammates', saved credentials are encrypted, and you can take over the desktop. **Availability:** 'initially launching on the web and soon on iOS for Perplexity Max subscribers'; Free and Pro users must upgrade. No extra price beyond Max was stated.",
       source: "Perplexity (perplexity.ai/hub/blog/teammates-are-agents-for-complex-ongoing-work, dated Nov 4, 2026 on the hub index; rendered via Firecrawl) -- fetched 2026-11-05",
@@ -105,12 +118,16 @@ export const perplexityComputer: ToolReview = {
       date: "2026-03",
     },
   ],
-  bestFor: "Professionals and small teams who will burn $200/month worth of research, drafting, and multi-step workflow time -- consultants, researchers, analysts, founders. Especially strong if you want frontier models across text, video, and images in one agent without stitching APIs together. The right pick if infrastructure is a non-starter and quality ceiling matters more than cost.",
-  notFor: "Anyone price-sensitive (OpenClaw + Claude API is a fraction of the cost), anyone who needs data sovereignty (self-host Hermes instead), or anyone whose workflow doesn't actually need multi-model routing. Also wrong if you want a messaging-first UX -- Perplexity Computer lives in the browser, not in your Telegram.",
-  verdict: "Perplexity Computer is the most capable hosted personal agent in 2026 and it's not especially close on output quality -- routing frontier models by task is a genuine architectural advantage over single-model agents. It's also the most expensive option in this category by an order of magnitude, and it lives on infrastructure you don't control with an active prompt-injection exposure on the sibling product. Buy it if your time is worth more than $200/month and the quality difference will show up in your work. Skip it and run OpenClaw or Hermes with Claude API if you're cost-sensitive or security-paranoid -- you'll give up the Model Council but save $150+/month.",
+  bestFor: "People who do long research, drafting and multi-step work, such as consultants, analysts and founders. The $20 Pro plan is now a good way to try it. The $200 Max plan suits people who will use it every day.",
+  notFor: "People who need heavy agent use at a low price, because higher settings need credits. It is also a poor fit if your data must stay on your own systems, unless you run it locally or through Valarian. It works in the browser, in apps, by email and in Slack, but not in chat apps such as Telegram.",
+  verdict: "Perplexity Computer is one of the most capable hosted personal agents in 2026. It got easier to try in November, when paid Pro plans started to include some use each week. Heavy users still need credits or the $200 Max plan. The main worries are cost, and the risk that a web page tricks the agent with hidden instructions. Try it on Pro first. Choose OpenClaw or Hermes with your own API key if you want lower cost or more control.",
 
-  lastReviewedDate: "2026-11-05",
+  lastReviewedDate: "2026-12-03",
   dataSources: [
+    { name: "Perplexity: Pro now includes weekly Computer usage (2026-11-25)", url: "https://www.perplexity.ai/hub/blog/perplexity-pro-now-includes-weekly-computer-usage", dateAccessed: "2026-12-03" },
+    { name: "Perplexity changelog: Multiagent, teammates on mobile, Chrome extension (11/24/26)", url: "https://www.perplexity.ai/changelog/multiagent-teammates-on-mobile-and-chrome-extension", dateAccessed: "2026-12-03" },
+    { name: "Perplexity: Work with teammates on mobile with voice mode (2026-11-18)", url: "https://www.perplexity.ai/hub/blog/work-with-teammates-on-mobile-with-voice-mode", dateAccessed: "2026-12-03" },
+    { name: "Perplexity pricing page", url: "https://www.perplexity.ai/hub/pricing", dateAccessed: "2026-12-03" },
     { name: "Perplexity: Teammates are agents for complex, ongoing work (2026-11-04)", url: "https://www.perplexity.ai/hub/blog/teammates-are-agents-for-complex-ongoing-work", dateAccessed: "2026-11-05" },
     { name: "Perplexity: Computer now runs fully local on Mac (2026-10-20)", url: "https://www.perplexity.ai/hub/blog/perplexity-computer-now-runs-fully-local-on-mac", dateAccessed: "2026-10-29" },
     { name: "Perplexity: Computer on enterprise infrastructure with Valarian (2026-10-20)", url: "https://www.perplexity.ai/hub/blog/perplexity-brings-computer-to-enterprise-infrastructure-with-valarian", dateAccessed: "2026-10-29" },
@@ -129,7 +146,7 @@ export const perplexityComputer: ToolReview = {
   ],
   affiliateUrl: "https://www.perplexity.ai/",
   status: "active",
-  poweredBy: "GLM 5.2 (Z.ai), post-trained by Perplexity on real sessions, for cloud Computer sessions (disclosed 2026-09-21); PPLX 27B or Qwen 3.8 27B locally in Portable Computer (named 2026-09-24); launch-era Model Council routing (Opus, GPT, Gemini, Grok, Veo) is historical",
-  metaTitle: "Perplexity Computer Review 2026: Fully Local on Mac, Air-Gapped via Valarian, Automations",
-  metaDescription: "Perplexity Computer review. Automations (Sept 29, 2026) turn Computer into a standing agent triggered by a schedule or by events in Slack, Gmail, Outlook, Linear or GitHub, with memory across runs and review gates, replacing Scheduled Tasks. Perplexity disclosed (Sept 21) that Computer runs on GLM 5.2 post-trained on real sessions. Portable Computer runs it locally on NVIDIA RTX or AMD Ryzen AI Max with no credit spend. Personal Computer on the $20 Pro tier since May.",
+  poweredBy: "GPT-6.2 Sol on the Light setting and GPT-6.2 Astra on High (since 2026-11-24); other frontier models in the Custom setting; PPLX 27B or Qwen 3.8 27B in Portable Computer; GLM 5.2 served sessions as of 2026-09-21",
+  metaTitle: "Perplexity Computer Review 2026: Now in the Pro Plan",
+  metaDescription: "Perplexity Computer review: paid Pro plans include weekly use since Nov 25, 2026. Multiagent, teammates by phone, the Chrome extension and what Max adds.",
 };

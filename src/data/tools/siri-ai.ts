@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const siriAi: ToolReview = {
   slug: "siri-ai",
   name: "Siri AI (Apple)",
-  tagline: "**Shipped: Siri AI began rolling out on 2026-09-14 with iOS 27, iPadOS 27, macOS 27, watchOS 27 and visionOS 27 -- still labelled a beta by Apple, free with daily usage limits, and Apple says expanded access will be available for a fee in the future (no price given). The 27.2 updates on 2026-10-26 added French, Japanese, Korean, Portuguese and Spanish.** Apple's ground-up Siri rebuild, unveiled at WWDC 2026 (June 8) -- conversational, on-screen aware, searches your personal data across apps, gets its own app with synced history. Built on Apple Foundation Models custom-built in collaboration with Google and its Gemini models. Still not in the EU on iPhone, iPad or Apple Watch, and not in China.",
+  tagline: "**Shipped: Siri AI began rolling out on 2026-09-14 with iOS 27, iPadOS 27, macOS 27, watchOS 27 and visionOS 27 -- still labelled a beta by Apple, free with daily usage limits, and Apple says expanded access will be available for a fee in the future (no price given). The 27.2 updates on 2026-10-26 added French, Japanese, Korean, Portuguese and Spanish, and on 2026-11-30 Apple signed news publishers including the AP, BBC and CNN to feed Siri AI answers.** Apple's ground-up Siri rebuild, unveiled at WWDC 2026 (June 8) -- conversational, on-screen aware, searches your personal data across apps, gets its own app with synced history. Built on Apple Foundation Models custom-built in collaboration with Google and its Gemini models. Still not in the EU on iPhone, iPad or Apple Watch, and not in China.",
   category: "ai-chatbots",
   url: "https://www.apple.com/apple-intelligence/",
 
@@ -34,12 +34,13 @@ export const siriAi: ToolReview = {
       price: "Not announced",
       features: [
         "Apple's launch-day and 27.2 footnotes both say expanded access to the usage-limited server-side features 'will be available for a fee in the future'",
-        "No price, plan name or date on any Apple page as of 2026-11-12",
+        "No price, plan name or date on any Apple page we checked as of 2026-12-03",
       ],
     },
   ],
 
   pros: [
+    "Answers now draw on reporting from partner publishers such as the AP, BBC, CNN and The Washington Post, with links to sources (announced 2026-11-30)",
     "Deep system integration no third-party assistant can match -- on-screen awareness, personal-context search across Messages/Mail/Photos, and system-wide actions on ~2 billion Apple devices",
     "Free with the OS -- no $20/mo subscription to get a frontier-class assistant on your phone (within Apple's unpublished daily usage limits)",
     "Apple Foundation Models were custom-built in collaboration with Google and its Gemini models (Apple repeated this wording at the 2026-09-14 launch; the ~$1B/yr figure is press-reported), a massive capability jump over the old Siri stack",
@@ -48,16 +49,21 @@ export const siriAi: ToolReview = {
     "Privacy posture carries over: on-device processing where possible, Private Cloud Compute for the rest",
   ],
   cons: [
-    "Still a beta two months after release -- Apple's 27.2 notes (2026-10-26) say Siri AI 'is available in beta', and Siri Recap and Live Rewind on Apple Watch are only due in beta in late 2026",
+    "Still a beta more than two months after release -- Apple's 2026-11-30 post says Siri AI 'is currently available in beta', and Siri Recap and Live Rewind on Apple Watch are only due in beta in late 2026",
     "Usage is capped: Siri AI is subject to daily limits Apple does not publish, and Apple has said expanded access will cost money later without naming a price",
-    "EU users are still excluded on iPhone, iPad and Apple Watch as of the 27.2 release (Mac and Vision Pro are not on Apple's exclusion list); China is excluded entirely while Apple works through regulatory requirements",
+    "EU users are still excluded on iPhone, iPad and Apple Watch as of Apple's 2026-11-30 post (Mac and Vision Pro are not on Apple's exclusion list); China is excluded entirely while Apple works through regulatory requirements",
     "Six languages so far (English plus French, Japanese, Korean, Portuguese, Spanish) -- German, Italian, Chinese and others that Apple Intelligence supports are not yet Siri AI languages",
     "Steep device floor: iPhone 15 Pro / iPhone 16+ or Apple Silicon -- a huge share of active iPhones won't qualify",
     "Apple's assistant track record demands skepticism -- the original 'smarter Siri' was announced at WWDC 2024 and slipped for two years before this rebuild",
   ],
   knownIssues: [
     {
-      description: "CURRENT STATE (as of 2026-11-12): the shipping releases are iOS / iPadOS / macOS / watchOS / visionOS 27.2.1 (2026-11-09 on Apple's developer releases feed), with 27.3 in developer beta since 2026-11-03. Apple's Apple Intelligence page still says 'Siri AI is available in English' in its banner and still carries a 'Coming in a future software update' section. Nothing on Apple's pages yet prices the paid expanded-access tier, lifts the EU restriction on iPhone / iPad / Apple Watch, or opens China",
+      description: "NEWS PUBLISHER DEALS (2026-11-30): Apple announced commercial partnerships that put reporting from named news publishers into **Siri AI** answers. The first group includes the Associated Press, The Atlantic, Axios, the BBC, CNN, Conde Nast, The Guardian, Hearst, the Los Angeles Times, The Washington Post and USA TODAY Co., with more to come. Answers link to the sources they used. Apple repeated the current limits in the same post: Siri AI is still in beta, works in six languages on the 27.2 updates or later, is unavailable in the EU on iPhone, iPad and Apple Watch, has daily usage limits, and will offer expanded access for a fee in the future with no price given. The shipping release is still 27.2.1; 27.3 reached its third developer beta on 2026-11-30",
+      source: "Apple newsroom (apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/), Apple Developer releases feed",
+      date: "2026-11-30",
+    },
+    {
+      description: "STATE AS OF 2026-11-12: the shipping releases are iOS / iPadOS / macOS / watchOS / visionOS 27.2.1 (2026-11-09 on Apple's developer releases feed), with 27.3 in developer beta since 2026-11-03. Apple's Apple Intelligence page still says 'Siri AI is available in English' in its banner and still carries a 'Coming in a future software update' section. Nothing on Apple's pages yet prices the paid expanded-access tier, lifts the EU restriction on iPhone / iPad / Apple Watch, or opens China",
       source: "Apple Developer releases feed (developer.apple.com/news/releases), apple.com/apple-intelligence",
       date: "2026-11-09",
     },
@@ -111,13 +117,14 @@ export const siriAi: ToolReview = {
   notFor: "EU iPhone, iPad and Apple Watch users, anyone in China, users under 13, older-device owners, heavy users who will hit the daily limits, or power users who want full control over model choice and parameters -- use ChatGPT, Claude, or Gemini apps directly instead.",
   verdict: "Apple finally did the Siri rebuild everyone has demanded since 2023 -- and did it by admitting it needed help, building its new foundation models in collaboration with Google's Gemini. The pitch is compelling: a frontier-class conversational assistant with on-screen awareness and personal-context search, free with the OS, plus an Extensions framework that lets you swap in Claude or Gemini as your system assistant. The catches: the device floor is steep, and the EU/China exclusions cut out two enormous markets. Update, November 2026: it shipped. Siri AI has been rolling out since 2026-09-14 with the OS 27 releases, gained five languages on 2026-10-26 and reached the new Apple TV 4K -- but Apple still calls it a beta, caps it with unpublished daily usage limits, and has said expanded access will be sold for a fee without naming a price. Our scores were set before release, on the announcement alone, and have not yet been re-tested against the shipping product.",
 
-  lastReviewedDate: "2026-11-12",
+  lastReviewedDate: "2026-12-03",
   dataSources: [
+    { name: "Apple newsroom: Apple partnerships expand access to news content in Siri AI responses (2026-11-30)", url: "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/", dateAccessed: "2026-12-03" },
     { name: "Apple newsroom: Siri AI, a profoundly more capable and personal assistant, is here (2026-09-14)", url: "https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/", dateAccessed: "2026-11-12" },
     { name: "Apple newsroom: Major updates for Apple's software platforms are now available (2026-09-14)", url: "https://www.apple.com/newsroom/2026/09/major-updates-for-apples-software-platforms-are-now-available/", dateAccessed: "2026-11-12" },
     { name: "Apple newsroom: Siri AI is available in more languages starting today (2026-10-26)", url: "https://www.apple.com/newsroom/2026/10/siri-ai-is-available-in-more-languages-starting-today/", dateAccessed: "2026-11-12" },
     { name: "Apple newsroom: Apple unveils the new Apple TV 4K, supercharged by Siri AI (2026-10-13)", url: "https://www.apple.com/newsroom/2026/10/apple-unveils-the-new-apple-tv-4k/", dateAccessed: "2026-11-12" },
-    { name: "Apple Support: Apple Intelligence Usage Terms (published 2026-09-09)", url: "https://support.apple.com/en-us/148587", dateAccessed: "2026-11-12" },
+    { name: "Apple Support: Apple Intelligence Usage Terms (published 2026-09-09)", url: "https://support.apple.com/en-us/148587", dateAccessed: "2026-12-03" },
     { name: "Apple: Apple Intelligence and Siri", url: "https://www.apple.com/apple-intelligence/", dateAccessed: "2026-11-12" },
     { name: "Apple Developer: Releases feed (27.2.1 on 2026-11-09, 27.3 beta on 2026-11-03)", url: "https://developer.apple.com/news/releases/rss/releases.rss", dateAccessed: "2026-11-12" },
     { name: "Apple Developer: Apple Intelligence (Foundation Models framework, Language Model protocol)", url: "https://developer.apple.com/apple-intelligence/", dateAccessed: "2026-11-12" },

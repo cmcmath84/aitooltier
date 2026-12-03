@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const hermesAgent: ToolReview = {
   slug: "hermes-agent",
   name: "Hermes Agent",
-  tagline: "**v0.23.0 'Hearth Release' (2026-11-05): the Desktop workspace now opens in a browser tab served by your own gateway, and one gateway owns every session across CLI, TUI, Desktop, bots and cron.** Nous Research's MIT-licensed self-improving agent -- persistent memory, auto-generated skills, a signed desktop app with guided onboarding and one-click local models (v0.22.0), and optional Nous Portal plans from $20/month",
+  tagline: "**The current release is v0.23.6 (Dec 1), the fifth small update in about two weeks, and the larger v0.24.0 is not out yet.** Hermes Agent is a free, open-source personal agent from Nous Research that remembers past work and writes its own reusable skills. It runs on your own computer or on optional Nous Portal plans from $20/month.",
   category: "ai-personal-agents",
   url: "https://hermes-agent.nousresearch.com/",
 
@@ -34,7 +34,7 @@ export const hermesAgent: ToolReview = {
       price: "$0 / $20 / $100 / $200",
       period: "month (Free / Plus / Super / Ultra)",
       features: [
-        "Free: $0, pay as you go, free models only",
+        "Free: $0, free models only; an eligible ChatGPT plan can cover supported models without a paid Nous plan (tools and Cloud hosting are charged separately)",
         "Plus $20/month, Super $100/month (5x Plus usage), Ultra $200/month (10x Plus usage)",
         "All paid tiers include usage in Hermes Agent, access to 200+ models, built-in tool use and one Cloud agent",
         "Cloud hosting: one agent up to 4 GB RAM / 25 GB disk (Plus), 4 GB / 100 GB (Super), 8 GB / 100 GB (Ultra)",
@@ -60,13 +60,18 @@ export const hermesAgent: ToolReview = {
     "Nous Research pedigree -- this team shipped Hermes 3 on Llama 3.1 and they know model behavior -- the agent reasons better than OpenClaw on ambiguous tasks in direct comparisons",
   ],
   cons: [
-    "Smaller community than OpenClaw (~263k vs ~394k GitHub stars as of 2026-11-12) -- the gap has narrowed a lot and the plugin catalog passed 1,050 entries in v0.23.0, but OpenClaw still has the larger third-party ecosystem",
+    "Smaller community than OpenClaw (about 268k vs 396k GitHub stars as of 2026-12-03) -- the gap has narrowed a lot and the plugin catalog passed 1,050 entries in v0.23.0, but OpenClaw still has the larger third-party ecosystem",
     "Natural-language cron, multi-backend sandboxing, gateways, profiles and subagents all add surface area -- the v0.22.0 desktop onboarding gets you chatting in minutes, but a real server deployment with sandboxing and messaging bots is still a weekend project",
     "Release pace is punishing -- five minor versions and roughly 25 patch tags between July and November 2026, each with upgrade notes (removed browser tools, renamed commands, Python 3.14 runtime, MSIX-only Windows desktop); v0.22.1 was built from the wrong commit and replaced a day later",
     "Self-improving memory is powerful but opaque -- debugging 'why did it do that?' gets harder as the skill library grows without good tooling to inspect it",
     "Best in class only if you drive it hard -- a casual user will never see the learning loop pay off and would get the same result from OpenClaw with less setup",
   ],
   knownIssues: [
+    {
+      description: "Hermes Agent shipped five patch releases in two weeks: v0.23.2 (November 16), v0.23.3 (November 19), v0.23.4 (November 23), v0.23.5 (November 27) and v0.23.6 (December 1). v0.23.6 changes some setups. Feishu, QQ Bot, DingTalk and Weixin chat connections are now plugins, and existing users get the plugin installed automatically. The ByteRover and RetainDB memory providers were removed. v0.23.4 added Gemini 4 Hydrogen, Neon and Carbon. v0.23.2 made helper agents survive a gateway crash. Nous says the full notes for all of these will come with v0.24.0, which was not out on December 3.",
+      source: "GitHub release notes (github.com/NousResearch/hermes-agent/releases, v0.23.2 to v0.23.6)",
+      date: "2026-12-01",
+    },
     {
       description: "RELEASE (2026-11-05, patch 2026-11-09): Hermes Agent v0.23.0 'The Hearth Release', then v0.23.1. Headlines: a **Webapp** that serves the full Desktop workspace from your own gateway in any browser (off by default; `webapp.enabled` or Web Access in Settings); **one gateway owns every conversation** -- CLI, TUI, Desktop, editors (ACP), messaging bots and cron now attach to a single per-machine gateway as clients instead of each running its own agent; inline images in the terminal; `/rewind` (Esc twice) to edit-and-resend or fork from an earlier message; Desktop keeps every local/SSH/remote gateway connected at once; Group Chats with lead-bot or automatic routing; `hermes plugins update` plus opt-in plugin auto-update; price tags and spend limits on paid MCP tools; pluggable subagent delegation. Plugin catalog grew 'from about 600 to over 1,050 entries' with a new Verified tier. **Upgrade notes:** the ten `browser_*` tools and agent-browser were removed (browser automation runs on `browser_exec` only); Desktop needs macOS 13+ and 64-bit Windows; `hermes mcp serve` is now `hermes mcp-serve`; Singularity, Camofox and the agent importers moved out of core into self-installing plugins; the silent default model moved from GLM-5.2 to GLM-5.3. **v0.23.1 (2026-11-09)** fixes a plugin-catalog bug: since the catalog site deploy on November 9 the published catalog exceeded the 2 MiB client cap, so every install silently fell back to its bundled catalog -- installs that stay on v0.23.0 or older keep falling back until they update",
       source: "GitHub release notes (github.com/NousResearch/hermes-agent/releases/tag/v0.23.0, .../tag/v0.23.1)",
@@ -112,8 +117,14 @@ export const hermesAgent: ToolReview = {
   notFor: "Someone who only wants a chat window. The v0.22.0 desktop app and guided onboarding removed most of the install pain, but Hermes still rewards depth: if you won't run it daily for a month, you won't see the self-improvement differential -- just use OpenClaw or a hosted agent.",
   verdict: "Hermes is the technically superior agent in the category -- better reasoning, better sandboxing, better delegation architecture, a real learning loop. Nous Research shipped the design most of the 'agent that grows with you' marketing was promising elsewhere. The tradeoff is complexity, a relentless release cadence and a smaller community. Since July 2026 the project has also become far easier to start with -- a signed desktop app, guided onboarding on a free trial model, one-click local models, and optional Nous Portal plans ($20-$200/month) that include a hosted Cloud agent -- so the old 'engineers only' caveat is weaker than it was. If you're the kind of person who enjoys tuning your own systems and will use an agent as an actual daily driver, this is the best open-source option in 2026. If you want viral momentum and plug-and-play skills, OpenClaw is the easier on-ramp. The honest read: Hermes for the engineer, OpenClaw for everyone else.",
 
-  lastReviewedDate: "2026-11-12",
+  lastReviewedDate: "2026-12-03",
   dataSources: [
+    { name: "Hermes Agent releases list incl. v0.23.2 - v0.23.6 bodies (GitHub API)", url: "https://api.github.com/repos/NousResearch/hermes-agent/releases?per_page=60", dateAccessed: "2026-12-03" },
+    { name: "GitHub API: NousResearch/hermes-agent repo stats (267,923 stars)", url: "https://api.github.com/repos/NousResearch/hermes-agent", dateAccessed: "2026-12-03" },
+    { name: "GitHub API: openclaw/openclaw repo stats (395,601 stars)", url: "https://api.github.com/repos/openclaw/openclaw", dateAccessed: "2026-12-03" },
+    { name: "Nous Portal plans (Free / Plus / Super / Ultra)", url: "https://portal.nousresearch.com/", dateAccessed: "2026-12-03" },
+    { name: "Nous Portal help: ChatGPT plan sharing", url: "https://portal.nousresearch.com/help/chatgpt-plan-sharing", dateAccessed: "2026-12-03" },
+    { name: "Hermes Agent official site: plan table", url: "https://hermes-agent.nousresearch.com/", dateAccessed: "2026-12-03" },
     { name: "Hermes Agent v0.23.0 'Hearth Release' notes (2026-11-05)", url: "https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.0", dateAccessed: "2026-11-12" },
     { name: "Hermes Agent v0.23.1 notes (2026-11-09)", url: "https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.1", dateAccessed: "2026-11-12" },
     { name: "Hermes Agent v0.22.0 'Threshold Release' notes (2026-10-13)", url: "https://github.com/NousResearch/hermes-agent/releases/tag/v0.22.0", dateAccessed: "2026-11-12" },
@@ -132,5 +143,5 @@ export const hermesAgent: ToolReview = {
   affiliateUrl: "https://hermes-agent.nousresearch.com/",
   status: "active",
   metaTitle: "Hermes Agent Review 2026: Self-Improving Open-Source Agent",
-  metaDescription: "Hermes Agent review. Open-source self-improving AI agent from Nous Research. v0.23.0 Hearth Release: browser Webapp, one gateway, 1,050+ plugins. Nov 2026.",
+  metaDescription: "Hermes Agent review. Free open-source agent from Nous Research that learns as it works. Now v0.23.6, with ChatGPT plan sharing. Updated Dec 2026.",
 };

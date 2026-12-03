@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const grammarly: ToolReview = {
   slug: "grammarly",
   name: "Grammarly (by Superhuman)",
-  tagline: "**Plan ladder changed: Grammarly now sells Free, Pro ($12/month on the annual plan) and Enterprise -- Premium and Business are folded into Pro -- and parent Superhuman completed its GPTZero acquisition on 2026-09-30, adding it to Grammarly's AI-detection and authorship tools.** AI writing assistant that catches errors everywhere you type, with full AI rewriting. The company behind it renamed itself Superhuman on 2025-10-29 (the Grammarly product keeps its name), alongside Superhuman Docs (formerly Coda), Superhuman Mail, and the Superhuman Go proactive AI assistant",
+  tagline: "**Parent company Superhuman said on 2026-12-01 that it is buying Hoop, the AI task manager from the team behind Trello, and put AI agents inside Superhuman Docs in beta on 2026-12-02.** **Plans (checked 2026-11-12): Grammarly sells Free, Pro ($12/month on the annual plan) and Enterprise -- Premium and Business are folded into Pro -- and parent Superhuman completed its GPTZero acquisition on 2026-09-30, adding it to Grammarly's AI-detection and authorship tools.** AI writing assistant that catches errors everywhere you type, with full AI rewriting. The company behind it renamed itself Superhuman on 2025-10-29 (the Grammarly product keeps its name), alongside Superhuman Docs (formerly Coda), Superhuman Mail, and the Superhuman Go proactive AI assistant",
   category: "ai-writing-tools",
   url: "https://grammarly.com",
 
@@ -39,6 +39,16 @@ export const grammarly: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "HOOP ACQUISITION AND AGENTS IN DOCS (2026-12-01 and 2026-12-02): Superhuman, the company that makes Grammarly, announced that it is **acquiring Hoop**, an AI task manager built by the team behind Trello. It plans to use Hoop for a new product called Superhuman Tasks, a to-do list that fills itself in from email, Slack and meeting notes. No price or release date was given. A day later it opened **Agents in Superhuman Docs** in beta: you describe an agent in plain language, share a doc with it, and @-mention it to hand off work. Its writing suggestions are built on Grammarly",
+      source: "Superhuman blog (blog.superhuman.com/superhuman-acquires-hoop/, blog.superhuman.com/introducing-agents-in-superhuman-docs/)",
+      date: "2026-12-02",
+    },
+    {
+      description: "SUPERHUMAN GO UPDATE (2026-11-19): Superhuman announced a personal AI assistant inside **Superhuman Go**, the app that carries Grammarly suggestions into other programs. You can name it, it watches your connected tools for things to do, and you approve what it does. Go also moves into Superhuman Docs and Mail. The kit for building Go agents is now open to all partners and customers, with more than 20 new partner agents including Databricks, Blackboard, DeepL and Gamma. Superhuman says Go has passed 1 million monthly active users. Much of the post is written in the future tense, so treat the assistant as announced rather than fully shipped",
+      source: "Superhuman blog (blog.superhuman.com/superhuman-expands-go-unveils-personal-ai-assistant/)",
+      date: "2026-11-19",
+    },
+    {
       description: "PLAN LADDER RE-CHECKED (2026-11-12): grammarly.com/plans now lists **Free, Pro and Enterprise** -- no Premium or Business. Pro shows $12 USD (the page's plan data lists Annual $144, Quarterly $60, Monthly $30) with 2,000 AI prompts per member per month; Free keeps 100 prompts; Enterprise is contact-sales, has unlimited prompts and is 'available through Superhuman Go'. Grammarly's FAQ says Pro includes all the advanced writing features of Premium 'plus team features that were previously available only in the Business plan', and that switching cancels a Premium subscription with a prorated refund. Separately, superhuman.com/plans sells the Superhuman suite: Free, Pro at $12 per member/month billed annually ($15 monthly), Business at $33 ($40 monthly, adds Superhuman Mail) and Enterprise. Our earlier Premium $12 / Business $15 rows were out of date and have been replaced",
       source: "Grammarly (grammarly.com/plans), Superhuman (superhuman.com/plans)",
       date: "2026-11-12",
@@ -68,10 +78,13 @@ export const grammarly: ToolReview = {
   ],
   bestFor: "Non-native English speakers, professionals who write lots of emails, and anyone who wants a passive grammar net running in the background. It catches things you'd miss.",
   notFor: "Creative writers who have a deliberate style (Grammarly will try to 'fix' it) or anyone who just needs AI content generation (use Claude/ChatGPT).",
-  verdict: "Grammarly is less of an AI tool and more of a writing safety net that now has AI features bolted on. It's excellent at what it was built for -- catching errors and improving clarity. The AI rewriting is fine but not why you'd buy it. Think of it as spell-check on steroids, not an AI writer. One structural note: the company behind it renamed itself Superhuman (October 2025) and is assembling a productivity suite around the writing product -- Superhuman Docs (formerly Coda), Superhuman Mail, the Superhuman Go assistant, and since September 2026 GPTZero and the Fathom notetaker -- so expect the standalone Grammarly experience to keep drifting toward that bundle. That drift is now visible in the pricing: the old Premium and Business plans are a single $12 Pro plan, and Enterprise is sold through Superhuman Go.",
+  verdict: "Grammarly is less of an AI tool and more of a writing safety net that now has AI features bolted on. It's excellent at what it was built for -- catching errors and improving clarity. The AI rewriting is fine but not why you'd buy it. Think of it as spell-check on steroids, not an AI writer. One structural note: the company behind it renamed itself Superhuman (October 2025) and is assembling a productivity suite around the writing product -- Superhuman Docs (formerly Coda), Superhuman Mail, the Superhuman Go assistant, since September 2026 GPTZero and the Fathom notetaker, and next the Hoop task manager (acquisition announced 2026-12-01) -- so expect the standalone Grammarly experience to keep drifting toward that bundle. That drift is now visible in the pricing: the old Premium and Business plans are a single $12 Pro plan, and Enterprise is sold through Superhuman Go.",
 
-  lastReviewedDate: "2026-11-12",
+  lastReviewedDate: "2026-12-03",
   dataSources: [
+    { name: "Superhuman blog: Introducing Agents in Superhuman Docs (2026-12-02)", url: "https://blog.superhuman.com/introducing-agents-in-superhuman-docs/", dateAccessed: "2026-12-03" },
+    { name: "Superhuman blog: Superhuman Acquires Hoop (2026-12-01)", url: "https://blog.superhuman.com/superhuman-acquires-hoop/", dateAccessed: "2026-12-03" },
+    { name: "Superhuman blog: Superhuman Expands Go Across the Suite (2026-11-19)", url: "https://blog.superhuman.com/superhuman-expands-go-unveils-personal-ai-assistant/", dateAccessed: "2026-12-03" },
     { name: "Grammarly: Prices and Plans", url: "https://www.grammarly.com/plans", dateAccessed: "2026-11-12" },
     { name: "Superhuman Suite: Pricing & Plans", url: "https://superhuman.com/plans", dateAccessed: "2026-11-12" },
     { name: "Superhuman blog: GPTZero is Now Part of Superhuman (2026-09-30)", url: "https://blog.superhuman.com/superhuman-acquires-gptzero/", dateAccessed: "2026-11-12" },

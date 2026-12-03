@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const sora: ToolReview = {
   slug: "sora",
   name: "Sora (Discontinued)",
-  tagline: "OpenAI's text-to-video model -- consumer web + iOS + Android SHUT DOWN as of 2026-04-26 (sora.com + sora.chatgpt.com return 403). The API followed: Sora 2 models and the Videos API were shut down on 2026-09-24 -- the API shutdown executed on schedule, and OpenAI states there is no one-to-one replacement API. See alternatives: Veo 3.1, Kling 3.0, Seedance 2.0, Runway Gen-4.5",
+  tagline: "OpenAI's text-to-video model is gone. The Sora website and apps closed on 2026-04-26, and the Sora 2 models and Videos API closed on 2026-09-24 with no direct replacement. Working alternatives include Google Veo and Omni, Kling, Seedance and Runway.",
   category: "ai-video-generators",
   url: "https://sora.com",
 
@@ -22,7 +22,7 @@ export const sora: ToolReview = {
       price: "N/A",
       features: [
         "OpenAI announced shutdown on 2026-03-24",
-        "Sora web and app SHUT DOWN 2026-04-26 (today) -- sora.com + sora.chatgpt.com confirmed returning HTTP 403",
+        "Sora web and apps closed on 2026-04-26 -- sora.com + sora.chatgpt.com confirmed returning HTTP 403 that day",
         "Sora 2 models and the Videos API SHUT DOWN 2026-09-24 (confirmed on OpenAI's sora-2 model page 2026-09-28: 'no longer available', 'no one-to-one replacement API')",
         "Sora 1 was unavailable in the US since 2026-03-13",
         "Generated-video exports were available until 2026-04-26 at sora.chatgpt.com/exports/me",
@@ -55,6 +55,11 @@ export const sora: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Rechecked on 2026-12-03: Sora is still fully closed. OpenAI's deprecations page now lists the Videos API and all five Sora 2 model names in its past deprecations table, dated Sep 24, 2026, with the note 'No one-to-one replacement'. In our September review those rows still sat under the older notice, so this settles the last open question. The sora-2 model page also still says the models and the Videos API 'are no longer available'. OpenAI has not announced a new video API, so developers need a different vendor.",
+      source: "OpenAI API deprecations page (past deprecations table) and sora-2 model page, both fetched 2026-12-03",
+      date: "2026-09-24",
+    },
+    {
       description: "DATED FLIP EXECUTED -- SORA 2 MODELS AND THE VIDEOS API SHUT DOWN ON 2026-09-24, NO REPLACEMENT (verified 2026-09-28, vendor-primary): OpenAI's model page for `sora-2` now reads: 'The Sora 2 models and Videos API were shut down on September 24, 2026 and are no longer available. There is no one-to-one replacement API.' The deprecations document still lists the six rows (`Videos API`, `sora-2`, `sora-2-pro`, `sora-2-2025-10-06`, `sora-2-2025-12-08`, `sora-2-pro-2025-10-06`) under the 2026-03-24 notice with shutdown date 2026-09-24 and replacement '---'; as of 9/28 that section had not yet been moved to 'Past deprecations', so the model page is the primary confirmation of execution. This closes the last live Sora surface: consumer web and apps ended 2026-04-26, the API ended 2026-09-24, six months apart exactly as announced on 2026-03-24. For developers who were still calling the Videos API, OpenAI names no successor; the on-site alternatives below (Veo 3.1 / Omni 1.1 via Vertex AI and Google Vids, Kling, Seedance, Runway) are the practical migration paths.",
       source: "OpenAI API docs (developers.openai.com/api/docs/models/sora-2.md -- 'shut down on September 24, 2026'; platform.openai.com/docs/deprecations.md -- rows still under the 2026-03-24 notice) -- fetched 2026-09-28 via curl with browser UA",
       date: "2026-09-24",
@@ -80,12 +85,14 @@ export const sora: ToolReview = {
       date: "2026-03",
     },
   ],
-  bestFor: "Historical context only -- the consumer product is shut down as of 2026-04-26. Anyone researching the AI-video space needs to understand why Sora failed: it's a case study in how consumer-pricing + compute economics can kill a product even when the underlying tech is impressive. For a working video generator today, go to Veo 3.1 (best quality, free via Google Vids), Kling 3.0 (best value, free 66 credits/day), Seedance 2.0 (best workflow inside CapCut), or Runway Gen-4.5 (current AA leaderboard #1).",
+  bestFor: "Historical context only -- the consumer product is shut down as of 2026-04-26. Anyone researching the AI-video space needs to understand why Sora failed: it's a case study in how consumer-pricing + compute economics can kill a product even when the underlying tech is impressive. For a working video generator today, go to Veo 3.1 (best quality, free via Google Vids), Kling (best value, with a free tier), Seedance (best workflow inside CapCut), or Runway Gen-4.5 (cinematic work; Artificial Analysis leaderboard #1 as of 2026-04-26).",
   notFor: "Any new project. The consumer experience is gone (HTTP 403 confirmed 2026-04-26) and the API was shut down on 2026-09-24. For any new AI video project pick one of the alternatives above.",
   verdict: "Sora is now a cautionary tale rather than a product recommendation. OpenAI announced the consumer shutdown on 2026-03-24 and held the line: as of 2026-04-26, sora.com and sora.chatgpt.com both return HTTP 403 and the iOS + Android apps are pulled. The API was shut down on 2026-09-24, on schedule, with no replacement API. The WSJ's investigation produced the numbers that drove the decision -- peak ~1 million worldwide users that collapsed to fewer than 500,000, while the product burned through roughly $1 million per day in compute. Video generation was consuming finite AI chip capacity that OpenAI chose to redirect to higher-priority work. The underlying video tech was genuinely strong -- physical realism and multi-shot coherence were state of the art when Sora launched -- but the $20-and-up pricing with tight limits never found a viable consumer market, and Disney's $1 billion partnership terminated alongside the product (Disney learned less than an hour before the public announcement). If you were a Sora user, this is your pointer to the actual working 2026 video tools: Veo 3.1 for quality (free tier now), Kling 3.0 for budget-conscious creators, Seedance 2.0 for short-form social workflows inside CapCut, Runway Gen-4.5 for cinematic work.",
 
-  lastReviewedDate: "2026-09-28",
+  lastReviewedDate: "2026-12-03",
   dataSources: [
+    { name: "OpenAI API deprecations: Videos API and Sora 2 rows now under past deprecations (Sep 24, 2026)", url: "https://platform.openai.com/docs/deprecations.md", dateAccessed: "2026-12-03" },
+    { name: "OpenAI API docs: Sora 2 model page, 'Status: Shut down'", url: "https://developers.openai.com/api/docs/models/sora-2.md", dateAccessed: "2026-12-03" },
     { name: "OpenAI API docs: Sora 2 model page -- 'shut down on September 24, 2026 and are no longer available', no one-to-one replacement (fetched 2026-09-28)", url: "https://developers.openai.com/api/docs/models/sora-2", dateAccessed: "2026-09-28" },
     { name: "OpenAI API docs: Deprecations -- 2026-03-24 Sora 2 / Videos API notice with 2026-09-24 shutdown rows (fetched 2026-09-28)", url: "https://platform.openai.com/docs/deprecations", dateAccessed: "2026-09-28" },
     { name: "OpenAI Help Center: Sora discontinuation (T-0 confirmed 2026-04-26)", url: "https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation", dateAccessed: "2026-04-26" },
@@ -99,6 +106,6 @@ export const sora: ToolReview = {
   ],
   affiliateUrl: "https://sora.com",
   status: "deprecated",
-  metaTitle: "Sora Shut Down: Consumer App 2026-04-26, API 2026-09-24 -- Why OpenAI Killed It + Best Alternatives",
-  metaDescription: "Sora is fully shut down. OpenAI closed the consumer app on April 26, 2026 (HTTP 403) and the Sora 2 models and Videos API on Sept 24, 2026 with no replacement API. Compute hit $1M/day and MAU collapsed. Best alternatives: Veo 3.1 and Omni 1.1 (free in Google Vids), Kling 3.0, Runway Gen-4.5.",
+  metaTitle: "Sora Is Shut Down: App April 2026, API September 2026",
+  metaDescription: "OpenAI closed the Sora app on April 26, 2026 and the Sora 2 API on Sept 24, 2026, with no replacement. See why, and the best alternatives.",
 };

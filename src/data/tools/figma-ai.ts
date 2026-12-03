@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const figmaAi: ToolReview = {
   slug: "figma-ai",
   name: "Figma AI",
-  tagline: "**The Figma agent left beta on 2026-10-06 and now draws on metered AI credits -- 3,000 a month on a $16 Professional full seat, 500 on the free Starter plan -- after Figma doubled the credits in its paid Professional add-ons on 2026-08-25.** AI features baked into the design tool everyone already uses, with a native in-canvas design agent since 2026-05-20. Still more useful shortcuts than a full design replacement",
+  tagline: "**The Figma agent now works in FigJam and Figma Slides on all paid plans (Nov 23), and in Dev Mode (Nov 19).** Figma AI is a set of AI features inside the design tool many teams already use. It runs on monthly AI credits: 3,000 on a $16 Professional full seat and 500 on the free Starter plan.",
   category: "ai-design-tools",
   url: "https://www.figma.com",
 
@@ -62,7 +62,12 @@ export const figmaAi: ToolReview = {
   ],
   knownIssues: [
     {
-      description: "CODE LAYERS OPEN BETA + CONFIG INDIA (2026-10-15): at Config India Figma launched 'new ways to build and collaborate with code, capture and share context, and build with real data and content'. Per Figma's help center, **code layers entered open beta on 2026-10-15** and consume AI credits, with a limited-time promotional period during which eligible users are not charged credits. Follow-ups in the release notes: Gemini 4 Argon rolling out in Figma Make (2026-10-13), Weave video and image models reachable through the Figma MCP (2026-10-26), a Google Drive connector for the agent and Make on all plans (2026-10-30), prototype connections used as context for code layers (2026-11-03), and 3D transforms (2026-11-12)",
+      description: "The Figma agent is now generally available in FigJam (the whiteboard) and Figma Slides on all paid plans, since November 23. It can use connectors and attachments in both. Since November 19 you can also prompt it from Dev Mode. Since November 18 you can ask for several images from one prompt. The agent uses the same monthly AI credits as Figma Make. Separately, the free period for code layers was due to end on November 4. Figma's help page gives that date, but another help page still mentions the free period, so check your credit receipts. Seat prices and credit amounts did not change.",
+      source: "Figma release notes (2026-11-23, 2026-11-19, 2026-11-18), Figma help center (What is new from Config India 2026), figma.com/pricing",
+      date: "2026-11-23",
+    },
+    {
+      description: "CODE LAYERS OPEN BETA + CONFIG INDIA (2026-10-15): at Config India Figma launched 'new ways to build and collaborate with code, capture and share context, and build with real data and content'. Per Figma's help center, **code layers entered open beta on 2026-10-15** and use AI credits. Figma said creating and editing code layers would be free through November 4, 2026 on paid plans, and would use credits after that. Follow-ups in the release notes: Gemini 4 Argon rolling out in Figma Make (2026-10-13), Weave video and image models reachable through the Figma MCP (2026-10-26), a Google Drive connector for the agent and Make on all plans (2026-10-30), prototype connections used as context for code layers (2026-11-03), and 3D transforms (2026-11-12)",
       source: "Figma release notes (figma.com/release-notes), Figma help center (How Figma AI credits work)",
       date: "2026-10-15",
     },
@@ -109,14 +114,15 @@ export const figmaAi: ToolReview = {
   ],
   bestFor: "Existing Figma users who want small AI-powered productivity boosts without changing their workflow.",
   notFor: "Anyone expecting AI to generate production-ready designs from a text prompt -- it's not there yet.",
-  verdict: "Update, November 2026: the in-canvas Figma agent is now generally available (2026-10-06) and Figma has added code layers, Motion, Weave tools and shaders around it, so the product is broader than the review below describes; it is also metered, with AI credits attached to every seat. We have not re-tested output quality since the agent left beta, so the assessment that follows is our earlier one. Figma AI is a collection of helpful shortcuts rather than a design revolution. The layer renaming, auto-layout suggestions, and content generation features genuinely save time on busywork. But the generative design features -- creating layouts from prompts -- produce generic results that no serious designer would ship. Think of it as a productivity add-on to an already great tool, not an AI design assistant. The real value is in the small time-savers, not the headline features.",
+  verdict: "Update, December 2026: the in-canvas Figma agent is now generally available (2026-10-06, and in FigJam and Slides since 2026-11-23) and Figma has added code layers, Motion, Weave tools and shaders around it, so the product is broader than the review below describes; it is also metered, with AI credits attached to every seat. We have not re-tested output quality since the agent left beta, so the assessment that follows is our earlier one. Figma AI is a collection of helpful shortcuts rather than a design revolution. The layer renaming, auto-layout suggestions, and content generation features genuinely save time on busywork. But the generative design features -- creating layouts from prompts -- produce generic results that no serious designer would ship. Think of it as a productivity add-on to an already great tool, not an AI design assistant. The real value is in the small time-savers, not the headline features.",
 
-  lastReviewedDate: "2026-11-12",
+  lastReviewedDate: "2026-12-03",
   dataSources: [
-    { name: "Figma: Plans & Pricing", url: "https://www.figma.com/pricing/", dateAccessed: "2026-11-12" },
-    { name: "Figma help center: AI credit updates FAQ (add-on change 2026-08-25, agent GA 2026-10-06)", url: "https://help.figma.com/hc/en-us/articles/42614902212887", dateAccessed: "2026-11-12" },
-    { name: "Figma help center: How Figma AI credits work", url: "https://help.figma.com/hc/en-us/articles/33459875669015-How-AI-credits-work", dateAccessed: "2026-11-12" },
-    { name: "Figma release notes feed", url: "https://www.figma.com/release-notes/feed/feed.json", dateAccessed: "2026-11-12" },
+    { name: "Figma release notes feed (entries through 2026-12-02)", url: "https://www.figma.com/release-notes/feed/feed.json", dateAccessed: "2026-12-03" },
+    { name: "Figma: Plans & Pricing", url: "https://www.figma.com/pricing/", dateAccessed: "2026-12-03" },
+    { name: "Figma help center: What is new from Config India 2026 (code layers free through Nov 4)", url: "https://help.figma.com/hc/en-us/articles/43663368947863", dateAccessed: "2026-12-03" },
+    { name: "Figma help center: How Figma AI credits work", url: "https://help.figma.com/hc/en-us/articles/33459875669015-How-AI-credits-work", dateAccessed: "2026-12-03" },
+    { name: "Figma help center: AI credit updates FAQ", url: "https://help.figma.com/hc/en-us/articles/42614902212887", dateAccessed: "2026-12-03" },
     { name: "TechCrunch: Figma acquires team behind a vibe-coding app (2026-07-07)", url: "https://techcrunch.com/2026/07/07/figma-acquires-team-behind-a-vibe-coding-app/", dateAccessed: "2026-07-18" },
     { name: "TechCrunch: Figma adds code layers, animation support, more AI (Config 2026, 2026-06-24)", url: "https://techcrunch.com/2026/06/24/figma-adds-code-layers-support-for-animations-more-ai-features-in-new-update/", dateAccessed: "2026-07-04" },
     { name: "TechCrunch: Figma adds an AI assistant to its collaborative canvas (2026-05-20)", url: "https://techcrunch.com/2026/05/20/figma-adds-an-ai-assistant-to-its-collaborative-canvas/", dateAccessed: "2026-05-26" },
@@ -127,6 +133,6 @@ export const figmaAi: ToolReview = {
   ],
   affiliateUrl: "https://www.figma.com",
   status: "active",
-  metaTitle: "Figma AI Review 2026: Helpful Shortcuts or Overhyped Features?",
-  metaDescription: "Figma AI review. The Figma agent is GA (Oct 2026) and metered by AI credits: 3,000/mo on a $16 Professional seat, 500 free. Honest scores, pricing.",
+  metaTitle: "Figma AI Review Dec 2026: Helpful Shortcuts or Overhyped?",
+  metaDescription: "Figma AI review. The Figma agent now works in FigJam and Slides. It uses AI credits: 3,000/mo on a $16 Professional seat, 500 free. Honest scores.",
 };

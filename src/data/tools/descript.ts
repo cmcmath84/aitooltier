@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const descript: ToolReview = {
   slug: "descript",
   name: "Descript",
-  tagline: "**Nov 2026 pricing check: paid plans are Hobbyist $24, Creator $35 and Business $65 per editor per month (from $16 billed annually), each metered in media hours and AI credits.** Edit audio and video by editing text -- the 'Google Docs of media editing' actually lives up to the hype",
+  tagline: "**Pricing checked Dec 2026: paid plans are Hobbyist $24, Creator $35 and Business $65 per editor per month (from $16 billed annually), each metered in media hours and AI credits.** Edit audio and video by editing text -- the 'Google Docs of media editing' actually lives up to the hype",
   category: "ai-voice-audio",
   url: "https://www.descript.com",
 
@@ -62,12 +62,17 @@ export const descript: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Descript said its old prompt templates would switch off on November 30. Skills replace them. Templates you saved do not turn into skills by themselves. To keep one, go to Settings, then Skills, then View templates, and choose Save as skill. Descript has not posted a follow-up, so we cannot confirm the switch-off happened. Plan prices were the same on December 3. A one-day Cyber Monday offer of bonus AI credits ran on November 30, and the pricing page still showed it on December 3 as ending soon.",
+      source: "Descript changelog (descript.canny.io/changelog, 2026-11-06 entry), descript.com/pricing (read 2026-12-03)",
+      date: "2026-11-30",
+    },
+    {
       description: "CORRECTION (2026-11-11): this page listed a 'Pro' plan at $33/month with 30 transcription hours and gave Hobbyist 4K export. Descript's live pricing page has no Pro plan: the tiers are Free, Hobbyist ($24 monthly / $16 annual, 10 media hours, 400 AI credits, 1080p), Creator ($35 / $24, 30 media hours, 800 AI credits, 4k), Business ($65 / $50, 40 media hours, 1500 AI credits) and Enterprise (custom). The Free plan is 60 media minutes a month with 100 one-time AI credits and 720p export. Pricing block rewritten from the vendor page; do not restore the Pro / $33 row",
       source: "Descript pricing page (descript.com/pricing, fetched 2026-11-11)",
       date: "2026-11-11",
     },
     {
-      description: "JUNE-NOVEMBER 2026 RELEASE ROUNDUPS (vendor changelog): **Nov 6** -- AI-generated layout packs from your brand guidelines (paid plans, uses AI credits); Underlord skills replace prompt templates (templates switch off November 30); deleted projects wait in a trash for 30 days; Firefox officially supported; native Premiere project export in beta; the Descript MCP and API now use Claude Sonnet 5.5 by default and Claude Code and Codex can connect to the MCP. **Oct 12** -- drive-wide search; AI Speech now runs on ElevenLabs v4; Generate video defaults to MiniMax H3 Max Turbo on paid plans (Free stays on PixVerse V4.5); Enterprise drives default to Claude Opus 5.5. **Sep 17** -- caption presets and animations, AI background music and sound effects, local-currency pricing with Apple Pay / Google Pay, and smoothing repriced per second (0.5 AI credits per second of regenerated audio, 1.0 per second of video). **Aug 5** -- Claude Fable 5 as a premium model for paid self-serve and Enterprise, scheduled Rooms, draw-to-edit images",
+      description: "JUNE-NOVEMBER 2026 RELEASE ROUNDUPS (vendor changelog): **Nov 6** -- AI-generated layout packs from your brand guidelines (paid plans, uses AI credits); Underlord skills replace prompt templates (templates were due to switch off November 30); deleted projects wait in a trash for 30 days; Firefox officially supported; native Premiere project export in beta; the Descript MCP and API now use Claude Sonnet 5.5 by default and Claude Code and Codex can connect to the MCP. **Oct 12** -- drive-wide search; AI Speech now runs on ElevenLabs v4; Generate video defaults to MiniMax H3 Max Turbo on paid plans (Free stays on PixVerse V4.5); Enterprise drives default to Claude Opus 5.5. **Sep 17** -- caption presets and animations, AI background music and sound effects, local-currency pricing with Apple Pay / Google Pay, and smoothing repriced per second (0.5 AI credits per second of regenerated audio, 1.0 per second of video). **Aug 5** -- Claude Fable 5 as a premium model for paid self-serve and Enterprise, scheduled Rooms, draw-to-edit images",
       source: "Descript changelog (descript.canny.io/changelog -- entries dated 2026-08-05, 2026-09-17, 2026-10-12/13, 2026-11-06)",
       date: "2026-11-06",
     },
@@ -91,16 +96,16 @@ export const descript: ToolReview = {
   notFor: "Professional video editors who need precise frame-level control and complex compositing.",
   verdict: "Descript genuinely changed how I think about editing. The text-based approach isn't a gimmick -- it's a fundamentally faster way to cut podcasts and talking-head videos. The AI features like filler word removal and Studio Sound save real time. It's not going to replace Premiere for cinematic work, but for content creators who spend most of their time cutting interviews and cleaning up audio, it's the best tool available right now.",
 
-  lastReviewedDate: "2026-11-11",
+  lastReviewedDate: "2026-12-03",
   dataSources: [
-    { name: "Descript pricing page", url: "https://www.descript.com/pricing", dateAccessed: "2026-11-11" },
-    { name: "Descript changelog (release roundups Aug 5 - Nov 6, 2026)", url: "https://descript.canny.io/changelog", dateAccessed: "2026-11-11" },
+    { name: "Descript pricing page", url: "https://www.descript.com/pricing", dateAccessed: "2026-12-03" },
+    { name: "Descript changelog (newest entry 2026-11-06)", url: "https://descript.canny.io/changelog", dateAccessed: "2026-12-03" },
     { name: "Descript official site", dateAccessed: "2026-03-27" },
     { name: "G2 Reviews", dateAccessed: "2026-03-27" },
     { name: "Reddit r/descript", dateAccessed: "2026-03-27" },
   ],
   affiliateUrl: "https://www.descript.com",
   status: "active",
-  metaTitle: "Descript Review 2026: Edit Video by Editing Text -- Does It Actually Work?",
+  metaTitle: "Descript Review 2026: Edit Video by Editing Text",
   metaDescription: "Descript review. Text-based audio and video editing with AI filler removal, Studio Sound, voice cloning. Hobbyist $24, Creator $35, Business $65/mo.",
 };

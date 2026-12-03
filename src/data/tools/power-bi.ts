@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const powerBi: ToolReview = {
   slug: "power-bi",
   name: "Power BI",
-  tagline: "Microsoft's BI workhorse now has Copilot baked in -- ask questions in English, get dashboards back **Pricing verified 2026-10-06: Power BI Pro is $14 per user/month and Premium Per User $24 (both paid yearly), up from the $10/$20 this page carried; the old Premium per-capacity P SKUs are now presented through Microsoft Fabric capacities, with free report consumption for viewers at F64 and above.**",
+  tagline: "**Power BI's separate Copilot is being replaced by Microsoft Copilot: the default switches on December 8, 2026, and the old version loses support by the end of January 2027.** Power BI turns company data into charts and dashboards. Pro costs $14 and Premium Per User costs $24 per user a month, paid yearly.",
   category: "ai-data-analytics",
   url: "https://powerbi.microsoft.com",
 
@@ -38,7 +38,13 @@ export const powerBi: ToolReview = {
       plan: "Microsoft Fabric capacity (F SKUs)",
       price: "Capacity-based",
       period: "see Fabric pricing; annual purchase saves 40.5% over pay-as-you-go",
-      features: ["Org-wide deployment on shared capacity", "Viewers consume Power BI content without per-user licences at F64 and above (and legacy P1 and above)", "Copilot in Fabric", "Replaces the $4,995 Premium Per Capacity row this page carried"],
+      features: ["Org-wide deployment on shared capacity", "Viewers consume Power BI content without per-user licences at F64 and above (and legacy P1 and above)", "Copilot in Fabric"],
+    },
+    {
+      plan: "Microsoft Fabric F0 with on-demand billing (preview, 2026-11-23)",
+      price: "Pay for use",
+      period: "1x to 3x the pay-as-you-go rate",
+      features: ["No upfront charge for compute capacity", "The multiplier depends on the billing category", "Admins can set spend limits over a rolling 24 hours"],
     },
   ],
 
@@ -47,14 +53,31 @@ export const powerBi: ToolReview = {
     "Copilot natural language querying actually works for straightforward questions -- 'show me sales by region last quarter' returns a real chart",
     "Integration with the Microsoft ecosystem is seamless -- Excel, Teams, SharePoint, Azure all play nicely together",
     "The free Desktop version is legitimately powerful for individual analysts who don't need to share reports",
+    "More people can ask questions in plain English: Microsoft says users with only a Basic Copilot license will be able to use Fabric IQ in Power BI (November 2026)",
   ],
   cons: [
+    "Two things you may rely on are going away: standalone Power BI Copilot by the end of January 2027, and all R and Python visuals in May 2027, including ones in reports you already published",
     "The learning curve is brutal -- DAX alone takes months to get comfortable with, and the UI has layers of complexity",
     "Copilot features sit behind Premium Per User or Fabric capacity, and the per-user prices rose 40% on Pro ($10 to $14) and 20% on PPU ($20 to $24) -- the feature everyone wants costs the most, and it costs more than it did",
     "Performance degrades noticeably with large datasets (10M+ rows) unless you're on Premium capacity",
     "The web experience is clunky compared to Desktop -- publishing and managing reports online feels like an afterthought",
   ],
   knownIssues: [
+    {
+      description: "Fabric adds pay-for-use billing. On November 23, 2026, Microsoft previewed on-demand billing and a new F0 capacity for Fabric, the platform behind Power BI. F0 has no upfront charge for compute. You pay 1x to 3x the normal pay-as-you-go rate, depending on the type of work. Admins can set spending limits over a rolling 24-hour window. Power BI's own prices did not change: on December 3, 2026, Pro was still $14 and Premium Per User was still $24 per user a month, paid yearly.",
+      source: "Microsoft Fabric Community: Fabric on-demand billing and zero-provisioned F0 capacity (2026-11-23); Microsoft Power BI pricing page (fetched 2026-12-03)",
+      date: "2026-11-23",
+    },
+    {
+      description: "Power BI's standalone Copilot is being replaced. On December 8, 2026, Microsoft Copilot will be turned on by default and standalone Power BI Copilot will be turned off by default. Admins can still change the setting. Microsoft plans to end support for the standalone version on the web, in Teams and in the mobile app by the end of January 2027. Copilot inside workspace apps will be removed in January 2027. Copilot inside reports stays. Users with only a Basic Copilot license will be able to ask questions about their Power BI data. Also in November, OneDrive and SharePoint integration became generally available.",
+      source: "Microsoft Fabric Community: Power BI November 2026 Feature Summary; Microsoft Learn: What's new in Power BI (November 2026 update), fetched 2026-12-03",
+      date: "2026-11-17",
+    },
+    {
+      description: "R and Python visuals stop working in May 2027. Microsoft announced on November 9, 2026 that it will remove the built-in R and Python visuals. They will stop working in all published reports, including older ones. Python scripts in Power Query that load data into tables are not affected. If your reports use these visuals, plan to rebuild them before May 2027.",
+      source: "Microsoft Fabric Community: Announcing the retirement of R and Python visuals in Power BI (2026-11-09), fetched 2026-12-03",
+      date: "2026-11-09",
+    },
     {
       description: "PER-USER PRICES ARE $14 AND $24, NOT $10 AND $20, AND PREMIUM PER CAPACITY NOW LIVES UNDER MICROSOFT FABRIC (verified 2026-10-06, Microsoft pricing page): the Power BI pricing page lists **Power BI Pro at $14.00 user/month, paid yearly** and **Power BI Premium Per User at $24.00 user/month, paid yearly**, with a **$14.00 paid-yearly add-on** that steps Pro, Microsoft 365 E5 and Office 365 E5 users up to Premium Per User; the free tier is described as the **Microsoft Fabric free account** ('Upgrade to Pro or Premium to share reports') and Power BI Desktop remains a free download. **The $4,995 Premium Per Capacity row this page carried has no price on the page any more:** capacity is sold as Microsoft Fabric F SKUs ('Annual purchase, saving 40.5% over pay-as-you-go prices'), and the footnotes say consuming Power BI content without a paid per-user licence 'applies to Fabric SKUs F64 and above, and Power BI Premium per capacity SKUs P1 and above'; the comparison table lists Copilot in Fabric, advanced AI, advanced dataflows and datamarts and XMLA read/write among the paid-tier features. This page's March 2026 prices were the pre-increase figures; the $4 per-user rise is a 40% increase on Pro and 20% on PPU. Scores unchanged (value was already scored with Premium in mind), but the ten-person-team arithmetic now reads $140 per month on Pro, not $100.",
       source: "Microsoft (microsoft.com/en-us/power-platform/products/power-bi/pricing -- '$14.00 user/month, paid yearly', '$24.00 user/month, paid yearly', Fabric capacity footnotes) -- fetched 2026-10-06 via curl with browser UA",
@@ -72,12 +95,16 @@ export const powerBi: ToolReview = {
     },
   ],
   bestFor: "Enterprise teams already invested in the Microsoft stack who need serious BI capabilities. The Copilot integration makes it more accessible, but Power BI's real strength is still its depth for trained analysts.",
-  notFor: "Small teams or individuals who just want quick insights from a CSV. If you don't need enterprise features and Microsoft integration, tools like Tableau or even Google Sheets with Gemini are simpler starting points.",
-  verdict: "Power BI is the most feature-complete BI platform on the market, and adding Copilot AI on top makes it even more powerful for users who know what they're doing. The natural language querying genuinely helps bridge the gap between analysts and business users. But let's be honest -- Power BI was complex before Copilot, and it's still complex. The AI doesn't magically flatten the learning curve; it just adds another layer on top. If your organization is already on Microsoft 365, Power BI is the obvious choice. If you're starting fresh, the total cost of ownership (licensing plus training time) is worth thinking hard about.",
+  notFor: "Teams that depend on R or Python visuals, which stop working in May 2027. Small teams or individuals who just want quick insights from a CSV. If you don't need enterprise features and Microsoft integration, tools like Tableau or even Google Sheets with Gemini are simpler starting points.",
+  verdict: "Power BI is the most feature-complete BI platform on the market, and adding Copilot AI on top makes it even more powerful for users who know what they're doing. The natural language querying genuinely helps bridge the gap between analysts and business users. But let's be honest -- Power BI was complex before Copilot, and it's still complex. The AI doesn't magically flatten the learning curve; it just adds another layer on top. If your organization is already on Microsoft 365, Power BI is the obvious choice. If you're starting fresh, the total cost of ownership (licensing plus training time) is worth thinking hard about. Plan for two changes: standalone Power BI Copilot gives way to Microsoft Copilot by the end of January 2027, and R and Python visuals stop working in May 2027.",
 
-  lastReviewedDate: "2026-10-06",
+  lastReviewedDate: "2026-12-03",
   dataSources: [
-    { name: "Microsoft Power BI pricing -- Pro $14, Premium Per User $24 (paid yearly), Fabric capacity footnotes (verified 2026-10-06)", url: "https://www.microsoft.com/en-us/power-platform/products/power-bi/pricing", dateAccessed: "2026-10-06" },
+    { name: "Microsoft Fabric Community: Power BI November 2026 Feature Summary", url: "https://community.fabric.microsoft.com/blog/fbc_pbiupdatesblog/power-bi-november-2026-feature-summary/5414287", dateAccessed: "2026-12-03" },
+    { name: "Microsoft Learn: What's new in Power BI (November 2026 update)", url: "https://learn.microsoft.com/en-us/power-bi/fundamentals/whats-new", dateAccessed: "2026-12-03" },
+    { name: "Microsoft Fabric Community: Fabric on-demand billing and F0 capacity, preview (2026-11-23)", url: "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/fabric-on-demand-billing-and-zero-provisioned-f0-capacity-preview/5377585", dateAccessed: "2026-12-03" },
+    { name: "Microsoft Fabric Community: Retirement of R and Python visuals in Power BI (2026-11-09)", url: "https://community.fabric.microsoft.com/blog/fbc_pbiupdatesblog/announcing-the-retirement-of-r-and-python-visuals-in-power-bi/5400748", dateAccessed: "2026-12-03" },
+    { name: "Microsoft Power BI pricing -- Pro $14, Premium Per User $24 (paid yearly), Fabric capacity footnotes", url: "https://www.microsoft.com/en-us/microsoft-fabric/features/power-bi/pricing", dateAccessed: "2026-12-03" },
     { name: "Microsoft Power BI official site", dateAccessed: "2026-03-31" },
     { name: "Reddit r/PowerBI", dateAccessed: "2026-03-31" },
     { name: "G2 Reviews", dateAccessed: "2026-03-31" },
@@ -85,6 +112,6 @@ export const powerBi: ToolReview = {
   ],
   affiliateUrl: "https://powerbi.microsoft.com",
   status: "active",
-  metaTitle: "Power BI Review 2026: Microsoft's BI Platform With Copilot AI Integration",
-  metaDescription: "Power BI with Copilot review. Deep BI features, natural language querying, Microsoft ecosystem integration. Pro is $14 and Premium Per User $24 per user/month paid yearly (Oct 2026); capacity now sold as Microsoft Fabric F SKUs. Complexity and Premium pricing remain the barriers. Scores, pricing.",
+  metaTitle: "Power BI Review 2026: Pricing, Copilot and What Is Changing",
+  metaDescription: "Power BI review. Pro costs $14 and Premium Per User $24 a month, paid yearly. Standalone Copilot ends by late January 2027; R and Python visuals in May.",
 };

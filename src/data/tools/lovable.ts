@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const lovable: ToolReview = {
   slug: "lovable",
   name: "Lovable",
-  tagline: "**Lovable's Nov 5-9 changelog: apps can take PayPal checkouts and refunds (Nov 8), a new Activity tab logs every connector request with status and response time (Nov 6), GPT-6.1 Terra and GPT Image 2.6 are available for app AI features (Nov 6), and Jira, Mailjet, Mailchimp, ActiveCampaign and Fortnox connectors arrived.** **Lovable's Nov 2-4 changelog: Dreaming, a background pass on paid plans that rewrites or removes stale project memory and AGENTS.md rules without spending credits (Nov 4); project monitoring that now also catches errors in visitors' browsers (Nov 2, paid plans); AGENTS.md and CLAUDE.md files in subfolders now followed (Nov 3); and Enterprise abandonment protection so a project is never auto-deleted for inactivity (Nov 3).** **Lovable's Oct 28 to Nov 1 changelog: memory that carries the preferences, decisions and facts you state into later conversations, per project and per person, readable and editable in settings (Oct 30); importing a project from Replit, Bolt, Base44, v0 or Manus as a ZIP, or an existing Wix, Squarespace or Webflow site by URL, with the first import free (Oct 29); Deep scan security reviews started from the chat (Oct 29); a downloadable SBOM in SPDX 2.3 or CycloneDX 1.5 (Nov 1); and an email before your credits run out (Oct 28).** **Lovable's Oct 16 to 27 changelog: Enterprise publishing policies and an Action center for admins, OIDC sign-in for app users, tests written for changed business rules, ByteDance Seedream 5 Pro and Seedance 2.5 for app AI features, organizations that group several Enterprise workspaces, and Events and Hooks for Business and Enterprise. Gemini 2.5 chat models left app AI features on 10/20, with requests now routed to Gemini 3.8 Flash or Gemini 3.1 Flash Lite.** **Lovable launched Growth tools on 2026-10-14: set a goal such as your first 100 signups and it builds a plan from your app and traffic, prepares SEO, listings and creative, and launches Google, YouTube, Facebook and Instagram ad campaigns you approve, with no extra Lovable fee. Same week: Sign in with Lovable for any website, 60-day restore for deleted projects, Gemini 4 Argon (10/13) and GPT-6.1 Sol (10/15) for app AI features, and Enterprise audit-log export to SIEMs.** **Lovable shipped credit usage limits and alerts for workspaces (10/07), invite-only publishing on Free and Pro (10/08), nine new app connectors plus a Loom chat connector, Drizzle migration files for Cloud database changes, chat-to-chat task handoff and Enterprise workspace publishing domains (10/09).** Describe the app you want in plain English and watch it build itself. **New this week: apps built on Lovable can generate music with Google's Lyria 3 Clip Preview (about 30-second clips) and Lyria 3 Pro Preview (tracks up to 184 seconds) from a prompt or an image (2026-10-05, credits charged per finished track), beehiiv and Ramp connectors arrived, Lovable can restore its own work after a Git push overwrites it, and GitHub secret scanning now detects leaked Lovable API keys (10/05). Earlier: live voice conversations through GPT Live (2026-10-01, TanStack Start apps, uses credits), Enterprise workspaces can pin AI processing to EU providers (10/01, costs more credits), Business and Enterprise API keys can be IP-allowlisted (10/01), Lovable can rotate a Cloud database password from chat (9/30), and the Lovable MCP server works inside Muse by Meta (9/29).** **Chat with Lovable (2026-09-21)** adds a free daily chat allowance for thinking, asking and planning without changing code, plus voice conversations and a Telegram surface; apps built on Lovable can now call **Claude Opus 5.5 (9/23)** and **GPT-6 Sol and Luna (9/25)** for their own AI features, and the **Lovable API (9/17)** automates workspaces. $500M ARR (June 2026) and ~1M new projects a week",
+  tagline: "Describe an app in plain words and Lovable builds it. **Since Nov 11, 2026, Lovable can run recurring jobs for you with automations, and since Nov 25 they work on every plan.** **On Dec 15, older free Google Maps connections pause unless you accept paid terms.** Pro is $25 a month and Business is $50, each with 100 credits.",
   category: "ai-code-assistants",
   url: "https://lovable.dev",
 
@@ -23,27 +23,27 @@ export const lovable: ToolReview = {
       features: ["5 build credits a day (up to 30 a month) plus 20 Cloud credits a month (vendor FAQ, verified 2026-09-28)", "Free daily chat allowance in Chat mode since 2026-09-21", "Basic app generation", "Lovable subdomain hosting"],
     },
     {
-      plan: "Starter",
-      price: "$20",
+      plan: "Pro",
+      price: "$25",
       period: "month",
-      features: ["Monthly credit balance (Lovable moved from edits to credits; plan cards are client-rendered, so tier prices below were last verified 2026-05)", "Custom domain", "GitHub export", "Supabase integration"],
+      features: ["100 monthly credits, plus 5 build credits a day (some regional plans cap these at 30 a month)", "Yearly billing gives 2 months free; verified students get up to 50% off", "Custom domains, remove the Lovable badge, credit top-ups", "20 Cloud credits, 4 app AI credits and 1 connector credit a month"],
     },
     {
-      plan: "Launch",
+      plan: "Business",
       price: "$50",
       period: "month",
-      features: ["Larger monthly credit balance", "Priority generation", "Advanced integrations"],
+      features: ["100 monthly credits with the same extra grants as Pro", "SSO, role-based access, security center", "Workspace-only publishing"],
     },
     {
-      plan: "Scale",
-      price: "$200",
-      period: "month",
-      features: ["Largest monthly credit balance", "Team features", "Priority support"],
+      plan: "Enterprise",
+      price: "Custom",
+      features: ["Platform fee plus volume-based credit pricing", "SCIM, audit logs, EU inference, custom SLA"],
     },
   ],
 
   pros: [
     "Growth tools (2026-10-14) carry a Lovable app past launch: a goal-driven plan, SEO and listing prep, generated ad creative and Google/Meta ad campaigns launched from the chat, with no Lovable fee on top of normal chat credits and ad spend billed by Google or Meta",
+    "Automations (since Nov 11, 2026) run recurring jobs on a schedule on every plan, with a monthly credit cap you can set",
     "The ease of use is unmatched -- describe what you want in natural language and get a working full-stack app in minutes",
     "Built-in Supabase integration means you get a real database and auth without configuring anything yourself",
     "Iterative editing actually works -- you can say 'make the header blue' or 'add a login page' and it just does it",
@@ -57,6 +57,21 @@ export const lovable: ToolReview = {
     "The credit system means you are still watching a meter while building -- Default Mode charges by task complexity, and the free daily grant is five build credits. Chat mode (Sept 2026) is the first lane that is free to sit in",
   ],
   knownIssues: [
+    {
+      description: "Automations, safer publishing and new app models (2026-11-11 to 2026-12-02, vendor changelog). Automations (Nov 11) let you hand recurring work to Lovable. They reached Enterprise on Nov 25, 'so they are available on all plans', and since Dec 2 you can cap the credits each one uses in a month. If your workspace blocks publishing with critical security issues, that block now covers chat, Slack, the API and MCP too (Nov 18). Apps can use GPT-6.2 Astra and Sol (Nov 20), Claude Sonnet 5.5 (Nov 27) and Gemini 4 Neon, Carbon and Hydrogen (Nov 28). New paid workspaces can claim one free domain for a year, but not a .com (Nov 20).",
+      source: "Lovable changelog (lovable.dev/changelog, entries dated Nov 11 to Dec 2, 2026) -- fetched 2026-12-03",
+      date: "2026-12-02",
+    },
+    {
+      description: "Google Maps changes on Dec 15, and AI model switches in your apps (2026-11-19 to 2026-12-02, vendor changelog). Google Maps connections managed by Lovable now use credits. Ones made before Nov 19 stay free 'until December 15, 2026'. After that, 'Lovable pauses the connection's requests' unless the person who made it accepts the terms. Claude Haiku 4.5 was due to retire in Lovable apps on Dec 2, with requests going to Haiku 5.5. Haiku 5.5 rejects some old settings, such as a custom temperature, so those requests can fail. Gemini 3.6 Flash was due to stop on Nov 19. Lovable has posted no follow-up confirming it.",
+      source: "Lovable changelog (lovable.dev/changelog, entries dated Nov 19 and Nov 26, 2026, plus the earlier Gemini 3.6 Flash entry) -- fetched 2026-12-03",
+      date: "2026-11-26",
+    },
+    {
+      description: "Correction: Lovable's plans and prices (checked 2026-12-03). This page listed Starter at $20, Launch at $50 and Scale at $200. Lovable's pricing page has none of those. It sells Free, Pro at $25 a month and Business at $50 a month, each paid plan with 100 monthly credits, plus Enterprise. Plans are priced by credits, not by seats, so inviting people costs nothing extra. Yearly billing gives two months free. Monthly plan credits expire two months after they are issued. Plan Mode costs 1 credit per message.",
+      source: "Lovable pricing (lovable.dev/pricing) -- fetched 2026-12-03 via Firecrawl",
+      date: "2026-12-03",
+    },
     {
       description: "PAYPAL CHECKOUT, A CONNECTOR ACTIVITY LOG, GPT-6.1 TERRA AND GPT IMAGE 2.6 IN APPS, AND A RUN OF NEW CONNECTORS (2026-11-05 to 2026-11-09, vendor-primary changelog): **PayPal (11/08):** 'You can now connect your Lovable app to PayPal to create checkouts, take the money after the buyer approves an order, issue refunds, and read order details in a PayPal account you already have.' **Connector Activity tab (11/06):** the project's Connectors view 'lists the requests your app and your project chat send through a connector, each with its status and how long it took, next to the success rate and median response time', with a Fix with Lovable button on failed requests; 'Chat connectors, requests your app sends straight to a provider, and incoming webhooks are not recorded.' **New models for app AI features (11/06):** GPT-6.1 Terra (openai/gpt-6.1-terra) 'for fast reasoning, image analysis, and writing at lower cost than GPT-6.1 Sol', plus GPT Image 2.6 Flare and GPT Image 2.6 Sunburst, which 'can produce a short animated GIF, guide an edit with a drawing on the image, and produce a still image with a transparent background'; 'None of the three models is available while EU inference is enabled.' Topaz Starlight Fast 2 video restoration to 1080p or 4K was added 11/05 ('can take hours'; admins enable TopazLabs first). **Connectors:** Jira and Mailjet as app + chat connectors (11/09); Sentry now works inside the app, reporting errors and performance data with a DSN (11/09); Resend can be connected by signing in instead of pasting an API key (11/09); ActiveCampaign for apps and Supermetrics as a chat connector (11/06); Fortnox, Mailchimp and Mailchimp Transactional (11/05). **Access and governance:** people outside the audience of an internally published app can now request access, approved or declined from your Inbox without republishing (11/06); on Enterprise, 'a workspace policy can now require an admin or owner to approve before anyone enables Lovable backend services in a project' (11/07). **MCP (11/05):** problem reports can be sent to Lovable from the client connected to the Lovable MCP server, free. No plan or credit price change appears in these entries; image generation and video restoration use credits. Still pending from the 10/09 entry: Gemini 3.6 Flash stops working in Lovable-built apps on 2026-11-19.",
       source: "Lovable (lovable.dev/changelog, entries dated Nov 5, Nov 6, Nov 7, Nov 8 and Nov 9, 2026) -- fetched 2026-11-11",
@@ -123,7 +138,7 @@ export const lovable: ToolReview = {
       date: "2026-06-01",
     },
     {
-      description: "PRICING (May 2026, vendor-verified at lovable.dev/pricing + /students): Lovable Pro is **50% off for verified students** at lovable.dev/students -- the Starter tier falls from $20/mo to $10/mo with verification. Standing offer (not a time-limited promo) per the public pricing page. **Anti-fabrication note**: aggregator-circulated '20% annual discount' figure could NOT be verified on lovable.dev/pricing as of today -- annual billing exists on the pricing page but no published percentage discount; left out of this entry per anti-fabrication discipline. Note also: lovable.dev was observed injecting fake 'system reminders' into scraped page content during verification -- worth being aware of for future scrapes.",
+      description: "PRICING (May 2026, vendor-verified at lovable.dev/pricing + /students): Lovable Pro is **50% off for verified students** at lovable.dev/students -- the tier listed here as Starter fell from $20/mo to $10/mo with verification (the plan is now Pro at $25; see 2026-12-03). Standing offer (not a time-limited promo) per the public pricing page. **Anti-fabrication note**: aggregator-circulated '20% annual discount' figure could NOT be verified on lovable.dev/pricing as of today -- annual billing exists on the pricing page but no published percentage discount; left out of this entry per anti-fabrication discipline. Note also: lovable.dev was observed injecting fake 'system reminders' into scraped page content during verification -- worth being aware of for future scrapes.",
       source: "lovable.dev/pricing, lovable.dev/students",
       date: "2026-05",
     },
@@ -152,8 +167,10 @@ export const lovable: ToolReview = {
   notFor: "Experienced developers building production applications with complex business logic. If you need custom backends, specific architectures, or clean maintainable code, you'll outgrow Lovable quickly.",
   verdict: "Lovable is genuinely magical for its target audience. Watching an app materialize from a text description is still impressive, and the 8M user base proves there's massive demand for this. But there's a ceiling, and you'll hit it faster than the marketing suggests. Simple CRUD apps and landing pages? Fantastic. Anything with complex state, custom business logic, or specific architectural needs? The generated code becomes a liability. Use it for prototypes and MVPs, but plan to rewrite if the project takes off.",
 
-  lastReviewedDate: "2026-11-11",
+  lastReviewedDate: "2026-12-03",
   dataSources: [
+    { name: "Lovable changelog: Nov 10 to Dec 2, 2026", url: "https://lovable.dev/changelog", dateAccessed: "2026-12-03" },
+    { name: "Lovable pricing: Free, Pro $25, Business $50, Enterprise", url: "https://lovable.dev/pricing", dateAccessed: "2026-12-03" },
     { name: "Lovable changelog: Nov 5-9, 2026 (PayPal, connector Activity tab, GPT-6.1 Terra and GPT Image 2.6, Jira, Mailjet, Sentry, Mailchimp, ActiveCampaign, Fortnox)", url: "https://lovable.dev/changelog", dateAccessed: "2026-11-11" },
     { name: "Lovable changelog: Dreaming (Nov 4), abandonment protection and subfolder AGENTS.md (Nov 3), browser-error monitoring (Nov 2)", url: "https://lovable.dev/changelog", dateAccessed: "2026-11-05" },
     { name: "Lovable changelog: Oct 28 - Nov 1, 2026 (memory, import project or website, Deep scan from chat, SBOM, credit run-out email)", url: "https://lovable.dev/changelog", dateAccessed: "2026-11-02" },
@@ -175,7 +192,7 @@ export const lovable: ToolReview = {
   ],
   affiliateUrl: "https://lovable.dev",
   status: "active",
-  poweredBy: "Claude (Anthropic) for the builder agent; AI features inside generated apps default to Gemini 3.8 Flash (since 2026-09-08) with Claude Opus 5.5, GPT-6 and Gemini options, and GPT Transcribe as the default speech-to-text model since 2026-10-16",
-  metaTitle: "Lovable Review 2026: Growth Tools and Ads, Sign in with Lovable, Gemini 4 Argon in Apps, Credit Limits",
-  metaDescription: "Lovable review. Oct 2026 changelog: Growth tools that plan launches and run Google, YouTube, Facebook and Instagram ads from the chat (Oct 14), Sign in with Lovable for any website, 60-day project restore, Gemini 4 Argon and GPT-6.1 Sol for app AI features, plus earlier credit limits and alerts and invite-only publishing on Free and Pro.",
+  poweredBy: "Claude (Anthropic) for the builder agent; AI features inside generated apps default to Gemini 3.8 Flash (since 2026-09-08) with Claude Opus 5.5, Sonnet 5.5 and Haiku 5.5, GPT-6.2 and Gemini 4 options, and GPT Transcribe as the default speech-to-text model since 2026-10-16",
+  metaTitle: "Lovable Review 2026: Pro $25, Automations, App AI Models",
+  metaDescription: "Lovable review, December 2026. Build apps from plain words. Pro is $25 a month, Business $50. Automations on all plans and Gemini 4 and GPT-6.2 in apps.",
 };

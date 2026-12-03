@@ -60,6 +60,7 @@ export const luma: ToolReview = {
   ],
 
   pros: [
+    "Brand Kit and Character Library (2026-11-25) keep logos, fonts, products and recurring characters consistent, and are open to every Luma user",
     "Speed is the real differentiator -- clips generate in under a minute, which makes iteration actually practical",
     "Model aggregation is smart -- Ray3.2, Kling 4.0, Seedance 2.5, Veo 3.1, MiniMax H3 and Flux 3 for video, plus Uni-1.1, GPT Image and Nano Banana for stills, all billed from one credit pool instead of separate subscriptions (Sora dropped from the model picker after the 2026-04-26 OpenAI consumer shutdown)",
     "Image-to-video is solid -- upload a still and get surprisingly coherent motion from it",
@@ -72,6 +73,11 @@ export const luma: ToolReview = {
     "The product has moved upmarket toward agencies and brand teams (Luma Agents, Variants, Team and Enterprise plans) -- hobbyists get a busier canvas and a $90 or $300 step-up if they outgrow Plus",
   ],
   knownIssues: [
+    {
+      description: "BRAND KIT AND CHARACTER LIBRARY (2026-11-25): Luma added two shared libraries. **Brand Kit** stores your logos, fonts, colors and products so new images and videos follow them; you can build one by uploading files or let Luma draft one from your website address, and there is no limit on the number of kits. **Character Library** saves characters you can call back with an @-mention so the same face stays consistent across scenes. Luma says both are available to everyone on Luma. The plan prices on this page were not part of the announcement",
+      source: "Luma (lumalabs.ai/news/brand-kit-character-library)",
+      date: "2026-11-25",
+    },
     {
       description: "NAME, URL AND PRICING CHECK (2026-11-12, vendor pages): the 'Dream Machine' name no longer appears on Luma's product, pricing or news pages. lumalabs.ai/dream-machine redirects to lumalabs.ai/app (page title 'Creative agents for creative professionals | Luma') and the product is marketed as **Luma** / **Luma Agents**. The pricing page now lists credit-based individual plans -- **Plus $30/month** ($300 billed yearly, 10,000 credits), **Pro $90/month** ($900 yearly, 40,000 credits, '4x usage with the Luma Agents'), **Ultra $300/month** ($3,000 yearly, 150,000 credits, '15x usage') -- plus Team and Enterprise (contact sales). The Free / Standard $23.99 / Pro $95.99 generation-count plans this page carried until today are not on the live page; the date of the switch is not published. Per-model credit costs are listed, e.g. Ray3.2 at 400 credits per 5 seconds of 1080p",
       source: "lumalabs.ai/pricing, lumalabs.ai/dream-machine (redirect), both fetched 2026-11-12",
@@ -112,8 +118,9 @@ export const luma: ToolReview = {
   notFor: "Anyone on a tight budget -- there is no standing free plan on the pricing page and paid plans start at $30/month with credits that go quickly at 1080p. Filmmakers who want a dedicated editing timeline may still prefer Runway.",
   verdict: "Luma has outgrown the Dream Machine name: the product is now simply Luma, pitched as creative agents for brand and agency teams, and the value proposition is model aggregation plus workflow. Being able to run the same shot through Ray3.2, Kling 4.0, Seedance 2.5 and Veo 3.1 from one board is genuinely useful, and Scenes (approve the storyboard before paying for the render), Layers and Variants are real production features rather than demos. The trade-off is cost and complexity: plans are credit-based at $30 / $90 / $300 a month, a 5-second 1080p Ray3.2 clip is 400 credits, and the quality ceiling still depends on which model you pick. The OpenAI Sora consumer shutdown (2026-04-26) removed one model-picker option, but the catalog is now broader than it was then. Plus at $30/mo is a reasonable entry point for video experimentation; Pro and Ultra only make sense at commercial volume.",
 
-  lastReviewedDate: "2026-11-12",
+  lastReviewedDate: "2026-12-03",
   dataSources: [
+    { name: "Luma news: Introducing Brand Kit and Character Library (2026-11-25)", url: "https://lumalabs.ai/news/brand-kit-character-library", dateAccessed: "2026-12-03" },
     { name: "Luma: Plans & Pricing (Plus / Pro / Ultra, per-model credit costs)", url: "https://lumalabs.ai/pricing", dateAccessed: "2026-11-12" },
     { name: "Luma app page (lumalabs.ai/dream-machine redirects here)", url: "https://lumalabs.ai/app", dateAccessed: "2026-11-12" },
     { name: "Luma news index", url: "https://lumalabs.ai/news", dateAccessed: "2026-11-12" },
@@ -135,6 +142,6 @@ export const luma: ToolReview = {
   ],
   affiliateUrl: "https://lumalabs.ai/app",
   status: "active",
-  metaTitle: "Luma (Dream Machine) Review 2026: Ray3.2 + Multi-Model Video",
+  metaTitle: "Luma (ex-Dream Machine) Review 2026: Ray3.2 + Multi-Model Video",
   metaDescription: "Luma review (formerly Dream Machine). Ray3.2 plus Kling 4.0, Seedance 2.5 and Veo 3.1 on one canvas. Credit plans at $30 / $90 / $300 a month. Nov 2026.",
 };

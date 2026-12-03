@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const qwen: ToolReview = {
   slug: "qwen",
   name: "Qwen (Alibaba)",
-  tagline: "**Qwen-Image-2.1 went open-weight (weights 2026-09-14, blog 2026-09-20)** -- a unified text-to-image and editing model with a 7B visual-generation component, native transparent (RGBA) output, up to 10 reference images and mask-guided local edits -- but under a **research-only licence, not Apache**: commercial use needs a separate licence from Alibaba. Alibaba's open-weights + API family, and August 2026 was its biggest open-release month yet: **Qwen3.8-2.4T-A95B -- the Max-class flagship -- went open-weight on 2026-08-08** (custom Qwen3.8-Max licence), **Qwen3.8-27B** dense landed Apache 2.0 (8/05), and **Qwen3.8-Flash-Next** (8/24 weights, 8/26 blog) previews the Qwen4 architecture: 125B main + 51B n-gram embeddings with only 6B active, served as Qwen3.8-Flash at $0.15/$0.47 per 1M. Qwen 3.7 Max remains the GA API flagship ($2.50/$7.50)",
+  tagline: "**Qwen4-Max launched on 2026-11-16 as the new flagship from Alibaba, at $1.50 / $4.50 per 1M tokens.** That is cheaper than Qwen3.8-Max, but no Qwen4 weights are public yet. Alibaba says smaller Qwen4 models will be open source.",
   category: "ai-local-models",
   url: "https://qwen.ai",
 
@@ -20,18 +20,35 @@ export const qwen: ToolReview = {
     {
       plan: "Self-hosted (Free)",
       price: "$0",
-      features: ["Apache 2.0 license on open weights", "Available on Hugging Face, ModelScope, Ollama", "Fine-tuning fully permitted"],
+      features: ["Apache 2.0 on most open weights, such as Qwen3.8-27B. Qwen3.8-2.4T-A95B, Qwen3.8-Flash-Next and Qwen-Image-2.1 use other licences", "Available on Hugging Face, ModelScope, Ollama", "Fine-tuning fully permitted"],
     },
     {
-      plan: "API (OpenRouter / Alibaba Cloud)",
+      plan: "API (Qwen4-Max flagship, 2026-11-16)",
+      price: "$1.50 / $4.50",
+      period: "per 1M tokens (input/output), international price; weights not public",
+      features: [
+        "1M tokens of context and image input",
+        "China region price: $1.413 / $4.24",
+        "Qwen3.8-Max costs $2 / $6, so Qwen4-Max is cheaper",
+        "Also in the Token Plan, QwenWork, Qoder and Qwen Studio",
+      ],
+    },
+    {
+      plan: "API (smaller Qwen3.8 models)",
+      price: "$0.15 / $0.47",
+      period: "per 1M tokens (Qwen3.8-Flash, input/output), international price",
+      features: ["Qwen3.8-27B: $0.50 / $3.00", "Qwen-Image-2.1-Pro: $0.04 per image. Qwen-Image-2.1-Turbo: $0.016 per image"],
+    },
+    {
+      plan: "API (OpenRouter / Alibaba Cloud, older models)",
       price: "$0.12",
       period: "per 1M input tokens",
       features: ["Qwen3-Coder-Next 80B-A3B: $0.12 in / $0.60 out", "Qwen3.5-397B: $0.40 in / $2.40 out", "Qwen3-Max (API only): $0.78 in / $6.00 out"],
     },
     {
-      plan: "API (Qwen 3.6-Plus flagship, Mar 30 2026)",
-      price: "$0.90",
-      period: "per 1M input tokens",
+      plan: "API (Qwen 3.6-Plus, Mar 30 2026)",
+      price: "$0.50 / $3.00",
+      period: "per 1M tokens (input/output) up to 256K input, international price",
       features: [
         "Native 1M context window",
         "Always-on chain-of-thought reasoning",
@@ -40,19 +57,19 @@ export const qwen: ToolReview = {
       ],
     },
     {
-      plan: "API (Qwen 3.7 Max flagship, May 20 2026 -- CLOSED WEIGHTS)",
+      plan: "API (Qwen 3.7 Max, May 20 2026, closed weights)",
       price: "$2.50 / $7.50",
-      period: "per 1M tokens input/output (50% launch promo $1.25/$3.75 until 2026-06-22)",
+      period: "per 1M tokens input/output, international price",
       features: [
         "Vendor benchmarks: SWE-Bench Pro 60.6%, Terminal-Bench 2.0-Terminus 69.7%, GPQA 92.4%",
         "PROPRIETARY / API-only on DashScope + Model Studio",
-        "Qwen3.7-Plus sibling (Jun 2): multimodal image/video input at $0.40/$1.60 per 1M",
+        "Qwen3.7-Plus takes image and video input at $0.40 / $1.60 per 1M, with 20% off for a limited time",
       ],
     },
     {
-      plan: "API (Qwen 3.6-Max-Preview, Apr 20 2026 -- CLOSED WEIGHTS)",
-      price: "TBD",
-      period: "per 1M tokens",
+      plan: "API (Qwen 3.6-Max-Preview, Apr 20 2026, closed weights)",
+      price: "Not listed",
+      period: "no price found on the Model Studio price page on 2026-12-03",
       features: [
         "#1 on SWE-bench Pro, Terminal-Bench 2.0, SciCode, QwenClawBench, QwenWebBench",
         "256K context window (text-only at launch, no vision)",
@@ -75,7 +92,7 @@ export const qwen: ToolReview = {
   ],
 
   pros: [
-    "Qwen 3.6-Plus (launched Mar 30 2026) is Alibaba's answer to Claude Opus 4.5 on agentic coding -- native 1M context, always-on CoT reasoning, and tool-use baked into the base model. Matches Claude on SWE-bench per Alibaba Cloud's published benchmarks",
+    "Qwen4-Max (November 16, 2026) is stronger and cheaper than Qwen3.8-Max. Alibaba says the average cost per task on its own Work360 test fell from $4.43 to $1.67",
     "Qwen3.5 Small (0.8B / 2B / 4B / 9B) is the most capable sub-10B open-weight family in 2026 -- the 2B runs on iPhone in airplane mode, the 9B matches 120B-class models on reasoning benchmarks. Apache 2.0 on all of it",
     "Qwen3.5-Omni (Mar 30 2026) is the first native multimodal open-weight model with realtime text/audio/video inputs and outputs in one unified model -- displaces needing 3 separate models for voice + vision + text",
     "Full modality lineup Apache 2.0: text (Qwen3, 3.5), vision (Qwen3-VL), coder (Qwen3-Coder-Next), reasoning (Qwen3-Thinking), omni-multimodal (Qwen3.5-Omni)",
@@ -83,12 +100,17 @@ export const qwen: ToolReview = {
     "Massive ecosystem: Ollama, llama.cpp, vLLM, LM Studio, Hugging Face all ship first-class Qwen quants within days of release",
   ],
   cons: [
-    "Qwen3-Max flagship is API-only -- you can't self-host the best Alibaba model",
+    "Qwen4-Max is API-only, so you cannot self-host the best Alibaba model. The largest open one is Qwen3.8-2.4T-A95B, under a custom licence",
     "Censorship on politically sensitive topics (PRC regulations apply)",
     "English writing style occasionally stilted compared to Claude or Mistral",
-    "Rapid release cadence means model names (Qwen3, Qwen3.5, Qwen3-Next, Qwen3-Max-Thinking) are confusing",
+    "Alibaba releases models so often that the names (Qwen3.6, Qwen3.7, Qwen3.8, Qwen4) are confusing",
   ],
   knownIssues: [
+    {
+      description: "Qwen4-Max is the new Alibaba flagship, and it is hosted only (2026-11-16). It is the first model on the Qwen4 design. It has 2.4 trillion backbone parameters with 71 billion active per token, plus image input and 1M tokens of context. It costs $1.50 input and $4.50 output per 1M tokens outside China, less than Qwen3.8-Max at $2 and $6. Alibaba says it scored 52.69 on its own Work360 test, up from 47.74. No Qwen4 weights are on Hugging Face. Alibaba says smaller Qwen4 models 'are coming to open source' but gives no date.",
+      source: "Qwen blog (qwen.ai/blog?id=qwen4-max; RSS date 2026-11-16 02:00 GMT, page shows 2026/11/15 in US time); Alibaba Cloud Model Studio prices; Hugging Face Qwen list checked 2026-12-03 -- fetched 2026-12-03",
+      date: "2026-11-16",
+    },
     {
       description: "QWEN-IMAGE-2.1-TURBO -- AN 8-STEP CHECKPOINT, SAME RESEARCH-ONLY LICENCE (Hugging Face repo created 2026-10-09, vendor-primary model card): 'Qwen-Image-2.1-Turbo is an accelerated checkpoint of Qwen-Image-2.1 for text-to-image generation and image editing with 8 denoising steps. It uses the same 7B visual generation architecture and loads directly with QwenImage21Pipeline in Diffusers.' It ships its own sampling schedule, uses CFG=1 by default and reuses text and reference-image context across steps with prefix KV caching. **Licence front matter: license_name qwen-research** -- the same non-commercial research licence as Qwen-Image-2.1, so the speed-up does not change what you may build on it. Requires a Diffusers build from source (PR #14950). No speed or quality numbers versus the full-step model are stated in the card's opening sections.",
       source: "Hugging Face model card Qwen/Qwen-Image-2.1-Turbo (huggingface.co/Qwen/Qwen-Image-2.1-Turbo/raw/main/README.md; createdAt 2026-10-09 from the HF API) -- fetched 2026-10-12",
@@ -155,12 +177,15 @@ export const qwen: ToolReview = {
       date: "2026-01",
     },
   ],
-  bestFor: "Developers who want frontier-tier open weights with Apache 2.0 licensing. Qwen3-Coder-Next is arguably the best local coding model; Qwen3.5-397B is a top-3 open generalist.",
-  notFor: "Teams that need the Qwen3-Max flagship self-hostable (it's API-only), or use cases that touch Chinese-government-sensitive topics.",
-  verdict: "Qwen is the most complete open-weights family in 2026. Alibaba ships Apache-2.0 weights across text, coding, vision, and reasoning -- every modality has a top-tier entry. Qwen3-Coder-Next is a standout: 3B active params but competitive with Claude Sonnet on coding. The catch is that Qwen3-Max, the absolute flagship, stays closed. If you can live with the PRC content filters and want the best open-weights ecosystem, Qwen is the S-tier pick.",
+  bestFor: "Developers who want strong open weights that run on their own hardware. Qwen3.8-27B (Apache 2.0) fits a single large GPU, and Qwen3-Coder-Next is a good local coding model. Qwen4-Max suits teams that want a strong hosted model at a low price.",
+  notFor: "Teams that need to self-host the newest flagship, because Qwen4-Max is API-only. It is also a poor fit for topics the Chinese government treats as sensitive.",
+  verdict: "Qwen is the most complete open-weights family in 2026. Alibaba ships open models for text, coding, images and reasoning, many under Apache 2.0. Qwen4-Max is the new flagship, and at $1.50 / $4.50 per 1M tokens it is cheaper than the model it replaces. The catch is that Qwen4-Max is hosted only, and the open Qwen4 models do not have a date yet. If you can accept the Chinese content filters, Qwen is the S-tier pick for open weights.",
 
-  lastReviewedDate: "2026-10-12",
+  lastReviewedDate: "2026-12-03",
   dataSources: [
+    { name: "Qwen blog: Qwen4-Max: Your New Teammate Has Arrived (RSS 2026-11-16)", url: "https://qwen.ai/blog?id=qwen4-max", dateAccessed: "2026-12-03" },
+    { name: "Qwen research RSS feed", url: "https://qwen.ai/api/v2/article/rss", dateAccessed: "2026-12-03" },
+    { name: "Alibaba Cloud Model Studio: model prices (qwen4-max $1.5 / $4.5)", url: "https://www.alibabacloud.com/help/en/model-studio/model-pricing", dateAccessed: "2026-12-03" },
     { name: "Hugging Face: Qwen/Qwen-Image-2.1-Turbo model card -- 8-step checkpoint, qwen-research licence (created 2026-10-09)", url: "https://huggingface.co/Qwen/Qwen-Image-2.1-Turbo", dateAccessed: "2026-10-12" },
     { name: "Hugging Face: Qwen/Qwen-Image-2.1 model card -- 7B visual generation component, RGBA, 10 reference images (created 2026-09-14)", url: "https://huggingface.co/Qwen/Qwen-Image-2.1", dateAccessed: "2026-09-21" },
     { name: "Hugging Face: Qwen/Qwen-Image-2.1 LICENSE -- Qwen Research License Agreement, non-commercial only (release date 2026-09-20)", url: "https://huggingface.co/Qwen/Qwen-Image-2.1/blob/main/LICENSE", dateAccessed: "2026-09-21" },
@@ -234,6 +259,6 @@ export const qwen: ToolReview = {
     tone: "Helpful, verbose, and notably strong in Chinese and other non-English languages. Qwen is chattier than Mistral or DeepSeek and tends toward structured, multi-section replies.",
     quirks: "Best-in-class at Chinese -- occasionally switches to Mandarin mid-response for technical or cultural topics even when prompted in English. Political refusal patterns mirror other Chinese models on China-specific topics.",
   },
-  metaTitle: "Qwen Review 2026: Qwen-Image-2.1 Open Weights (Research Licence), Qwen3.8 Open Family",
-  metaDescription: "Qwen review. Qwen-Image-2.1 (weights Sept 14, blog Sept 20, 2026) unifies text-to-image and editing in a 7B-component model with native transparency and 10-image references, but ships under a research-only licence. August 2026: Qwen3.8-2.4T-A95B open Max-class (custom licence), Qwen3.8-27B (Apache 2.0) and Qwen3.8-Flash-Next Qwen4 preview at $0.15/$0.47 per 1M. Qwen 3.7 Max GA at $2.50/$7.50.",
+  metaTitle: "Qwen Review 2026: Qwen4-Max Price and Open Weights",
+  metaDescription: "Qwen review: Qwen4-Max launched Nov 16, 2026 at $1.50/$4.50 per 1M tokens, hosted only. Open picks include Qwen3.8-27B under Apache 2.0.",
 };
