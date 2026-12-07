@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const figmaAi: ToolReview = {
   slug: "figma-ai",
   name: "Figma AI",
-  tagline: "**The Figma agent now works in FigJam and Figma Slides on all paid plans (Nov 23), and in Dev Mode (Nov 19).** Figma AI is a set of AI features inside the design tool many teams already use. It runs on monthly AI credits: 3,000 on a $16 Professional full seat and 500 on the free Starter plan.",
+  tagline: "**Since Dec 3 you can design with your team on a live Figma canvas inside ChatGPT, and since Dec 4 the Figma agent accepts video references.** Figma AI is a set of AI features inside the design tool many teams already use. It runs on monthly AI credits: 3,000 on a $16 Professional full seat and 500 on the free Starter plan.",
   category: "ai-design-tools",
   url: "https://www.figma.com",
 
@@ -62,6 +62,11 @@ export const figmaAi: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Figma inside ChatGPT turns live and shared, and the agent takes video (2026-12-03 and 2026-12-04, vendor-primary). On Dec 3, Figma said you can work together on a live Figma canvas directly inside ChatGPT. Teammates see each other's edits as they happen, change text, shapes and layouts, and review feedback together. You add it by installing the Figma plugin in ChatGPT. One summary line on the note says Codex, but its title, body and install link all say ChatGPT. On Dec 4, the Figma agent began accepting MP4 videos up to 50 MB in chat, as a reference for designs or for Figma Motion. This works only in Figma Design. Audio is not supported yet, and the agent cannot watch videos placed on the canvas. Figma gave no price for either change.",
+      source: "Figma release notes (figma.com/release-notes/?title=design-with-your-team-live-on-the-figma-canvas-inside-chatgpt, date 2026-12-03; ?title=attach-videos-to-the-figma-agent, date 2026-12-04; feed.json date_modified) -- fetched 2026-12-07",
+      date: "2026-12-04",
+    },
+    {
       description: "The Figma agent is now generally available in FigJam (the whiteboard) and Figma Slides on all paid plans, since November 23. It can use connectors and attachments in both. Since November 19 you can also prompt it from Dev Mode. Since November 18 you can ask for several images from one prompt. The agent uses the same monthly AI credits as Figma Make. Separately, the free period for code layers was due to end on November 4. Figma's help page gives that date, but another help page still mentions the free period, so check your credit receipts. Seat prices and credit amounts did not change.",
       source: "Figma release notes (2026-11-23, 2026-11-19, 2026-11-18), Figma help center (What is new from Config India 2026), figma.com/pricing",
       date: "2026-11-23",
@@ -116,8 +121,10 @@ export const figmaAi: ToolReview = {
   notFor: "Anyone expecting AI to generate production-ready designs from a text prompt -- it's not there yet.",
   verdict: "Update, December 2026: the in-canvas Figma agent is now generally available (2026-10-06, and in FigJam and Slides since 2026-11-23) and Figma has added code layers, Motion, Weave tools and shaders around it, so the product is broader than the review below describes; it is also metered, with AI credits attached to every seat. We have not re-tested output quality since the agent left beta, so the assessment that follows is our earlier one. Figma AI is a collection of helpful shortcuts rather than a design revolution. The layer renaming, auto-layout suggestions, and content generation features genuinely save time on busywork. But the generative design features -- creating layouts from prompts -- produce generic results that no serious designer would ship. Think of it as a productivity add-on to an already great tool, not an AI design assistant. The real value is in the small time-savers, not the headline features.",
 
-  lastReviewedDate: "2026-12-03",
+  lastReviewedDate: "2026-12-07",
   dataSources: [
+    { name: "Figma release notes feed (entries through 2026-12-04)", url: "https://www.figma.com/release-notes/feed/feed.json", dateAccessed: "2026-12-07" },
+    { name: "Figma release notes: Design with your team live on the Figma canvas inside ChatGPT (2026-12-03)", url: "https://www.figma.com/release-notes/?title=design-with-your-team-live-on-the-figma-canvas-inside-chatgpt", dateAccessed: "2026-12-07" },
     { name: "Figma release notes feed (entries through 2026-12-02)", url: "https://www.figma.com/release-notes/feed/feed.json", dateAccessed: "2026-12-03" },
     { name: "Figma: Plans & Pricing", url: "https://www.figma.com/pricing/", dateAccessed: "2026-12-03" },
     { name: "Figma help center: What is new from Config India 2026 (code layers free through Nov 4)", url: "https://help.figma.com/hc/en-us/articles/43663368947863", dateAccessed: "2026-12-03" },
@@ -134,5 +141,5 @@ export const figmaAi: ToolReview = {
   affiliateUrl: "https://www.figma.com",
   status: "active",
   metaTitle: "Figma AI Review Dec 2026: Helpful Shortcuts or Overhyped?",
-  metaDescription: "Figma AI review. The Figma agent now works in FigJam and Slides. It uses AI credits: 3,000/mo on a $16 Professional seat, 500 free. Honest scores.",
+  metaDescription: "Figma AI review. Design live with your team inside ChatGPT, and the Figma agent now takes video. AI credits: 3,000/mo on a $16 seat, 500 free.",
 };

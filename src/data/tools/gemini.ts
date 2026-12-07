@@ -106,6 +106,11 @@ export const gemini: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Cheaper long agent sessions in the Gemini API (2026-12-03 and 2026-12-04): On December 3 the Interactions API gained mid-conversation system instructions, in public preview. An app can now send new rules, or add and remove function tools, partway through a session. Earlier turns stay in the prompt cache, so the model does not reread the whole history. It works with Gemini 4 Carbon, Neon and Hydrogen. MCP server tools cannot be changed this way yet. On December 4 Google started keeping implicit cache prefixes for Gemini 4 models on encrypted SSD storage for up to 12 hours, at no extra storage fee. That should mean more cache hits. Projects with a zero data retention exception stay on in-memory caching.",
+      source: "Gemini API release notes 'December 3, 2026' and 'December 4, 2026' (aistudio.google.com/docs/changelog); Google (blog.google gemini-api-mid-conversation-updates, JSON-LD datePublished 2026-12-03); Gemini API pricing page compared with the 2026-12-03 copy -- fetched 2026-12-07",
+      date: "2026-12-04",
+    },
+    {
       description: "Gemini 4 Live and Live Translate launch (2026-12-02): Google released two new voice models. **Gemini 4 Live** starts speaking in 0.39 seconds, over 3x faster than Gemini 3.8 Live. It is already in the Gemini app and Antigravity, and is rolling out in Search Live. Developers get it in preview through AI Studio and the Live API, with more than 2,000 preset voices. Token prices match Gemini 3.8 Live. **Gemini 4 Live Translate** covers more than 70 languages and starts in under two seconds. It is rolling out in Google Translate and Google Meet, at the same token price as Gemini 3.5 Live Translate. Google says both models will run on the Gemini glasses that go on sale December 10. Speed figures are from Google.",
       source: "Google (blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/, JSON-LD datePublished 2026-12-02) + Gemini API release notes 'December 2, 2026' -- fetched 2026-12-03",
       date: "2026-12-02",
@@ -415,11 +420,12 @@ export const gemini: ToolReview = {
   notFor: "Anyone who needs the best raw output quality. Claude and GPT-4 both write better. Also not for anyone spooked by Google's history of abandoning products.",
   verdict: "Gemini's strength is the ecosystem play. The 1M context window is genuinely useful for long documents, and the Google Workspace integration is something neither OpenAI nor Anthropic can match. But purely as an LLM, the output quality is a step behind Claude and GPT-4. Pick Gemini if you're deep in Google's ecosystem. Otherwise, the other two are better standalone. As of December 3, 2026 there are three Gemini 4 models to choose from. Carbon ($4 / $20 per 1M tokens) is for the hardest work, and needs AI Ultra in the Gemini app. Neon ($3 / $15) comes with AI Pro and suits most serious work. Hydrogen ($1.50 / $7.50) is fast and has a free tier. Skip Argon: its calls move to Carbon on December 15.",
 
-  lastReviewedDate: "2026-12-03",
+  lastReviewedDate: "2026-12-07",
   dataSources: [
+    { name: "Google: Introducing mid-conversation instructions in the Gemini API (2026-12-03)", url: "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/", dateAccessed: "2026-12-07" },
     { name: "Google: Introducing Gemini 4 Live and Gemini 4 Live Translate (2026-12-02)", url: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/", dateAccessed: "2026-12-03" },
-    { name: "Gemini API release notes: November 12 to December 2, 2026", url: "https://aistudio.google.com/docs/changelog", dateAccessed: "2026-12-03" },
-    { name: "Gemini API pricing (read 2026-12-03)", url: "https://aistudio.google.com/docs/pricing", dateAccessed: "2026-12-03" },
+    { name: "Gemini API release notes: November 12 to December 4, 2026", url: "https://aistudio.google.com/docs/changelog", dateAccessed: "2026-12-07" },
+    { name: "Gemini API pricing (read 2026-12-07, unchanged since 2026-12-03)", url: "https://aistudio.google.com/docs/pricing", dateAccessed: "2026-12-07" },
     { name: "Gemini API deprecations (read 2026-12-03)", url: "https://aistudio.google.com/docs/deprecations", dateAccessed: "2026-12-03" },
     { name: "Google: Gemini subscriptions and plan prices (read 2026-12-03)", url: "https://gemini.google/subscriptions/", dateAccessed: "2026-12-03" },
     { name: "Google One: Google AI plans (read 2026-12-03)", url: "https://one.google.com/about/google-ai-plans/", dateAccessed: "2026-12-03" },

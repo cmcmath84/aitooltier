@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const claudeCode: ToolReview = {
   slug: "claude-code",
   name: "Claude Code",
-  tagline: "**Nov 23: the new /ship command opens a GitHub pull request, then Claude reviews your change and works on failing checks so it is ready for you to merge.** Claude Code is Anthropic's coding agent: it reads your whole project, edits files and runs tests. The default models are Claude Opus 5.5 ($4 / $20 per 1M tokens) for Opus and Claude Fable 5.2 ($8 / $40) for Fable, and the latest version is 2.1.335 (Dec 2).",
+  tagline: "**Nov 23: the new /ship command opens a GitHub pull request, then Claude reviews your change and works on failing checks so it is ready for you to merge.** Claude Code is Anthropic's coding agent: it reads your whole project, edits files and runs tests. The default models are Claude Opus 5.5 ($4 / $20 per 1M tokens) for Opus and Claude Fable 5.2 ($8 / $40) for Fable, and the latest version is 2.1.337 (Dec 4), which installs plugins straight from a git address.",
   category: "ai-code-assistants",
   url: "https://docs.anthropic.com/en/docs/claude-code",
 
@@ -55,6 +55,11 @@ export const claudeCode: ToolReview = {
     "Learning curve is real -- you need to understand how to write good prompts and set appropriate boundaries",
   ],
   knownIssues: [
+    {
+      description: "What changed in Claude Code 2.1.336 and 2.1.337 (2026-12-03 and 2026-12-04). **Plugins:** in the terminal, `/plugin install` now takes a git address, such as `owner/repo`, and the plugin works right away (2.1.337). **Skills:** a running skill can be sent to the background in Desktop, cloud and Remote Control sessions, but not on third-party providers (2.1.337). **Mods:** a button can now hold pictures and text as one control, called a picture card (2.1.337). **Enterprise:** organizations run from Anthropic's Enterprise Admin Console can push hooks and a status line to Claude Code. They can also set a base URL for Bedrock, Google Cloud and Foundry connections (2.1.336). **Changed:** `claude -p` and SDK runs now end with an error when auto mode could not check an action (2.1.337).",
+      source: "Claude Code CHANGELOG.md (sections 2.1.336 and 2.1.337, raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md); npm publish times (2.1.336 2026-12-03T18:09Z, 2.1.337 2026-12-04T17:10Z) -- fetched 2026-12-07",
+      date: "2026-12-04",
+    },
     {
       description: "What changed in Claude Code 2.1.323 to 2.1.335 (2026-11-12 to 2026-12-02). **Easier to use:** in a wide fullscreen window, click a file path to see the file beside the chat (2.1.335). `/desktop` now works on Linux (2.1.335) and on Windows Arm computers (2.1.334). `/model` gets a search box for long lists. **New abilities:** `claude mcp add --web` adds a connector to your claude.ai account. Skills from connectors are in beta (2.1.332). `/claude-api harness-audit` finds agent code written for older models. `/loop` and recurring tasks can run for 30 days instead of 7 (2.1.330). Code Mode, where Claude writes JavaScript to call its tools, is an experimental opt-in (2.1.323). **Changed:** `/code-review` on most models reports only bugs and CLAUDE.md violations (2.1.328). Auto-compact moves to near 400K tokens on most 1M models (rolling out, 2.1.334). Computer use approvals now expire.",
       source: "Claude Code CHANGELOG.md (sections 2.1.323 to 2.1.335, raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md); npm publish times (2.1.323 2026-11-12, 2.1.335 2026-12-02) -- fetched 2026-12-03",
@@ -210,8 +215,10 @@ export const claudeCode: ToolReview = {
   notFor: "Beginners who want a visual coding assistant, or anyone who needs predictable monthly costs. If you're looking for autocomplete-style help, Copilot or Cursor are better fits.",
   verdict: "Claude Code is the most capable agentic coding tool available right now. The ability to read entire codebases, execute code, run tests, and iterate on results puts it in a different category than autocomplete-style assistants. The output quality on complex tasks is outstanding. But it's firmly a power-user tool -- the terminal-first design, unpredictable costs, and learning curve mean it's not for everyone. If you're a developer who thinks in terms of terminal workflows and you're working on non-trivial projects, Claude Code is worth every penny. Just keep an eye on your API bill.",
 
-  lastReviewedDate: "2026-12-03",
+  lastReviewedDate: "2026-12-07",
   dataSources: [
+    { name: "Claude Code CHANGELOG (2.1.336 and 2.1.337)", url: "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md", dateAccessed: "2026-12-07" },
+    { name: "npm: @anthropic-ai/claude-code publish times (2.1.336 2026-12-03, 2.1.337 2026-12-04)", url: "https://www.npmjs.com/package/@anthropic-ai/claude-code", dateAccessed: "2026-12-07" },
     { name: "Claude Code CHANGELOG (2.1.323 to 2.1.335)", url: "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md", dateAccessed: "2026-12-03" },
     { name: "Claude blog: Introducing Claude Ship (2026-11-23)", url: "https://claude.com/resources/articles/introducing-claude-ship", dateAccessed: "2026-12-03" },
     { name: "Claude Code docs: Claude Ship", url: "https://code.claude.com/docs/en/claude-ship", dateAccessed: "2026-12-03" },

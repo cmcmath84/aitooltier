@@ -25,7 +25,7 @@ export const codex: ToolReview = {
     { plan: "Go", price: "$8", period: "month", features: ["GPT-6 Luna at Standard speed in the desktop app, subject to rollout", "Lightweight coding tasks"] },
     { plan: "Plus", price: "$20", period: "month", features: ["GPT-6.2 Astra and GPT-6.2 Sol from 2026-11-17, plus GPT-6 Astra, GPT-6.1 Sol, GPT-6.1 Terra, GPT-6 Sol and GPT-6 Luna", "Estimated local messages per 5 hours: GPT-6.2 Astra 6-50, GPT-6.2 Sol 17-180, GPT-6.1 Terra 35-285, GPT-6 Luna 350-3,000; weekly limits may also apply", "Codex on the web, in the CLI, in the IDE extension and on iOS", "Slack integration and automatic code review in the cloud", "Extra usage with ChatGPT credits"] },
     { plan: "Pro (from $100)", price: "$100", period: "month", features: ["Plans at $100, $200 or $500 a month; everything in Plus, and currently no five-hour limit", "**Codex and Work allowance doubled on Pro 100 and Pro 500 from 2026-10-29**; all Pro 200 subscriptions now get the same higher allowance (the 9/29 cut was cancelled)", "Pro 500: Ultrafast for GPT-6.2 Astra and GPT-6.2 Sol", "Pro 200: Ultrafast for GPT-6.2 Sol, in Codex only (since 2026-11-17)", "Pro 100: no Ultrafast"] },
-    { plan: "Business (Standard seat)", price: "$20", period: "user/month billed annually ($25 monthly), 2 or more users", features: ["Same estimated local messages per 5 hours as Plus: GPT-6.2 Astra 6-50, GPT-6.2 Sol 17-180", "Local messages and cloud tasks share one allowance", "Admin controls, SAML SSO and larger cloud machines", "Extra usage with credits"] },
+    { plan: "Business (Standard seat)", price: "$20", period: "user/month billed annually ($25 monthly), 1 to 200 seats per workspace", features: ["Same estimated local messages per 5 hours as Plus: GPT-6.2 Astra 6-50, GPT-6.2 Sol 17-180", "Local messages and cloud tasks share one allowance", "Admin controls, SAML SSO and larger cloud machines", "Extra usage with credits"] },
     { plan: "API -- gpt-6-sol / gpt-6-luna (2026-09-22)", price: "$2/$10", period: "per 1M tokens (Sol); Luna $0.10/$0.50 -- 50% below GPT-5.6 promo rates", features: ["Cached input $0.20 / $0.01; cache writes 1.25x input; above 272K input the request bills 2x input, 1.5x output", "1,050,000 context, 128,000 max output, image input, structured outputs", "Batch/Flex 50%, Fast mode 2x; Agents API hosts the Codex harness at no extra fee beyond tokens and tools", "Cache reuse within a 30-minute window, 90% cached-read discount, effort changes no longer break the cache"] },
   ],
 
@@ -46,6 +46,11 @@ export const codex: ToolReview = {
     "Response latency can spike to 3+ minutes per response during peak hours",
   ],
   knownIssues: [
+    {
+      description: "Codex CLI 0.174.0 shipped on December 4. You can now start a Cloud chat from the terminal with codex --cloud and reopen one with codex resume --cloud. Local and Cloud tasks show up together in one list, and /diff opens beside your chat. /status now shows live usage and rate limits in tabs. Sign-in also offers guided setup for Google Cloud Vertex AI and custom gateways. The same day, Composer predictions left beta for personal ChatGPT Pro users aged 18 and older. Predictions suggest your next message, and Tab adds the suggestion to the message box. They work in local and SSH threads in the Codex desktop app, with Codex cloud threads and ChatGPT Work to follow. OpenAI says suggestions cost nothing extra and do not count toward usage limits. A Business workspace now holds 1 to 200 seats.",
+      source: "OpenAI Codex changelog (learn.chatgpt.com/docs/changelog, entry 2026-12-04, Codex CLI 0.174.0); ChatGPT release notes (help.openai.com/en/articles/6825453, heading December 4, 2026); chatgpt.com/pricing FAQ (Each Business workspace supports 1-200 seats) -- fetched 2026-12-07",
+      date: "2026-12-04",
+    },
     {
       description: "Five Codex CLI versions shipped between 2026-11-13 and 2026-12-02. The newest, 0.173.0 (12/02), shares one connection to each MCP server by default, lets a failed safety check stop a tool from running, and lets administrators block automatic updates. Version 0.171.0 (11/20) made GPT-6.2 Sol the default model and turned on the split-screen terminal workspace for everyone. Version 0.169.0 (11/13) closed a gap: codex exec now keeps project settings and MCP servers off in folders you have not trusted. GPT-6.2 also joined the Amazon Bedrock model picker on 11/18 in supported regions.",
       source: "OpenAI Codex changelog (learn.chatgpt.com/docs/changelog, entries 2026-11-13 to 2026-12-02), fetched 2026-12-03",
@@ -181,8 +186,11 @@ export const codex: ToolReview = {
   notFor: "Developers who want to approve each small edit as it happens (Claude Code or Cursor may fit better). Also not ideal for complex architectural refactors where the AI needs human guidance throughout the process.",
   verdict: "Codex is OpenAI's answer to Claude Code and Devin, and it has one killer advantage: it's bundled with ChatGPT Plus. If you're already paying $20/mo for ChatGPT, you get a cloud coding agent for free. Running several tasks at once and checking back later is its best feature. The models improved on 2026-11-17: GPT-6.2 Sol is the new everyday choice at the same API price as GPT-6.1 Sol, and GPT-6.2 Astra is there for hard jobs at 20% less than GPT-6 Astra. The main limits are the small GPT-6.2 Astra allowance on Plus and stricter rules on security work. For straightforward coding tasks and code review, it's excellent. For work that needs constant back-and-forth, Claude Code's interactive approach is still better.",
 
-  lastReviewedDate: "2026-12-03",
+  lastReviewedDate: "2026-12-07",
   dataSources: [
+    { name: "OpenAI Codex changelog: Codex CLI 0.174.0 (2026-12-04)", url: "https://learn.chatgpt.com/docs/changelog", dateAccessed: "2026-12-07" },
+    { name: "OpenAI ChatGPT release notes: Composer predictions out of beta for Pro (2026-12-04)", url: "https://help.openai.com/en/articles/6825453-chatgpt-release-notes", dateAccessed: "2026-12-07" },
+    { name: "ChatGPT pricing FAQ: each Business workspace supports 1-200 seats", url: "https://chatgpt.com/pricing", dateAccessed: "2026-12-07" },
     { name: "OpenAI: Introducing GPT-6.2 Astra and Sol (November 17, 2026)", url: "https://openai.com/index/introducing-gpt-6-2-astra-sol/", dateAccessed: "2026-12-03" },
     { name: "OpenAI API docs: GPT-6.2 Astra model page ($8/$0.40/$40)", url: "https://developers.openai.com/api/docs/models/gpt-6.2-astra.md", dateAccessed: "2026-12-03" },
     { name: "OpenAI API docs: GPT-6.2 Sol model page ($2/$0.10/$10)", url: "https://developers.openai.com/api/docs/models/gpt-6.2-sol.md", dateAccessed: "2026-12-03" },

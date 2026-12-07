@@ -148,6 +148,11 @@ export const mistral: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Crashtral, a physics model for car crash tests (2026-12-03). Mistral announced Mistral Crash Dynamics, also called Crashtral. It is the first physics foundation model from Mistral and part of its Forged family, next to Timestral and Clipstral. It predicts in seconds how a car body bends in a frontal crash. Classic simulations take hours for each run. The largest version has 1.5B parameters and was trained on 40,000 crash simulations across eight vehicles. It is an early preview that customers and partners are testing, with no public price. Mistral says the open weights will come to Hugging Face in January 2027. It is a tool for car engineers, not a chat model.",
+      source: "Mistral (mistral.ai/news/mistral-crash-dynamics/, RSS pubDate Thu 03 Dec 2026) -- fetched 2026-12-07",
+      date: "2026-12-03",
+    },
+    {
       description: "Mistral now marks AI output, and hosts GLM-5.4 (2026-12-02). Mistral added a hidden watermark plus C2PA metadata to the content its products make. Marking is always on in Vibe. It is off by default in the API and in Studio, where you can turn it on. It does not cover OCR or speech transcription models. Anyone can check content at mistral.ai/verify or with a detection API. On the same day Mistral Cloud began hosting GLM-5.4 from Z.ai at $1.40 input, $0.14 cached and $4.40 output per 1M tokens.",
       source: "Mistral (mistral.ai/news/content-authenticity/ and mistral.ai/news/glm-5-4/, both RSS 2026-12-02) -- fetched 2026-12-03",
       date: "2026-12-02",
@@ -272,8 +277,9 @@ export const mistral: ToolReview = {
   notFor: "Non-technical users looking for a polished chat experience. ChatGPT and Claude are much better as consumer products.",
   verdict: "Mistral gives developers strong models at low prices. Mistral Large 4 has open weights and costs $0.70 / $2.10 per 1M tokens. Its licence allows commercial use, but companies that resell the model as a service need a separate licence. The consumer app, Vibe, is less polished than ChatGPT or Claude. If you are building AI applications on a budget, or need a European provider, Mistral should be on your shortlist.",
 
-  lastReviewedDate: "2026-12-03",
+  lastReviewedDate: "2026-12-07",
   dataSources: [
+    { name: "Mistral: Introducing Mistral Crash Dynamics (Crashtral), a physics foundation model (2026-12-03)", url: "https://mistral.ai/news/mistral-crash-dynamics/", dateAccessed: "2026-12-07" },
     { name: "Mistral: content authenticity -- output marking and detection (2026-12-02)", url: "https://mistral.ai/news/content-authenticity/", dateAccessed: "2026-12-03" },
     { name: "Mistral: GLM-5.4 on Mistral Cloud (2026-12-02)", url: "https://mistral.ai/news/glm-5-4/", dateAccessed: "2026-12-03" },
     { name: "Mistral: Mistral Multimodal Embed (2026-11-30)", url: "https://mistral.ai/news/mistral-multimodal-embed/", dateAccessed: "2026-12-03" },

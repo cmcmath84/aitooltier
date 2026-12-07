@@ -32,7 +32,7 @@ export const looka: ToolReview = {
       plan: "Premium Logo Package",
       price: "$72",
       period: "one-time",
-      features: ["High-res PNG, EPS, SVG and PDF", "Colour variations including transparent backgrounds", "Unlimited post-purchase changes, full ownership"],
+      features: ["High-res PNG, EPS, SVG and PDF", "Colour variations including transparent backgrounds", "Unlimited post-purchase changes, full ownership", "Lifetime technical support"],
     },
     {
       plan: "Brand Kit Subscription",
@@ -62,8 +62,8 @@ export const looka: ToolReview = {
   ],
   knownIssues: [
     {
-      description: "PRICING REFRESH -- LOGO PACKAGES UP, A WEBSITE TIER ADDED (looka.com/pricing checked 2026-10-12, vendor-primary; this page was last reviewed 2026-03-27): **Basic Logo Package $35 one-time** (one low-res PNG; this page had $20), **Premium Logo Package $72 one-time** (multiple high-res formats, colour variations, unlimited post-purchase changes; had $65), **Brand Kit Subscription $96 a year** (unchanged; 300+ branded assets, unlimited logo edits, ownership kept after the subscription ends) and a **Brand Kit Web Subscription at $129 a year** that adds an AI-generated website. Designing remains free; you pay only to download. Looka's FAQ says you hold copyright in the logo as a whole but not its individual elements (such as symbols), and recommends registering a trademark separately. The page's metadata still carries an older 'Basic, Premium, and Enterprise' description; the live cards are the source used here. No rename or ownership change found (title and host unchanged).",
-      source: "Looka pricing page (looka.com/pricing/) -- fetched 2026-10-12 via Firecrawl (curl and WebFetch are blocked by Cloudflare)",
+      description: "PRICING REFRESH -- LOGO PACKAGES UP, A WEBSITE TIER ADDED (looka.com/pricing checked 2026-10-12, vendor-primary; this page was last reviewed 2026-03-27): **Basic Logo Package $35 one-time** (one low-res PNG; this page had $20), **Premium Logo Package $72 one-time** (multiple high-res formats, colour variations, unlimited post-purchase changes; had $65), **Brand Kit Subscription $96 a year** (unchanged; 300+ branded assets, unlimited logo edits, ownership kept after the subscription ends) and a **Brand Kit Web Subscription at $129 a year** that adds an AI-generated website. Designing remains free; you pay only to download. Looka's FAQ says you hold copyright in the logo as a whole but not its individual elements (such as symbols), and recommends registering a trademark separately. The page's metadata still carries an older 'Basic, Premium, and Enterprise' description; the live cards are the source used here. No rename or ownership change found (title and host unchanged). Rechecked in December 2026 and all four prices were unchanged. The site still shows Looka Inc. as the owner, and the blog and press pages carry no new product or pricing news.",
+      source: "Looka pricing page (looka.com/pricing/) -- fetched 2026-10-12 and again 2026-12-07 via Firecrawl (curl and WebFetch are blocked by Cloudflare); looka.com/blog/ and looka.com/press/ fetched 2026-12-07",
       date: "2026-10-12",
     },
     {
@@ -81,15 +81,16 @@ export const looka: ToolReview = {
   notFor: "Established brands or anyone who wants a truly unique, custom logo -- you'll outgrow Looka quickly.",
   verdict: "Looka solves a real problem: most small businesses and side projects need a logo and brand identity, but can't justify $2,000+ for a designer. The AI-generated options are polished enough to use on a real website or business card. But there's a ceiling -- the logos are assembled from templates and a limited icon set, so they'll never feel truly custom. For getting started quickly, Looka is excellent. For building a lasting brand identity, you'll eventually want to hire a human.",
 
-  lastReviewedDate: "2026-10-12",
+  lastReviewedDate: "2026-12-07",
   dataSources: [
-    { name: "Looka: Pricing -- logo packages, Brand Kit and Brand Kit Web subscriptions", url: "https://looka.com/pricing/", dateAccessed: "2026-10-12" },
+    { name: "Looka: Pricing -- logo packages, Brand Kit and Brand Kit Web subscriptions (rechecked, unchanged)", url: "https://looka.com/pricing/", dateAccessed: "2026-12-07" },
+    { name: "Looka: Press page (no company news since 2019)", url: "https://looka.com/press/", dateAccessed: "2026-12-07" },
     { name: "Looka official site", dateAccessed: "2026-03-27" },
     { name: "Trustpilot Reviews", dateAccessed: "2026-03-27" },
     { name: "Reddit r/Entrepreneur", dateAccessed: "2026-03-27" },
   ],
   affiliateUrl: "https://looka.com",
   status: "active",
-  metaTitle: "Looka Review 2026: AI Logo Maker Pricing ($35-$72 Logos, $96 Brand Kit, $129 With Website)",
-  metaDescription: "Looka review. AI-generated logos and brand kits for small businesses: free to design, $35 Basic or $72 Premium logo packages, a $96/year Brand Kit with 300+ branded assets, and a $129/year tier that adds an AI-built website. Honest scores, pros and cons. Pricing checked October 2026.",
+  metaTitle: "Looka Review 2026: AI Logo Maker, $35-$72 Logos, $96 Kit",
+  metaDescription: "Looka review: free to design, $35 Basic or $72 Premium logo, $96/year Brand Kit with 300+ assets, or $129/year with a website. Prices checked December 2026.",
 };

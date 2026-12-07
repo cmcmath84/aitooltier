@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const lovable: ToolReview = {
   slug: "lovable",
   name: "Lovable",
-  tagline: "Describe an app in plain words and Lovable builds it. **Since Nov 11, 2026, Lovable can run recurring jobs for you with automations, and since Nov 25 they work on every plan.** **On Dec 15, older free Google Maps connections pause unless you accept paid terms.** Pro is $25 a month and Business is $50, each with 100 credits.",
+  tagline: "Lovable builds apps from plain words, and **since Dec 3 it can start one from a Google Sheets, Docs or Slides file through its Google Workspace add-on.** On Dec 15, older free Google Maps connections pause unless the owner accepts paid terms. Pro is $25 a month and Business is $50, each with 100 credits.",
   category: "ai-code-assistants",
   url: "https://lovable.dev",
 
@@ -44,6 +44,7 @@ export const lovable: ToolReview = {
   pros: [
     "Growth tools (2026-10-14) carry a Lovable app past launch: a goal-driven plan, SEO and listing prep, generated ad creative and Google/Meta ad campaigns launched from the chat, with no Lovable fee on top of normal chat credits and ad spend billed by Google or Meta",
     "Automations (since Nov 11, 2026) run recurring jobs on a schedule on every plan, with a monthly credit cap you can set",
+    "The Google Workspace add-on (Dec 3, 2026) turns the Sheets, Docs or Slides file you are working in into a new Lovable app",
     "The ease of use is unmatched -- describe what you want in natural language and get a working full-stack app in minutes",
     "Built-in Supabase integration means you get a real database and auth without configuring anything yourself",
     "Iterative editing actually works -- you can say 'make the header blue' or 'add a login page' and it just does it",
@@ -58,12 +59,27 @@ export const lovable: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Build from Google files and use your own Apple sign-in keys (2026-12-02 to 2026-12-07, vendor changelog). On Dec 3, Lovable released an add-on for Google Workspace. From a Sheets, Docs or Slides file, you describe an app in the sidebar and Lovable makes a new project from the file. Building this way uses credits. The same day, admins on paid plans could ask Lovable to change DNS records on domains bought through Lovable, after approving each change. On Dec 7, Sign in with Apple switched to keys from your own Apple Developer account, and you must upload the key again every 6 months. Projects already on the managed setup keep it for now. On Dec 2, Pro and Business began pausing a Build mode message to check in when credits may run out before the monthly refill.",
+      source: "Lovable changelog (lovable.dev/changelog, entries dated Dec 2, Dec 3 and Dec 7, 2026); docs.lovable.dev/integrations/google-workspace-add-on -- fetched 2026-12-07",
+      date: "2026-12-07",
+    },
+    {
+      description: "More ways for each app user to connect their own accounts (2026-12-01 to 2026-12-04, vendor changelog). With per-user access, each person using your published app signs in to the service with their own account and sees only what that account allows. Looker gained it on Dec 4 and Cal.com on Dec 1. A new Microsoft Dataverse connector, the data platform behind Dynamics 365, supports it too (Dec 4). Snowflake can now connect with a key pair that does not expire, so there is no sign-in again every 90 days. Paid plans can pick two larger database sizes, 2X-Large and 4X-Large, which cost more credits per hour. Kustom, the checkout formerly called Klarna Checkout, became a connector on Dec 1.",
+      source: "Lovable changelog (lovable.dev/changelog, entries dated Dec 1 and Dec 4, 2026) -- fetched 2026-12-07",
+      date: "2026-12-04",
+    },
+    {
+      description: "Two model retirements in Lovable apps have now happened (2026-11-19 and 2026-12-02). Lovable's page on deprecated models says a past date means the model is already retired. Requests for Gemini 3.6 Flash, retired on Nov 19, now go to Gemini 3.8 Flash. Requests for Claude Haiku 4.5, retired on Dec 2, now go to Claude Haiku 5.5. Haiku 5.5 rejects some old settings, such as a custom temperature, so requests that send them fail. GPT Image 1 Mini was retired on Dec 1. Next, GPT-5, GPT-5 mini and GPT-5 nano retire on Dec 11, and their requests will go to GPT-5.6 models. A replacement can cost a different amount per request.",
+      source: "Lovable docs (docs.lovable.dev/features/ai-deprecated-models) -- fetched 2026-12-07",
+      date: "2026-12-02",
+    },
+    {
       description: "Automations, safer publishing and new app models (2026-11-11 to 2026-12-02, vendor changelog). Automations (Nov 11) let you hand recurring work to Lovable. They reached Enterprise on Nov 25, 'so they are available on all plans', and since Dec 2 you can cap the credits each one uses in a month. If your workspace blocks publishing with critical security issues, that block now covers chat, Slack, the API and MCP too (Nov 18). Apps can use GPT-6.2 Astra and Sol (Nov 20), Claude Sonnet 5.5 (Nov 27) and Gemini 4 Neon, Carbon and Hydrogen (Nov 28). New paid workspaces can claim one free domain for a year, but not a .com (Nov 20).",
       source: "Lovable changelog (lovable.dev/changelog, entries dated Nov 11 to Dec 2, 2026) -- fetched 2026-12-03",
       date: "2026-12-02",
     },
     {
-      description: "Google Maps changes on Dec 15, and AI model switches in your apps (2026-11-19 to 2026-12-02, vendor changelog). Google Maps connections managed by Lovable now use credits. Ones made before Nov 19 stay free 'until December 15, 2026'. After that, 'Lovable pauses the connection's requests' unless the person who made it accepts the terms. Claude Haiku 4.5 was due to retire in Lovable apps on Dec 2, with requests going to Haiku 5.5. Haiku 5.5 rejects some old settings, such as a custom temperature, so those requests can fail. Gemini 3.6 Flash was due to stop on Nov 19. Lovable has posted no follow-up confirming it.",
+      description: "Google Maps changes on Dec 15, and AI model switches in your apps (2026-11-19 to 2026-12-02, vendor changelog). Google Maps connections managed by Lovable now use credits. Ones made before Nov 19 stay free 'until December 15, 2026'. After that, 'Lovable pauses the connection's requests' unless the person who made it accepts the terms. Claude Haiku 4.5 was due to retire in Lovable apps on Dec 2, with requests going to Haiku 5.5. Haiku 5.5 rejects some old settings, such as a custom temperature, so those requests can fail. Gemini 3.6 Flash was due to stop on Nov 19. [Update 2026-12-07: Lovable's deprecated-models page now lists both as retired; see the 2026-12-02 entry.]",
       source: "Lovable changelog (lovable.dev/changelog, entries dated Nov 19 and Nov 26, 2026, plus the earlier Gemini 3.6 Flash entry) -- fetched 2026-12-03",
       date: "2026-11-26",
     },
@@ -167,8 +183,11 @@ export const lovable: ToolReview = {
   notFor: "Experienced developers building production applications with complex business logic. If you need custom backends, specific architectures, or clean maintainable code, you'll outgrow Lovable quickly.",
   verdict: "Lovable is genuinely magical for its target audience. Watching an app materialize from a text description is still impressive, and the 8M user base proves there's massive demand for this. But there's a ceiling, and you'll hit it faster than the marketing suggests. Simple CRUD apps and landing pages? Fantastic. Anything with complex state, custom business logic, or specific architectural needs? The generated code becomes a liability. Use it for prototypes and MVPs, but plan to rewrite if the project takes off.",
 
-  lastReviewedDate: "2026-12-03",
+  lastReviewedDate: "2026-12-07",
   dataSources: [
+    { name: "Lovable changelog: Dec 1 to Dec 7, 2026 (Kustom, credit check-ins, Google Workspace add-on, DNS records, Looker per-user, Dataverse, Sign in with Apple)", url: "https://lovable.dev/changelog", dateAccessed: "2026-12-07" },
+    { name: "Lovable docs: Replace deprecated AI models in your app -- Gemini 3.6 Flash and Claude Haiku 4.5 retired, GPT-5 family on Dec 11", url: "https://docs.lovable.dev/features/ai-deprecated-models", dateAccessed: "2026-12-07" },
+    { name: "Lovable docs: Build an app from Google Sheets, Docs, or Slides", url: "https://docs.lovable.dev/integrations/google-workspace-add-on", dateAccessed: "2026-12-07" },
     { name: "Lovable changelog: Nov 10 to Dec 2, 2026", url: "https://lovable.dev/changelog", dateAccessed: "2026-12-03" },
     { name: "Lovable pricing: Free, Pro $25, Business $50, Enterprise", url: "https://lovable.dev/pricing", dateAccessed: "2026-12-03" },
     { name: "Lovable changelog: Nov 5-9, 2026 (PayPal, connector Activity tab, GPT-6.1 Terra and GPT Image 2.6, Jira, Mailjet, Sentry, Mailchimp, ActiveCampaign, Fortnox)", url: "https://lovable.dev/changelog", dateAccessed: "2026-11-11" },
@@ -194,5 +213,5 @@ export const lovable: ToolReview = {
   status: "active",
   poweredBy: "Claude (Anthropic) for the builder agent; AI features inside generated apps default to Gemini 3.8 Flash (since 2026-09-08) with Claude Opus 5.5, Sonnet 5.5 and Haiku 5.5, GPT-6.2 and Gemini 4 options, and GPT Transcribe as the default speech-to-text model since 2026-10-16",
   metaTitle: "Lovable Review 2026: Pro $25, Automations, App AI Models",
-  metaDescription: "Lovable review, December 2026. Build apps from plain words. Pro is $25 a month, Business $50. Automations on all plans and Gemini 4 and GPT-6.2 in apps.",
+  metaDescription: "Lovable review, December 2026. Build apps from plain words or a Google file. Pro is $25 a month, Business $50. Automations on all plans.",
 };

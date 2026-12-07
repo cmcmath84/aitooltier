@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const midjourney: ToolReview = {
   slug: "midjourney",
   name: "Midjourney",
-  tagline: "**Midjourney launched Niji 8, a new model for anime-style images, on Nov 24, and its edit model now follows style references more closely (Nov 17).** Midjourney is a paid AI image generator known for artistic quality, with plans from $10 to $120 a month. The default model is V8.2.",
+  tagline: "**Midjourney says its V9 image model is getting its finishing touches and asked users to rate test images on Dec 4.** Niji 8, a new anime model, launched on Nov 24. Midjourney is a paid AI image generator known for artistic quality, with plans from $10 to $120 a month. The default model is still V8.2.",
   category: "ai-image-generators",
   url: "https://midjourney.com",
 
@@ -56,6 +56,11 @@ export const midjourney: ToolReview = {
     "No API access for developers on lower plans",
   ],
   knownIssues: [
+    {
+      description: "V9 is coming but has not launched. On December 4 Midjourney wrote that it is putting the finishing touches on its V9 image model and asked users to rate pairs of test images at midjourney.com/rank-v9. This is the first V9 rating party, called Round 0. Midjourney says the test images are not representative of the model it will release soon. No release date or price was given. Until V9 ships, V8.2 stays the default model.",
+      source: "Midjourney updates: V9 Rating Party! (Round 0) (midjourney.com/updates/v9-rating-party-round-0, December 04, 2026)",
+      date: "2026-12-04",
+    },
     {
       description: "Niji 8 launched on November 24. Niji is the anime model Midjourney makes with Spellbrush. Midjourney says it follows prompts more precisely, keeps characters consistent, and has its own editing model. You use it by adding --niji 8 in Discord or picking Niji 8 in the Version menu on the web. One change to know: the same words no longer give you the same character each time, as they did in Niji 7. The team says to use the edit feature with a reference picture to keep a character the same. Neither post mentions a price change.",
       source: "Midjourney updates (midjourney.com/updates/niji-8), niji journey blog (nijijourney.com/blog/niji-8), both 2026-11-24",
@@ -121,8 +126,9 @@ export const midjourney: ToolReview = {
   notFor: "Anyone who wants to try before paying, or developers who need API access on a budget.",
   verdict: "Midjourney is still the gold standard for AI image quality. The output is consistently stunning. It now works on the web as well as Discord, but the lack of a free tier means you can't test it before committing. If image quality is your top priority, it's worth the price. If you want something simpler, look at DALL-E or Leonardo AI.",
 
-  lastReviewedDate: "2026-12-03",
+  lastReviewedDate: "2026-12-07",
   dataSources: [
+    { name: "Midjourney updates: V9 Rating Party! (Round 0) (2026-12-04)", url: "https://www.midjourney.com/updates/v9-rating-party-round-0", dateAccessed: "2026-12-07" },
     { name: "Midjourney updates: Niji 8 (2026-11-24)", url: "https://www.midjourney.com/updates/niji-8", dateAccessed: "2026-12-03" },
     { name: "niji journey blog: Welcome to Niji 8 (2026-11-24)", url: "https://nijijourney.com/blog/niji-8", dateAccessed: "2026-12-03" },
     { name: "Midjourney updates: Better style references and moodboards for edit (2026-11-17)", url: "https://www.midjourney.com/updates/better-style-references-and-moodboards-for-edit", dateAccessed: "2026-12-03" },
@@ -141,6 +147,6 @@ export const midjourney: ToolReview = {
   affiliateUrl: "https://midjourney.com",
   status: "active",
 
-  metaTitle: "Midjourney Review Dec 2026: Niji 8, V8.2 and Edit Model",
-  metaDescription: "Midjourney review. Niji 8 anime model launched Nov 24. V8.2 default model with instruction editing and Thinking mode. Plans from $10 to $120 a month.",
+  metaTitle: "Midjourney Review Dec 2026: V9 Coming, Niji 8, V8.2",
+  metaDescription: "Midjourney review. V9 image model in final testing (Dec 4 rating party). Niji 8 anime model launched Nov 24. V8.2 is the default. Plans $10 to $120 a month.",
 };

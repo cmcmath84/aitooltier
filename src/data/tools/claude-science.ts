@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const claudeScience: ToolReview = {
   slug: "claude-science",
   name: "Claude Science (Anthropic)",
-  tagline: "**The separate Claude Science desktop app is going away: access ends December 16, 2026 on Pro, Max, Ultra and Team plans, and January 8, 2027 on Enterprise.** Claude Science is moving into Claude itself as plugins, still in beta on paid plans. It helps scientists run analyses, search research databases and keep a record of how each result was made.",
+  tagline: "**The separate Claude Science desktop app is going away: access ends December 16, 2026 on Pro, Max, Ultra and Team plans, and January 8, 2027 on Enterprise.** Claude Science now runs inside Claude as a beta plugin, reaching Pro, Max and Ultra first, and its code can run in Anthropic's cloud, on your own computer or on a server you connect. It helps scientists run analyses, search research databases and keep a record of how each result was made.",
   category: "ai-data-analytics",
   url: "https://claude.com/product/claude-science",
 
@@ -55,20 +55,26 @@ export const claudeScience: ToolReview = {
   pros: [
     "Set up for science from the start: it can query 60+ scientific databases and has tools for genomics, single-cell work, proteins and chemistry",
     "Every figure and table keeps the code and environment that made it, so results can be checked and repeated",
+    "Code can run where your data is: in Anthropic's cloud, on your own Mac or Windows PC, or on a Linux server or cluster you connect (since Dec 3, 2026)",
     "No new subscription: it is included on every paid Claude plan, and verified academic and nonprofit groups can get standard Team seats for $0",
     "Anthropic is dogfooding it -- the company says it will use Claude Science for its own drug-discovery research into rare and neglected diseases",
   ],
   cons: [
     "Beta software in a domain where errors are expensive -- outputs still need expert review before anything reaches a wet lab or a paper",
-    "The move into Claude loses some things: SSH settings, saved passwords, Modal and BioNeMo NIM connections, older file versions and files over 30 MB do not come over",
+    "The move into Claude loses some things: SSH settings, saved passwords, Modal and BioNeMo NIM connections, older file versions and files over 30 MB do not come over. Servers and clusters must be connected again, and Modal has no plugin in Claude yet",
     "The new version is still rolling out, and Anthropic says the app's end dates apply even if you do not have it yet",
     "Field-specific plugins still lean toward biology, chemistry and clinical research",
     "It uses your Claude plan's limits, so heavy analysis uses up the same budget as everything else",
   ],
   knownIssues: [
     {
-      description: "The Claude Science desktop app is ending, so move your work. You can use an installed copy until December 16, 2026 on Pro, Max, Ultra and Team plans, or January 8, 2027 on Enterprise. It can no longer be downloaded or reinstalled. Claude Science continues inside Claude as plugins. To move, open claude.ai/move-claude-science on the computer where you used the app and choose your projects. Copies are uploaded and the originals stay put. You can do this even after access ends. In Claude, code runs in the cloud by default, and you start the Reviewer yourself. Team and Enterprise owners may need to turn things on first. Anthropic gives no announcement date, so this entry uses the date its migration page was last updated.",
-      source: "Claude docs (claude.com/docs/claude-science/migration-faq and claude-science-in-claude/whats-different-in-claude, sitemap lastmod 2026-12-02); claude.com/product/claude-science -- fetched 2026-12-03",
+      description: "Claude Science now works inside Claude and can use your own machines (2026-12-03). On Dec 3, Anthropic edited its launch post to say Claude Science is now available in Claude. Its code runs in Anthropic's cloud by default. You can also let it run code on your own computer, which needs an Apple silicon Mac or a Windows PC with an Intel or AMD chip. That code runs in a separate virtual machine with up to 4 processor cores and 8 GB of memory. For bigger jobs, connect a Linux server, lab machine or cluster by running one command on it. You must connect it again in each new chat. On Team and Enterprise, an owner turns these options on, and remote machines are not open to every Enterprise organization yet.",
+      source: "Anthropic (anthropic.com/news/claude-science-ai-workbench, changelog note 'Edit December 3, 2026'); Claude docs (claude.com/docs/claude-science-in-claude/your-own-compute.md and whats-different-in-claude.md) -- fetched 2026-12-07",
+      date: "2026-12-03",
+    },
+    {
+      description: "The Claude Science desktop app is ending, so move your work. You can use an installed copy until December 16, 2026 on Pro, Max, Ultra and Team plans, or January 8, 2027 on Enterprise. It can no longer be downloaded or reinstalled. Claude Science continues inside Claude as plugins. To move, open claude.ai/move-claude-science on the computer where you used the app and choose your projects. Copies are uploaded and the originals stay put. You can do this even after access ends. In Claude, code runs in the cloud by default, and you start the Reviewer yourself. Team and Enterprise owners may need to turn things on first. Anthropic's changelog dates the move to Dec 2 and says it reaches Pro, Max and Ultra first, with Team and Enterprise to follow.",
+      source: "Claude docs (claude.com/docs/claude-science/migration-faq and claude-science-in-claude/whats-different-in-claude, sitemap lastmod 2026-12-02); claude.com/product/claude-science -- fetched 2026-12-03. Claude changelog (claude.com/changelog/claude-science-moving-into-claude, Dec 2, 2026) -- fetched 2026-12-07",
       date: "2026-12-02",
     },
     {
@@ -98,11 +104,16 @@ export const claudeScience: ToolReview = {
     },
   ],
   bestFor: "Biology, chemistry and clinical research teams on a paid Claude plan, plus academic and nonprofit labs that qualify for the $0 Team seats for scientists.",
-  notFor: "Anyone who needs clinical or diagnostic software, labs that depend on SSH or Modal connections, or people without a paid Claude plan.",
+  notFor: "Anyone who needs clinical or diagnostic software, labs that depend on Modal (no plugin in Claude yet), or people without a paid Claude plan.",
   verdict: "Claude Science is a good research helper with a strong record-keeping habit: each figure and table keeps the code that made it. It costs nothing extra on paid Claude plans, and verified academic labs can get standard Team seats for $0. The big change is where it lives. The desktop app ends on December 16, 2026 for most plans and January 8, 2027 for Enterprise, and the work moves into Claude. If you use the app, move your projects soon and check what does not carry over, such as SSH settings and Modal connections. It is still a beta, so an expert must check its results before they are used in research.",
 
-  lastReviewedDate: "2026-12-03",
+  lastReviewedDate: "2026-12-07",
   dataSources: [
+    { name: "Claude docs: Your own compute in Claude Science in Claude", url: "https://claude.com/docs/claude-science-in-claude/your-own-compute", dateAccessed: "2026-12-07" },
+    { name: "Claude changelog: Access to Claude Science is moving into Claude (Dec 2, 2026)", url: "https://claude.com/changelog/claude-science-moving-into-claude", dateAccessed: "2026-12-07" },
+    { name: "Anthropic: Claude Science, an AI workbench for scientists (edited 2026-12-03: now available in Claude)", url: "https://www.anthropic.com/news/claude-science-ai-workbench", dateAccessed: "2026-12-07" },
+    { name: "Claude docs: How Claude Science in Claude compares with the desktop app (SSH hosts reconnect over HTTPS; Modal plugin coming soon)", url: "https://claude.com/docs/claude-science-in-claude/whats-different-in-claude", dateAccessed: "2026-12-07" },
+    { name: "Claude docs: Claude Science desktop app changelog (newest 0.1.76, 2026-12-01)", url: "https://claude.com/docs/claude-science/changelog", dateAccessed: "2026-12-07" },
     { name: "Claude: Claude Science (beta) product page", url: "https://claude.com/product/claude-science", dateAccessed: "2026-12-03" },
     { name: "Claude docs: Claude Science migration FAQ -- app ends 2026-12-16, Enterprise 2027-01-08", url: "https://claude.com/docs/claude-science/migration-faq", dateAccessed: "2026-12-03" },
     { name: "Claude docs: Claude Science in Claude", url: "https://claude.com/docs/claude-science-in-claude/overview", dateAccessed: "2026-12-03" },

@@ -95,7 +95,7 @@ export const veo: ToolReview = {
   ],
   knownIssues: [
     {
-      description: "Omni 1.1 Flash calls are due to move to 1.2 (2026-12-03): Google's pricing page says that from December 3 all API requests to gemini-omni-1.1-flash automatically go to gemini-omni-1.2-flash, at 1.2 prices. Its deprecations page says the same. That is a price cut, from about $0.10 to about $0.07 per second of 720p video. We read both pages early on December 3 and did not test a call, so treat this as due and not yet confirmed. We also fixed the AI Ultra price on this page. It is $99.99 or $199.99 a month, not $249.99.",
+      description: "Omni 1.1 Flash calls are due to move to 1.2 (2026-12-03): Google's pricing page says that from December 3 all API requests to gemini-omni-1.1-flash automatically go to gemini-omni-1.2-flash, at 1.2 prices. Its deprecations page says the same. That is a price cut, from about $0.10 to about $0.07 per second of 720p video. We read both pages early on December 3 and did not test a call, so treat this as due and not yet confirmed. We checked again on December 7. Both pages had the same wording, and the API changelog had no note that the switch happened, so it is still unconfirmed. We also fixed the AI Ultra price on this page. It is $99.99 or $199.99 a month, not $249.99.",
       source: "Gemini API pricing (aistudio.google.com/docs/pricing), deprecations (aistudio.google.com/docs/deprecations) and gemini.google/subscriptions -- fetched 2026-12-03",
       date: "2026-12-03",
     },
@@ -164,10 +164,11 @@ export const veo: ToolReview = {
   notFor: "High-volume TikTok / Reels creators where CapCut + Seedance 2.0 beats Veo on workflow friction. Also not ideal for anyone wanting strong stylistic control -- Veo's cinematic default is hard to escape.",
   verdict: "Update 2026-11-05: Gemini Omni 1.2 Flash (GA on Nov 5) is now the cheaper, more editable half of this stack -- 15-second clips you can revise turn by turn at about $0.07 per second in the API -- while Veo 3.1 remains the 4K/60fps quality option. Veo 3.1 solidified Google's video lead after OpenAI shut down Sora in March 2026. Quality-wise it remains the benchmark -- 4K/60fps with synchronized audio, and the April 2026 free rollout to every Google account is a structural shift that puts best-in-class AI video in front of billions overnight. The remaining weaknesses are workflow friction (generation is slow, Google ecosystem lock-in) and stylistic narrowness. The honest read: for pure quality and accessibility, Veo 3.1 is the 2026 default. For short-form social workflows where speed matters more than peak quality, Seedance 2.0 inside CapCut is the more pragmatic choice.",
 
-  lastReviewedDate: "2026-12-03",
+  lastReviewedDate: "2026-12-07",
   dataSources: [
-    { name: "Gemini API pricing: Omni 1.2 Flash and Omni 1.1 Flash (read 2026-12-03)", url: "https://aistudio.google.com/docs/pricing", dateAccessed: "2026-12-03" },
-    { name: "Gemini API deprecations (read 2026-12-03)", url: "https://aistudio.google.com/docs/deprecations", dateAccessed: "2026-12-03" },
+    { name: "Gemini API pricing: Omni 1.2 Flash and Omni 1.1 Flash (read 2026-12-07, routing notice unchanged)", url: "https://aistudio.google.com/docs/pricing", dateAccessed: "2026-12-07" },
+    { name: "Gemini API deprecations (read 2026-12-07, routing notice unchanged)", url: "https://aistudio.google.com/docs/deprecations", dateAccessed: "2026-12-07" },
+    { name: "Gemini API release notes (no Omni 1.1 routing confirmation through December 4)", url: "https://aistudio.google.com/docs/changelog", dateAccessed: "2026-12-07" },
     { name: "Google Labs: 5 new Google Flow tools designed by visual artists (2026-11-12)", url: "https://blog.google/innovation-and-ai/models-and-research/google-labs/new-google-flow-tools/", dateAccessed: "2026-12-03" },
     { name: "Google: Gemini subscriptions and plan prices (read 2026-12-03)", url: "https://gemini.google/subscriptions/", dateAccessed: "2026-12-03" },
     { name: "Google DeepMind: Veo 3.1 page (read 2026-12-03)", url: "https://deepmind.google/models/veo/", dateAccessed: "2026-12-03" },

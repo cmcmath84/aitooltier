@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const fireflies: ToolReview = {
   slug: "fireflies",
   name: "Fireflies.ai",
-  tagline: "AI meeting notetaker with 6,000+ integrations that records, transcribes, and summarizes your calls **Pricing refreshed 2026-10-06: Free now stores 400 minutes per team (was 800) with 20 AI credits; Pro is $18 monthly or $10 per seat on annual billing; Business $29 or $19 with unlimited storage; a new Enterprise tier at $39 per seat, annual only; plus Fireflies Talk, a free unlimited dictation tool.**",
+  tagline: "AI meeting notetaker that records, transcribes and summarizes your calls. **On November 11, Fred moved from notetaker to AI teammate: paid plans gained an email assistant, a Slack assistant, Voice Agents and search across 240+ connected apps.** Pro is $10 a seat billed yearly or $18 monthly, Business $19 or $29, and Enterprise $39 a seat, yearly only.",
   category: "ai-business-productivity",
   url: "https://fireflies.ai",
 
@@ -18,33 +18,34 @@ export const fireflies: ToolReview = {
   hasFreeTier: true,
   pricing: [
     {
-      plan: "Free",
+      plan: "Free (verified 2026-12-07)",
       price: "$0",
-      features: ["Unlimited transcription (asterisked on the vendor page)", "400 min of storage per team (was 800)", "20 AI credits", "Zoom, Google Meet, Teams"],
+      features: ["Unlimited transcription (asterisked on the vendor page) and limited AI summaries", "400 min of storage per team", "20 AI credits", "Zoom, Google Meet, Teams; transcription in 100+ languages", "Fireflies Talk dictation is free and unlimited"],
     },
     {
-      plan: "Pro",
+      plan: "Pro (verified 2026-12-07)",
       price: "$10",
       period: "per seat/month billed annually ($18 month-to-month)",
-      features: ["Unlimited transcription and AI summaries", "8,000 min of storage per seat", "20 AI credits", "Unlimited integrations"],
+      features: ["Unlimited transcription and AI summaries", "8,000 min of storage per seat", "20 AI credits", "Video recording and downloads", "Personal Assistant, Email Assistant, AI Skills and Voice Agents", "Unlimited integrations"],
     },
     {
-      plan: "Business",
+      plan: "Business (verified 2026-12-07)",
       price: "$19",
       period: "per seat/month billed annually ($29 month-to-month)",
-      features: ["Unlimited storage", "30 AI credits", "Team analytics for admins", "Conversation intelligence"],
+      features: ["Unlimited storage", "30 AI credits", "Multi-language mode", "Team analytics for admins", "Conversation intelligence", "Public meeting access and user groups"],
     },
     {
-      plan: "Enterprise",
+      plan: "Enterprise (verified 2026-12-07)",
       price: "$39",
       period: "per seat/month, annual billing only",
-      features: ["50 AI credits", "Everything in Business", "Enterprise controls"],
+      features: ["50 AI credits", "Everything in Business", "Rules engine, SSO and SCIM, audit logs API", "HIPAA-ready with a BAA, private storage, custom data retention"],
     },
   ],
 
   pros: [
-    "Integration list is massive -- 6,000+ apps means it plugs into basically any workflow you already have",
-    "60+ language support makes it one of the most globally accessible meeting tools available",
+    "Fred connects to 240+ apps, including more than 100 MCP connectors, so it plugs into most workflows you already have",
+    "Transcription in 100+ languages, per the pricing page, makes it one of the most globally accessible meeting tools available",
+    "One subscription now covers meeting notes, an email assistant, a Slack assistant and Voice Agents that can run screening or discovery calls",
     "Action item extraction and meeting summaries save real time -- you can skip re-watching recordings",
     "Conversation intelligence features on Business plan are genuinely useful for sales teams tracking deal progress",
   ],
@@ -53,8 +54,24 @@ export const fireflies: ToolReview = {
     "The free tier's storage cap was halved to 400 minutes per team, so it fills up within a couple of weeks of regular meetings -- and AI features are metered in 'AI credits' on every plan, including paid ones",
     "The bot occasionally fails to join meetings -- you show up expecting notes and get nothing",
     "Per-seat pricing adds up quickly for larger teams compared to alternatives like Otter.ai",
+    "Several parts of the November 2026 relaunch were waitlist-only or 'coming soon' at launch: FredBots, Scheduler, Clips, Knowledge Base, Fireflies Call and the Fly phone-call device",
   ],
   knownIssues: [
+    {
+      description: "Pricing check, plus two corrections to this page (2026-12-07, vendor pages): Prices have not changed since October. Free is $0 with 400 minutes of storage per team. Pro is $10 a seat billed yearly or $18 monthly. Business is $19 or $29. Enterprise is $39 a seat, yearly only. This page used to say Fireflies has '6,000+ integrations'. The vendor now says 240+ apps, up from 100+ before November 2026. This page also said 60+ languages. The pricing page now says transcription works in 100+ languages. Free now lists 'limited AI summaries'. Paid plans list the Email Assistant, Personal Assistant, AI Skills and Voice Agents.",
+      source: "Fireflies (fireflies.ai/pricing plan cards and comparison table; fireflies.ai homepage; fireflies.ai/blog/meet-fred-your-AI-teammate) -- fetched 2026-12-07",
+      date: "2026-12-07",
+    },
+    {
+      description: "Fred moved from notetaker to AI teammate (2026-11-11, vendor blog): Fireflies calls this its 'biggest announcement in years'. Fred still takes meeting notes. He now also sorts your inbox, drafts replies, sums up busy Slack channels and answers questions across meetings, docs, email and Slack. Voice Agents can run screening, discovery, support and interview calls. Connected apps rose to 240+, including more than 100 MCP connectors. Paid plans start at $10 a user a month billed yearly and include the email and Slack assistants, subject to usage credits. Some parts were not live on day one. FredBots began a gradual rollout. Scheduler, Clips, Knowledge Base and Fireflies Call were due within weeks. Fly, a device that records phone calls, is expected early next year.",
+      source: "Fireflies blog (fireflies.ai/blog/meet-fred-your-AI-teammate, JSON-LD 2026-11-11) -- fetched 2026-12-07",
+      date: "2026-11-11",
+    },
+    {
+      description: "ISO/IEC 42001 certification and smaller updates (2026-10-13, vendor product updates): Fireflies says it is now certified to ISO/IEC 42001, the international standard for managing AI responsibly. That means an outside auditor reviewed how it governs its AI. The pricing page also says Fireflies does not train AI models on your meeting data. Other product updates since October: Slack events can trigger AI Skills (October 7), the Email Assistant gained rules and custom labels (October 22), the mobile app gained dark mode and AskFred (October 26), and mobile now shows live transcripts while you record (November 27).",
+      source: "Fireflies product updates (fireflies.circle.so/c/fireflies-product-updates/, posts dated Oct 7 to Nov 27); fireflies.ai/pricing security section -- fetched 2026-12-07",
+      date: "2026-10-13",
+    },
     {
       description: "PRICING PAGE REFRESH -- FREE STORAGE HALVED TO 400 MINUTES PER TEAM, MONTHLY AND ANNUAL PRICES SPLIT, A $39 ENTERPRISE SEAT, AND 'AI CREDITS' ON EVERY PLAN (verified 2026-10-06, vendor pricing page): fireflies.ai/pricing now lists **Free** at $0 with 'Unlimited transcription*', **400 mins of storage/team** and 20 AI credits; **Pro** at **$18 month-to-month or $10 per seat/month billed annually** with 8,000 minutes of storage per seat and 20 AI credits; **Business** at **$29 or $19 annual** with unlimited storage, 30 AI credits and team analytics; and **Enterprise at $39 per seat/month, 'ANNUAL ONLY'**, with 50 AI credits. Against the March 2026 version of this page: the free storage allowance dropped from 800 to 400 minutes, the headline Pro and Business prices hold only if you pay annually (monthly is 80% and 53% higher), and the AI-credit meter is new to this page. The page also promotes **Fireflies Talk**, 'free, unlimited dictation wherever you type'. The asterisk on unlimited transcription is not expanded on the page. Scores unchanged; the value score already assumed annual pricing.",
       source: "Fireflies (fireflies.ai/pricing, plan cards and comparison table) -- fetched 2026-10-06 via curl with browser UA",
@@ -73,10 +90,14 @@ export const fireflies: ToolReview = {
   ],
   bestFor: "Sales teams that need CRM-integrated call recording, remote teams that want searchable meeting archives, and managers who sit in too many meetings to take notes manually.",
   notFor: "Small teams on a budget who just need basic transcription -- Otter.ai is cheaper. Also not ideal if your meetings regularly involve heavy crosstalk or non-English speakers with strong accents.",
-  verdict: "Fireflies wins on breadth -- the integration count and language support are hard to beat. Where it falls short is transcription accuracy in less-than-ideal conditions, which is exactly when you need a notetaker most. The Pro plan at $10/seat is fair for what you get, but check whether the accuracy is good enough for your specific accent and meeting style before committing a whole team. The free tier is worth testing first.",
+  verdict: "Fireflies wins on breadth -- the integration count and language support are hard to beat, and since November 2026 the same seat also covers email and Slack assistants. Where it falls short is transcription accuracy in less-than-ideal conditions, which is exactly when you need a notetaker most. The Pro plan at $10/seat is fair for what you get, but check whether the accuracy is good enough for your specific accent and meeting style before committing a whole team. The free tier is worth testing first.",
 
-  lastReviewedDate: "2026-10-06",
+  lastReviewedDate: "2026-12-07",
   dataSources: [
+    { name: "Fireflies.ai pricing page -- Free 400 min/team, Pro $18/$10, Business $29/$19, Enterprise $39 annual only; 100+ languages (verified 2026-12-07)", url: "https://fireflies.ai/pricing", dateAccessed: "2026-12-07" },
+    { name: "Fireflies blog: Introducing Fred, Your All-in-One AI Teammate (2026-11-11)", url: "https://fireflies.ai/blog/meet-fred-your-AI-teammate", dateAccessed: "2026-12-07" },
+    { name: "Fireflies product updates (community changelog)", url: "https://fireflies.circle.so/c/fireflies-product-updates/", dateAccessed: "2026-12-07" },
+    { name: "Fireflies.ai homepage -- 'AI Teammate for Meetings, Email & Slack', 240+ apps", url: "https://fireflies.ai/", dateAccessed: "2026-12-07" },
     { name: "Fireflies.ai pricing page -- Free 400 min/team, Pro $18/$10, Business $29/$19, Enterprise $39 annual only (verified 2026-10-06)", url: "https://fireflies.ai/pricing", dateAccessed: "2026-10-06" },
     { name: "Fireflies.ai official site", dateAccessed: "2026-03-31" },
     { name: "G2 Reviews", dateAccessed: "2026-03-31" },
@@ -85,6 +106,6 @@ export const fireflies: ToolReview = {
   ],
   affiliateUrl: "https://fireflies.ai",
   status: "active",
-  metaTitle: "Fireflies.ai Review 2026: AI Meeting Notetaker With 6,000+ Integrations",
-  metaDescription: "Fireflies.ai review. AI meeting assistant with transcription, summaries, CRM integration. October 2026 pricing: Free (400 min/team), Pro $10 annual or $18 monthly, Business $19/$29, Enterprise $39 annual-only. But how accurate is it really? Scores, pricing.",
+  metaTitle: "Fireflies.ai Review 2026: Fred, the AI Meeting Teammate",
+  metaDescription: "Fireflies.ai review, December 2026: meeting notes plus email and Slack assistants. Pro $10 a seat yearly or $18 monthly, Business $19/$29, Enterprise $39.",
 };

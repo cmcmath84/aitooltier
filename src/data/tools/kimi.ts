@@ -31,6 +31,7 @@ export const kimi: ToolReview = {
         "Max adds up to 1M tokens of context",
         "Ultra adds 10x agent credits",
         "Kimi warns that K3.1 Pro requests may queue or fail at launch",
+        "Any paid plan unlocks the Kimi for Office add-in for Word, Excel, PowerPoint and WPS Office (listed on kimi.ai as of 2026-12-07)",
       ],
     },
     {
@@ -76,6 +77,11 @@ export const kimi: ToolReview = {
     "Documentation is heavily Chinese-first -- English docs trail releases",
   ],
   knownIssues: [
+    {
+      description: "Kimi for Office, an add-in for Word, Excel and PowerPoint (listed on kimi.ai as of 2026-12-07, vendor-primary, no launch date published). Kimi now lists an add-in that puts Kimi inside Microsoft Office and WPS Office. It can clean data and write formulas in Excel, update slides in PowerPoint, and draft, rewrite or summarize in Word. The Microsoft version comes from Microsoft Marketplace. The WPS version runs on Windows 10 and 11, and on Macs with Apple silicon. You need a paid Kimi membership to use the AI features. The Marketplace listing says there is no separate add-in fee. Kimi says the add-in does not collect your file data, but the listing says it sends the content needed for each task to Kimi services. Moonshot has published no blog post or launch date.",
+      source: "Kimi (kimi.ai/products/kimi-for-office, no date on page); Microsoft Marketplace listing WA200013331 (vendor-supplied text, via Firecrawl) -- fetched 2026-12-07",
+      date: "2026-12-07",
+    },
     {
       description: "NVIDIA PUBLISHED AN NVFP4 QUANTIZATION OF KIMI K3.1 PRO (Hugging Face repo created 2026-11-11, third-party build, not a Moonshot release): nvidia/Kimi-K3.1-Pro-NVFP4 is 'the quantized version of Moonshot AI's Kimi-K3.1-Pro model', made with NVIDIA Model Optimizer for vLLM on NVIDIA Blackwell hardware (tested on GB300). NVIDIA states 'This model is not owned or developed by NVIDIA'; the download is governed by the NVIDIA Open Model Agreement and the base model by the Kimi-K3.1-Pro licence. It changes nothing about Kimi pricing or the hosted API; it matters only to operators serving K3.1 Pro on their own Blackwell systems. As of 2026-11-11 GitHub's Copilot changelog still has no Kimi K3.1 Pro entry.",
       source: "Hugging Face (nvidia/Kimi-K3.1-Pro-NVFP4 raw README.md; org API listing createdAt 2026-11-11) -- fetched 2026-11-11",
@@ -151,8 +157,11 @@ export const kimi: ToolReview = {
   notFor: "Solo developers or hobbyists who want to run models locally -- the K3 weights are public now, but 2.8T parameters is datacenter territory, far beyond consumer hardware. Use Qwen3-Coder-Next or DeepSeek for self-hosting today.",
   verdict: "Kimi K3.1 Pro is the Kimi model to test. It costs $2 / $10 per 1M tokens, which is a third less than K3. Moonshot reports a Terminal-Bench 4.0 score within a point of Claude Opus 5.5, but outside tests are still pending. The weights are public under the Kimi K3.1 Pro License, so read the terms before commercial use. At 2.8T parameters the model needs a data center, so most people should use the API or the Kimi app. Western teams can also use K3 inside GitHub Copilot or Perplexity. If you still use a K2 model, move before the end of December 2026.",
 
-  lastReviewedDate: "2026-12-03",
+  lastReviewedDate: "2026-12-07",
   dataSources: [
+    { name: "Kimi for Office product page (Word, Excel, PowerPoint and WPS add-in; no date on page)", url: "https://www.kimi.ai/products/kimi-for-office", dateAccessed: "2026-12-07" },
+    { name: "Microsoft Marketplace: Kimi for Office listing (paid Kimi membership required, no separate add-in fee)", url: "https://marketplace.microsoft.com/en-us/product/WA200013331", dateAccessed: "2026-12-07" },
+    { name: "Kimi API Platform: platform changelog (latest section November 2026, no Office entry)", url: "https://platform.kimi.ai/docs/platform-changelog.md", dateAccessed: "2026-12-07" },
     { name: "Kimi API Platform: pricing (K3.1 Pro $2 / $10, K2 retirement notice)", url: "https://platform.kimi.ai/docs/pricing/chat", dateAccessed: "2026-12-03" },
     { name: "Kimi: membership plans and prices", url: "https://www.kimi.ai/membership/pricing", dateAccessed: "2026-12-03" },
     { name: "Kimi API Platform: platform changelog", url: "https://platform.kimi.ai/docs/platform-changelog.md", dateAccessed: "2026-12-03" },

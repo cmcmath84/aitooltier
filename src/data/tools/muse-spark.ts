@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const museSpark: ToolReview = {
   slug: "muse-spark",
   name: "Muse Spark + Muse Wonder (Meta)",
-  tagline: "**The Muse app, the personal AI agent from Meta, opened in Australia on 2026-11-17 and in the UK on 2026-11-24.** It is free with limits, or $20 or $100 a month. Developers can use the models behind it, from Muse Ember at $0.10 / $0.50 to Muse Wonder at $4 / $20 per 1M tokens.",
+  tagline: "**Meta opened its Muse agent app to adults across the EU on 2026-12-07, and Muse Charm, a $299 pocket device for Muse, went on sale in the US.** Muse is free with limits, or $20 or $100 a month. Developers can use the models behind it, from Muse Ember at $0.10 / $0.50 to Muse Wonder at $4 / $20 per 1M tokens.",
   category: "ai-llms",
   url: "https://dev.meta.ai",
 
@@ -17,7 +17,8 @@ export const museSpark: ToolReview = {
 
   hasFreeTier: true,
   pricing: [
-    { plan: "Muse app (Free)", price: "$0", features: ["Muse personal agent on iOS, Android, muse.ai and inside WhatsApp (US rollout from 2026-09-08)", "Also in Singapore (2026-10-28), Australia (2026-11-17), the UK for adults (2026-11-24) and Canada", "Powered by Muse Spark; usage-limited, refreshes when the limit resets", "Runs on Muse Secure VM with a separate Sentinel agent gating internet actions", "Meta AI in Facebook/Instagram/WhatsApp also stays free for everyday use"] },
+    { plan: "Muse app (Free)", price: "$0", features: ["Muse personal agent on iOS, Android, muse.ai and inside WhatsApp (US rollout from 2026-09-08)", "Also in Singapore (2026-10-28), Australia (2026-11-17), the UK for adults (2026-11-24), Canada, and the EU for adults (2026-12-07)", "Powered by Muse Spark; usage-limited, refreshes when the limit resets", "Runs on Muse Secure VM with a separate Sentinel agent gating internet actions", "Meta AI in Facebook/Instagram/WhatsApp also stays free for everyday use"] },
+    { plan: "Muse Charm (device, US; sold through Muse, and in Meta Lab stores from 2026-12-03)", price: "$299", features: ["Pocket device for talking to your Muse: 2-inch OLED screen, fingerprint button, front and back cameras, speaker", "Includes 12 months of Verizon 5G service; a paid plan is required after that", "Limited first run, sold through Muse and at Meta Lab stores while supplies last", "Ages 18+, US only"] },
     { plan: "Muse Power", price: "$20", period: "month", features: ["500M Muse tokens per week", "Muse Wonder is coming to the Muse app for subscribers first (announced 2026-10-12)"] },
     { plan: "Muse Maximum", price: "$100", period: "month", features: ["3B Muse tokens per week", "Highest Muse app usage tier"] },
     { plan: "Meta Model API: Muse Wonder", price: "$4.00 / $20.00 per 1M tokens", features: ["muse-wonder-1.0, 1,048,576-token context, reasoning effort minimal to max", "Cached input $0.20 per 1M", "Standard mode only on pay-as-you-go (no Contributor discount)", "In preview; OpenAI-SDK compatible (base_url change)"] },
@@ -45,12 +46,22 @@ export const museSpark: ToolReview = {
     "Muse Code subscription prices are not printed in Meta's own docs (shown only at checkout); the $50/$200 figures are press-reported",
     "Muse Spark Open needs at least 700GB of VRAM at NVFP4 (2TB at BF16), and its Hugging Face repo is manually gated",
     "Muse Spark 1.3 does not fully support audio input yet -- Meta recommends 1.2 or Muse Voice Transcribe for audio",
-    "The Muse app is still limited to a few countries: the US, Singapore, Canada, Australia and the UK. Privacy is also a fair concern given Meta's data practices",
+    "The Muse app is still limited to a few places: the US, Canada, the UK, the EU, Australia and Singapore. Privacy is also a fair concern given Meta's data practices",
   ],
   knownIssues: [
     {
+      description: "Muse opens across the EU (2026-12-07, vendor-primary). Meta's Muse app is now available to anyone 18 or older in the EU. It works on iOS, Android and muse.ai, and you can chat with the same Muse in WhatsApp. Support for Meta's AI glasses is coming 'in the months ahead'. Muse is free for most uses, with optional paid plans, but Meta gave no EU prices. It launches with global connectors plus local shops and travel sites in each market. EU users will be able to choose whether Meta trains its AI on their Muse chats, and can change that in Settings. Meta says it does not train on private messages such as emails.",
+      source: "Meta newsroom (about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/, JSON-LD datePublished 2026-12-07) -- fetched 2026-12-07",
+      date: "2026-12-07",
+    },
+    {
+      description: "Muse Charm, a $299 pocket device for Muse (2026-12-03, vendor-primary). Muse Charm is the first device Meta built just for Muse. It has a 2-inch OLED screen, a button with a fingerprint sensor, front and back cameras, a speaker, 5G, Wi-Fi, and Bluetooth for AI glasses or earbuds. You press the button and say or show what you want done. It costs $299 and includes 12 months of Verizon 5G service. After that, a paid plan is required. Meta says it went on sale through Muse earlier that week and reached Meta Lab stores on Dec 3. It is US only, for ages 18 and up, and the first run is limited.",
+      source: "Meta newsroom (about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/, JSON-LD datePublished 2026-12-03) -- fetched 2026-12-07",
+      date: "2026-12-03",
+    },
+    {
       description: "The Muse app reached the UK and Australia (2026-11-24 and 2026-11-17). Muse is now open to adults in the UK. Muse came to Australia a week earlier on iOS, Android, muse.ai and a Mac app, with AI glasses coming soon. Australia got voice and spaces at launch, plus partners such as Canva, Domain and Kogan. In Canada, where Muse was already available, Loblaw became the first local shopping partner on November 18. Voice and spaces also came to Canada. Muse asks for approval before every purchase.",
-      source: "Meta newsroom (about.fb.com/news/2026/11/): Muse now available in the UK (2026-11-24), Muse is now available in Australia (2026-11-17), Meta welcomes Loblaw (2026-11-18) -- fetched 2026-12-03",
+      source: "Meta newsroom (about.fb.com/news/2026/11/): Muse now available in the UK (2026-11-24; on 2026-12-07 Meta retitled it 'Muse Is Rolling Out to More People Around the World' and its old URL now redirects to the new one), Muse is now available in Australia (2026-11-17), Meta welcomes Loblaw (2026-11-18) -- fetched 2026-12-03",
       date: "2026-11-24",
     },
     {
@@ -64,7 +75,7 @@ export const museSpark: ToolReview = {
       date: "2026-11-09",
     },
     {
-      description: "VOICE AND EXPRESSIVE AVATARS IN THE MUSE APP (2026-11-05, vendor-primary): 'We're rolling out voice and expressive avatars in the Muse app, giving you a new, natural way to interact with your Muse.' Previewed at Connect 2026, real-time conversations now run in the Muse app 'on mobile, web and on Mac' (tap the phone icon), built on what Meta calls its Muse Realtime Voice and Muse Realtime Avatar technology: you can interrupt mid-answer, choose from 'hundreds of voices', and pick voice only, avatar beside the chat, or full screen. Meta says Muse keeps working in the background while you talk. **Availability:** 'rolling out now in the Muse app in the US to start'; voice conversations are 'coming soon to AI Glasses and Muse Charm'. No pricing change was announced, and the post does not say whether voice needs a paid Muse plan.",
+      description: "[Muse Charm went on sale in the US on 2026-12-03; see that entry.] VOICE AND EXPRESSIVE AVATARS IN THE MUSE APP (2026-11-05, vendor-primary): 'We're rolling out voice and expressive avatars in the Muse app, giving you a new, natural way to interact with your Muse.' Previewed at Connect 2026, real-time conversations now run in the Muse app 'on mobile, web and on Mac' (tap the phone icon), built on what Meta calls its Muse Realtime Voice and Muse Realtime Avatar technology: you can interrupt mid-answer, choose from 'hundreds of voices', and pick voice only, avatar beside the chat, or full screen. Meta says Muse keeps working in the background while you talk. **Availability:** 'rolling out now in the Muse app in the US to start'; voice conversations are 'coming soon to AI Glasses and Muse Charm'. No pricing change was announced, and the post does not say whether voice needs a paid Muse plan.",
       source: "Meta newsroom: Give Your Muse a Voice (about.fb.com/news/2026/11/introducing-muse-ai-voice-expressive-avatars/, 'November 5, 2026') -- fetched 2026-11-05",
       date: "2026-11-05",
     },
@@ -119,13 +130,15 @@ export const museSpark: ToolReview = {
       date: "2026-04",
     },
   ],
-  bestFor: "Developers who want a cheap, capable agentic model (Muse Spark 1.3 on the Meta Model API, or Muse Ember at $0.10 / $0.50 per 1M for high-volume sub-agent work), teams that want a frontier open-weight model they can self-host (Muse Spark Open), and local-agent builders on one consumer GPU (Muse Glimmer). The Muse app suits people in the US, UK, Canada, Australia or Singapore who want an agent that does errands.",
-  notFor: "Anyone who needs Meta's very best model over an API (Wonder Full is subscription-only in Muse Code), anyone unwilling to opt out of Contributor mode training, and people outside the US, UK, Canada, Australia and Singapore who want the Muse app today.",
+  bestFor: "Developers who want a cheap, capable agentic model (Muse Spark 1.3 on the Meta Model API, or Muse Ember at $0.10 / $0.50 per 1M for high-volume sub-agent work), teams that want a frontier open-weight model they can self-host (Muse Spark Open), and local-agent builders on one consumer GPU (Muse Glimmer). The Muse app suits people in the US, UK, EU, Canada, Australia or Singapore who want an agent that does errands.",
+  notFor: "Anyone who needs Meta's very best model over an API (Wonder Full is subscription-only in Muse Code), anyone unwilling to opt out of Contributor mode training, and people outside the US, UK, EU, Canada, Australia and Singapore who want the Muse app today.",
   verdict: "Six months ago Muse Spark was a free chatbot with no API. It is now a full Meta stack: a frontier model (Muse Wonder), a cheap agentic workhorse (Spark 1.3), a $0.10 / $0.50 small model for sub-agents (Muse Ember, 2026-11-09), the strongest US open-weight model at launch (Spark Open), an Apache-licensed local model (Glimmer), a terminal coding agent (Muse Code) and a consumer agent app (Muse). The pricing is aggressive and the open-weight releases are serious. The catches are that Meta's best model stays behind a Muse Code subscription, and that the cheapest prices come from letting Meta train on your content.",
 
-  lastReviewedDate: "2026-12-03",
+  lastReviewedDate: "2026-12-07",
   dataSources: [
-    { name: "Meta newsroom: Muse now available in the UK (2026-11-24)", url: "https://about.fb.com/news/2026/11/muse-now-available-in-the-uk-muse-does-the-work-you-stay-in-control/", dateAccessed: "2026-12-03" },
+    { name: "Meta newsroom: Meet Muse, now in the EU (2026-12-07)", url: "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/", dateAccessed: "2026-12-07" },
+    { name: "Meta newsroom: Meet Muse Charm, the first device made just for your Muse (2026-12-03)", url: "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/", dateAccessed: "2026-12-07" },
+    { name: "Meta newsroom: Muse Is Rolling Out to More People Around the World (2026-11-24, first titled as the UK launch; retitled 2026-12-07)", url: "https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/", dateAccessed: "2026-12-07" },
     { name: "Meta newsroom: Muse is now available in Australia (2026-11-17)", url: "https://about.fb.com/news/2026/11/muse-is-now-available-in-australia/", dateAccessed: "2026-12-03" },
     { name: "Meta newsroom: Loblaw as first Canadian retail partner to Muse (2026-11-18)", url: "https://about.fb.com/news/2026/11/meta-welcomes-loblaw-as-first-canadian-retail-partner-to-muse/", dateAccessed: "2026-12-03" },
     { name: "Meta AI Developers: Build 3D models with Muse Code (2026-11-20)", url: "https://dev.meta.ai/resources/blog/build-3d-models-with-muse-code", dateAccessed: "2026-12-03" },
@@ -177,5 +190,5 @@ export const museSpark: ToolReview = {
     { variant: "Muse Glimmer 30B", min: "24GB VRAM (K-Quant-17GB, about 1.0% degradation)", max: "64GB VRAM at full precision", notes: "Apache 2.0; 32GB tier (K-Quant-Dynamic) shows 0.2% degradation per Meta" },
   ],
   metaTitle: "Muse Spark, Wonder + Ember Review 2026: Meta Model Pricing",
-  metaDescription: "Meta Muse review: the Muse app is now in the UK and Australia. API prices for Muse Ember ($0.10/$0.50), Spark 1.3 ($1.25/$4.25) and Wonder ($4/$20).",
+  metaDescription: "Meta Muse review: the Muse app is now in the EU and Muse Charm costs $299. API prices: Muse Ember ($0.10/$0.50), Spark 1.3 ($1.25/$4.25), Wonder ($4/$20).",
 };

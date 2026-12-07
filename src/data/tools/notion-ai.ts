@@ -40,8 +40,8 @@ export const notionAi: ToolReview = {
   ],
   knownIssues: [
     {
-      description: "Notion Notetaker launched, and the planned meeting-notes charge did not start (2026-12-01, vendor-primary). Notion Notetaker records a call or in-person talk, writes a summary and lists action items. It works with every video-call tool, syncs with your calendar, and adds speaker names on Zoom and Google Meet. It replaces the name AI Meeting Notes and needs a Business or Enterprise plan. Notion had said meeting notes would use Standard credits from Dec 1. Its help page now says 'Database Autofill and Notion Notetaker do not currently reduce credit balance, but may in the future as functionality evolves.'",
-      source: "Notion releases (notion.com/releases/2026-12-01) + Notion help (notion.com/help/standard-select-and-notion-credits-eligible-features and /help/ai-meeting-notes) -- fetched 2026-12-03",
+      description: "Notion Notetaker launched, and the planned meeting-notes charge did not start (2026-12-01, vendor-primary). Notion Notetaker records a call or in-person talk, writes a summary and lists action items. It works with every video-call tool, syncs with your calendar, and adds speaker names on Zoom and Google Meet. It replaces the name AI Meeting Notes and needs a Business or Enterprise plan. Notion had said meeting notes would use Standard credits from Dec 1. Its help page now says 'Database Autofill and Notion Notetaker do not currently reduce credit balance, but may in the future as functionality evolves.' Rechecked on December 7 with no change. The help page wording is the same, and Notion has posted no release since this one.",
+      source: "Notion releases (notion.com/releases/2026-12-01) + Notion help (notion.com/help/standard-select-and-notion-credits-eligible-features and /help/ai-meeting-notes) -- fetched 2026-12-03; releases index and help page rechecked 2026-12-07 (no release pages for Dec 2 to Dec 7)",
       date: "2026-12-01",
     },
     {
@@ -115,8 +115,10 @@ export const notionAi: ToolReview = {
   verdict:
     "Notion AI is convenient, not exceptional. If Notion is already your team's brain, the AI features add genuine value for summarization and workspace search. But the writing output is mediocre, the per-member pricing adds up fast, and you can get better AI writing from dedicated tools. It's a nice-to-have, not a must-have.",
 
-  lastReviewedDate: "2026-12-03",
+  lastReviewedDate: "2026-12-07",
   dataSources: [
+    { name: "Notion releases index (newest: Notion Notetaker, 2026-12-01)", url: "https://www.notion.com/releases", dateAccessed: "2026-12-07" },
+    { name: "Notion help: which features use Standard, Select and Notion credits -- Notetaker still uses no credits", url: "https://www.notion.com/help/standard-select-and-notion-credits-eligible-features", dateAccessed: "2026-12-07" },
     { name: "Notion releases: Notion Notetaker (2026-12-01)", url: "https://www.notion.com/releases/2026-12-01", dateAccessed: "2026-12-03" },
     { name: "Notion help: which features use Standard, Select and Notion credits", url: "https://www.notion.com/help/standard-select-and-notion-credits-eligible-features", dateAccessed: "2026-12-03" },
     { name: "Notion help: Notion Notetaker", url: "https://www.notion.com/help/ai-meeting-notes", dateAccessed: "2026-12-03" },

@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const openclaw: ToolReview = {
   slug: "openclaw",
   name: "OpenClaw",
-  tagline: "**OpenClaw can now keep its data in a PostgreSQL database, a beta feature explained on Dec 3; SQLite stays the default.** OpenClaw is a free, open-source personal AI agent from the non-profit OpenClaw Foundation that you message through WhatsApp, Telegram, Discord, Slack, Signal or iMessage. It holds your real passwords and keys, so stay on the current release.",
+  tagline: "**Tencent joined the donors of the OpenClaw Foundation on Dec 6 and has full-time maintainers working on OpenClaw security.** OpenClaw is a free, open-source personal AI agent from the non-profit OpenClaw Foundation that you message through WhatsApp, Telegram, Discord, Slack, Signal or iMessage. It holds your real passwords and keys, so stay on the current release.",
   category: "ai-personal-agents",
   url: "https://openclaw.ai/",
 
@@ -42,7 +42,7 @@ export const openclaw: ToolReview = {
 
   pros: [
     "Messaging-first interface is genuinely better than a chat window -- you can assign tasks from your phone, on the go, in the same app you already use",
-    "Community momentum is real and it keeps compounding -- 395,601 GitHub stars as of 2026-12-03, near-daily releases, and since July a non-profit foundation with a paid core team behind it",
+    "Community momentum is real and it keeps compounding -- 395,788 GitHub stars as of 2026-12-07, near-daily releases, and since July a non-profit foundation with a paid core team behind it",
     "Fully LLM-agnostic: point it at Claude, GPT, DeepSeek, or any OpenAI-compatible endpoint, swap providers without rewriting anything",
     "Runs locally, so your context, credentials, and skills stay on your machine -- no vendor lock-in and no cloud surveillance",
   ],
@@ -54,7 +54,17 @@ export const openclaw: ToolReview = {
   ],
   knownIssues: [
     {
-      description: "OpenClaw can now store its data in PostgreSQL, a database that runs on a separate server. The feature first shipped in v2026.11.5 and is a beta. It helps companies that run OpenClaw in containers or already have a database team. It is generally slower than SQLite, which stays the default, so people on one computer have no reason to switch. Only one OpenClaw gateway can own each data store, and there is no automatic failover. If the database goes down, OpenClaw stops instead of switching back to SQLite. The macOS app is experimental on PostgreSQL, and iOS and iPad are not supported yet. The newest stable release is v2026.12.1 (December 2).",
+      description: "Tencent joins the OpenClaw Foundation as a donor (2026-12-06, vendor-primary). At ClawCon Shenzhen, the Foundation said Tencent is deepening its partnership and joining its donors. Tencent has full-time maintainers working on OpenClaw security, stability and ClawHub, the skill and plugin store. The Foundation also works with Tencent's security team to find and fix flaws. Tencent's AI-Infra-Guard scanner, added to ClawScan in October, checks every skill and plugin uploaded to ClawHub. No amount of money was given. The same post points out that Tencent's Hy4 model did well on ShellBench, and says Tencent did not help build that benchmark.",
+      source: "OpenClaw blog (openclaw.ai/blog/tencent-openclaw-foundation-partnership, JSON-LD datePublished 2026-12-06) -- fetched 2026-12-07",
+      date: "2026-12-06",
+    },
+    {
+      description: "ShellBench grows to 19 models (2026-12-03, vendor-primary). The December update adds seven models, for 84,600 graded attempts on the same 100 tasks and five agent programs. As of 2026-12-03, GPT-6 Astra still leads at 62.5%, ahead of Claude Fable 5.2 at 61.9% and GPT-6.1 Sol at 61.4%. Their estimated token cost per attempt was $1.10, $0.83 and $0.19. Among open-weight models in the cost comparison, Tencent's Hy4 passed 49.3% of single attempts at about 8.5 cents each. The agent program matters a lot: inside one program, the median gap between the best and worst model was 47.9 points. Of all attempts, 14,430 failed at least one safety check. The Foundation helped build this test, so it is not a neutral ranking.",
+      source: "OpenClaw blog (openclaw.ai/blog/shellbench-december-update, JSON-LD datePublished 2026-12-03; Hy4 figure also in openclaw.ai/blog/tencent-openclaw-foundation-partnership, 2026-12-06) -- fetched 2026-12-07",
+      date: "2026-12-03",
+    },
+    {
+      description: "OpenClaw can now store its data in PostgreSQL, a database that runs on a separate server. The feature first shipped in v2026.11.5 and is a beta. It helps companies that run OpenClaw in containers or already have a database team. It is generally slower than SQLite, which stays the default, so people on one computer have no reason to switch. Only one OpenClaw gateway can own each data store, and there is no automatic failover. If the database goes down, OpenClaw stops instead of switching back to SQLite. The macOS app is experimental on PostgreSQL, and iOS and iPad are not supported yet. The newest stable release was then v2026.12.1 (December 2). v2026.12.4 followed on December 7 (UTC).",
       source: "OpenClaw blog (openclaw.ai/blog/openclaw-runs-on-postgres, 2026-12-03), GitHub releases",
       date: "2026-12-03",
     },
@@ -113,8 +123,12 @@ export const openclaw: ToolReview = {
   notFor: "Non-technical users, anyone running untested versions, anyone exposing instances to the public internet. Hermes Agent remains a reasonable alternative if you want a smaller security surface. Pair OpenClaw with Paperclip if you need multi-agent orchestration.",
   verdict: "OpenClaw was the viral entry that defined the messaging-first personal agent category, and its UX ideas are broadly correct. But the spring 2026 wave of vulnerability disclosures and reports of exposed public instances revealed that the project's rapid growth outran its security engineering. Developer migration to Hermes Agent has been visible on r/LocalLLaMA and Hacker News throughout March and April. UPDATE November 2026: the project did respond. It now sits under an independent non-profit foundation with a paid core team, publishes its own advisory numbers (722 fixed and published since January, 14 confirmed critical, all fixed), completed an outside security audit in September, and ships desktop apps and near-daily releases. That is a materially better posture than the one this verdict was written against, though the sheer advisory count is its own warning: run current releases, keep it off the public internet, and give it only the credentials it needs.",
 
-  lastReviewedDate: "2026-12-03",
+  lastReviewedDate: "2026-12-07",
   dataSources: [
+    { name: "OpenClaw blog: Tencent deepens its partnership with the OpenClaw Foundation (2026-12-06)", url: "https://openclaw.ai/blog/tencent-openclaw-foundation-partnership", dateAccessed: "2026-12-07" },
+    { name: "OpenClaw blog: ShellBench expands to 19 models across five agent harnesses (2026-12-03)", url: "https://openclaw.ai/blog/shellbench-december-update", dateAccessed: "2026-12-07" },
+    { name: "GitHub API: openclaw/openclaw releases (v2026.12.4, 2026-12-07 UTC)", url: "https://api.github.com/repos/openclaw/openclaw/releases?per_page=8", dateAccessed: "2026-12-07" },
+    { name: "GitHub API: openclaw/openclaw repo stats (395,788 stars, MIT)", url: "https://api.github.com/repos/openclaw/openclaw", dateAccessed: "2026-12-07" },
     { name: "OpenClaw home page (Foundation statement, no paid version)", url: "https://openclaw.ai/", dateAccessed: "2026-12-03" },
     { name: "OpenClaw blog: OpenClaw can now run on Postgres (2026-12-03)", url: "https://openclaw.ai/blog/openclaw-runs-on-postgres", dateAccessed: "2026-12-03" },
     { name: "OpenClaw blog: Introducing ShellBench (2026-11-24)", url: "https://openclaw.ai/blog/shellbench", dateAccessed: "2026-12-03" },
@@ -137,5 +151,5 @@ export const openclaw: ToolReview = {
   affiliateUrl: "https://openclaw.ai/",
   status: "active",
   metaTitle: "OpenClaw Review Dec 2026: Postgres, Foundation, Security",
-  metaDescription: "OpenClaw review. Free open-source AI agent run by a non-profit. PostgreSQL storage in beta, ShellBench results, and 722 published security fixes.",
+  metaDescription: "OpenClaw review. Free open-source AI agent run by a non-profit, now with Tencent as a donor. PostgreSQL storage in beta, ShellBench results, security.",
 };

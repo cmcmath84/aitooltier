@@ -37,6 +37,11 @@ export const perplexity: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Code Mode came to Perplexity's Agent API for developers (2026-12-03). Instead of calling one tool at a time, the model writes a short JavaScript script that calls its tools in parallel and keeps only the useful results. It works with web search, page fetching, finance tools, MCP servers and sandbox tools. The latest high, xhigh and ultra effort levels use it by default. With newer models and Code Mode together, Perplexity says xhigh scored 80.5% on its WANDR research test at $3.85 a task, 47% cheaper than the November 5 setup. Ultra scored 89.4% at $10.30 a task. WANDR is Perplexity's own benchmark. Nothing changes for Pro or Max subscribers.",
+      source: "Perplexity (perplexity.ai/hub/blog/introducing-code-mode-in-the-agent-api, hub index date Dec 3, 2026; read via Firecrawl) -- fetched 2026-12-07",
+      date: "2026-12-03",
+    },
+    {
       description: "Perplexity says it stopped an AI attacker (2026-12-02). In late October and early November, someone used an automated AI agent to look for cloud and AI passwords in Perplexity systems. The attempts peaked on November 2 at roughly 48,000 requests in 13 minutes. Perplexity says the attacker reached no internal services, private customer data or platform secrets. It also found the same attacker inside two other companies and warned both. This is the company's own account, and no outside group has confirmed it.",
       source: "Perplexity (perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker, hub index date Dec 2, 2026) -- fetched 2026-12-03",
       date: "2026-12-02",
@@ -156,8 +161,10 @@ export const perplexity: ToolReview = {
   notFor: "Creative writing, brainstorming, or tasks where you need a conversational AI partner. Use Claude or ChatGPT for that.",
   verdict: "Perplexity is the best AI tool for research, period. The citation system means you can actually trust and verify answers instead of blindly hoping the AI didn't hallucinate. It's not trying to be ChatGPT -- it's trying to replace Google for research queries, and it's succeeding. If you do any kind of research work, the Pro plan is worth it.",
 
-  lastReviewedDate: "2026-12-03",
+  lastReviewedDate: "2026-12-07",
   dataSources: [
+    { name: "Perplexity: Introducing Code Mode in the Agent API (2026-12-03)", url: "https://www.perplexity.ai/hub/blog/introducing-code-mode-in-the-agent-api", dateAccessed: "2026-12-07" },
+    { name: "Perplexity changelog (newest entry 11/24/26 as of 2026-12-07)", url: "https://www.perplexity.ai/changelog", dateAccessed: "2026-12-07" },
     { name: "Perplexity: How Perplexity defended against an autonomous AI attacker (2026-12-02)", url: "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker", dateAccessed: "2026-12-03" },
     { name: "Perplexity: Pro now includes weekly Computer usage (2026-11-25)", url: "https://www.perplexity.ai/hub/blog/perplexity-pro-now-includes-weekly-computer-usage", dateAccessed: "2026-12-03" },
     { name: "Perplexity: Freeze the web with Perplexity Time Machine (2026-11-25)", url: "https://www.perplexity.ai/hub/blog/freeze-the-web-with-perplexity-time-machine", dateAccessed: "2026-12-03" },

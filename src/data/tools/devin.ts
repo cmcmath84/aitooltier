@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const devin: ToolReview = {
   slug: "devin",
   name: "Devin",
-  tagline: "Devin is Cognition's AI software engineer: it works on its own cloud machine and sends you pull requests. **Teams is now a flat $80 a month for up to 100 people with no per-seat fee (2026-11-12), and Devin Bots (2026-11-17) own a long-running goal and lead several Devins at once.** Cognition's newest model, SWE-2.1 (2026-11-24), is free in Devin Desktop and the CLI through 12/8.",
+  tagline: "Devin is Cognition's AI software engineer: it works on its own cloud machine and sends you pull requests. **Devin Red Teaming launched on 2026-12-07 and attacks your own live systems before real attackers do, and Cognition raised over $3 billion at a $78 billion valuation on 2026-12-03.** Teams is a flat $80 a month for up to 100 people, and the SWE-2.1 model is free in Devin Desktop and the CLI through 12/8.",
   category: "ai-code-assistants",
   url: "https://devin.ai",
 
@@ -31,6 +31,7 @@ export const devin: ToolReview = {
     "Built into Devin Desktop (the former Windsurf editor), so you can write code yourself and hand bigger jobs to Devin's cloud agents in the same app",
     "Teams pricing is simple since 2026-11-12: a flat $80 a month covers up to 100 people, with no per-seat fee and a free SWE model for everyone",
     "Devin Bots (2026-11-17) keep their own memory, own a long-running goal and lead several Devins at once. Cognition says one built Devin's Android app over 44 days",
+    "Devin Red Teaming (2026-12-07) attacks your own live systems, proves each finding with a video and opens a pull request to fix it. One full test is free for every organization through January 2027",
   ],
   cons: [
     "Complex architecture decisions are where it struggles -- it'll build something that works but isn't how a senior dev would structure it",
@@ -39,6 +40,21 @@ export const devin: ToolReview = {
     "ACU consumption is unpredictable -- a task you think is simple can eat through credits if Devin hits a snag",
   ],
   knownIssues: [
+    {
+      description: "Devin Red Teaming is generally available (2026-12-07). A swarm of Devin agents tests your live systems the way a real attacker would. It can test from outside with no account, with test accounts at different access levels, or from a device inside your network. You register the systems you own first, and Cognition checks ownership before any scan can reach them. Each finding comes with a video, steps to reproduce it and the code files it traces back to. Devin then opens a pull request with a fix and retests the live system. It runs on cyber models such as Claude Mythos and SWE-2.1 Cyber. Every organization gets one free full red-team test through January 2027. Cognition gives no list price.",
+      source: "Devin blog (devin.ai/blog/red-teaming, JSON-LD datePublished 2026-12-07) -- fetched 2026-12-07",
+      date: "2026-12-07",
+    },
+    {
+      description: "Release notes from Dec 2 to Dec 4, plus an encryption change. On 12/03 Cognition said it will remove TLS 1.2 from public endpoints such as app.devin.ai 'in the coming days'. It is moving to post-quantum encryption, so older clients that cannot use TLS 1.3 will need an upgrade. Customers with VPN links to Devin may also be contacted about changes. In the release notes, outgoing webhooks no longer follow HTTP redirects, so webhook URLs must point to their final address (12/02). Threat scans can now start fixes on their own (12/03). Enterprise admins can choose which organizations get a plugin, and Devin can reply in Azure DevOps review threads (12/04).",
+      source: "Devin blog (devin.ai/blog/preparing-for-the-cryptographic-future, JSON-LD datePublished 2026-12-03); Devin release notes (docs.devin.ai/release-notes/2026, headings December 2 to December 4, 2026) -- fetched 2026-12-07",
+      date: "2026-12-04",
+    },
+    {
+      description: "Cognition raised over $3 billion at a $78 billion valuation (2026-12-03). Founders Fund, General Catalyst, Lightspeed, Khosla Ventures and Avenir led the round. Cognition says its revenue run-rate grew from nearly $900M to over $1.4B since its September round, which valued it at $48 billion. It also says daily merged Devin pull requests rose 95% in that time, and Devin sessions became up to 40% more cost-efficient. About 20% of Devin sessions now involve security work. The new money goes to two goals: Devin Bots that work like a team of coworkers, and security. These figures are Cognition's own and unaudited.",
+      source: "Cognition (cognition.com/blog/cognition-at-78b, JSON-LD datePublished 2026-12-03) -- fetched 2026-12-07",
+      date: "2026-12-03",
+    },
     {
       description: "Devin's cloud machines can now use a graphics card, and Devin works inside AWS Transform (both 2026-12-02). Each GPU machine gets a whole NVIDIA T4 to itself, for games, 3D graphics, machine learning and scientific work. Cognition says more GPU support is 'rolling out soon'. When a GPU session sleeps, its files are saved but running programs are not. Indie game developers can apply for over $9,000 in Devin credits, or up to $65k if their game is growing fast. Separately, teams using AWS Transform can start a Devin session from the job chat. That needs a Devin subscription and a subscription to Devin for AWS Transform in AWS Marketplace, and AWS infrastructure charges apply. Neither post gives a price.",
       source: "Devin blog (devin.ai/blog/devin-gets-a-gpu and devin.ai/blog/devin-in-aws-transform, both JSON-LD datePublished 2026-12-02) -- fetched 2026-12-03",
@@ -224,8 +240,12 @@ export const devin: ToolReview = {
   notFor: "Developers who want fast inline suggestions while coding -- Grok Build (the former Cursor) or Copilot are better for that. Also not ready for unsupervised work on critical production systems.",
   verdict: "Devin is the most ambitious AI coding tool available, and at $20/mo it's finally priced for experimentation. When it works, it's like having a junior developer who never sleeps. When it doesn't, it's like watching that junior dev spend three hours on something you could've done in twenty minutes. The key is task selection -- give it clear, bounded work and it impresses. Give it vague requirements and you'll burn credits watching it spin. It's a glimpse of the future, but today it's a supplemental tool, not a replacement for an IDE-integrated copilot.",
 
-  lastReviewedDate: "2026-12-03",
+  lastReviewedDate: "2026-12-07",
   dataSources: [
+    { name: "Devin blog: Introducing Devin Red Teaming (2026-12-07)", url: "https://devin.ai/blog/red-teaming", dateAccessed: "2026-12-07" },
+    { name: "Cognition: Cognition at $78B (2026-12-03)", url: "https://cognition.com/blog/cognition-at-78b", dateAccessed: "2026-12-07" },
+    { name: "Devin blog: How Cognition is preparing for the cryptographic future (2026-12-03; TLS 1.2 removal)", url: "https://devin.ai/blog/preparing-for-the-cryptographic-future", dateAccessed: "2026-12-07" },
+    { name: "Devin release notes 2026 (December 2 to December 4 entries)", url: "https://docs.devin.ai/release-notes/2026", dateAccessed: "2026-12-07" },
     { name: "Devin: Plans and pricing (Teams flat $80 for up to 100 members)", url: "https://devin.ai/pricing", dateAccessed: "2026-12-03" },
     { name: "Devin release notes 2026 (November 12 to December 1 entries)", url: "https://docs.devin.ai/release-notes/2026", dateAccessed: "2026-12-03" },
     { name: "Devin blog: GPU support for Devin's cloud machines (2026-12-02)", url: "https://devin.ai/blog/devin-gets-a-gpu", dateAccessed: "2026-12-03" },
@@ -280,6 +300,6 @@ export const devin: ToolReview = {
   affiliateUrl: "https://devin.ai",
   status: "active",
   poweredBy: "Cognition proprietary orchestration over Claude / GPT / Gemini + Devin's own models (SWE-2.1 since 2026-11-24, SWE-2, SWE-2 Flash). Claude Fable 5.2, Gemini 4 Carbon, Gemini 4 Hydrogen and Gemini 4 Neon are selectable. Devin Security scans with SWE-2.1 Cyber, and with Claude Mythos 5.2 for eligible enterprises",
-  metaTitle: "Devin Review 2026: Devin Bots, SWE-2.1, Teams at $80 Flat",
-  metaDescription: "Devin review. Teams is now a flat $80 a month for up to 100 people. Devin Bots own long-running goals. SWE-2.1 is free through Dec 8, 2026. Pro $20, Max $200.",
+  metaTitle: "Devin Review 2026: Red Teaming, Devin Bots, Teams at $80",
+  metaDescription: "Devin review. Red Teaming tests your own live systems (Dec 7, 2026). Teams is a flat $80 for up to 100 people. SWE-2.1 is free through Dec 8. Pro $20, Max $200.",
 };

@@ -3,9 +3,9 @@ import { ToolReview } from "@/lib/types";
 export const cohereTranscribe: ToolReview = {
   slug: "cohere-transcribe",
   name: "Cohere Transcribe",
-  tagline: "**Nov 2026: an Arabic fine-tune (cohere-transcribe-arabic-07-2026) shipped on 2026-07-07 with Arabic-English code-switching, Model Vault now publishes per-GPU hourly prices, and Cohere signed its Aleph Alpha combination agreement on 2026-09-16 (closing pending).** Cohere's first audio model -- launched 2026-03-26 under Apache 2.0, 2B parameters, #1 on the Hugging Face Open ASR Leaderboard at launch (5.42 avg WER as of 2026-03-26), 14 enterprise-critical languages. Free trial API (rate-limited, non-commercial); Model Vault for production",
+  tagline: "**Cohere released Transcribe 2 and the smaller Transcribe 2 Nano on 2026-12-07 as open weights under Apache 2.0.** The 2B model adds word timestamps and automatic language detection, and Cohere says it is the most accurate open model on the Open ASR Leaderboard. The 450M Nano model is built for laptops, phones and edge devices.",
   category: "ai-voice-audio",
-  url: "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026",
+  url: "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
 
   scores: {
     easeOfUse: 7,
@@ -21,7 +21,7 @@ export const cohereTranscribe: ToolReview = {
       plan: "Open-weights (Apache 2.0)",
       price: "$0",
       features: [
-        "Self-host the 2B-parameter model from Hugging Face",
+        "Self-host Transcribe 2 (2B) or Transcribe 2 Nano (450M) from Hugging Face. The first model (03-2026) is still available",
         "Commercial use allowed, no license fee",
         "vLLM production-serving support (merged upstream)",
         "3x higher offline throughput vs. similarly-sized models",
@@ -32,7 +32,7 @@ export const cohereTranscribe: ToolReview = {
       plan: "Cohere API (trial key)",
       price: "$0",
       features: [
-        "Hosted inference via the V2 Audio Transcriptions API",
+        "Hosted inference via the V2 Audio Transcriptions API (model names cohere-transcribe-2.0 and cohere-transcribe-2.0-nano)",
         "Trial limit for Audio Transcriptions: 5 requests/min",
         "Trial keys may not be used for production or commercial purposes",
         "Production keys are pay-as-you-go; production transcription limits via Cohere sales",
@@ -42,7 +42,7 @@ export const cohereTranscribe: ToolReview = {
       plan: "Cohere Model Vault (production)",
       price: "Per GPU-hour",
       features: [
-        "Dedicated deployment, priced by GPU type and number of replicas",
+        "Dedicated deployment, priced by GPU type and number of replicas. Transcribe 2 runs on one H100 80GB per replica in a Standard Vault",
         "Published on-demand rates, e.g. H100 80GB $6.25/GPU-hr (promotional $4.25 through 2027-03-31)",
         "Fixed or Flex plans; monthly and annual commit pricing via sales",
         "Cohere North enterprise platform integration",
@@ -51,18 +51,24 @@ export const cohereTranscribe: ToolReview = {
   ],
 
   pros: [
+    "Transcribe 2 (2026-12-07) scores 4.39% English WER on the Open ASR Leaderboard's 7 public sets, the best open model there per Cohere as of December 4. The 450M Nano model scores 5.22%, better than the original 2B model's 6.26%",
     "#1 on Hugging Face Open ASR Leaderboard as of 2026-03-26 -- 5.42 average WER across 8 English benchmarks, beating IBM Granite 4.0 1B Speech (5.52), NVIDIA Canary Qwen 2.5B (5.63), ElevenLabs Scribe v2 (5.83), and OpenAI Whisper Large v3 (7.44) -- a launch-date snapshot; the leaderboard has since changed its default datasets and added newer models",
     "Apache 2.0 open weights mean you can self-host without license fees -- rare for production-grade ASR at this accuracy tier. vLLM integration was contributed upstream so production serving works out of the box",
     "Encoder-heavy architecture (90%+ of parameters in encoder, lightweight decoder) is explicitly optimized for serving efficiency -- offline throughput is 3x higher than comparable open-source models at similar WER",
     "Trained on 14 enterprise-critical languages: English, German, French, Italian, Spanish, Portuguese, Greek, Dutch, Polish, Arabic, Vietnamese, Mandarin, Japanese, Korean -- positioned squarely for European and APAC enterprise transcription",
   ],
   cons: [
-    "No speaker diarization, word-level timestamps, or streaming WebSocket API -- this is a transcription-only model, not a full ASR platform like Grok Speech or Deepgram. Build those features yourself",
-    "Trained to expect a language tag and monolingual audio -- code-switched (En, X) transcription works sometimes but is not a first-class use case (the separate Arabic fine-tune is built for Arabic-English code-switched speech)",
-    "Like most AED speech models, 'eager to transcribe' -- background noise and silence can turn into hallucinations without a VAD (voice activity detection) front-end",
+    "No speaker diarization, custom vocabulary or streaming WebSocket API. Transcribe 2 added word-level timestamps, but it is still a transcription-only model, not a full ASR platform like Grok Speech or Deepgram",
+    "The first model (03-2026) expects a language tag and audio in one language. Transcribe 2 detects the language itself and handles mixed-language speech better, but Cohere says to pass the language for clips under 4 seconds",
+    "The first model (03-2026) is 'eager to transcribe', so noise and silence can turn into made-up text without a VAD front-end. Cohere says Transcribe 2 writes nothing on silence, at 0.00% on its HushBench test versus 48.71% for the first model",
     "Text-to-speech is NOT in this release -- Cohere Transcribe is STT only. If you need both, pair with Grok TTS, ElevenLabs, or Microsoft MAI-Voice-1",
   ],
   knownIssues: [
+    {
+      description: "Transcribe 2 and Transcribe 2 Nano launched (2026-12-07). Cohere released two new open speech-to-text models under Apache 2.0. Transcribe 2 has 2B parameters and Nano has 450M. Both cover the same 14 languages. Both now return word timestamps, detect the language on their own, and offer verbatim or clean transcripts. Cohere says Transcribe 2 is the most accurate open model on the Open ASR Leaderboard as of December 4, with 4.39% English WER. Speaker diarization and custom vocabulary are still missing. Both models are on the Cohere API, Model Vault and Hugging Face. Cohere says OpenRouter per-minute pricing is coming soon.",
+      source: "Cohere blog (cohere.com/blog/transcribe-2, JSON-LD 2026-12-07); Cohere release notes (changelog slug 2026-12-07-transcribe-2); docs.cohere.com/docs/transcribe; Hugging Face model cards CohereLabs/cohere-transcribe-2.0 and -2.0-nano (createdAt 2026-12-04, apache-2.0); cohere.com/pricing -- fetched 2026-12-07",
+      date: "2026-12-07",
+    },
     {
       description: "CORRECTION (2026-11-05): this page stated the leaderboard rank in the present tense -- '#1 Open ASR Model' (metaTitle) and accuracy 'now best-in-class for open models' (bestFor). Cohere's own model card dates the ranking: 'English ASR Leaderboard (as of 03.26.2026)'. The leaderboard has since changed its default datasets and added newer models, and we could not read the current results, so this page now states the rank as at launch.",
       source: "Hugging Face model card CohereLabs/cohere-transcribe-03-2026 (vendor-primary)",
@@ -109,18 +115,22 @@ export const cohereTranscribe: ToolReview = {
       date: "2026-03",
     },
   ],
-  bestFor: "Enterprise teams transcribing English, European, and major APAC languages at scale who want open weights they can self-host, fine-tune, or deploy on-prem. The Apache 2.0 license removes a major procurement blocker compared to proprietary ASR, and its accuracy topped the open-model field at launch (Open ASR Leaderboard, 2026-03-26).",
+  bestFor: "Enterprise teams transcribing English, European, Arabic and major APAC languages at scale who want open weights they can self-host, fine-tune, or deploy on-prem. The Apache 2.0 license removes a major procurement blocker. Transcribe 2 leads open models on the Open ASR Leaderboard per Cohere, and the 450M Nano model suits local dictation on laptops.",
   notFor: "Call-center and meeting-transcription products that need speaker diarization and streaming out of the box -- Grok STT, Deepgram, or AssemblyAI ship those features. Also not ideal for rare-language workloads (sub-Saharan African languages, indigenous languages) where Whisper Large's 99-language coverage is still hard to beat.",
-  verdict: "At launch (2026-03-26) Cohere Transcribe topped the Hugging Face Open ASR Leaderboard as an open-weights model, and the Apache 2.0 license makes it a real procurement unlock for enterprises that couldn't self-host Whisper at the accuracy tier they needed. The limitations (no diarization, no timestamps, no streaming, no TTS counterpart) mean it won't replace full ASR platforms for call-center or meeting products -- but for batch enterprise transcription (document pipelines, media indexing, compliance recording) it remains a strong default open-source pick, and the July Arabic fine-tune extends it to Arabic dialects and Arabic-English code-switching. The leaderboard has changed its default datasets and added newer models since launch, so recheck the live rankings before a long-term bet. Pair it with a TTS model on the output side for a complete voice stack.",
+  verdict: "Cohere Transcribe 2 (December 2026) is one of the best open speech-to-text models you can self-host. Cohere says it leads open models on the Open ASR Leaderboard, and it is Apache 2.0, so you can self-host it with no licence fee. It fixes two big gaps in the first model: it now gives word timestamps and detects the language by itself. Cohere says the 450M Nano model beats the original 2B model, and it runs on a laptop. It still has no speaker diarization, no custom vocabulary and no streaming, so it will not replace full platforms for call centers or meetings. For batch transcription and local dictation it is a strong default. Pair it with a TTS model for a complete voice stack.",
 
-  lastReviewedDate: "2026-11-05",
+  lastReviewedDate: "2026-12-07",
   dataSources: [
+    { name: "Cohere blog: Introducing Transcribe 2 (2026-12-07)", url: "https://cohere.com/blog/transcribe-2", dateAccessed: "2026-12-07" },
+    { name: "Cohere docs: Cohere Transcribe models (Transcribe 2, Nano, limits)", url: "https://docs.cohere.com/docs/transcribe", dateAccessed: "2026-12-07" },
+    { name: "Hugging Face model card: CohereLabs/cohere-transcribe-2.0 (created 2026-12-04, Apache 2.0)", url: "https://huggingface.co/CohereLabs/cohere-transcribe-2.0", dateAccessed: "2026-12-07" },
+    { name: "Hugging Face model card: CohereLabs/cohere-transcribe-2.0-nano (created 2026-12-04, Apache 2.0)", url: "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano", dateAccessed: "2026-12-07" },
     { name: "Hugging Face model card: CohereLabs/cohere-transcribe-03-2026", url: "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026", dateAccessed: "2026-11-05" },
     { name: "Hugging Face model card: CohereLabs/cohere-transcribe-arabic-07-2026", url: "https://huggingface.co/CohereLabs/cohere-transcribe-arabic-07-2026", dateAccessed: "2026-11-05" },
-    { name: "Cohere release notes (Transcribe Arabic, 2026-07-07)", url: "https://docs.cohere.com/changelog", dateAccessed: "2026-11-05" },
+    { name: "Cohere release notes (Transcribe 2, 2026-12-07; Transcribe Arabic, 2026-07-07)", url: "https://docs.cohere.com/changelog", dateAccessed: "2026-12-07" },
     { name: "Cohere docs: models overview (Audio)", url: "https://docs.cohere.com/docs/models", dateAccessed: "2026-11-05" },
     { name: "Cohere docs: rate limits", url: "https://docs.cohere.com/docs/rate-limits", dateAccessed: "2026-11-05" },
-    { name: "Cohere pricing (Model Vault GPU rates, trial keys)", url: "https://cohere.com/pricing", dateAccessed: "2026-11-05" },
+    { name: "Cohere pricing (Model Vault GPU rates, trial keys)", url: "https://cohere.com/pricing", dateAccessed: "2026-12-07" },
     { name: "Cohere blog: Cohere and Aleph Alpha sign agreement (2026-09-16)", url: "https://cohere.com/blog/cohere-and-aleph-alpha-sign-agreement", dateAccessed: "2026-11-05" },
     { name: "Open ASR Leaderboard version registry (init.py)", url: "https://huggingface.co/spaces/hf-audio/open_asr_leaderboard/raw/main/init.py", dateAccessed: "2026-11-05" },
     { name: "Cohere Labs: Introducing Cohere-transcribe", url: "https://huggingface.co/blog/CohereLabs/cohere-transcribe-03-2026-release", dateAccessed: "2026-04-18" },
@@ -128,8 +138,8 @@ export const cohereTranscribe: ToolReview = {
     { name: "MarkTechPost coverage", url: "https://www.marktechpost.com/2026/03/26/cohere-ai-releases-cohere-transcribe-a-sota-automatic-speech-recognition-asr-model-powering-enterprise-speech-intelligence/", dateAccessed: "2026-04-18" },
     { name: "Hugging Face Open ASR Leaderboard", url: "https://huggingface.co/spaces/hf-audio/open_asr_leaderboard", dateAccessed: "2026-11-05" },
   ],
-  affiliateUrl: "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026",
+  affiliateUrl: "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
   status: "active",
-  metaTitle: "Cohere Transcribe Review 2026: Open ASR Leader at Launch, Apache 2.0, 14 Languages",
-  metaDescription: "Cohere Transcribe review. Launched Mar 26 2026, 2B params Apache 2.0, #1 on the Open ASR Leaderboard at launch (5.42 WER), 14 languages plus an Arabic fine-tune. Free trial API, self-host, or Model Vault per GPU-hour.",
+  metaTitle: "Cohere Transcribe 2 Review: Open Apache 2.0 Speech Model",
+  metaDescription: "Cohere Transcribe review: Transcribe 2 (2B) and Nano (450M) launched Dec 7, 2026 under Apache 2.0 with word timestamps and language detection in 14 languages.",
 };

@@ -79,6 +79,11 @@ export const windsurf: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Version 3.16.16 (2026-12-03) is a small update. Audio files that Devin attaches in chat now play inside the app, with no download. In Design Mode, Cmd+Enter or Ctrl+Enter sends the selected element straight to Devin. Cloud setup now shows how to connect a repository your organization has not connected yet. Desktop also uses less CPU when a session works in a window you are not looking at. No price or plan changed.",
+      source: "Devin Desktop changelog (docs.devin.ai/desktop/changelog, entry v3.16.16 'December 3, 2026') -- fetched 2026-12-07",
+      date: "2026-12-03",
+    },
+    {
       description: "Admins can now control the in-app browser, and the agent can drive it (v3.15.14 to v3.16.11, 2026-11-25 to 2026-12-02). Version 3.15.14 (11/25) added a Browser tab that opens web pages, local dev servers and Devin Cloud ports next to your session. It keeps cookies and lets the agent control the page. Version 3.16.11 (12/02) lets admins limit that browser to approved sites, and blocks unsafe link types in plan files. Company-managed computers can also enforce a sign-in policy since 3.15.14. On a Mac you can select text in any app and choose Services, then Ask Devin. If you work with untrusted web pages, set the approved-sites limit first.",
       source: "Devin Desktop changelog (docs.devin.ai/desktop/changelog, entries v3.15.14 'November 25, 2026' and v3.16.11 'December 2, 2026') -- fetched 2026-12-03",
       date: "2026-12-02",
@@ -163,8 +168,9 @@ export const windsurf: ToolReview = {
   notFor: "Developers who just want great autocomplete and inline chat -- Grok Build (the former Cursor) or Copilot is simpler, and there is no individual tier between the $20 Pro and $200 Max plans. Also not for teams with strict data-residency needs that preclude Cognition's cloud agents (unless you buy the Enterprise dedicated deployment).",
   verdict: "The Windsurf name is gone. Since June 2, 2026 this product is Devin Desktop, part of one Devin family: you supervise work in the editor, and Devin Cloud works on its own. The editor kept its VS Code base and your extensions still work. Cascade, the old built-in agent, was removed in v3.9.19 (2026-09-08). For agent-heavy work this is a first-tier choice alongside Grok Build (the former Cursor). If you only want autocomplete and chat, Grok Build or Copilot is simpler. Plans are Free, Pro $20, Max $200 and Teams at a flat $80 for up to 100 people, which is now easy to budget for. With $2B raised at a $48B valuation in September 2026, Cognition has the money to keep building.",
 
-  lastReviewedDate: "2026-12-03",
+  lastReviewedDate: "2026-12-07",
   dataSources: [
+    { name: "Devin Desktop changelog (v3.16.16, 2026-12-03)", url: "https://docs.devin.ai/desktop/changelog", dateAccessed: "2026-12-07" },
     { name: "Devin: Plans and pricing (Teams flat $80 for up to 100 members; windsurf.com/pricing redirects here)", url: "https://devin.ai/pricing", dateAccessed: "2026-12-03" },
     { name: "Devin Desktop product page (windsurf.com redirects here)", url: "https://devin.ai/desktop", dateAccessed: "2026-12-03" },
     { name: "Devin Desktop changelog (v3.12.57 to v3.16.11)", url: "https://docs.devin.ai/desktop/changelog", dateAccessed: "2026-12-03" },

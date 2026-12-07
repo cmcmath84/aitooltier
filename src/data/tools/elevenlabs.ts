@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const elevenlabs: ToolReview = {
   slug: "elevenlabs",
   name: "ElevenLabs",
-  tagline: "AI voice platform for speech, transcription, voice agents, music and sound. **On Nov 17, 2026, ElevenLabs released Scribe v3 Live Medical, which transcribes medical words on live calls.** **It also agreed to buy Kotoba, a Japanese voice AI lab (Nov 16).** The first month of Starter is $1, on an offer that ends Dec 15.",
+  tagline: "AI voice platform for speech, transcription, voice agents, music and sound. **On Dec 7, 2026, ElevenLabs added Audio Effects, which can put a voice on a phone line, in a crowd or across a room without a separate audio editor.** The first month of Starter is $1, on an offer that ends Dec 15.",
   category: "ai-voice-audio",
   url: "https://elevenlabs.io",
 
@@ -29,6 +29,7 @@ export const elevenlabs: ToolReview = {
   pros: [
     "Voice quality is still the best available -- Eleven v4 (2026-09-28) rebuilds the model on a new architecture, ranks #1 on Artificial Analysis' Provider Voice Arena and wins ~75% of blind head-to-heads against Cartesia, Inworld and Google's 3.8 TTS pair, with a ~100ms Turbo variant for agents",
     "11.ai (alpha launched June 2025, still gated through 2026) is the first serious MCP-based voice-first personal assistant -- persistent context across tasks, talk-not-type agent workflows",
+    "Audio Effects (2026-12-07) adds phone-line filters, background noise, room sound, distance and stereo panning at generation time in Text to Speech, Agents, Flows and the API",
     "Voice cloning from just a few minutes of audio remains shockingly accurate, now with stronger consent/verification after 2025 deepfake incidents",
     "~50% pricing cut in February 2026 (post-$500M raise at $11B valuation) makes the Starter and Creator tiers significantly more affordable than in 2025",
   ],
@@ -40,6 +41,21 @@ export const elevenlabs: ToolReview = {
     "Mistral Voxtral TTS (March 2026) now offers open-source 4B-param speech for free -- the gap has narrowed for self-hosting use cases",
   ],
   knownIssues: [
+    {
+      description: "Audio Effects puts a voice in a place (2026-12-07, vendor-primary). ElevenLabs added Audio Effects to ElevenCreative. It changes how a generated voice sounds, so you no longer need a separate audio editor. There are five controls. Filter makes the voice sound like a phone call, walkie-talkie, old radio or PA system. Noise adds sounds around the speaker, such as traffic, rain or cafe chatter. Space sets the room, from a closet to a cathedral. Distance moves the speaker away from the mic. Panning places the voice left or right, and the post lists it for the API. You can layer several effects in one generation. Audio Effects is 'available now' in Text to Speech, Agents, Flows and the API, where it is the audio_effects parameter. No price was given.",
+      source: "ElevenLabs blog (elevenlabs.io/blog/introducing-audio-effects, RSS pubDate Mon, 07 Dec 2026) -- fetched 2026-12-07",
+      date: "2026-12-07",
+    },
+    {
+      description: "Flows gets a video editor and a voice design node (2026-12-07 and 2026-12-04, vendor-primary). Studio's video editor now runs inside ElevenCreative Flows as a Studio node with a multi-track timeline. The Flows Agent can build the edit from a description. A new Voice Design node makes a voice from a text prompt or a picture of a character, so one character sounds the same in every scene. On Dec 4, ElevenLabs said its image and video API can run a whole Flow in one call and return a finished video. That API is on Pro plans and above. The image and video models in Flows come from other companies. Recent additions are Seedance 2.5 4K from ByteDance, Kling 4 from Kuaishou, GPT Image 2.6 from OpenAI and FLUX 3 Max from Black Forest Labs.",
+      source: "ElevenLabs blog (elevenlabs.io/blog/whats-new-in-flows, RSS pubDate Mon, 07 Dec 2026; elevenlabs.io/blog/image-video-api, RSS pubDate Fri, 04 Dec 2026) -- fetched 2026-12-07",
+      date: "2026-12-07",
+    },
+    {
+      description: "Spain's highest government security rating (announced 2026-12-04, vendor-primary). On Nov 3, 2026, ElevenLabs was certified at the High level of the Esquema Nacional de Seguridad (ENS), Spain's national security framework. The independent auditor was BDO. The certificate covers ElevenAgents, ElevenCreative and ElevenAPI. ElevenLabs says Spanish public bodies can now consider using its voice tools. ENS High joins its ISO 27001, ISO 27017, ISO 42001 and AIUC-1 certifications. This matters to public-sector buyers in Spain. No product or price changed.",
+      source: "ElevenLabs blog (elevenlabs.io/blog/elevenlabs-ens-high-certification-spain, RSS pubDate Fri, 04 Dec 2026) -- fetched 2026-12-07",
+      date: "2026-12-04",
+    },
     {
       description: "Scribe v3 Live Medical: medical transcription for live calls (2026-11-17, vendor-primary). This speech model is tuned for drug names, doses and clinical terms, and is 'available now in ElevenAgents'. It takes up to 10,000 of your own terms and covers more than 90 languages. In ElevenLabs' own test on PriMock57, a public set of mock doctor visits, its word error rate was 12.8%, with 17% fewer errors than the next closest medical model it tested. Enterprise customers can use it under HIPAA with a signed BAA and Zero Retention Mode. ElevenAgents for Healthcare was presented around it on Nov 18. No price was given.",
       source: "ElevenLabs blog (elevenlabs.io/blog/scribe-v3-live-medical, RSS pubDate Tue, 17 Nov 2026; elevenlabs.io/blog/elevenagents-for-healthcare, RSS pubDate Wed, 18 Nov 2026) -- fetched 2026-12-03",
@@ -139,8 +155,14 @@ export const elevenlabs: ToolReview = {
   notFor: "Users who only need occasional text-to-speech (browser TTS is free), or open-source purists (Mistral Voxtral fills that niche now).",
   verdict: "ElevenLabs remained the clear voice-quality leader through 2026 and, with Eleven v4 and v4 Turbo (2026-09-28), re-founded that lead on a new architecture rather than another v3 tune: #1 on Artificial Analysis' Provider Voice Arena, ~75% blind preference over Cartesia Sonic 3.6, Inworld TTS-2 and Google's brand-new Gemini 3.8 Flash and Flash-Lite TTS, 90+ languages, and a ~100ms Turbo path co-designed with ElevenAgents. The February 2026 $500M raise at $11B, the ~50% price cut, the 8/24 CLI and the 9/10 Universal Music Group deal round out a company that now competes on catalog rights and agent latency as much as on raw voice quality. The pressure is real, though: Google's 3.8 TTS pair arrived five days earlier with voice design from a prompt, 30-second replication and a published $9-per-1M-audio-token rate card, and Mistral's Voxtral covers the open-source end. For content creators and agent builders ElevenLabs is still the default; the gap is now measured in points of preference, not generations.",
 
-  lastReviewedDate: "2026-12-03",
+  lastReviewedDate: "2026-12-07",
   dataSources: [
+    { name: "ElevenLabs: Introducing Audio Effects in ElevenCreative (2026-12-07)", url: "https://elevenlabs.io/blog/introducing-audio-effects", dateAccessed: "2026-12-07" },
+    { name: "ElevenLabs: What's new in Flows -- Studio node, Voice Design node (2026-12-07)", url: "https://elevenlabs.io/blog/whats-new-in-flows", dateAccessed: "2026-12-07" },
+    { name: "ElevenLabs: Run full content pipelines with the image and video API (2026-12-04)", url: "https://elevenlabs.io/blog/image-video-api", dateAccessed: "2026-12-07" },
+    { name: "ElevenLabs: ENS High certification in Spain (2026-12-04)", url: "https://elevenlabs.io/blog/elevenlabs-ens-high-certification-spain", dateAccessed: "2026-12-07" },
+    { name: "ElevenLabs blog RSS feed (exact pubDates)", url: "https://elevenlabs.io/blog/rss.xml", dateAccessed: "2026-12-07" },
+    { name: "ElevenLabs API pricing (no Audio Effects or image and video API price listed)", url: "https://elevenlabs.io/pricing/api", dateAccessed: "2026-12-07" },
     { name: "ElevenLabs: Scribe v3 Live Medical (2026-11-17)", url: "https://elevenlabs.io/blog/scribe-v3-live-medical", dateAccessed: "2026-12-03" },
     { name: "ElevenLabs: ElevenAgents for Healthcare (2026-11-18)", url: "https://elevenlabs.io/blog/elevenagents-for-healthcare", dateAccessed: "2026-12-03" },
     { name: "ElevenLabs: Kotoba is joining ElevenLabs (2026-11-16)", url: "https://elevenlabs.io/blog/kotoba", dateAccessed: "2026-12-03" },

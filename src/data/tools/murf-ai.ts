@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const murfAi: ToolReview = {
   slug: "murf-ai",
   name: "Murf AI",
-  tagline: "Text-to-speech that actually sounds like a real person read your script -- not a robot trying its best",
+  tagline: "**Murf's Finch speech-to-text model left beta on Nov 23, 2026, at $0.12 per hour of audio, and Murf On-Prem became generally available on Dec 7 for companies that want to run Murf's models on their own servers.** Text-to-speech that actually sounds like a real person read your script -- not a robot trying its best",
   category: "ai-voice-audio",
   url: "https://murf.ai",
 
@@ -42,8 +42,13 @@ export const murfAi: ToolReview = {
     {
       plan: "Murf API (pay as you go)",
       price: "$0.01",
-      period: "per 1,000 characters (Falcon)",
-      features: ["Falcon TTS for real-time agents (under 100 ms to first audio) $0.01 / 1K chars; Gen2 studio TTS $0.03 / 1K chars", "Voice changer $0.10 / minute; translation $0.02 / 1K chars", "$10 free API credit on the trial; purchased credit never expires"],
+      period: "per 1,000 characters (Falcon 2.1)",
+      features: [
+        "Falcon 2.1 TTS for real-time voice agents (under 100 ms to first audio) $0.01 / 1K chars; Gen3 studio-quality TTS $0.03 / 1K chars",
+        "Finch speech-to-text $0.12 per hour of audio, live or uploaded files; voice changer $0.10 / minute; translation $0.02 / 1K chars",
+        "$10 free API credit on the trial, no credit card; purchased credit never expires",
+        "Enterprise API adds data residency, on-premise deployment, professional voice cloning and an SLA",
+      ],
     },
   ],
 
@@ -52,14 +57,25 @@ export const murfAi: ToolReview = {
     "The editor is simple and intuitive, you paste text and start tweaking pitch and pacing right away",
     "Good selection of accents and languages -- useful if you're producing content for different markets",
     "Emphasis and pause controls let you fine-tune delivery so it doesn't sound flat or monotone",
+    "For developers, the API now covers both sides of a voice agent: Falcon 2.1 speech at $0.01 per 1,000 characters and Finch transcription at $0.12 per hour, with an on-premises option",
   ],
   cons: [
     "Generation is capped by the year, not the month: Creator's 24 hours and Business's 96 hours per year run out fast for weekly producers, and the advertised $19 and $66 prices assume annual billing",
     "Some voices still have an uncanny quality, especially with technical jargon or unusual names",
     "Free tier is basically a demo -- no downloads means you can't actually use the output for anything",
-    "Voice cloning is not on any self-serve Studio plan -- custom voice clones are an Enterprise add-on, so small creators who need their own voice have to look at ElevenLabs or the API route",
+    "Voice cloning is not on any self-serve plan -- custom voice clones are an Enterprise add-on in Studio, and the API pricing page lists professional voice cloning under Enterprise too, so small creators who need their own voice should look at ElevenLabs",
   ],
   knownIssues: [
+    {
+      description: "Murf On-Prem is generally available (2026-12-07). Murf's API changelog says companies can now run Falcon text to speech and Finch speech to text on their own GPUs, so text and audio stay inside their network. There are three modes. Online stays connected to Murf, Auto keeps serving if that link drops, and Offline runs fully air-gapped. Access is by request in the API dashboard, and Murf must approve it. The Gen 3 voice model is hosted only, so it is not part of On-Prem. Earlier, on Nov 14 and Nov 19, Murf listed Falcon 2.1 and Finch on AWS Marketplace, where they run inside a customer's own AWS account and AWS bills the usage.",
+      source: "Murf API changelog (murf.ai/api/docs/changelog, entries dated 'Dec 7, 2026', 'Nov 19, 2026' and 'Nov 14, 2026') and Murf On-Prem docs (murf.ai/api/docs/on-premise/overview) -- fetched 2026-12-07",
+      date: "2026-12-07",
+    },
+    {
+      description: "Speech to text left beta, and Falcon 2.1 launched (2026-11-23). Murf launched Speech to Text in beta on Oct 22 and made it generally available on Nov 23. It uses two Finch models. Finch-Indic covers English (India) and 11 Indian languages, and Finch-Global covers English, German, Spanish, French, Italian, Portuguese and Dutch. It costs $0.12 per hour of audio, live or uploaded. On Oct 19, Murf launched Falcon 2.1, its low-latency voice model for agents, with more natural voices. The pricing page now lists Falcon 2.1 at $0.01 and Gen3 at $0.03 per 1,000 characters. Since Nov 19, making a voice clone through the API needs a recorded consent statement from the speaker.",
+      source: "Murf API changelog (murf.ai/api/docs/changelog, entries dated Oct 19, Oct 22, Nov 19, Nov 20, Nov 23 and Dec 1, 2026) and Murf pricing page (murf.ai/pricing, API tab) -- fetched 2026-12-07 via curl and Firecrawl",
+      date: "2026-11-23",
+    },
     {
       description: "PRICING REFRESH -- STUDIO PRICES LOWER BUT ANNUAL, CLONING MOVED TO ENTERPRISE, AND A PAY-AS-YOU-GO API (murf.ai/pricing checked 2026-10-12, vendor-primary; this page was last reviewed 2026-03-27): the pricing page now has API, Studio and Dub tabs and Murf brands itself a 'Voice and Conversational Agent Platform'. **Studio:** Free (10 minutes, 10 projects, no downloads, no commercial rights); **Creator $19 per month billed annually ($228/year)**, 24 hours/year of generation, 100 projects, 200+ voices, commercial rights; **Business $66 per month billed annually ($792/year)**, 96 hours/year, 500 projects, business licence, 48 hours of transcription, PowerPoint/Slides plugins; Enterprise custom with SSO, AI translation and **custom voice clones as an add-on**. This page previously listed Creator $29 and Business $79 per month and said cloning came with Business; the monthly-billing prices were not rendered on the page (a 'Saved 33%' toggle implies higher month-to-month rates), so only the annual figures are quoted here. **API:** $10 free trial credit; pay as you go at **$0.01 per 1,000 characters for Falcon** (built for voice agents, under 100 ms to first audio) and **$0.03 per 1,000 for Gen2**; voice changer $0.10/minute; translation $0.02 per 1,000 characters; credit never expires; Enterprise adds data residency and on-premise deployment. No ownership change found.",
       source: "Murf pricing page (murf.ai/pricing, API tab and Studio tab) -- fetched 2026-10-12 via Firecrawl, Studio tab rendered with a scripted tab click (plain curl returns a client-rendered shell)",
@@ -78,17 +94,20 @@ export const murfAi: ToolReview = {
   ],
   bestFor: "Content creators and course builders who need professional voiceovers without hiring voice talent.",
   notFor: "Anyone who needs truly emotional or nuanced delivery -- AI voice still can't match a skilled human narrator.",
-  verdict: "Murf AI delivers solid text-to-speech that's good enough for explainer videos, e-learning, and podcasts. The voices are natural-sounding and the editor is easy to use. But the pricing feels aggressive for the generation limits you get, and the free tier is too restricted to properly evaluate the product. If you're producing a lot of audio content, the per-hour cost adds up quickly compared to alternatives like ElevenLabs.",
+  verdict: "Murf AI delivers solid text-to-speech that's good enough for explainer videos, e-learning, and podcasts. The voices are natural-sounding and the editor is easy to use. But the pricing feels aggressive for the generation limits you get, and the free tier is too restricted to properly evaluate the product. If you're producing a lot of audio content, the per-hour cost adds up quickly compared to alternatives like ElevenLabs. Murf is also becoming a voice-agent platform. Its API now covers fast speech (Falcon 2.1), transcription (Finch) and on-premises hosting, which matters more to developers than to Studio users.",
 
-  lastReviewedDate: "2026-10-12",
+  lastReviewedDate: "2026-12-07",
   dataSources: [
-    { name: "Murf AI: Pricing -- Studio, API and Dub tabs", url: "https://murf.ai/pricing", dateAccessed: "2026-10-12" },
+    { name: "Murf AI: Pricing -- API tab (Falcon 2.1, Gen3, Finch) and Studio tab (Creator $19, Business $66 billed annually)", url: "https://murf.ai/pricing", dateAccessed: "2026-12-07" },
+    { name: "Murf API changelog (Falcon 2.1 Oct 19, Speech to Text GA Nov 23, On-Prem GA Dec 7, 2026)", url: "https://murf.ai/api/docs/changelog", dateAccessed: "2026-12-07" },
+    { name: "Murf API docs: Murf On-Prem", url: "https://murf.ai/api/docs/on-premise/overview", dateAccessed: "2026-12-07" },
+    { name: "Murf API docs: Speech to Text (Finch-Indic and Finch-Global)", url: "https://murf.ai/api/docs/speech-to-text", dateAccessed: "2026-12-07" },
     { name: "Murf AI official site", dateAccessed: "2026-03-27" },
     { name: "G2 Reviews", dateAccessed: "2026-03-27" },
     { name: "Reddit r/voiceover", dateAccessed: "2026-03-27" },
   ],
   affiliateUrl: "https://murf.ai",
   status: "active",
-  metaTitle: "Murf AI Review 2026: Studio From $19/mo (Annual), $0.01 Falcon TTS API, Voice Agents",
-  metaDescription: "Murf AI review. Natural-sounding text-to-speech with 200+ voices: Studio Creator $19/mo and Business $66/mo billed annually, custom voice clones only on Enterprise, and a pay-as-you-go API at $0.01 per 1,000 characters for the low-latency Falcon model. Honest scores, pros and cons. Pricing checked October 2026.",
+  metaTitle: "Murf AI Review 2026: Studio From $19/mo, Falcon 2.1 API",
+  metaDescription: "Murf AI review: Studio from $19/mo billed annually, Falcon 2.1 voice API at $0.01 per 1,000 characters, Finch speech-to-text at $0.12/hour. Checked Dec 2026.",
 };

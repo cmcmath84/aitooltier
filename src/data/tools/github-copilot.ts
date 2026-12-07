@@ -64,6 +64,7 @@ export const githubCopilot: ToolReview = {
     "Copilot Fusion (GA 2026-10-28, all plans) picks and combines models per task at Standard, High or Max effort, so you stop hand-picking a model for every prompt, and it is 30% off model costs on paid plans through December 31, 2026",
     "New models arrive fast. GPT-6.2 Astra and Sol joined on 2026-11-17 and Gemini 4 Neon on 2026-11-18, next to Claude Opus 5.5 and Fable 5.2",
     "MAI Code 2 and MAI Code 2 Flash give you very cheap coding models: $0.50 / $2.50 and $0.05 / $0.25 per 1M input / output tokens until May 17, 2027",
+    "Code review can now flag a risky new package in the pull request that adds it, for known security advisories and unusual licenses. The scans are in public preview since 2026-12-03 and are off by default",
     "Inline code completions feel magical -- it predicts what you're about to type with scary accuracy",
     "Works directly in VS Code, JetBrains, Neovim -- no context switching",
     "Copilot Chat is great for explaining code, writing tests, and debugging",
@@ -79,6 +80,16 @@ export const githubCopilot: ToolReview = {
     "Multi-file refactoring understanding is limited compared to Cursor",
   ],
   knownIssues: [
+    {
+      description: "VS Code's November releases, versions 1.145 to 1.148, added more agent tools. Browser Use, in preview, lets Copilot work in your own Chrome or Edge browser, including signed-in sessions. Chat windows, also in preview, let you open agent chats in separate windows. An experimental Inbox mode sorts agent sessions so the ones that need you come first. When a command asks for a password or passphrase, you can answer it in chat, and the answer goes to the program, not the model. On December 4 the usage metrics API also began showing pull request activity for each user, including work by Copilot cloud agent and code review.",
+      source: "GitHub Changelog: 2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases, 2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports (fetched 2026-12-07)",
+      date: "2026-12-04",
+    },
+    {
+      description: "Copilot code review can now check new dependencies, in public preview on Pro, Pro+, Max, Business and Enterprise. When a pull request adds or updates a package, Copilot flags known security advisories and licenses outside a common open source set. Both scans are off by default and add to the AI credits a review uses. Server-to-server authentication for Copilot SDK apps became generally available, with usage billed to the organization. Seventeen more connectors, including Azure DevOps, Trello and Cypress, joined in public preview. A new GitHub Docs page also confirms that cloud sandbox billing began on November 23, 2026. It is separate from model usage, and an AI credits budget does not cap it.",
+      source: "GitHub Changelog: 2026-12-03-copilot-code-review-dependency-scans, 2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available, 2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot; GitHub Docs: What changed with Copilot in the cloud (fetched 2026-12-07)",
+      date: "2026-12-03",
+    },
     {
       description: "Code review billing changes on December 30. From December 30, 2026, Copilot code reviews by licensed members are billed to the organization that owns the repository if no billing choice was saved. Until then they use the member's own allowance. Admins who want to keep that must select Member in Copilot policy settings. GitHub says organization billing can increase spending. Two more dates for admins: targeted organization model rules (preview) end on January 12, 2027, and GitHub starts size limits on January 5, 2027, such as a hard limit of 50,000 users per organization. Those limits do not change Copilot prices. Since December 1, the AI usage API also reports token counts for each model.",
       source: "GitHub Changelog: 2026-11-25-copilot-code-review-billing-will-default-to-the-organization, 2026-12-01-deprecation-of-org-model-targeting-rules-preview, 2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience, 2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api (fetched 2026-12-03)",
@@ -454,8 +465,14 @@ export const githubCopilot: ToolReview = {
   notFor: "Teams that pin a single model and expect it to stay: ten models left in October, four more left in November, and seven leave on December 14 and 18. Since 10/22 (rolled out through 10/26) a global default policy switches on new GA features for Business and Enterprise unless an admin configures otherwise. Also not for anyone who wants a fixed monthly bill -- every new frontier model (GPT-6.2, Opus 5.5, Fable 5.2, Gemini 4 Neon, Grok 4.7) is metered at provider list price above the included AI Credits. Individual buyers: the plans page now shows Get started on Pro, Pro+ and Max, but GitHub has not announced the end of the April signup pause, so confirm before you budget around it.",
   verdict: "GitHub Copilot's main strength is choice. You can use new models from Anthropic, OpenAI, Google, Microsoft and SpaceXAI in one tool, often within days of launch. In November 2026 it added GPT-6.2 Astra and Sol, Gemini 4 Neon and Hydrogen, and Microsoft's low-cost MAI Code 2. If you do not want to choose, Copilot Fusion picks and combines models for you, at 30% off model costs on paid plans through December 31, 2026. Individual plans also include more than their price in credits: $15 a month on Pro, $70 on Pro+ and $200 on Max. The costs are churn and spend. Ten models left in October, four in November, and seven more leave on December 14 and 18. Use beyond your credits is billed at per-token rates, and code review starts billing the organization by default on December 30. Anyone who needs one fixed model or one fixed bill should look elsewhere. Scores unchanged.",
 
-  lastReviewedDate: "2026-12-03",
+  lastReviewedDate: "2026-12-07",
   dataSources: [
+    { name: "GitHub Changelog: Copilot in VS Code, November 2026 releases (2026-12-04)", url: "https://github.blog/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/", dateAccessed: "2026-12-07" },
+    { name: "GitHub Changelog: Copilot usage metrics API adds user pull request activity (2026-12-04)", url: "https://github.blog/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/", dateAccessed: "2026-12-07" },
+    { name: "GitHub Changelog: Copilot code review dependency vulnerability and license compliance scans (2026-12-03)", url: "https://github.blog/changelog/2026-12-03-copilot-code-review-dependency-scans/", dateAccessed: "2026-12-07" },
+    { name: "GitHub Changelog: Copilot server-to-server authentication generally available (2026-12-03)", url: "https://github.blog/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/", dateAccessed: "2026-12-07" },
+    { name: "GitHub Changelog: Connect Azure DevOps, Trello, Cypress and more to Copilot (2026-12-03)", url: "https://github.blog/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/", dateAccessed: "2026-12-07" },
+    { name: "GitHub Docs: What changed with Copilot in the cloud (cloud sandbox billing since November 23, 2026)", url: "https://docs.github.com/en/copilot/get-started/whats-changing-with-copilot-in-the-cloud", dateAccessed: "2026-12-07" },
     { name: "GitHub Changelog: Gemini 4 Hydrogen in GitHub Copilot (2026-11-13)", url: "https://github.blog/changelog/2026-11-13-gemini-4-hydrogen-in-github-copilot", dateAccessed: "2026-12-03" },
     { name: "GitHub Changelog: Upcoming removal of selected Copilot models in December (2026-11-13)", url: "https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december", dateAccessed: "2026-12-03" },
     { name: "GitHub Changelog: Copilot models removed on November 16 (2026-11-16)", url: "https://github.blog/changelog/2026-11-16-github-copilot-models-deprecated-on-november-16-2026", dateAccessed: "2026-12-03" },

@@ -77,6 +77,7 @@ export const manusAi: ToolReview = {
     "Hosted compute means the agent works even when your laptop is closed, which OpenClaw and Hermes can't match without paying for a VPS",
     "Real messaging-first UX that non-technical users can actually operate -- this is the agent you give to a spouse or business partner",
     "Browser automation and web actions work out of the box without configuring Docker, Playwright, or five environment variables",
+    "Slides are a strength: PowerPoint mode builds an editable .pptx directly, and a DesignArena report prepared for Manus put Manus 2.0 first for slides as of 2026-12-07",
   ],
   cons: [
     "Closed source and vendor-hosted -- your conversations, skills, and credentials live on someone else's servers, which is a hard no for some use cases",
@@ -85,6 +86,11 @@ export const manusAi: ToolReview = {
     "Model choice is still narrower than self-hosting -- Manus Flex (2026-09-29) adds bring-your-own-key through supported providers (OpenRouter, Fireworks, Modal at launch), but only for supported providers, and other services and infrastructure still consume Manus credits",
   ],
   knownIssues: [
+    {
+      description: "Manus says it ranked first for slides on DesignArena (2026-12-07, vendor claim). Manus says Manus 2.0 ranked #1 overall on the December 7 slides leaderboard from Intelligence, the team behind DesignArena. As of 2026-12-07 it had an Elo rating of 1315. Claude Opus 5.5 in Claude Code had 1311, Playyy 1285 and Gamma 5 1248. Manus cites more than 2,400 blind comparisons and says it led four of seven categories. The source line calls it a report prepared for Manus by the DesignArena team, so treat it as a vendor claim. The lead over Claude is only four points. No product or price changed, and the Manus updates page lists nothing else new since Manus Flex on Sep 29.",
+      source: "Manus blog (manus.im/blog/manus-design-arena-slides, on-page 'December 7, 2026'; leaderboard data 'as of December 7, 2026'); manus.im/updates via Firecrawl -- fetched 2026-12-07",
+      date: "2026-12-07",
+    },
     {
       description: "MANUS 2.0 (2026-09-28, vendor blog): 'a new architecture, new products, and new capabilities'. **Cascade**, the new in-house agent harness -- 'in one tested configuration, Cascade used 23.2% fewer tokens, finished tasks in 28.2% less time, and cost 32% less to run than our previous system'. **Cloud Computer** can now be purchased as a dedicated always-on environment; **Automations** extend Scheduled Tasks to event triggers (a new email, a Slack message, a calendar event, a Notion update, a change in ad performance). The desktop app becomes **Manus Studio**, with two new professional environments: **Video Editor** (an editable timeline of the clips, text, motion graphics and audio Manus generated, plus an 'Alchemy mode') and **Game Dev** (playable templates, an edit panel, one-link publishing and multiplayer on a Cloud Computer). **Remote Control and Computer Use** let you drive your own computer from your phone. **Cue** is a new standalone app for personal agents, each with its own email, phone number, wallet and computer. Next day (2026-09-29): **Manus Flex** -- bring your own API key from a supported inference provider (OpenRouter, Fireworks and Modal are the initial partners); model inference is billed by that provider while other services still consume Manus credits",
       source: "Manus blog (manus.im/blog/introducing-manus-2-0, manus.im/blog/introducing-manus-flex), manus.im/updates",
@@ -125,8 +131,11 @@ export const manusAi: ToolReview = {
   notFor: "Anyone who wants to own their agent's data and skills end-to-end, or who wants to run everything on their own hardware. If self-hosting is an option, OpenClaw or Hermes will give you more control for less ongoing cost.",
   verdict: "Manus AI is the hosted counterweight to the open-source wave, and after a turbulent 2026 it is an independent company again: the Meta acquisition was unwound and Manus formally resumed independent operations on 2026-09-01, at the cost of a forced data deletion for some users. Four weeks later Manus 2.0 widened the product well beyond chat-driven tasks -- a new harness, event-triggered Automations, purchasable Cloud Computers, Manus Studio with a video editor and game builder, and the Cue personal-agent app -- and Manus Flex opened the door to bring-your-own-key inference. It is still dramatically easier to adopt than OpenClaw or Hermes, and for 80% of would-be agent users that is the feature they actually need. The $20/month entry tier (4,000 credits) is fair if you'd otherwise spend a weekend on setup and $10/month on a VPS. Just go in knowing you're picking convenience and paying for it in credits, lock-in and control.",
 
-  lastReviewedDate: "2026-11-12",
+  lastReviewedDate: "2026-12-07",
   dataSources: [
+    { name: "Manus blog: Manus 2.0 Ranks #1 on DesignArena's Slides Leaderboard (2026-12-07)", url: "https://manus.im/blog/manus-design-arena-slides", dateAccessed: "2026-12-07" },
+    { name: "Manus Updates (nothing new between Sep 29 and Dec 7, 2026)", url: "https://manus.im/updates", dateAccessed: "2026-12-07" },
+    { name: "Manus blog index", url: "https://manus.im/blog", dateAccessed: "2026-12-07" },
     { name: "Manus blog: Introducing Manus 2.0 (2026-09-28)", url: "https://manus.im/blog/introducing-manus-2-0", dateAccessed: "2026-11-12" },
     { name: "Manus blog: Introducing Manus Flex (2026-09-29)", url: "https://manus.im/blog/introducing-manus-flex", dateAccessed: "2026-11-12" },
     { name: "Manus blog: Manus Resumes Independent Operations (2026-09-01)", url: "https://manus.im/blog/manus-resumes-independent-operations", dateAccessed: "2026-11-12" },
