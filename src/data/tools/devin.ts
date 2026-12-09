@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const devin: ToolReview = {
   slug: "devin",
   name: "Devin",
-  tagline: "Devin is Cognition's AI software engineer: it works on its own cloud machine and sends you pull requests. **Devin Red Teaming launched on 2026-12-07 and attacks your own live systems before real attackers do, and Cognition raised over $3 billion at a $78 billion valuation on 2026-12-03.** Teams is a flat $80 a month for up to 100 people, and the SWE-2.1 model is free in Devin Desktop and the CLI through 12/8.",
+  tagline: "Devin is Cognition's AI software engineer: it works on its own cloud machine and sends you pull requests. **Devin Red Teaming launched on 2026-12-07 and attacks your own live systems before real attackers do, and Cognition raised over $3 billion at a $78 billion valuation on 2026-12-03.** Teams is a flat $80 a month for up to 100 people. The SWE-2.1 model stays free in Devin Desktop and the CLI on Pro, Max and Teams, with no end date.",
   category: "ai-code-assistants",
   url: "https://devin.ai",
 
@@ -41,6 +41,16 @@ export const devin: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "SWE-2.1 stays free on paid plans after 12/8, and it now has a list price. Cognition's model docs say SWE-2.1 is free with no end date in Devin Desktop and the CLI on Pro, Max and Teams. The 12/8 end date applies only to trial plans. From 12/9, trial users pay $0.50 per 1M input tokens and $2.50 per 1M output tokens until January 30, 2027. After that the list price is $2.00 and $10.00. Enterprise plans billed in ACUs follow the same prices. SWE-2.1 Ultrafast is not part of the offer and costs $5 and $25. In Devin Cloud, SWE-2.1 is a preview through January 4, 2027. SWE-2 Flash is also free with no end date on Pro, Max and Teams, and costs $0.10 and $0.50 on the Free and trial plans.",
+      source: "Devin docs: AI Models (docs.devin.ai/desktop/models, Self-serve and Enterprise (ACUs) pricing notes) -- fetched 2026-12-09; Cognition's launch post (cognition.com/blog/swe-2-1) still reads 'Free through 12/8 on Desktop and CLI'",
+      date: "2026-12-08",
+    },
+    {
+      description: "Release notes for Dec 7, plus a customer story. Images, PDFs, video and audio now open inside a session's built-in editor, and audio attachments play in the viewer. Custom reviewers in Devin Review can now read a plugin's other text files as reference. New Security scan schedules can no longer run hourly, so once a day is now the most often. Environment build logs now stream while commands run. When a security profile requires approval for outside content, off-site images and videos wait for a click. You can turn off confetti and other celebration effects. In Slack and Teams, ask answers now show only the answer, not the model's reasoning. On 12/08 Cognition's blog ran a joint case study with the OpenMBEE community, which says Devin wrote 80.8% of the 17,228 commits behind OpenSysML, an open runtime for the SysML v2 engineering language built in 10 weeks.",
+      source: "Devin release notes (docs.devin.ai/release-notes/2026, heading 'December 7, 2026'); Devin blog (devin.ai/blog/opensysml, JSON-LD datePublished 2026-12-08) -- fetched 2026-12-09",
+      date: "2026-12-07",
+    },
+    {
       description: "Devin Red Teaming is generally available (2026-12-07). A swarm of Devin agents tests your live systems the way a real attacker would. It can test from outside with no account, with test accounts at different access levels, or from a device inside your network. You register the systems you own first, and Cognition checks ownership before any scan can reach them. Each finding comes with a video, steps to reproduce it and the code files it traces back to. Devin then opens a pull request with a fix and retests the live system. It runs on cyber models such as Claude Mythos and SWE-2.1 Cyber. Every organization gets one free full red-team test through January 2027. Cognition gives no list price.",
       source: "Devin blog (devin.ai/blog/red-teaming, JSON-LD datePublished 2026-12-07) -- fetched 2026-12-07",
       date: "2026-12-07",
@@ -66,12 +76,12 @@ export const devin: ToolReview = {
       date: "2026-12-01",
     },
     {
-      description: "SWE-2 Flash's free period was due to end on 2026-11-30, and we cannot confirm what happened next. The launch post still says 'Free through 11/30' with no edit, and no page we read gives a list price for it. The post only says it costs one-fifth as much as SWE-2. If you use SWE-2 Flash, check your usage page before starting a long job. SWE-2.1, released 2026-11-24, is the free model Cognition is now promoting.",
+      description: "SWE-2 Flash's free period was due to end on 2026-11-30, and we cannot confirm what happened next. The launch post still says 'Free through 11/30' with no edit, and no page we read gives a list price for it. The post only says it costs one-fifth as much as SWE-2. If you use SWE-2 Flash, check your usage page before starting a long job. SWE-2.1, released 2026-11-24, is the free model Cognition is now promoting. Update 2026-12-09: Cognition's model docs now say SWE-2 Flash is free with no end date on Pro, Max and Teams. See the 12/08 entry.",
       source: "Cognition (cognition.ai/blog/swe-2-flash, unedited when re-fetched 2026-12-03); devin.ai/pricing, fetched 2026-12-03",
       date: "2026-11-30",
     },
     {
-      description: "SWE-2.1, Cognition's new coding model, is free for now (2026-11-24). It is free through 12/8 in Devin Desktop and CLI, and sold at a discounted price there and in Devin Cloud until 1/30. No list price is published. Like SWE-2, it was trained on top of Kimi K3. Cognition's own table gives it 41.3 on FrontierCode 2.0 (SWE-2 24.1, GPT-6.2 Sol 43.8, Opus 5.5 47.3) and 50.0 on Terminal-Bench 4.1 (SWE-2 24.2, Kimi K3.1 59.7, Opus 5.5 65.8). So it is far better than SWE-2 but still behind the top models. SWE-2.1 Ultrafast runs at 10x speed on Cerebras. SWE-2.1 Cyber, with looser limits, powers normal Devin Security scans. Cognition says the model found new holes in its training sandbox four times, and staff responded each time.",
+      description: "SWE-2.1, Cognition's new coding model, is free for now (2026-11-24). It is free through 12/8 in Devin Desktop and CLI, and sold at a discounted price there and in Devin Cloud until 1/30. No list price is published. Like SWE-2, it was trained on top of Kimi K3. Cognition's own table gives it 41.3 on FrontierCode 2.0 (SWE-2 24.1, GPT-6.2 Sol 43.8, Opus 5.5 47.3) and 50.0 on Terminal-Bench 4.1 (SWE-2 24.2, Kimi K3.1 59.7, Opus 5.5 65.8). So it is far better than SWE-2 but still behind the top models. SWE-2.1 Ultrafast runs at 10x speed on Cerebras. SWE-2.1 Cyber, with looser limits, powers normal Devin Security scans. Cognition says the model found new holes in its training sandbox four times, and staff responded each time. Update 2026-12-09: the docs now give a list price of $2.00 / $10.00 per 1M, and keep SWE-2.1 free on paid plans. See the 12/08 entry.",
       source: "Cognition (cognition.com/blog/swe-2-1, JSON-LD datePublished 2026-11-24; numbers from the two HTML benchmark tables) -- fetched 2026-12-03",
       date: "2026-11-24",
     },
@@ -240,8 +250,13 @@ export const devin: ToolReview = {
   notFor: "Developers who want fast inline suggestions while coding -- Grok Build (the former Cursor) or Copilot are better for that. Also not ready for unsupervised work on critical production systems.",
   verdict: "Devin is the most ambitious AI coding tool available, and at $20/mo it's finally priced for experimentation. When it works, it's like having a junior developer who never sleeps. When it doesn't, it's like watching that junior dev spend three hours on something you could've done in twenty minutes. The key is task selection -- give it clear, bounded work and it impresses. Give it vague requirements and you'll burn credits watching it spin. It's a glimpse of the future, but today it's a supplemental tool, not a replacement for an IDE-integrated copilot.",
 
-  lastReviewedDate: "2026-12-07",
+  lastReviewedDate: "2026-12-09",
   dataSources: [
+    { name: "Devin docs: AI Models (SWE-2.1 free with no end date on Pro, Max and Teams; trial and ACU pricing; list $2 / $10)", url: "https://docs.devin.ai/desktop/models", dateAccessed: "2026-12-09" },
+    { name: "Devin release notes 2026 (December 7 entry)", url: "https://docs.devin.ai/release-notes/2026", dateAccessed: "2026-12-09" },
+    { name: "Devin blog: Systems engineering at a new pace with OpenMBEE, NASA JPL and Devin (2026-12-08)", url: "https://devin.ai/blog/opensysml", dateAccessed: "2026-12-09" },
+    { name: "Cognition: SWE-2.1 (2026-11-24; still reads Free through 12/8)", url: "https://cognition.com/blog/swe-2-1", dateAccessed: "2026-12-09" },
+    { name: "Devin: Plans and pricing (Free SWE model on paid plans)", url: "https://devin.ai/pricing", dateAccessed: "2026-12-09" },
     { name: "Devin blog: Introducing Devin Red Teaming (2026-12-07)", url: "https://devin.ai/blog/red-teaming", dateAccessed: "2026-12-07" },
     { name: "Cognition: Cognition at $78B (2026-12-03)", url: "https://cognition.com/blog/cognition-at-78b", dateAccessed: "2026-12-07" },
     { name: "Devin blog: How Cognition is preparing for the cryptographic future (2026-12-03; TLS 1.2 removal)", url: "https://devin.ai/blog/preparing-for-the-cryptographic-future", dateAccessed: "2026-12-07" },
@@ -301,5 +316,5 @@ export const devin: ToolReview = {
   status: "active",
   poweredBy: "Cognition proprietary orchestration over Claude / GPT / Gemini + Devin's own models (SWE-2.1 since 2026-11-24, SWE-2, SWE-2 Flash). Claude Fable 5.2, Gemini 4 Carbon, Gemini 4 Hydrogen and Gemini 4 Neon are selectable. Devin Security scans with SWE-2.1 Cyber, and with Claude Mythos 5.2 for eligible enterprises",
   metaTitle: "Devin Review 2026: Red Teaming, Devin Bots, Teams at $80",
-  metaDescription: "Devin review. Red Teaming tests your own live systems (Dec 7, 2026). Teams is a flat $80 for up to 100 people. SWE-2.1 is free through Dec 8. Pro $20, Max $200.",
+  metaDescription: "Devin review. Red Teaming tests your own live systems (Dec 7). Teams is a flat $80 for up to 100 people. SWE-2.1 stays free on paid plans. Pro $20, Max $200.",
 };

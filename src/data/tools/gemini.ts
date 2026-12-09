@@ -106,6 +106,11 @@ export const gemini: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Nano Banana 3 and a new image experience in the Gemini app (December 8, 2026). Every Gemini user 18 and older can now make and edit images with Nano Banana 3, Google's newest image model. Limits depend on the plan. The app adds a gallery of templates and styles. You can save a custom style from reference images, colors and fonts, then apply it with an @ tag. Free users can make up to 4 images per prompt, and AI Pro and Ultra users up to 10. A new editor lets you select one object and change it without touching the rest. Images can have transparent backgrounds. The same day, AI Studio got a Managed Agents Dashboard for watching and debugging agents built on the Gemini API. See /tools/nano-banana for API prices.",
+      source: "Google blog 'Introducing Nano Banana 3 and a fresh new image experience in Gemini' (RSS 2026-12-08); Gemini API changelog 'December 8, 2026'; gemini.google/subscriptions -- fetched 2026-12-09",
+      date: "2026-12-08",
+    },
+    {
       description: "Cheaper long agent sessions in the Gemini API (2026-12-03 and 2026-12-04): On December 3 the Interactions API gained mid-conversation system instructions, in public preview. An app can now send new rules, or add and remove function tools, partway through a session. Earlier turns stay in the prompt cache, so the model does not reread the whole history. It works with Gemini 4 Carbon, Neon and Hydrogen. MCP server tools cannot be changed this way yet. On December 4 Google started keeping implicit cache prefixes for Gemini 4 models on encrypted SSD storage for up to 12 hours, at no extra storage fee. That should mean more cache hits. Projects with a zero data retention exception stay on in-memory caching.",
       source: "Gemini API release notes 'December 3, 2026' and 'December 4, 2026' (aistudio.google.com/docs/changelog); Google (blog.google gemini-api-mid-conversation-updates, JSON-LD datePublished 2026-12-03); Gemini API pricing page compared with the 2026-12-03 copy -- fetched 2026-12-07",
       date: "2026-12-04",
@@ -420,8 +425,10 @@ export const gemini: ToolReview = {
   notFor: "Anyone who needs the best raw output quality. Claude and GPT-4 both write better. Also not for anyone spooked by Google's history of abandoning products.",
   verdict: "Gemini's strength is the ecosystem play. The 1M context window is genuinely useful for long documents, and the Google Workspace integration is something neither OpenAI nor Anthropic can match. But purely as an LLM, the output quality is a step behind Claude and GPT-4. Pick Gemini if you're deep in Google's ecosystem. Otherwise, the other two are better standalone. As of December 3, 2026 there are three Gemini 4 models to choose from. Carbon ($4 / $20 per 1M tokens) is for the hardest work, and needs AI Ultra in the Gemini app. Neon ($3 / $15) comes with AI Pro and suits most serious work. Hydrogen ($1.50 / $7.50) is fast and has a free tier. Skip Argon: its calls move to Carbon on December 15.",
 
-  lastReviewedDate: "2026-12-07",
+  lastReviewedDate: "2026-12-09",
   dataSources: [
+    { name: "Google blog: Nano Banana 3 and a new image experience in Gemini (2026-12-08)", url: "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/", dateAccessed: "2026-12-09" },
+    { name: "Gemini API changelog: December 8, 2026 (Nano Banana 3 GA, Managed Agents Dashboard)", url: "https://aistudio.google.com/docs/changelog", dateAccessed: "2026-12-09" },
     { name: "Google: Introducing mid-conversation instructions in the Gemini API (2026-12-03)", url: "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/", dateAccessed: "2026-12-07" },
     { name: "Google: Introducing Gemini 4 Live and Gemini 4 Live Translate (2026-12-02)", url: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/", dateAccessed: "2026-12-03" },
     { name: "Gemini API release notes: November 12 to December 4, 2026", url: "https://aistudio.google.com/docs/changelog", dateAccessed: "2026-12-07" },

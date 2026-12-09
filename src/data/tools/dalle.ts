@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const dalle: ToolReview = {
   slug: "dall-e",
   name: "DALL-E (Shut Down)",
-  tagline: "OpenAI's DALL-E 2 and DALL-E 3 APIs shut down on 2026-05-12. Two of the replacements OpenAI named then are gone too: gpt-image-1 in October and gpt-image-1-mini on 2026-12-01, with gpt-image-2 due to follow on 2027-02-10. New work should use gpt-image-2.6, or an alternative such as Nano Banana 2, Midjourney, FLUX.2 [klein] or Ideogram.",
+  tagline: "OpenAI's DALL-E 2 and DALL-E 3 APIs shut down on 2026-05-12. Two of the replacements OpenAI named then are gone too: gpt-image-1 in October and gpt-image-1-mini on 2026-12-01, with gpt-image-2 due to follow on 2027-02-10. New work should use gpt-image-2.6, or an alternative such as Nano Banana 3, Midjourney, FLUX 3 Image Klein or Ideogram.",
   category: "ai-image-generators",
   url: "https://openai.com/dall-e-3",
 
@@ -36,9 +36,9 @@ export const dalle: ToolReview = {
       features: [
         "ChatGPT Images (inside ChatGPT) -- OpenAI's consumer replacement; the archived DALL-E 3 page now points to ChatGPT Images 2.5",
         "API: gpt-image-2.6 (Sunburst or Flare), the pair OpenAI names as the replacement -- $8 input / $30 output per 1M image tokens, $4 / $15 in Batch; gpt-image-2.5 costs the same",
-        "Nano Banana 2 -- best text-in-image (see /tools/nano-banana)",
+        "Nano Banana 3 -- best text-in-image, with layers and transparent backgrounds since 2026-12-08 (see /tools/nano-banana)",
         "Midjourney -- best artistic quality (see /tools/midjourney)",
-        "FLUX.2 [klein] -- best open-weight, free to self-host (see /tools/flux)",
+        "FLUX 3 Image Klein -- best open-weight model, which replaced FLUX.2 [klein] on 2026-10-15; free for commercial use below $5M revenue (see /tools/flux)",
         "Ideogram -- strong text rendering (see /tools/ideogram)",
       ],
     },
@@ -103,12 +103,14 @@ export const dalle: ToolReview = {
       date: "2026-03",
     },
   ],
-  bestFor: "Historical context only. If you still have a DALL-E integration, it is failing now -- migrate to OpenAI's gpt-image-2.5 or gpt-image-2.6 (Sunburst for editing precision, Flare for fast everyday generation), ChatGPT Images for consumer use, Nano Banana 2 (best text-in-image), Midjourney (best artistic), FLUX.2 [klein] (best open-weight), or Ideogram (strong text). Do not migrate to gpt-image-2, which OpenAI removes on 2027-02-10. The older gpt-image-1, gpt-image-1.5 and gpt-image-1-mini are already gone.",
+  bestFor: "Historical context only. If you still have a DALL-E integration, it is failing now -- migrate to OpenAI's gpt-image-2.5 or gpt-image-2.6 (Sunburst for editing precision, Flare for fast everyday generation), ChatGPT Images for consumer use, Nano Banana 3 (best text-in-image), Midjourney (best artistic), FLUX 3 Image Klein (best open-weight), or Ideogram (strong text). Do not migrate to gpt-image-2, which OpenAI removes on 2027-02-10. The older gpt-image-1, gpt-image-1.5 and gpt-image-1-mini are already gone.",
   notFor: "Any active production workload. The endpoints are dead. Existing API users have been forced to migrate; there is no path back.",
-  verdict: "DALL-E's shutdown on 2026-05-12 marks the end of the first wave of standalone AI image APIs. OpenAI quietly removed DALL-E 3 from ChatGPT in December 2025, moved image generation to its GPT Image models, and ended both DALL-E 2 and DALL-E 3 APIs on the scheduled date. For developers caught with live DALL-E integrations, the in-ecosystem path is now gpt-image-2.5 or gpt-image-2.6 (Sunburst or Flare) -- not gpt-image-2, which OpenAI removes on 2027-02-10. OpenAI already shut down gpt-image-1 on 2026-10-23, and gpt-image-1.5 and gpt-image-1-mini on 2026-12-01. Nano Banana 2 (Google) and FLUX.2 [klein] (Black Forest Labs) remain better on specific axes -- text-in-image and open-weight self-hosting respectively. For most consumer use, ChatGPT Images inside ChatGPT is how OpenAI wants you to generate images.",
+  verdict: "DALL-E's shutdown on 2026-05-12 marks the end of the first wave of standalone AI image APIs. OpenAI quietly removed DALL-E 3 from ChatGPT in December 2025, moved image generation to its GPT Image models, and ended both DALL-E 2 and DALL-E 3 APIs on the scheduled date. For developers caught with live DALL-E integrations, the in-ecosystem path is now gpt-image-2.5 or gpt-image-2.6 (Sunburst or Flare) -- not gpt-image-2, which OpenAI removes on 2027-02-10. OpenAI already shut down gpt-image-1 on 2026-10-23, and gpt-image-1.5 and gpt-image-1-mini on 2026-12-01. Nano Banana 3 (Google) and FLUX 3 Image Klein (Black Forest Labs) remain better on specific axes -- text-in-image and open-weight self-hosting respectively. For most consumer use, ChatGPT Images inside ChatGPT is how OpenAI wants you to generate images.",
 
-  lastReviewedDate: "2026-12-03",
+  lastReviewedDate: "2026-12-09",
   dataSources: [
+    { name: "Google blog: Nano Banana 3 (2026-12-08)", url: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/", dateAccessed: "2026-12-09" },
+    { name: "Black Forest Labs release notes: FLUX 3 Image Klein", url: "https://docs.bfl.ai/release-notes", dateAccessed: "2026-12-09" },
     { name: "OpenAI API docs: gpt-image-1.5 model page (shut down December 1, 2026)", url: "https://developers.openai.com/api/docs/models/gpt-image-1.5.md", dateAccessed: "2026-12-03" },
     { name: "OpenAI API docs: gpt-image-1-mini model page (shut down)", url: "https://developers.openai.com/api/docs/models/gpt-image-1-mini.md", dateAccessed: "2026-12-03" },
     { name: "OpenAI API deprecations (Dec 1, 2026 image rows under past deprecations; gpt-image-2 on Feb 10, 2027)", url: "https://platform.openai.com/docs/deprecations.md", dateAccessed: "2026-12-03" },

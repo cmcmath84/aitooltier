@@ -54,6 +54,11 @@ export const openclaw: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Focus Weeks bring 33 new agent templates and easier Mac setup (2026-12-08, vendor-primary). The OpenClaw Foundation reported on seven Focus Weeks, where maintainers and volunteers polish one area at a time. There are 33 new agent templates on ClawHub. You can now test a template without publishing it or restarting OpenClaw. On a fresh Mac install, you pick your AI and sign in from one screen. Local models got fixes too, so slow llama.cpp downloads can keep going past 30 minutes. Some fixes landed after their Focus Week, so when you get them depends on your release. A Security Focus Week runs December 7 to 13, and an Updates Focus Week starts December 14.",
+      source: "OpenClaw blog (openclaw.ai/blog/openclaw-focus-weeks-progress, JSON-LD datePublished 2026-12-08) -- fetched 2026-12-09",
+      date: "2026-12-08",
+    },
+    {
       description: "Tencent joins the OpenClaw Foundation as a donor (2026-12-06, vendor-primary). At ClawCon Shenzhen, the Foundation said Tencent is deepening its partnership and joining its donors. Tencent has full-time maintainers working on OpenClaw security, stability and ClawHub, the skill and plugin store. The Foundation also works with Tencent's security team to find and fix flaws. Tencent's AI-Infra-Guard scanner, added to ClawScan in October, checks every skill and plugin uploaded to ClawHub. No amount of money was given. The same post points out that Tencent's Hy4 model did well on ShellBench, and says Tencent did not help build that benchmark.",
       source: "OpenClaw blog (openclaw.ai/blog/tencent-openclaw-foundation-partnership, JSON-LD datePublished 2026-12-06) -- fetched 2026-12-07",
       date: "2026-12-06",
@@ -123,8 +128,10 @@ export const openclaw: ToolReview = {
   notFor: "Non-technical users, anyone running untested versions, anyone exposing instances to the public internet. Hermes Agent remains a reasonable alternative if you want a smaller security surface. Pair OpenClaw with Paperclip if you need multi-agent orchestration.",
   verdict: "OpenClaw was the viral entry that defined the messaging-first personal agent category, and its UX ideas are broadly correct. But the spring 2026 wave of vulnerability disclosures and reports of exposed public instances revealed that the project's rapid growth outran its security engineering. Developer migration to Hermes Agent has been visible on r/LocalLLaMA and Hacker News throughout March and April. UPDATE November 2026: the project did respond. It now sits under an independent non-profit foundation with a paid core team, publishes its own advisory numbers (722 fixed and published since January, 14 confirmed critical, all fixed), completed an outside security audit in September, and ships desktop apps and near-daily releases. That is a materially better posture than the one this verdict was written against, though the sheer advisory count is its own warning: run current releases, keep it off the public internet, and give it only the credentials it needs.",
 
-  lastReviewedDate: "2026-12-07",
+  lastReviewedDate: "2026-12-09",
   dataSources: [
+    { name: "OpenClaw blog: Claws Together Strong -- OpenClaw Focus Weeks Progress (2026-12-08)", url: "https://openclaw.ai/blog/openclaw-focus-weeks-progress", dateAccessed: "2026-12-09" },
+    { name: "OpenClaw blog index (newest post 2026-12-08 as of 2026-12-09)", url: "https://openclaw.ai/blog", dateAccessed: "2026-12-09" },
     { name: "OpenClaw blog: Tencent deepens its partnership with the OpenClaw Foundation (2026-12-06)", url: "https://openclaw.ai/blog/tencent-openclaw-foundation-partnership", dateAccessed: "2026-12-07" },
     { name: "OpenClaw blog: ShellBench expands to 19 models across five agent harnesses (2026-12-03)", url: "https://openclaw.ai/blog/shellbench-december-update", dateAccessed: "2026-12-07" },
     { name: "GitHub API: openclaw/openclaw releases (v2026.12.4, 2026-12-07 UTC)", url: "https://api.github.com/repos/openclaw/openclaw/releases?per_page=8", dateAccessed: "2026-12-07" },

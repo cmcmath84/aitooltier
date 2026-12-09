@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const claudeCode: ToolReview = {
   slug: "claude-code",
   name: "Claude Code",
-  tagline: "**Nov 23: the new /ship command opens a GitHub pull request, then Claude reviews your change and works on failing checks so it is ready for you to merge.** Claude Code is Anthropic's coding agent: it reads your whole project, edits files and runs tests. The default models are Claude Opus 5.5 ($4 / $20 per 1M tokens) for Opus and Claude Fable 5.2 ($8 / $40) for Fable, and the latest version is 2.1.337 (Dec 4), which installs plugins straight from a git address.",
+  tagline: "**Nov 23: the new /ship command opens a GitHub pull request, then Claude reviews your change and works on failing checks so it is ready for you to merge.** Claude Code is Anthropic's coding agent: it reads your whole project, edits files and runs tests. The default models are Claude Opus 5.5 ($4 / $20 per 1M tokens) for Opus and Claude Fable 5.2 ($8 / $40) for Fable, and the latest version is 2.1.340 (Dec 8), which lets admins lock the effort level for everyone.",
   category: "ai-code-assistants",
   url: "https://docs.anthropic.com/en/docs/claude-code",
 
@@ -55,6 +55,11 @@ export const claudeCode: ToolReview = {
     "Learning curve is real -- you need to understand how to write good prompts and set appropriate boundaries",
   ],
   knownIssues: [
+    {
+      description: "What changed in Claude Code 2.1.339 and 2.1.340 (December 7 and 8, 2026). **Admins:** a new `lockedEffortLevel` managed setting locks the effort level for the whole organization (2.1.340). Organizations on Vertex AI that are managed in the Enterprise Admin Console can now sign in with Google in `/login`. The gateway can refuse requests from people whose Claude Code has not loaded the company settings. It also warns about four settings that Claude Desktop stops accepting on December 17, 2026. **Models:** Haiku 5.5 is now in `/model` on Bedrock, Vertex and Foundry (2.1.339). **Auto mode:** Claude Code now warns that auto mode's built-in safety check is ending, for sessions that do not get the server-side check that replaces it (2.1.339). **Code Mode:** Remote Control, `/background` and `/fork` now work there (2.1.339). Both releases also fixed many bugs, including messages sometimes being sent and billed twice after a pause.",
+      source: "Claude Code CHANGELOG.md (sections 2.1.339 and 2.1.340, raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md); npm publish times (2.1.339 2026-12-07T19:41Z, 2.1.340 2026-12-08T20:08Z) -- fetched 2026-12-09",
+      date: "2026-12-08",
+    },
     {
       description: "What changed in Claude Code 2.1.336 and 2.1.337 (2026-12-03 and 2026-12-04). **Plugins:** in the terminal, `/plugin install` now takes a git address, such as `owner/repo`, and the plugin works right away (2.1.337). **Skills:** a running skill can be sent to the background in Desktop, cloud and Remote Control sessions, but not on third-party providers (2.1.337). **Mods:** a button can now hold pictures and text as one control, called a picture card (2.1.337). **Enterprise:** organizations run from Anthropic's Enterprise Admin Console can push hooks and a status line to Claude Code. They can also set a base URL for Bedrock, Google Cloud and Foundry connections (2.1.336). **Changed:** `claude -p` and SDK runs now end with an error when auto mode could not check an action (2.1.337).",
       source: "Claude Code CHANGELOG.md (sections 2.1.336 and 2.1.337, raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md); npm publish times (2.1.336 2026-12-03T18:09Z, 2.1.337 2026-12-04T17:10Z) -- fetched 2026-12-07",
@@ -215,8 +220,9 @@ export const claudeCode: ToolReview = {
   notFor: "Beginners who want a visual coding assistant, or anyone who needs predictable monthly costs. If you're looking for autocomplete-style help, Copilot or Cursor are better fits.",
   verdict: "Claude Code is the most capable agentic coding tool available right now. The ability to read entire codebases, execute code, run tests, and iterate on results puts it in a different category than autocomplete-style assistants. The output quality on complex tasks is outstanding. But it's firmly a power-user tool -- the terminal-first design, unpredictable costs, and learning curve mean it's not for everyone. If you're a developer who thinks in terms of terminal workflows and you're working on non-trivial projects, Claude Code is worth every penny. Just keep an eye on your API bill.",
 
-  lastReviewedDate: "2026-12-07",
+  lastReviewedDate: "2026-12-09",
   dataSources: [
+    { name: "Claude Code CHANGELOG (2.1.339 and 2.1.340)", url: "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md", dateAccessed: "2026-12-09" },
     { name: "Claude Code CHANGELOG (2.1.336 and 2.1.337)", url: "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md", dateAccessed: "2026-12-07" },
     { name: "npm: @anthropic-ai/claude-code publish times (2.1.336 2026-12-03, 2.1.337 2026-12-04)", url: "https://www.npmjs.com/package/@anthropic-ai/claude-code", dateAccessed: "2026-12-07" },
     { name: "Claude Code CHANGELOG (2.1.323 to 2.1.335)", url: "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md", dateAccessed: "2026-12-03" },

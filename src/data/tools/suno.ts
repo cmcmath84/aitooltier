@@ -94,6 +94,11 @@ export const suno: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Suno responds to plans to stop paying for fully AI-made songs (2026-12-07, vendor-primary). Suno says YouTube and other streaming platforms recently outlined plans to exclude tracks that are fully AI-generated from monetization. Suno says it agrees with 'the spirit of YouTube's decision'. It argues that whether music can earn money should depend on 'human effort and intent, not purely the tools they use'. It also says a simple disclosure should be required when one low-effort prompt makes a whole song. In the coming weeks, Suno plans Liner Notes, which are private links that show how much human work went into a song. Songs with a minimum verifiable amount of human creativity can get an optional human-authored badge. This is useful context for anyone earning money from Suno songs.",
+      source: "Suno (suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem, JSON-LD datePublished 2026-12-07) -- fetched 2026-12-09",
+      date: "2026-12-07",
+    },
+    {
       description: "Visuals: images and videos for your songs (2026-11-17, vendor-primary). Visuals makes lyric videos, album art and clips that follow a song's structure and lip sync to the lyrics. You drag a song into the Visuals tab and 'make clips up to 15 seconds long', then extend or edit them with text. It is on web, iOS and Android. 'Visual credits are purchased separately from song credits', and packs start at $14.99 for 2,500. Suno blocks prompts and uploads that try to show specific artists, public figures or copyrighted works. It adds embedded watermarks before a clip can be shared outside Suno.",
       source: "Suno (suno.com/blog/introducing-visuals, JSON-LD datePublished 2026-11-17; suno.com/pricing/visuals) -- fetched 2026-12-03",
       date: "2026-11-17",
@@ -216,8 +221,10 @@ export const suno: ToolReview = {
   verdict:
     "Update 2026-12-03: Suno is growing past songs. Visuals makes short videos for your music, and Bridge puts Suno inside Ableton Live. Both cost extra: Visuals needs its own credits and Bridge needs the $30 Premier plan. Update 2026-09-14: v6 (Sept 9) is the industry-partnered generation Suno promised, and the first time the free tier gets a current-generation model (v6-mini); the editing, mashup and sampling prompts address the control complaint below head-on, but they are vendor claims until independently tested, and the v4-v5.5 retirement is now in motion. Original verdict: Suno is the fastest way to go from an idea to a full song, and for casual use it's genuinely fun. But the lack of editing control and the inconsistent vocal quality mean it's better suited for content creators and hobbyists than anyone trying to produce polished tracks. The free tier is worth trying -- just don't expect studio quality.",
 
-  lastReviewedDate: "2026-12-03",
+  lastReviewedDate: "2026-12-09",
   dataSources: [
+    { name: "Suno: Promoting Human Artistry and a Healthy Music Ecosystem (2026-12-07)", url: "https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem", dateAccessed: "2026-12-09" },
+    { name: "Suno blog index (newest post 2026-12-07 as of 2026-12-09)", url: "https://suno.com/blog", dateAccessed: "2026-12-09" },
     { name: "Suno: Introducing Visuals (2026-11-17)", url: "https://suno.com/blog/introducing-visuals", dateAccessed: "2026-12-03" },
     { name: "Suno: Introducing Suno Bridge (2026-11-13)", url: "https://suno.com/blog/introducing-bridge", dateAccessed: "2026-12-03" },
     { name: "Suno pricing: Free, Pro, Premier and Platinum", url: "https://suno.com/pricing", dateAccessed: "2026-12-03" },

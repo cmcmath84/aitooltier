@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const perplexityComputer: ToolReview = {
   slug: "perplexity-computer",
   name: "Perplexity Computer",
-  tagline: "**Perplexity Computer is an AI agent that does tasks on a computer for you, and since 2026-11-25 paid Pro plans include some use each week.** The included use runs on the Light setting, and higher settings need credits. Max users also get teammates they can call by phone and Multiagent, which puts up to 16 agents on one job.",
+  tagline: "**Perplexity Computer is an AI agent that does tasks on a computer for you, and since 2026-11-25 paid Pro plans include some use each week.** The included use runs on the Light setting, and higher settings need credits. Max and Enterprise users also get Teammates, long-running agents that since Dec 7 come as ready-made roles you can set up in minutes.",
   category: "ai-personal-agents",
   url: "https://www.perplexity.ai/hub/blog/introducing-perplexity-computer",
 
@@ -37,6 +37,7 @@ export const perplexityComputer: ToolReview = {
         "35,000 bonus credits and 10,000 credits a month for Computer",
         "Multiagent: up to 16 agents on different models work on one job",
         "Teammates on web, Mac, iOS and Android, with voice calls",
+        "Pre-built Teammates since 2026-12-07 on the web, iOS and the Mac app. Perplexity says Android is coming soon",
         "Unlimited Deep Research",
         "Advanced Comet browser",
         "Long-running workflows (hours to months)",
@@ -50,6 +51,8 @@ export const perplexityComputer: ToolReview = {
         "Team seats and admin controls",
         "SOC 2 and data controls",
         "Workspace-scoped agents",
+        "Teammates, including pre-built roles, with an admin deciding who gets access (2026-12-07)",
+        "Six security Teammates and built-in security plugins (2026-12-08)",
       ],
     },
   ],
@@ -67,6 +70,16 @@ export const perplexityComputer: ToolReview = {
     "Perplexity changes the models behind Computer often. In September 2026 it said sessions ran on GLM 5.2, and in November it moved the Light and High settings to GPT-6.2 models. You can check the setting, but you cannot see every helper model it uses",
   ],
   knownIssues: [
+    {
+      description: "Security Teammates for Enterprise (2026-12-08). Perplexity made its security Teammates and security plugins available to Perplexity Enterprise customers. Admins connect their security tools through built-in plugins and choose what each Teammate may do. There are six roles, including Security Triage Analyst, Dependency Security Engineer and Cloud Security Engineer. They investigate alerts, gather evidence and prepare tested fixes. They ask a person before any major step, such as locking a device or merging code. Each task runs in its own sandbox, and several AI models check each other's findings. Perplexity says its own security team already uses them for nearly all daily work. No price was given.",
+      source: "Perplexity (perplexity.ai/hub/blog/always-on-defense-with-perplexity-teammates, hub index date Dec 8, 2026; read via Firecrawl) -- fetched 2026-12-09",
+      date: "2026-12-08",
+    },
+    {
+      description: "Pre-built Teammates: ready-made roles (2026-12-07). Perplexity added pre-built Teammates. Each one is a ready-to-use role with workflows, a schedule and approval rules already set up. Examples include Executive Assistant, Software Engineer, Sales Prospector, Finance Manager and Mobile Developer. A screenshot in the post shows a gallery of 31 roles. You answer a few questions and connect apps such as Gmail or Slack. Perplexity says the Teammate is then working in under five minutes. Pre-built Teammates are for Max subscribers on the web, iOS and the Mac app, with Android 'coming soon'. They are also on Enterprise plans, where an admin decides who gets access. Perplexity's Nov 24 changelog already lists teammate calls on Android.",
+      source: "Perplexity (perplexity.ai/hub/blog/pre-built-teammates-get-work-started-faster, hub index date Dec 7, 2026; perplexity.ai/changelog/multiagent-teammates-on-mobile-and-chrome-extension, dated 11/24/26; both read via Firecrawl) -- fetched 2026-12-09",
+      date: "2026-12-07",
+    },
     {
       description: "Paid Pro plans now include weekly Computer use (2026-11-25). A meter in the app shows how much you have left and when it resets. The week starts with your first task, and unused use does not carry over. Included use runs on the Light setting only. Other settings need credits and use up the weekly amount faster. When the amount runs out, Computer spends your credits next. If you have none and auto-refill is off, the task stops. Max, Enterprise and promotional Pro plans keep their old benefits.",
       source: "Perplexity (perplexity.ai/hub/blog/perplexity-pro-now-includes-weekly-computer-usage, hub index date Nov 25, 2026) -- fetched 2026-12-03",
@@ -122,10 +135,13 @@ export const perplexityComputer: ToolReview = {
   notFor: "People who need heavy agent use at a low price, because higher settings need credits. It is also a poor fit if your data must stay on your own systems, unless you run it locally or through Valarian. It works in the browser, in apps, by email and in Slack, but not in chat apps such as Telegram.",
   verdict: "Perplexity Computer is one of the most capable hosted personal agents in 2026. It got easier to try in November, when paid Pro plans started to include some use each week. Heavy users still need credits or the $200 Max plan. The main worries are cost, and the risk that a web page tricks the agent with hidden instructions. Try it on Pro first. Choose OpenClaw or Hermes with your own API key if you want lower cost or more control.",
 
-  lastReviewedDate: "2026-12-03",
+  lastReviewedDate: "2026-12-09",
   dataSources: [
+    { name: "Perplexity: Always-on defense with Perplexity Teammates (2026-12-08)", url: "https://www.perplexity.ai/hub/blog/always-on-defense-with-perplexity-teammates", dateAccessed: "2026-12-09" },
+    { name: "Perplexity: Pre-built teammates get work started faster (2026-12-07)", url: "https://www.perplexity.ai/hub/blog/pre-built-teammates-get-work-started-faster", dateAccessed: "2026-12-09" },
+    { name: "Perplexity hub blog index -- post dates (via Firecrawl, 2026-12-09)", url: "https://www.perplexity.ai/hub/blog", dateAccessed: "2026-12-09" },
     { name: "Perplexity: Pro now includes weekly Computer usage (2026-11-25)", url: "https://www.perplexity.ai/hub/blog/perplexity-pro-now-includes-weekly-computer-usage", dateAccessed: "2026-12-03" },
-    { name: "Perplexity changelog: Multiagent, teammates on mobile, Chrome extension (11/24/26)", url: "https://www.perplexity.ai/changelog/multiagent-teammates-on-mobile-and-chrome-extension", dateAccessed: "2026-12-03" },
+    { name: "Perplexity changelog: Multiagent, teammates on mobile, Chrome extension (11/24/26)", url: "https://www.perplexity.ai/changelog/multiagent-teammates-on-mobile-and-chrome-extension", dateAccessed: "2026-12-09" },
     { name: "Perplexity: Work with teammates on mobile with voice mode (2026-11-18)", url: "https://www.perplexity.ai/hub/blog/work-with-teammates-on-mobile-with-voice-mode", dateAccessed: "2026-12-03" },
     { name: "Perplexity pricing page", url: "https://www.perplexity.ai/hub/pricing", dateAccessed: "2026-12-03" },
     { name: "Perplexity: Teammates are agents for complex, ongoing work (2026-11-04)", url: "https://www.perplexity.ai/hub/blog/teammates-are-agents-for-complex-ongoing-work", dateAccessed: "2026-11-05" },
@@ -148,5 +164,5 @@ export const perplexityComputer: ToolReview = {
   status: "active",
   poweredBy: "GPT-6.2 Sol on the Light setting and GPT-6.2 Astra on High (since 2026-11-24); other frontier models in the Custom setting; PPLX 27B or Qwen 3.8 27B in Portable Computer; GLM 5.2 served sessions as of 2026-09-21",
   metaTitle: "Perplexity Computer Review 2026: Now in the Pro Plan",
-  metaDescription: "Perplexity Computer review: paid Pro plans include weekly use since Nov 25, 2026. Multiagent, teammates by phone, the Chrome extension and what Max adds.",
+  metaDescription: "Perplexity Computer review: Pro includes weekly use since Nov 25, 2026. Ready-made Teammates, security Teammates for Enterprise, Multiagent and what Max adds.",
 };

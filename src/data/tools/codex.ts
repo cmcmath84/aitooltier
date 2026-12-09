@@ -47,9 +47,19 @@ export const codex: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Codex CLI 0.175.0 (December 9) changes how scripts reach Codex Cloud. The new codex exec --cloud runs Cloud tasks from scripts, resumes existing Cloud threads and streams results as JSON. The old codex cloud and codex apply commands are removed, so update any script that calls them. The -c and --config flags are deprecated and now accept only legacy settings. Use dedicated flags or config.toml instead. Agent plugins can now declare hooks in plugin.json, and these go through the usual hook approval. Also new: /diff covers the whole worktree even from a subfolder, and /status shows rate limits from custom model providers.",
+      source: "OpenAI Codex changelog (learn.chatgpt.com/docs/changelog, entry 2026-12-09, Codex CLI 0.175.0) -- fetched 2026-12-09",
+      date: "2026-12-09",
+    },
+    {
       description: "Codex CLI 0.174.0 shipped on December 4. You can now start a Cloud chat from the terminal with codex --cloud and reopen one with codex resume --cloud. Local and Cloud tasks show up together in one list, and /diff opens beside your chat. /status now shows live usage and rate limits in tabs. Sign-in also offers guided setup for Google Cloud Vertex AI and custom gateways. The same day, Composer predictions left beta for personal ChatGPT Pro users aged 18 and older. Predictions suggest your next message, and Tab adds the suggestion to the message box. They work in local and SSH threads in the Codex desktop app, with Codex cloud threads and ChatGPT Work to follow. OpenAI says suggestions cost nothing extra and do not count toward usage limits. A Business workspace now holds 1 to 200 seats.",
       source: "OpenAI Codex changelog (learn.chatgpt.com/docs/changelog, entry 2026-12-04, Codex CLI 0.174.0); ChatGPT release notes (help.openai.com/en/articles/6825453, heading December 4, 2026); chatgpt.com/pricing FAQ (Each Business workspace supports 1-200 seats) -- fetched 2026-12-07",
       date: "2026-12-04",
+    },
+    {
+      description: "Missed earlier: GPT-5.6 Sol and GPT-5.6 Terra left the Codex model picker on December 2 for most users. You can keep working in old threads for now. From December 23, Codex will switch models the next time you send a message in one of those threads. GPT-5.6 Sol threads move to GPT-6.2 Sol, and GPT-5.6 Terra threads move to GPT-6.1 Terra. If a long-running thread depends on GPT-5.6 behavior, finish it or test the new model before December 23.",
+      source: "OpenAI Codex changelog (learn.chatgpt.com/docs/changelog, entry 2026-12-02, 'Retiring GPT-5.6 Sol and Terra in Codex') -- fetched 2026-12-09",
+      date: "2026-12-02",
     },
     {
       description: "Five Codex CLI versions shipped between 2026-11-13 and 2026-12-02. The newest, 0.173.0 (12/02), shares one connection to each MCP server by default, lets a failed safety check stop a tool from running, and lets administrators block automatic updates. Version 0.171.0 (11/20) made GPT-6.2 Sol the default model and turned on the split-screen terminal workspace for everyone. Version 0.169.0 (11/13) closed a gap: codex exec now keeps project settings and MCP servers off in folders you have not trusted. GPT-6.2 also joined the Amazon Bedrock model picker on 11/18 in supported regions.",
@@ -186,8 +196,9 @@ export const codex: ToolReview = {
   notFor: "Developers who want to approve each small edit as it happens (Claude Code or Cursor may fit better). Also not ideal for complex architectural refactors where the AI needs human guidance throughout the process.",
   verdict: "Codex is OpenAI's answer to Claude Code and Devin, and it has one killer advantage: it's bundled with ChatGPT Plus. If you're already paying $20/mo for ChatGPT, you get a cloud coding agent for free. Running several tasks at once and checking back later is its best feature. The models improved on 2026-11-17: GPT-6.2 Sol is the new everyday choice at the same API price as GPT-6.1 Sol, and GPT-6.2 Astra is there for hard jobs at 20% less than GPT-6 Astra. The main limits are the small GPT-6.2 Astra allowance on Plus and stricter rules on security work. For straightforward coding tasks and code review, it's excellent. For work that needs constant back-and-forth, Claude Code's interactive approach is still better.",
 
-  lastReviewedDate: "2026-12-07",
+  lastReviewedDate: "2026-12-09",
   dataSources: [
+    { name: "OpenAI Codex changelog: Codex CLI 0.175.0 (2026-12-09) and GPT-5.6 Sol and Terra retirement (2026-12-02)", url: "https://learn.chatgpt.com/docs/changelog", dateAccessed: "2026-12-09" },
     { name: "OpenAI Codex changelog: Codex CLI 0.174.0 (2026-12-04)", url: "https://learn.chatgpt.com/docs/changelog", dateAccessed: "2026-12-07" },
     { name: "OpenAI ChatGPT release notes: Composer predictions out of beta for Pro (2026-12-04)", url: "https://help.openai.com/en/articles/6825453-chatgpt-release-notes", dateAccessed: "2026-12-07" },
     { name: "ChatGPT pricing FAQ: each Business workspace supports 1-200 seats", url: "https://chatgpt.com/pricing", dateAccessed: "2026-12-07" },

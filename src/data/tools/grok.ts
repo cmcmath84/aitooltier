@@ -85,6 +85,11 @@ export const grok: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Grok Bot 1.9.0 (Dec 8) adds a shopping cart inside the chat. When a product offers Add to cart, a Cart button appears in the chat header, and Checkout asks the Bot to buy the items. Flight details now spell out bag and change rules, and a search can list fares that include a bag or change you asked for. With Outlook connected, the Bot can save a whole email as an .eml file. A new Trusted CA certificates setting lets you choose which certificate authorities the Bot's computer and your connectors trust. Connect apps now shows each app's state, such as Connected or Blocked by team admin. Version 1.7.0 (Dec 3) let Pages pull live data from connected apps and run routines from buttons, and opened Pages to Enterprise teams.",
+      source: "Grok Bot changelog (grok.com/product/bot/changelog, '1.9.0, Dec 8, 2026', which includes 1.8.0; 1.7.0 'Dec 3'); Grok release notes (grok.com/product/changelog) -- fetched 2026-12-09",
+      date: "2026-12-08",
+    },
+    {
       description: "Grok Bot connects to small-business tools (2026-12-02). SpaceXSI says it recently added QuickBooks, Google Search Console, Google Analytics and Google Ads to Grok Bot. The same post lists Gusto, GoHighLevel, HubSpot, Zoho, WhatsApp Business, Jobber, Shopify and TikTok Business. A Bot can check who owes you money, draft payment reminders, follow up with leads and update a store. The post gives no new price: Grok Bot is still included from Premium ($30) up and draws on the shared weekly usage. Smaller releases came almost weekly. Version 1.2.3 (11/18) added per-tool permission settings, and 1.4.0 (11/30) lets routines start from events such as an email or a new pull request.",
       source: "SpaceXSI (grok.com/news/grok-bot-small-business-connectors, JSON-LD datePublished 2026-12-02) + Grok release notes (grok.com/product/changelog) + docs.grok.com/x-subscription/pricing -- fetched 2026-12-03",
       date: "2026-12-02",
@@ -284,8 +289,10 @@ export const grok: ToolReview = {
   notFor: "Enterprise users who need reliable, consistent outputs. Also not the best pick if you don't use X -- the real-time data advantage disappears and you're left with a solid-but-not-best-in-class LLM.",
   verdict: "Grok has come a long way from being dismissed as Elon's pet project. With Grok 4.7 (2026-09-21) SpaceXSI (formerly xAI) has a frontier-class coding and knowledge-work model at $2/$6 per 1M. It is in Grok Build and GitHub Copilot as well as the API, and cheap tokens are the strongest part of the story. The consumer side is less clear-cut: Premium at $30/mo is a bundle that also includes Grok Build (the former Cursor) and X benefits. A Grok-only user still pays more than for Claude Pro or ChatGPT Plus, and SpaceXSI still publishes its benchmark comparisons as charts rather than tables, so independent verification lags every launch. If real-time X data or cheap frontier tokens matter to you, Grok is a serious pick. If not, Claude or ChatGPT still give you more polish for the money.",
 
-  lastReviewedDate: "2026-12-03",
+  lastReviewedDate: "2026-12-09",
   dataSources: [
+    { name: "Grok Bot changelog (1.7.0, Dec 3, to 1.9.0, Dec 8, 2026)", url: "https://grok.com/product/bot/changelog", dateAccessed: "2026-12-09" },
+    { name: "Grok release notes (Grok Bot 1.9.0)", url: "https://grok.com/product/changelog", dateAccessed: "2026-12-09" },
     { name: "SpaceXSI: Cursor is now Grok Build (2026-11-30)", url: "https://grok.com/news/cursor-is-now-grok-build", dateAccessed: "2026-12-03" },
     { name: "SpaceXSI: Grok Bot connectors for small businesses (2026-12-02)", url: "https://grok.com/news/grok-bot-small-business-connectors", dateAccessed: "2026-12-03" },
     { name: "Grok release notes (Grok Bot 1.1.0 to 1.6.0, Grok Build 2.0.7)", url: "https://grok.com/product/changelog", dateAccessed: "2026-12-03" },

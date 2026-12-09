@@ -78,6 +78,11 @@ export const cursor: ToolReview = {
       date: "2026-12-07",
     },
     {
+      description: "Grok Build offers a Post-Quantum Upgrade Project (2026-12-04). SpaceXSI says a new project template has agents find where your code uses cryptography, plan a move to post-quantum algorithms and open upgrade pull requests for your team to review. The Security Review agent now flags pull requests that weaken post-quantum protection, and Vulnerability Remediation scans whole repositories for weak cryptography. Paid Teams and Enterprise organizations that were active on December 2 get a one-time $1,000 credit for Grok model usage inside the project. They must start the project by January 31, 2027, and the credit expires 30 days after it is granted. SpaceXSI ties the launch to a December 2 NSA call to speed up this move.",
+      source: "SpaceXSI (grok.com/news/post-quantum-migration-with-grok-build, JSON-LD datePublished 2026-12-04, offer terms at the end of the post) -- fetched 2026-12-09",
+      date: "2026-12-04",
+    },
+    {
       description: "Model list and prices by 2026-12-03 (the docs page is undated; the 2026-11-12 copy differs as noted): **OpenAI (per 1M tokens, input / output):** GPT-6 Astra $10 / $50, GPT-6 Luna $0.10 / $0.50, GPT-6 Sol $2 / $10, GPT-6.1 Sol $2 / $10, GPT-6.1 Terra $1 / $5, GPT-6.2 Astra $8 / $40 and GPT-6.2 Sol $2 / $10. GPT-5.6 Sol, Terra and Luna were on the 11/12 copy and are gone from the list. **Google:** Gemini 4 Neon $3 / $15 and Gemini 4 Hydrogen $1.50 / $7.50 are new. Gemini 4 Carbon went from $2 / $10 to $4 / $20. **Included on paid plans:** Grok 4.7, 4.6 and 4.5 and Composer 2.5. All other models need Premium or higher and are billed at API list price.",
       source: "SpaceXSI Docs (docs.grok.com/build/agents-window/models-and-pricing, where cursor.com/docs/models now redirects; markdown copy fetched 2026-12-03), compared with the cursor.com/docs/models copy saved 2026-11-12",
       date: "2026-12-03",
@@ -312,8 +317,11 @@ export const cursor: ToolReview = {
   notFor: "Developers happy with their current editor setup who just want basic autocomplete -- Copilot is still less disruptive for that. Also not for anyone who wants Claude or GPT for every task: those cost extra here, so paying Anthropic or OpenAI directly is simpler.",
   verdict: "Cursor is now Grok Build (renamed 2026-11-30). The app works as before, and models from OpenAI, Anthropic and Google are all still available. What has changed is who sells it and what the price covers. New customers buy The X Subscription, which includes only Grok and Composer models. Claude, GPT and Gemini cost extra at API prices. If you like working with Grok and Composer, Premium at $30 is a fair deal and the agent tools are some of the deepest anywhere: cloud agents, shared Projects, live apps, automatic code review and now a terminal on the same system. If you mainly use Claude or GPT, compare the total cost with paying those companies directly or with GitHub Copilot. Also weigh the October security incident, which Cursor explained openly but which reached some stored agent sessions and support data. For developers going all-in on agents, this is still one of the first tools to try. For everyone else, Claude Code plus Copilot is a simpler setup.",
 
-  lastReviewedDate: "2026-12-07",
+  lastReviewedDate: "2026-12-09",
   dataSources: [
+    { name: "SpaceXSI: Migrate to post-quantum cryptography with Grok Build (2026-12-04; $1,000 credit offer to January 31, 2027)", url: "https://grok.com/news/post-quantum-migration-with-grok-build", dateAccessed: "2026-12-09" },
+    { name: "Grok Build changelog (newest build 2.0.13, Dec 5, 2026)", url: "https://grok.com/product/build/changelog", dateAccessed: "2026-12-09" },
+    { name: "SpaceXSI Docs: Grok Build Teams vs Enterprise", url: "https://docs.grok.com/build/agents-window/enterprise/teams-vs-enterprise", dateAccessed: "2026-12-09" },
     { name: "Cursor changelog: Multiplayer Agents Everywhere you Work, @Build in Slack, Teams, Linear, GitHub and Jira (2026-12-07)", url: "https://cursor.com/changelog/multiplayer-slack", dateAccessed: "2026-12-07" },
     { name: "Grok release notes: Grok Build and Grok Bot versions (Grok Build 2.0.9, 2026-12-03; Grok Bot 1.7.0, 2026-12-03)", url: "https://grok.com/product/changelog", dateAccessed: "2026-12-07" },
     { name: "SpaceXSI: Cursor is now Grok Build (2026-11-30; @Build replaces @Cursor from December 7)", url: "https://grok.com/news/cursor-is-now-grok-build", dateAccessed: "2026-12-07" },

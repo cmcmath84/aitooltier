@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const runway: ToolReview = {
   slug: "runway",
   name: "Runway",
-  tagline: "Professional AI video generator and editing suite, now at runway.com. **Runway sells four personal plans: Free, Standard at $15, Pro at $35 and Max at $95 a month.** **Its apps now also run other companies' models, including Kling 4.0 and Seedance 2.5.** Its own main video model is still Gen-4.5.",
+  tagline: "Professional AI video generator and editing suite, now at runway.com, with Free, Standard $15, Pro $35 and Max $95 plans. **Every paid plan now includes App Studio, which builds custom creative apps from a plain-language request, and Runway Ads, which makes ad variants and publishes the ones you approve to Meta, Google and TikTok.** Its own main video model is still Gen-4.5, next to outside models such as Kling 4.0, Seedance 2.5 and Nano Banana 3.",
   category: "ai-video-generators",
   url: "https://runway.com",
 
@@ -26,7 +26,7 @@ export const runway: ToolReview = {
       plan: "Standard",
       price: "$15",
       period: "month",
-      features: ["$12/month billed yearly", "625 credits/mo, about 52 seconds of Gen-4.5", "All AI video and image models, no watermarks, 4K upscaling", "Up to 3 projects; credits do not roll over"],
+      features: ["$12/month billed yearly", "625 credits/mo, about 52 seconds of Gen-4.5", "All AI video and image models, no watermarks, 4K upscaling", "App Studio and Runway Ads included, using your credits", "Up to 3 projects; credits do not roll over"],
     },
     {
       plan: "Pro",
@@ -49,6 +49,7 @@ export const runway: ToolReview = {
   ],
 
   pros: [
+    "App Studio (2026-10-26) and Runway Ads (generally available 2026-10-27) come with every paid plan at no extra fee. They draw on the credits you already have",
     "Gen-4.5 was #1 on the Artificial Analysis text-to-video leaderboard (1,247 Elo as of 2026-04) -- ahead of Kling, Pika, Runway Gen-4, and Veo 3.0",
     "Gen-4 Turbo ships native 4K output (Gen-3 topped out at 720p native / 4K upscale)",
     "Full creative suite -- not just text-to-video but also inpainting, motion brush, image-to-video, video-to-video",
@@ -64,6 +65,16 @@ export const runway: ToolReview = {
     "Competition is closing -- Kling 3.0 and Veo 3.1 are both credible alternatives at similar price points",
   ],
   knownIssues: [
+    {
+      description: "December updates: Nano Banana 3 and campaign setup in Runway Ads (2026-12-04 to 2026-12-08). Google's Nano Banana 3 image model reached paid plans on Dec 8, with output up to 8K and up to 14 reference images. On Dec 7 Runway made HappyWan and HappyWan Prime available to everyone, and says they match Seedance 2.5 quality at a lower cost. Runway Ads can now create Meta campaigns and ad sets (Dec 4). Since Dec 7 its agent can also set them up in chat, and shows an approval card before anything goes live. Asset Search (Dec 4) finds images and videos by describing them. Runway's site also offers new Enterprise customers who sign by 12/31 bonus credits equal to what they use in their first 60 days or until 12/31, whichever ends first. A minimum spend applies.",
+      source: "Runway changelog (runway.com/changelog, entries Dec 4, Dec 7 and Dec 8, 2026); Runway Enterprise Bonus Credit Terms (runway.com/code-terms/enterprise-bonus-terms) -- fetched 2026-12-09",
+      date: "2026-12-08",
+    },
+    {
+      description: "Missed earlier: App Studio and Runway Ads, now on every paid plan (2026-10-26 and 2026-10-27). App Studio builds a custom creative app from a plain-language description, using Runway's models, your Brand Kits and Workflows. You can keep an app private, share it with your team or publish a link, and visitors then pay with their own credits. The old Runway Apps now live inside it. Runway Ads, first shown on Sept 30, connects your Meta, Google and TikTok ad accounts. It makes new variants from your best ads and publishes only the ones your team approves. Both use your existing credits with no add-on. Runway says its own team went from under 100 to about 1,000 ads a week and cut cost per subscriber by 41%.",
+      source: "Runway news (runway.com/news/company-news/introducing-runway-app-studio, JSON-LD 2026-10-26; /news/company-news/runway-ads, JSON-LD 2026-10-27; /news/company-news/introducing-runway-ads, JSON-LD 2026-09-30); product pages runway.com/product/app-studio and runway.com/product/ads -- fetched 2026-12-09",
+      date: "2026-10-27",
+    },
     {
       description: "Correction: Runway's plans and web address (checked 2026-12-03). This page listed only Free, Standard and Pro, and said Standard had unlimited projects. Runway's pricing page now shows Standard at $15 ($12 yearly) with up to 3 projects, Pro at $35 ($28 yearly) with up to 5, and Max at $95 ($76 yearly) with 9,500 credits. Free's 125 credits are one time only. A self-serve Team plan started on Sept 4, with 6,900 credits per seat. It costs $69 a seat per month, or $55 billed yearly. Runwayml.com now redirects to runway.com.",
       source: "Runway pricing (runway.com/pricing) and changelog (runwayml.com/changelog, Sep 4, 2026) -- fetched 2026-12-03",
@@ -139,8 +150,15 @@ export const runway: ToolReview = {
   notFor: "Casual users or anyone on a tight budget. Credits disappear fast (especially at 4K), and the free tier barely lets you try it. For experimentation, Pika or Kling at similar price points are more forgiving.",
   verdict: "Runway remains the professional-tier pick for AI video in 2026. Gen-4.5 (shipped 2025-12-01) was #1 on Artificial Analysis's text-to-video leaderboard at 1,247 Elo as of April 2026, with native 4K via Gen-4 Turbo and meaningful improvements in motion and physics over Gen-3. The creative suite -- inpainting, motion brush, video-to-video -- is still the widest in the market. Downsides are unchanged from Gen-3: credits burn fast (worse at 4K), 10-second clip cap, competition from Kling 3.0 and Veo 3.1 is tightening. If you need the best available quality or the full creative toolset, Runway. If you're budget-conscious or experimenting, Pika or Kling first.",
 
-  lastReviewedDate: "2026-12-03",
+  lastReviewedDate: "2026-12-09",
   dataSources: [
+    { name: "Runway changelog (Dec 4 to Dec 8, 2026: Runway Ads Meta campaigns, HappyWan, Nano Banana 3, Asset Search)", url: "https://runway.com/changelog", dateAccessed: "2026-12-09" },
+    { name: "Runway: Introducing Runway App Studio (2026-10-26)", url: "https://runway.com/news/company-news/introducing-runway-app-studio", dateAccessed: "2026-12-09" },
+    { name: "Runway: Runway Ads is generally available (2026-10-27)", url: "https://runway.com/news/company-news/runway-ads", dateAccessed: "2026-12-09" },
+    { name: "Runway: Introducing Runway Ads (2026-09-30)", url: "https://runway.com/news/company-news/introducing-runway-ads", dateAccessed: "2026-12-09" },
+    { name: "Runway product page: App Studio", url: "https://runway.com/product/app-studio", dateAccessed: "2026-12-09" },
+    { name: "Runway product page: Runway Ads", url: "https://runway.com/product/ads", dateAccessed: "2026-12-09" },
+    { name: "Runway: Enterprise Bonus Credit Terms (sign 10/7/2026 to 12/31/2026)", url: "https://runway.com/code-terms/enterprise-bonus-terms", dateAccessed: "2026-12-09" },
     { name: "Runway pricing (Free, Standard, Pro, Max)", url: "https://runway.com/pricing", dateAccessed: "2026-12-03" },
     { name: "Runway product changelog (entries to Nov 20, 2026)", url: "https://runwayml.com/changelog", dateAccessed: "2026-12-03" },
     { name: "Runway and Meta bring Praxis-1 to ExecuTorch (2026-11-25)", url: "https://runwayml.com/news/company-news/runway-meta-praxis-1-executorch", dateAccessed: "2026-12-03" },
@@ -159,6 +177,6 @@ export const runway: ToolReview = {
   ],
   affiliateUrl: "https://runwayml.com",
   status: "active",
-  metaTitle: "Runway Review 2026: Gen-4.5 Video, Praxis-1 Open Weights",
-  metaDescription: "Runway review, December 2026. Gen-4.5 video plus outside models like Kling 4.0 and Seedance 2.5 in one app. Plans run from $15 to $95 a month.",
+  metaTitle: "Runway Review 2026: Gen-4.5, App Studio and Runway Ads",
+  metaDescription: "Runway review, December 2026. Gen-4.5 video, outside models, and App Studio and Runway Ads on every paid plan. Plans run from $15 to $95 a month.",
 };

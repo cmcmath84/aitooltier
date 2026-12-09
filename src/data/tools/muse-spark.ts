@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const museSpark: ToolReview = {
   slug: "muse-spark",
   name: "Muse Spark + Muse Wonder (Meta)",
-  tagline: "**Meta opened its Muse agent app to adults across the EU on 2026-12-07, and Muse Charm, a $299 pocket device for Muse, went on sale in the US.** Muse is free with limits, or $20 or $100 a month. Developers can use the models behind it, from Muse Ember at $0.10 / $0.50 to Muse Wonder at $4 / $20 per 1M tokens.",
+  tagline: "**Meta opened its Muse agent app to adults across the EU on 2026-12-07, and Muse Charm, a $299 pocket device for Muse, went on sale in the US.** Muse is free with limits, or $20 or $100 a month. Developers can use the models behind it, from Muse Ember 1.1 (December 8, free through December 15, then $0.07 / $0.35) to Muse Wonder at $4 / $20 per 1M tokens.",
   category: "ai-llms",
   url: "https://dev.meta.ai",
 
@@ -23,7 +23,8 @@ export const museSpark: ToolReview = {
     { plan: "Muse Maximum", price: "$100", period: "month", features: ["3B Muse tokens per week", "Highest Muse app usage tier"] },
     { plan: "Meta Model API: Muse Wonder", price: "$4.00 / $20.00 per 1M tokens", features: ["muse-wonder-1.0, 1,048,576-token context, reasoning effort minimal to max", "Cached input $0.20 per 1M", "Standard mode only on pay-as-you-go (no Contributor discount)", "In preview; OpenAI-SDK compatible (base_url change)"] },
     { plan: "Meta Model API: Muse Spark 1.3 / 1.2 / 1.1", price: "$1.25 / $4.25 per 1M tokens", features: ["Cached input $0.15 per 1M", "Contributor mode (1.3 and 1.2 only): $0.10 in / $0.002 cached / $0.20 out, in exchange for Meta training on your content", "No long-context premium", "Web search grounding $2.50 per 1,000 queries on top of tokens"] },
-    { plan: "Meta Model API: Muse Ember (from 2026-11-09)", price: "$0.10 / $0.50 per 1M tokens", features: ["muse-ember-1.0, 1M-token context, up to 512K output tokens, reasoning effort minimal to max (default max)", "Cached input $0.004 per 1M", "Requests over 200K input tokens are billed entirely at long-context rates: $0.30 input / $0.012 cached / $1.50 output per 1M", "Standard mode only (no Contributor variant); also in Muse Code on pay-as-you-go and every subscription", "Web search grounding $2.50 per 1,000 queries on top of tokens"] },
+    { plan: "Meta Model API: Muse Ember 1.1 (from 2026-12-08)", price: "$0.07 / $0.35 per 1M tokens", features: ["muse-ember-1.1: free on Model API from December 8 until 11:59pm PT on December 15, 2026, rate limited to 150 RPM and 3,000,000 TPM while free", "Cached input $0.002 per 1M; the same rate at every context length, with no long-context premium", "1M-token context, up to 512K output tokens", "Also on Muse Code, Google Cloud, Cloudflare, Oracle, OpenCode, OpenRouter, Vercel and Box"] },
+    { plan: "Meta Model API: Muse Ember 1.0 (from 2026-11-09)", price: "$0.10 / $0.50 per 1M tokens", features: ["muse-ember-1.0, 1M-token context, up to 512K output tokens, reasoning effort minimal to max (default max)", "Cached input $0.004 per 1M", "Requests over 200K input tokens are billed entirely at long-context rates: $0.30 input / $0.012 cached / $1.50 output per 1M", "Standard mode only (no Contributor variant); also in Muse Code on pay-as-you-go and every subscription", "Web search grounding $2.50 per 1,000 queries on top of tokens"] },
     { plan: "Muse Code subscriptions", price: "Subscription", features: ["Terminal coding agent (beta 2026-08-05, out of beta 2026-08-31)", "3D models since 2026-11-20: about 30 per 5-hour period on Everyday, more on higher plans", "Power and Maximum include Muse Wonder Full; Maximum is 80x the Everyday limit", "CNBC reports Power at $50/mo and Maximum at $200/mo; Meta's docs show prices only at checkout", "Subscriptions default to Contributor mode (can be turned off)"] },
     { plan: "Muse Spark Open / Muse Glimmer (open weights)", price: "$0 (self-host)", features: ["Spark Open: Muse Model License, BF16 + NVFP4 on Hugging Face (gated, manual approval)", "Glimmer 30B: Apache 2.0, ungated", "Hosted Spark Open on Baseten, Fireworks AI, Groq, Modal, Nebius, OpenRouter, Together AI"] },
   ],
@@ -40,7 +41,7 @@ export const museSpark: ToolReview = {
     "Distribution advantage: Muse runs inside WhatsApp, and Meta AI across Facebook, Instagram and WhatsApp stays free",
   ],
   cons: [
-    "Muse Ember triples in price past 200K input tokens, and the higher rate applies to the whole request, not just the tokens over the line -- a long stored conversation can cross it without you noticing",
+    "Muse Ember 1.0 triples in price past 200K input tokens, and the higher rate applies to the whole request. Muse Ember 1.1 drops that premium, so move long-context work to 1.1",
     "The best model (Muse Wonder Full) is not on the API at all -- it is reachable only through a Muse Code Power or Maximum subscription",
     "Contributor mode is the default on Muse Code subscriptions: Meta trains on your prompts, code and files unless you turn it off",
     "Muse Code subscription prices are not printed in Meta's own docs (shown only at checkout); the $50/$200 figures are press-reported",
@@ -49,6 +50,11 @@ export const museSpark: ToolReview = {
     "The Muse app is still limited to a few places: the US, Canada, the UK, the EU, Australia and Singapore. Privacy is also a fair concern given Meta's data practices",
   ],
   knownIssues: [
+    {
+      description: "Muse Ember 1.1 launched on December 8, 2026. Meta says it is better at agents, coding and multimodal work, at about half the cost per task of Muse Ember 1.0. Meta cut new input and output prices by 30% and cached input reads by 50%, and removed the long-context premium. After a free week that ends at 11:59pm PT on December 15, it costs $0.07 per 1M input tokens, $0.35 per 1M output and $0.002 per 1M cached input, at any prompt length. While free it is limited to 150 requests and 3 million tokens a minute. It keeps a 1M-token context and up to 512K output tokens. Meta's chart compares it with Claude Haiku 5.5 and GPT-6 Luna on Artificial Analysis cost per task, but the scores are in images, so we list no numbers. It is also on Google Cloud, Cloudflare, Oracle, OpenRouter, Vercel and Box.",
+      source: "Meta AI Research 'Muse Ember 1.1: Pushing the Intelligence-Efficiency Frontier' (research.meta.ai/blog/muse-ember-1-1, JSON-LD 2026-12-08); Meta Model API pricing and rate limits (dev.meta.ai/docs/pricing-rate-limits) -- fetched 2026-12-09",
+      date: "2026-12-08",
+    },
     {
       description: "Muse opens across the EU (2026-12-07, vendor-primary). Meta's Muse app is now available to anyone 18 or older in the EU. It works on iOS, Android and muse.ai, and you can chat with the same Muse in WhatsApp. Support for Meta's AI glasses is coming 'in the months ahead'. Muse is free for most uses, with optional paid plans, but Meta gave no EU prices. It launches with global connectors plus local shops and travel sites in each market. EU users will be able to choose whether Meta trains its AI on their Muse chats, and can change that in Settings. Meta says it does not train on private messages such as emails.",
       source: "Meta newsroom (about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/, JSON-LD datePublished 2026-12-07) -- fetched 2026-12-07",
@@ -130,12 +136,14 @@ export const museSpark: ToolReview = {
       date: "2026-04",
     },
   ],
-  bestFor: "Developers who want a cheap, capable agentic model (Muse Spark 1.3 on the Meta Model API, or Muse Ember at $0.10 / $0.50 per 1M for high-volume sub-agent work), teams that want a frontier open-weight model they can self-host (Muse Spark Open), and local-agent builders on one consumer GPU (Muse Glimmer). The Muse app suits people in the US, UK, EU, Canada, Australia or Singapore who want an agent that does errands.",
+  bestFor: "Developers who want a cheap, capable agentic model (Muse Spark 1.3 on the Meta Model API, or Muse Ember 1.1 at $0.07 / $0.35 per 1M for high-volume sub-agent work), teams that want a frontier open-weight model they can self-host (Muse Spark Open), and local-agent builders on one consumer GPU (Muse Glimmer). The Muse app suits people in the US, UK, EU, Canada, Australia or Singapore who want an agent that does errands.",
   notFor: "Anyone who needs Meta's very best model over an API (Wonder Full is subscription-only in Muse Code), anyone unwilling to opt out of Contributor mode training, and people outside the US, UK, EU, Canada, Australia and Singapore who want the Muse app today.",
-  verdict: "Six months ago Muse Spark was a free chatbot with no API. It is now a full Meta stack: a frontier model (Muse Wonder), a cheap agentic workhorse (Spark 1.3), a $0.10 / $0.50 small model for sub-agents (Muse Ember, 2026-11-09), the strongest US open-weight model at launch (Spark Open), an Apache-licensed local model (Glimmer), a terminal coding agent (Muse Code) and a consumer agent app (Muse). The pricing is aggressive and the open-weight releases are serious. The catches are that Meta's best model stays behind a Muse Code subscription, and that the cheapest prices come from letting Meta train on your content.",
+  verdict: "Six months ago Muse Spark was a free chatbot with no API. It is now a full Meta stack: a frontier model (Muse Wonder), a cheap agentic workhorse (Spark 1.3), a small model for sub-agents (Muse Ember, 2026-11-09, now 1.1 at $0.07 / $0.35), the strongest US open-weight model at launch (Spark Open), an Apache-licensed local model (Glimmer), a terminal coding agent (Muse Code) and a consumer agent app (Muse). The pricing is aggressive and the open-weight releases are serious. The catches are that Meta's best model stays behind a Muse Code subscription, and that the cheapest prices come from letting Meta train on your content.",
 
-  lastReviewedDate: "2026-12-07",
+  lastReviewedDate: "2026-12-09",
   dataSources: [
+    { name: "Meta AI Research: Muse Ember 1.1 (2026-12-08)", url: "https://research.meta.ai/blog/muse-ember-1-1", dateAccessed: "2026-12-09" },
+    { name: "Meta Model API: Pricing and rate limits (Muse Ember 1.1 rows read 2026-12-09)", url: "https://dev.meta.ai/docs/pricing-rate-limits", dateAccessed: "2026-12-09" },
     { name: "Meta newsroom: Meet Muse, now in the EU (2026-12-07)", url: "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/", dateAccessed: "2026-12-07" },
     { name: "Meta newsroom: Meet Muse Charm, the first device made just for your Muse (2026-12-03)", url: "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/", dateAccessed: "2026-12-07" },
     { name: "Meta newsroom: Muse Is Rolling Out to More People Around the World (2026-11-24, first titled as the UK launch; retitled 2026-12-07)", url: "https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/", dateAccessed: "2026-12-07" },
@@ -190,5 +198,5 @@ export const museSpark: ToolReview = {
     { variant: "Muse Glimmer 30B", min: "24GB VRAM (K-Quant-17GB, about 1.0% degradation)", max: "64GB VRAM at full precision", notes: "Apache 2.0; 32GB tier (K-Quant-Dynamic) shows 0.2% degradation per Meta" },
   ],
   metaTitle: "Muse Spark, Wonder + Ember Review 2026: Meta Model Pricing",
-  metaDescription: "Meta Muse review: the Muse app is now in the EU and Muse Charm costs $299. API prices: Muse Ember ($0.10/$0.50), Spark 1.3 ($1.25/$4.25), Wonder ($4/$20).",
+  metaDescription: "Meta Muse review: the Muse app is now in the EU and Muse Charm costs $299. API prices: Muse Ember 1.1 ($0.07/$0.35), Spark 1.3 ($1.25/$4.25), Wonder ($4/$20).",
 };

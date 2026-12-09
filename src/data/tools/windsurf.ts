@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const windsurf: ToolReview = {
   slug: "windsurf",
   name: "Devin Desktop (formerly Windsurf)",
-  tagline: "Devin Desktop is the VS Code-based editor that was called Windsurf until June 2, 2026. **Since 2026-11-12 the Teams plan is a flat $80 a month for up to 100 people, and nobody pays for an extra Devin Desktop seat.** The 2026-11-25 release added an in-app browser that the agent can control, and Cognition's new SWE-2.1 model is free here through 12/8.",
+  tagline: "Devin Desktop is the VS Code-based editor that was called Windsurf until June 2, 2026. **Since 2026-11-12 the Teams plan is a flat $80 a month for up to 100 people, and nobody pays for an extra Devin Desktop seat.** The 2026-11-25 release added an in-app browser that the agent can control, and Cognition's SWE-2.1 model stays free here on Pro, Max and Teams, with no end date.",
   category: "ai-code-assistants",
   url: "https://devin.ai/desktop",
 
@@ -79,6 +79,11 @@ export const windsurf: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "SWE-2.1 stays free on paid plans after 12/8. Cognition's model docs say SWE-2.1 is free with no end date in Devin Desktop and the CLI on Pro, Max and Teams. The 12/8 end date applies only to trial plans. From 12/9, trial users pay $0.50 per 1M input tokens and $2.50 per 1M output tokens until January 30, 2027. After that the list price is $2.00 and $10.00, which Cognition had not published before. SWE-2.1 Ultrafast is not part of the offer and costs $5 and $25. SWE-2 Flash is also free with no end date on Pro, Max and Teams, and costs $0.10 and $0.50 per 1M on the Free and trial plans. No Devin Desktop release shipped after v3.16.16 (12/03).",
+      source: "Devin docs: AI Models (docs.devin.ai/desktop/models, Self-serve pricing notes); Devin Desktop changelog (docs.devin.ai/desktop/changelog, newest entry v3.16.16) -- fetched 2026-12-09",
+      date: "2026-12-08",
+    },
+    {
       description: "Version 3.16.16 (2026-12-03) is a small update. Audio files that Devin attaches in chat now play inside the app, with no download. In Design Mode, Cmd+Enter or Ctrl+Enter sends the selected element straight to Devin. Cloud setup now shows how to connect a repository your organization has not connected yet. Desktop also uses less CPU when a session works in a window you are not looking at. No price or plan changed.",
       source: "Devin Desktop changelog (docs.devin.ai/desktop/changelog, entry v3.16.16 'December 3, 2026') -- fetched 2026-12-07",
       date: "2026-12-03",
@@ -89,7 +94,7 @@ export const windsurf: ToolReview = {
       date: "2026-12-02",
     },
     {
-      description: "SWE-2.1 is free in Devin Desktop through 12/8 (2026-11-24). After that Cognition offers it at 'a discounted price until 1/30', but it has not published a list price. Cognition's own table puts SWE-2.1 at 41.3 on FrontierCode 2.0, up from 24.1 for SWE-2 and behind Claude Opus 5.5 at 47.3. Separately, the free period for SWE-2 Flash was due to end on 11/30. Its post still says 'Free through 11/30', so we cannot confirm what it costs now. Pro, Max and Teams keep a free SWE model: Cognition calls that 'a permanent part' of those plans, and plans to swap in newer versions over time.",
+      description: "SWE-2.1 is free in Devin Desktop through 12/8 (2026-11-24). After that Cognition offers it at 'a discounted price until 1/30', but it has not published a list price. Cognition's own table puts SWE-2.1 at 41.3 on FrontierCode 2.0, up from 24.1 for SWE-2 and behind Claude Opus 5.5 at 47.3. Separately, the free period for SWE-2 Flash was due to end on 11/30. Its post still says 'Free through 11/30', so we cannot confirm what it costs now. Pro, Max and Teams keep a free SWE model: Cognition calls that 'a permanent part' of those plans, and plans to swap in newer versions over time. Update 2026-12-09: the model docs now settle both points. See the 12/08 entry.",
       source: "Cognition (cognition.com/blog/swe-2-1, JSON-LD datePublished 2026-11-24; cognition.ai/blog/swe-2-flash); Devin blog (devin.ai/blog/devin-teams-plan) -- fetched 2026-12-03",
       date: "2026-11-24",
     },
@@ -168,8 +173,11 @@ export const windsurf: ToolReview = {
   notFor: "Developers who just want great autocomplete and inline chat -- Grok Build (the former Cursor) or Copilot is simpler, and there is no individual tier between the $20 Pro and $200 Max plans. Also not for teams with strict data-residency needs that preclude Cognition's cloud agents (unless you buy the Enterprise dedicated deployment).",
   verdict: "The Windsurf name is gone. Since June 2, 2026 this product is Devin Desktop, part of one Devin family: you supervise work in the editor, and Devin Cloud works on its own. The editor kept its VS Code base and your extensions still work. Cascade, the old built-in agent, was removed in v3.9.19 (2026-09-08). For agent-heavy work this is a first-tier choice alongside Grok Build (the former Cursor). If you only want autocomplete and chat, Grok Build or Copilot is simpler. Plans are Free, Pro $20, Max $200 and Teams at a flat $80 for up to 100 people, which is now easy to budget for. With $2B raised at a $48B valuation in September 2026, Cognition has the money to keep building.",
 
-  lastReviewedDate: "2026-12-07",
+  lastReviewedDate: "2026-12-09",
   dataSources: [
+    { name: "Devin docs: AI Models (SWE-2.1 and SWE-2 Flash free with no end date on Pro, Max and Teams; list $2 / $10)", url: "https://docs.devin.ai/desktop/models", dateAccessed: "2026-12-09" },
+    { name: "Devin Desktop changelog (newest entry v3.16.16, 2026-12-03)", url: "https://docs.devin.ai/desktop/changelog", dateAccessed: "2026-12-09" },
+    { name: "Devin: Plans and pricing (Free SWE model on paid plans)", url: "https://devin.ai/pricing", dateAccessed: "2026-12-09" },
     { name: "Devin Desktop changelog (v3.16.16, 2026-12-03)", url: "https://docs.devin.ai/desktop/changelog", dateAccessed: "2026-12-07" },
     { name: "Devin: Plans and pricing (Teams flat $80 for up to 100 members; windsurf.com/pricing redirects here)", url: "https://devin.ai/pricing", dateAccessed: "2026-12-03" },
     { name: "Devin Desktop product page (windsurf.com redirects here)", url: "https://devin.ai/desktop", dateAccessed: "2026-12-03" },

@@ -54,6 +54,11 @@ export const chatgptWork: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Dots can now get their own email address (December 8, 2026). You can forward a thread or attachment to your dot, or CC it on a conversation, and tell it how to help. It can email you back and send updates. You do not need to connect your inbox, and the dot only responds to email from you. The feature is rolling out worldwide on Pro and Business plans. On Enterprise it is off by default during the preview, and admins can switch it on in Workspace settings. OpenAI says it is coming soon to Plus. You set it up by asking your dot, or from the dot's profile on web and desktop.",
+      source: "ChatGPT release notes 'December 8, 2026: Email your dot' (help.openai.com/en/articles/6825453-chatgpt-release-notes); OpenAI Help Center article 20001732 -- fetched 2026-12-09",
+      date: "2026-12-08",
+    },
+    {
       description: "OpenAI now publishes a price for Private Inference. The API pricing page says requests processed with Private Inference cost 40% more than the model's standard token rates, and that access goes through your OpenAI account team. Private Inference was announced as a preview due this fall, as part of OpenAI Private Intelligence for Enterprise. The page gives no start date, and this line was not on the copy we checked on December 3, so it appeared between December 3 and December 7.",
       source: "OpenAI API pricing (developers.openai.com/api/docs/pricing.md), fetched 2026-12-07; compared with the copy fetched 2026-12-03",
       date: "2026-12-07",
@@ -188,8 +193,10 @@ export const chatgptWork: ToolReview = {
   notFor: "Anyone who needs automation that behaves the same way every time, teams on non-OpenAI stacks, or privacy-sensitive orgs not ready to hand an agent connected-app access. For pure coding, Codex/Claude Code/Cursor remain the sharper tools.",
   verdict: "ChatGPT Work takes the approach of OpenAI's coding agent and applies it to everyday office work. It connects to your apps through one plugin directory, runs for hours, asks before important steps, and publishes finished files and Sites. GPT-6.2 made it better and cheaper to use: Sol is the sensible default and Astra is for the hardest projects. Dots add a second way to work, and since 2026-12-02 they come with Plus. There are two main cautions. Heavy runs use up a Plus plan quickly. And any agent that reads your email and files can be tricked by hidden instructions, a risk OpenAI has reduced but not removed. Plus, Pro and Business users should try it. Enterprise admins should decide on GPT-6.2 and dots settings before January 14, 2027, when dots billing starts.",
 
-  lastReviewedDate: "2026-12-07",
+  lastReviewedDate: "2026-12-09",
   dataSources: [
+    { name: "ChatGPT release notes: December 8, 2026 (Email your dot)", url: "https://help.openai.com/en/articles/6825453-chatgpt-release-notes", dateAccessed: "2026-12-09" },
+    { name: "OpenAI Help Center: Set up and use your dot's email", url: "https://help.openai.com/articles/20001732", dateAccessed: "2026-12-09" },
     { name: "OpenAI API pricing: Private Inference at a 40% uplift on standard token rates", url: "https://developers.openai.com/api/docs/pricing.md", dateAccessed: "2026-12-07" },
     { name: "OpenAI: Introducing GPT-6.2 Astra and Sol (November 17, 2026)", url: "https://openai.com/index/introducing-gpt-6-2-astra-sol/", dateAccessed: "2026-12-03" },
     { name: "OpenAI: GPT-6.2 in Work and Codex (defaults and availability)", url: "https://learn.chatgpt.com/docs/whats-new/gpt-62-astra-sol", dateAccessed: "2026-12-03" },

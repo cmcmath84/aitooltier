@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const speechify: ToolReview = {
   slug: "speechify",
   name: "Speechify",
-  tagline: "Text-to-speech reader that turns articles, docs, and PDFs into natural-sounding audio",
+  tagline: "**Speechify Premium is $139 a year or $29 a month, with 400+ AI voices in 60+ languages and speeds up to 4.5x.** The text-to-speech reader turns PDFs, books, docs and web pages into natural-sounding audio on phone, desktop and web.",
   category: "ai-voice-audio",
   url: "https://speechify.com",
 
@@ -21,23 +21,32 @@ export const speechify: ToolReview = {
       plan: "Free",
       price: "$0",
       features: [
-        "10 robotic voices",
-        "1.5x max speed",
-        "Text-to-speech features only",
+        "10 standard voices",
+        "Up to 1.5x speed",
+        "Upload up to 5 files",
+        "Voice typing (dictation)",
       ],
     },
     {
       plan: "Premium",
       price: "$29",
-      period: "month (billed monthly; yearly billing advertised as 'save 60%')",
+      period: "month (billed monthly)",
       features: [
-        "1,000+ natural AI voices",
-        "60+ languages",
-        "5x speed",
+        "400+ natural AI voices in 60+ languages",
+        "Up to 4.5x speed",
         "Scan & Listen (OCR)",
-        "AI summaries and chats",
-        "Voice Typing dictation, AI Podcasts, Voice AI Assistant",
-        "Google Drive, Dropbox and OneDrive integrations",
+        "AI summaries, quizzes, podcasts and a voice companion",
+        "Unlimited voice typing",
+        "Offline listening in the iPhone and Android apps",
+      ],
+    },
+    {
+      plan: "Premium (Annual)",
+      price: "$139",
+      period: "year (under $12/month; Speechify says about 60% less than monthly)",
+      features: [
+        "All Premium features",
+        "The free trial needs a card and rolls into this plan unless you cancel",
       ],
     },
     {
@@ -46,7 +55,7 @@ export const speechify: ToolReview = {
       period: "year",
       features: [
         "86,400 Studio credits (voiceover 1 credit/sec, dubbing 3/sec, avatar 30/sec)",
-        "Voiceover, Dubbing and Voice Changer studios",
+        "400+ voices; Voiceover, Dubbing and Voice Changer studios",
         "Stock music, video, images and sound effects",
         "Commercial usage rights",
       ],
@@ -70,13 +79,23 @@ export const speechify: ToolReview = {
     "60+ language support makes it useful for language learners and multilingual users",
   ],
   cons: [
-    "Free tier is almost useless -- 10 robotic voices and a 1.5x speed cap push you to pay quickly",
-    "Month-to-month Premium is $29, and the cheaper rate needs yearly billing charged upfront (advertised as 'save 60%'; the $139/year figure this page has carried since April was not re-verified in October 2026)",
+    "Free tier is thin -- 10 standard voices, a 1.5x speed cap and only 5 file uploads push you to pay quickly",
+    "Month-to-month Premium is $29; the cheaper $139/year rate is charged upfront",
     "Frequently bugs out at higher speeds, pausing after every line on imported documents",
-    "The 5x speed claim is technically true but practically useless -- nobody can comprehend 900 WPM",
-    "Trial-to-paid conversion catches people off guard; 3-day trial is too short and cancellation is clunky",
+    "The 4.5x top speed is a marketing number -- few people can follow audio that fast",
+    "The free trial needs a card and rolls straight into the $139 yearly plan unless you cancel in time; users say cancellation is clunky",
   ],
   knownIssues: [
+    {
+      description: "Yearly price confirmed, and Premium now lists fewer voices: On December 9, 2026, speechify.com/pricing confirmed the yearly price this page could not re-check in October. Premium is $139 a year, or $29 billed monthly. Speechify now lists 400+ voices in 60+ languages and a top speed of 4.5x, not the 1,000+ voices and 5x this page showed. Premium also includes unlimited voice typing, AI quizzes, AI podcasts and an AI voice companion. The free plan has 10 standard voices, 1.5x speed, up to 5 file uploads and voice typing. The free trial needs a card and turns into the yearly plan unless you cancel. Studio prices are unchanged.",
+      source: "speechify.com/pricing, speechify.com/pricing-studio and the speechify.com homepage FAQ (rendered via Firecrawl) -- fetched 2026-12-09",
+      date: "2026-12-09",
+    },
+    {
+      description: "Speechify's own voice model now reads 48 languages: Speechify launched Simba 3.5 on October 21, 2026. Simba is the text-to-speech model family Speechify builds itself. Simba 3.5 reads 48 languages with one model, up from six on Simba 3.0, and any voice in the catalog can read any of them. Right now it is offered to developers through the SpeechifyAI API, on every plan including Free. Speechify's post does not say whether the reader app uses it.",
+      source: "Speechify blog, 'Speechify Simba 3.5: one voice model, 48 languages' (speechify.com/blog/speechify-simba-3-5/, published October 23, 2026) -- fetched 2026-12-09",
+      date: "2026-10-21",
+    },
     {
       description: "PRICING CHECK (2026-10-19): speechify.com/pricing now shows the reader's Premium plan at **$29/month billed monthly**, with a Yearly toggle advertised as 'save 60%'; the yearly figure did not render in our fetch, so the $139/year this page has carried since April is not re-verified. Premium now bundles Voice Typing dictation (which Speechify is promoting as a launch), AI Podcasts and a Voice AI Assistant alongside the reader. Speechify Studio is a separate subscription billed yearly: Free (600 credits, no commercial rights), Studio Starter $100/year (86,400 credits) and Studio Creator $300/year (345,600 credits), at 1 credit per second of voiceover, 3 for dubbing and 30 for avatars -- replacing the $19 / $49 monthly Studio rows this page showed.",
       source: "speechify.com/pricing, speechify.com/pricing-studio",
@@ -104,14 +123,17 @@ export const speechify: ToolReview = {
   bestFor:
     "People with dyslexia, ADHD, or anyone who genuinely prefers audio over reading. The premium voices are excellent for turning articles and docs into listenable content.",
   notFor:
-    "Casual users who just want to hear the occasional article. The free tier is too limited, and Premium at $29/month (or an upfront yearly payment) is steep if you won't use it daily.",
+    "Casual users who just want to hear the occasional article. The free tier is too limited, and Premium at $29/month (or $139 a year upfront) is steep if you won't use it daily.",
   verdict:
-    "Speechify's premium voices are genuinely good and the cross-platform support is solid. But the aggressive monetization leaves a bad taste -- the free tier is deliberately crippled, the trial is too short, and the upfront yearly charge catches people off guard (a $29 month-to-month option now exists, at roughly double the effective yearly rate). If you'll use it daily for work or accessibility, the yearly plan is reasonable. If you're just curious, the free tier won't tell you much.",
+    "Speechify's premium voices are genuinely good and the cross-platform support is solid. But the aggressive monetization leaves a bad taste -- the free tier is deliberately crippled, the trial is too short, and the upfront $139 yearly charge catches people off guard (a $29 month-to-month option exists, but Speechify itself says the yearly plan is about 60% cheaper). If you'll use it daily for work or accessibility, the yearly plan is reasonable. If you're just curious, the free tier won't tell you much.",
 
-  lastReviewedDate: "2026-10-19",
+  lastReviewedDate: "2026-12-09",
   dataSources: [
-    { name: "Speechify pricing", url: "https://speechify.com/pricing/", dateAccessed: "2026-10-19" },
-    { name: "Speechify Studio pricing", url: "https://speechify.com/pricing-studio/", dateAccessed: "2026-10-19" },
+    { name: "Speechify pricing", url: "https://speechify.com/pricing/", dateAccessed: "2026-12-09" },
+    { name: "Speechify Studio pricing", url: "https://speechify.com/pricing-studio/", dateAccessed: "2026-12-09" },
+    { name: "Speechify homepage and FAQ", url: "https://speechify.com/", dateAccessed: "2026-12-09" },
+    { name: "Speechify news", url: "https://speechify.com/news/", dateAccessed: "2026-12-09" },
+    { name: "Speechify blog: Simba 3.5", url: "https://speechify.com/blog/speechify-simba-3-5/", dateAccessed: "2026-12-09" },
     { name: "Speechify official site", dateAccessed: "2026-04-02" },
     { name: "Trustpilot reviews", dateAccessed: "2026-04-02" },
     { name: "Reddit r/speechify", dateAccessed: "2026-04-02" },
@@ -121,5 +143,5 @@ export const speechify: ToolReview = {
   status: "active",
   metaTitle: "Speechify Review 2026: Is Premium TTS Worth $29/Month?",
   metaDescription:
-    "Honest Speechify review. 1,000+ AI voices, OCR scanning, but aggressive billing and weak free tier. Full pricing, known issues, and verdict. Updated October 2026.",
+    "Honest Speechify review: 400+ AI voices and OCR scanning for $139/yr or $29/mo, but aggressive billing and a thin free tier. Updated December 2026.",
 };

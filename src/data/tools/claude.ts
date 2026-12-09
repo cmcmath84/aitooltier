@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const claude: ToolReview = {
   slug: "claude",
   name: "Claude (Anthropic)",
-  tagline: "**Nov 30: the redesigned Claude projects reached Team and Enterprise plans in beta, so one conversation can run many threads of work at once. Nov 23: Claude Ship launched in beta to review, fix and approve GitHub pull requests.** The top model is Claude Fable 5.2 ($8 / $40 per 1M tokens, launched Nov 9), but Anthropic suggests starting with Claude Opus 5.5 ($4 / $20) for most work.",
+  tagline: "**Dec 8: Claude Tag, which lets a team hand Claude work by tagging it in Slack, is generally available after a beta that began in June.** **Nov 30: the redesigned Claude projects reached Team and Enterprise plans in beta, so one conversation can run many threads of work at once. Nov 23: Claude Ship launched in beta to review, fix and approve GitHub pull requests.** The top model is Claude Fable 5.2 ($8 / $40 per 1M tokens, launched Nov 9), but Anthropic suggests starting with Claude Opus 5.5 ($4 / $20) for most work.",
   category: "ai-llms",
   url: "https://claude.ai",
 
@@ -112,6 +112,21 @@ export const claude: ToolReview = {
     "Can be overly cautious and refuse requests that are perfectly fine",
   ],
   knownIssues: [
+    {
+      description: "Other Claude changes from December 7 and 8, 2026. Intuit QuickBooks is now a Claude plugin on all plans in the US, on web and desktop. It can categorize transactions, match them to invoices and bills, reconcile accounts and pull profit and loss or cash flow reports. You decide when it must ask before changing QuickBooks. Enterprise plans now get one Plugins page for skills, connectors and plugins, replacing Customize in the sidebar. Centralized Management is out of beta, so a parent organization can create Admin API keys that work across all its Claude organizations. Anthropic also opened a beta of workload authorization grants for Claude Managed Agents, which let an agent sign in to an OAuth-protected MCP server as itself, with no stored secret. Anthropic is publishing that as an open standard.",
+      source: "Claude changelog: 'Intuit QuickBooks in Claude is now available' (Dec 8, 2026) and 'The Plugins page is now available on Enterprise plans' (Dec 7, 2026); Claude Platform release notes 'December 8, 2026'; Claude blog 'Workload Authorization Grant: an open standard for secure agent access' (JSON-LD 2026-12-08) -- fetched 2026-12-09",
+      date: "2026-12-08",
+    },
+    {
+      description: "Claude Tag in Slack is generally available (December 8, 2026). You can tag @Claude in a Slack thread and hand it work. Claude reads the channel, keeps notes it can correct, and can join a thread without being tagged unless a channel is set to Only when @-mentioned. Anthropic says more than 20,000 organizations in over 100 countries use it each week, and about four in five of its incident investigations start without a tag. New since the June beta: personal connectors, group DMs and Slack Connect channels. Enterprise admins get delegated administration and a Claude Tag API in beta. Since December 7, Team and Enterprise admins can also give Claude read-only access to a GitHub repository, so people can ask how code works without Claude being able to change it.",
+      source: "Claude blog 'Claude Tag is now generally available in Slack' (JSON-LD 2026-12-08) and Claude changelog 'Claude Tag now supports read-only GitHub access' (RSS pubDate 2026-12-08 00:40 GMT, listed as Dec 7) -- fetched 2026-12-09",
+      date: "2026-12-08",
+    },
+    {
+      description: "New cryptanalysis limits in the Usage Policy (December 8, 2026). Anthropic's Usage Policy now bans using Claude to develop new or improved ways to break widely used cryptography, or to solve the math problems that keep it secure. New safeguards that enforce this are live on Claude Opus 5.5, Fable 5.2 and Mythos 5.2. Anthropic expects them to affect fewer than 0.006% of sessions on Opus. They apply to every customer, including the Cyber Verification Program. Adding encryption to an app, fixing weak ciphers or finding bugs in crypto code is still allowed. Anthropic warns the checks may block some legitimate math research, such as number theory, and asks people to report false positives.",
+      source: "Claude changelog 'Updates to our Usage Policy and cyber safeguards for cryptanalysis' (claude.com/changelog, RSS pubDate 2026-12-08) -- fetched 2026-12-09",
+      date: "2026-12-08",
+    },
     {
       description: "Security servers can now check uploaded files, and the Claude Platform works with Terraform (2026-12-03 and 2026-12-04). On Dec 4, inference hooks gained file checks, in beta for Claude Enterprise. When a member uploads a file to a chat or classic project on claude.ai, your security server can allow or deny it before Claude stores it. The server can look at the file's details, its Microsoft sensitivity label or its content. File checks are off by default, and an Owner turns them on. On Dec 3, Anthropic released a Terraform provider in beta. It lets teams manage workspaces, service accounts and Managed Agents settings as code. Anthropic warns that its resource types can change during the beta.",
       source: "Claude changelog (claude.com/changelog/inference-hooks-check-uploaded-files, Dec 4, 2026; claude.com/changelog/manage-claude-platform-with-terraform, Dec 3, 2026); Claude Platform release notes (platform.claude.com/docs/en/release-notes/overview, December 3 and 4, 2026) -- fetched 2026-12-07",
@@ -492,8 +507,15 @@ export const claude: ToolReview = {
   notFor: "People who want an all-in-one platform with image generation, plugins, and browsing built in. ChatGPT's ecosystem is bigger.",
   verdict: "Claude is the LLM you pick when quality matters more than features, and the Claude 5.5 family (Opus 5.5 on 2026-09-22, Sonnet 5.5 on 2026-09-28) is the strongest version of that argument yet. Opus 5.5 does Fable 5.1-level work at $4/$20 with $0.20 cache reads -- 40% cheaper than Opus 5 on typical workloads by Anthropic's measurement -- and leads its own table on Terminal-Bench 4.0, FrontierCode, CursorBench and GDPval-AA, though Anthropic is unusually candid that the real-world gap to Fable 5.1 is narrower than the numbers. Sonnet 5.5 is the bigger practical shift for most people: the $2/$10 model now posts 70.6% on Terminal-Bench 4.0 where Sonnet 5 managed 10.3%, and it does it with fewer tokens and faster. The catch is the safeguard regime that now reaches down to Opus and, for cyber, to Sonnet: most security work is re-routed to older models unless you are verified, and thinking cannot be disabled on Opus 5.5. Fable 5.2 (2026-11-09) is now the top model at $8/$40 for the hardest long-horizon work -- 20% cheaper than Fable 5.1, up to 30% faster, with about 55% fewer safeguard blocks -- and Anthropic itself still recommends starting with Opus 5.5 for most coding and knowledge tasks and moving up to Fable only when the work needs it; for everything else the 5.5 pair is the better buy. Scores held at 8.5 pending third-party verification of the vendor table.",
 
-  lastReviewedDate: "2026-12-07",
+  lastReviewedDate: "2026-12-09",
   dataSources: [
+    { name: "Claude blog: Claude Tag is now generally available in Slack (2026-12-08)", url: "https://claude.com/resources/articles/claude-tag-generally-available-in-slack", dateAccessed: "2026-12-09" },
+    { name: "Claude changelog: Claude Tag read-only GitHub access (2026-12-07)", url: "https://claude.com/changelog/claude-tag-read-only-github-access", dateAccessed: "2026-12-09" },
+    { name: "Claude changelog: Usage Policy and cyber safeguards for cryptanalysis (2026-12-08)", url: "https://claude.com/changelog/cyber-safeguards-cryptanalysis", dateAccessed: "2026-12-09" },
+    { name: "Claude changelog: Intuit QuickBooks in Claude (2026-12-08)", url: "https://claude.com/changelog/intuit-quickbooks-in-claude", dateAccessed: "2026-12-09" },
+    { name: "Claude changelog: Plugins page on Enterprise plans (2026-12-07)", url: "https://claude.com/changelog/plugins-page-on-enterprise-plans", dateAccessed: "2026-12-09" },
+    { name: "Claude Platform release notes: December 8, 2026", url: "https://platform.claude.com/docs/en/release-notes/overview", dateAccessed: "2026-12-09" },
+    { name: "Claude blog: Workload Authorization Grant (2026-12-08)", url: "https://claude.com/resources/articles/workload-authorization-grant", dateAccessed: "2026-12-09" },
     { name: "Claude changelog: Inference hooks can now check uploaded files (Dec 4, 2026)", url: "https://claude.com/changelog/inference-hooks-check-uploaded-files", dateAccessed: "2026-12-07" },
     { name: "Claude changelog: Manage the Claude Platform with Terraform (Dec 3, 2026)", url: "https://claude.com/changelog/manage-claude-platform-with-terraform", dateAccessed: "2026-12-07" },
     { name: "Claude changelog: Control mobile app access for your organization (Dec 2, 2026)", url: "https://claude.com/changelog/control-claude-mobile-access", dateAccessed: "2026-12-07" },

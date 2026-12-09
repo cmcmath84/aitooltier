@@ -42,6 +42,11 @@ export const antigravity: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Nano Banana 3 in Antigravity (December 8, 2026). Antigravity agents now make images with Nano Banana 3 through the built-in image generation subagent. Google says this suits app icons, empty-state pictures, badges and 2D game sprites on transparent backgrounds. You can also cut a subject out of an existing image. The PNG files go straight into your project folder. You can pass screenshots or brand images as references, with exact hex colors and font names, so new art matches your design system. It is rolling out to users with personal Google Accounts, with no extra setup.",
+      source: "Google Antigravity blog 'Nano Banana 3 in Google Antigravity' (JSON-LD datePublished 2026-12-08) -- fetched 2026-12-09",
+      date: "2026-12-08",
+    },
+    {
       description: "Plugins can now show interactive screens (2026-11-24): Google added **MCP Apps** to Antigravity. A plugin can now show a chart, a board or a form inside the app, where before it returned plain text. Standard MCP Apps work without code changes. They can appear in the chat, in a side panel, as a full page or as a viewer for a file type. Better Stack, CodeRabbit, Datadog, monday.com, Qodo and Vercel are quoted as partners. A day earlier, Google listed new plugins in the marketplace, including Cloudflare, Grafana Cloud, Clerk, ClickUp, Docusign, Granola and Gmail. Google named no price for either change.",
       source: "Google Antigravity blog (antigravity.google/blog/mcp-apps-in-antigravity, JSON-LD datePublished 2026-11-24; antigravity.google/blog/plugin-ecosystem-momentum, 2026-11-23) -- fetched 2026-12-03",
       date: "2026-11-24",
@@ -101,8 +106,9 @@ export const antigravity: ToolReview = {
   notFor: "Heavy users on a budget (the free plan has only Hydrogen and a weekly quota), anyone who wants exact usage limits up front, or developers who prefer lightweight tools.",
   verdict: "Google Antigravity is one of the most ambitious AI coding tools on the market. It runs many agents in parallel, tests your app in a built-in browser, supports several models and connects to outside tools through MCP. When it works, it's like having a team of junior developers. At $19.99 a month, AI Pro is now a good deal because it includes Neon, Carbon and Claude models. The weak spot is quota. Google does not publish request counts, so it is hard to know how far a plan will go. Past cuts to the free plan also hurt trust.",
 
-  lastReviewedDate: "2026-12-03",
+  lastReviewedDate: "2026-12-09",
   dataSources: [
+    { name: "Google Antigravity blog: Nano Banana 3 in Google Antigravity (2026-12-08)", url: "https://antigravity.google/blog/nano-banana-3", dateAccessed: "2026-12-09" },
     { name: "Google Antigravity blog: Bringing MCP Apps to Antigravity (2026-11-24)", url: "https://antigravity.google/blog/mcp-apps-in-antigravity", dateAccessed: "2026-12-03" },
     { name: "Google Antigravity blog: Expanding the Antigravity plugin ecosystem (2026-11-23)", url: "https://antigravity.google/blog/plugin-ecosystem-momentum", dateAccessed: "2026-12-03" },
     { name: "Google Antigravity blog: Gemini 4 Neon in Google Antigravity (2026-11-18)", url: "https://antigravity.google/blog/gemini-4-neon-in-google-antigravity", dateAccessed: "2026-12-03" },

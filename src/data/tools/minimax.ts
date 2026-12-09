@@ -87,6 +87,11 @@ export const minimax: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "MiniMax's CEO scores M4 at 50 out of 100 (2026-12-07, vendor-primary). At MiniMax's first Open Day, co-founder and CEO Junjie Yan, known as IO, gave a keynote that MiniMax posted in full. He said M4 'should be the best open-source model today'. He also said that on MiniMax's own internal benchmark 'we only score it 50 out of 100'. MiniMax will open-source its coding harness 'soon', to lower the cost of using M4. He said H3 was downloaded 200 million times in the last two months. He calls M4 open source, but on December 9 there was still no M4 model on MiniMax's Hugging Face page. The weights are still only promised.",
+      source: "MiniMax (minimax.io/news/dare-to-dream, on-page date 2026-12-07; read via Firecrawl); Hugging Face API (models by MiniMaxAI, newest first) -- fetched 2026-12-09",
+      date: "2026-12-07",
+    },
+    {
       description: "MiniMax M4 is the new flagship (2026-12-03). MiniMax calls it the most intelligent model it has trained. It is natively multimodal, with 2.74 trillion parameters, 66 billion active per token and a 1M-token context. The API price is $0.80 input, $3.10 output and $0.05 cached input per 1M tokens. M3 now sits under legacy models on the rate card. The weights are not public yet. MiniMax says it hopes to release them within the next few weeks, after safety checks. It also says it weakened some hacking skills in the public version and will offer a Cyber edition to vetted security groups. On December 7 the 4K image discount was still listed.",
       source: "MiniMax API docs (platform.minimax.io/docs/release-notes/models, entry dated Dec. 3, 2026; /docs/guides/text-generation; /docs/pricing/overview, dateModified 2026-12-03); MiniMax blog (minimax.io/blog/m4, JSON-LD 2026-12-04) -- fetched 2026-12-07",
       date: "2026-12-03",
@@ -156,8 +161,11 @@ export const minimax: ToolReview = {
   notFor: "Teams that need polished English writing (Claude or Mistral are better). Companies in the US, EU, UK or South Korea should not plan to self-host H3 or H3-Image, because the open licence excludes those places.",
   verdict: "MiniMax offers a lot for the price. The new M4 flagship costs $0.80 / $3.10 per 1M tokens, which is low for a model of its size, but its weights are not out yet. M3.1 Flash costs $0.15 / $0.60, and M3 costs $0.30 / $1.20. Both have public weights and take text, images and video. The catch is licensing: each model has its own rules, and the H3 licences exclude several regions. The company also has less Western support than Alibaba or DeepSeek. It is a strong pick if you want a low-cost coding or agent model and have read the licence.",
 
-  lastReviewedDate: "2026-12-07",
+  lastReviewedDate: "2026-12-09",
   dataSources: [
+    { name: "MiniMax: Dare to Dream, Build in the Open -- CEO keynote at MiniMax Partner Day (2026-12-07)", url: "https://www.minimax.io/news/dare-to-dream", dateAccessed: "2026-12-09" },
+    { name: "MiniMax News and Updates index (newest post 2026-12-07 as of 2026-12-09)", url: "https://www.minimax.io/news", dateAccessed: "2026-12-09" },
+    { name: "Hugging Face API: MiniMaxAI models, newest first (no M4 repo as of 2026-12-09)", url: "https://huggingface.co/api/models?author=MiniMaxAI&sort=createdAt&direction=-1&limit=8", dateAccessed: "2026-12-09" },
     { name: "MiniMax: MiniMax M4 -- The Intelligence Frontier Under Compute Constraints (2026-12-04)", url: "https://www.minimax.io/blog/m4", dateAccessed: "2026-12-07" },
     { name: "MiniMax API docs: model release notes (MiniMax M4, Dec. 3, 2026)", url: "https://platform.minimax.io/docs/release-notes/models", dateAccessed: "2026-12-07" },
     { name: "MiniMax API docs: model invocation guide (MiniMax-M4, effort levels)", url: "https://platform.minimax.io/docs/guides/text-generation", dateAccessed: "2026-12-07" },

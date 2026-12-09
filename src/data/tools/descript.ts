@@ -62,8 +62,13 @@ export const descript: ToolReview = {
   ],
   knownIssues: [
     {
-      description: "Descript said its old prompt templates would switch off on November 30. Skills replace them. Templates you saved do not turn into skills by themselves. To keep one, go to Settings, then Skills, then View templates, and choose Save as skill. Descript has not posted a follow-up, so we cannot confirm the switch-off happened. A one-day Cyber Monday offer of bonus AI credits ran on November 30. Rechecked on Dec 7: the changelog still has nothing newer than Nov 6. Descript's current help article on skills does not mention templates at all, but it does not say they were switched off either. Prices are unchanged, and the Cyber Monday offer is gone from the pricing page.",
-      source: "Descript changelog (descript.canny.io/changelog, 2026-11-06 entry), descript.com/pricing (read 2026-12-03). Rechecked 2026-12-07: descript.canny.io/changelog, help.descript.com/ai-assistant/skills, descript.com/pricing (Firecrawl)",
+      description: "December roundup: animated text, voice and avatar cards, Scribe v3 (2026-12-07). Descript's Dec 7 roundup covers what shipped in November. You can highlight up to 50 words of your script and turn them into animated text, which uses AI credits. Each Speaker now has its own card, where you can pair any AI voice with any avatar. Two new avatar models arrived, Hedra and Creatify Aurora. Brand kits can now hold gradients. ElevenLabs' Scribe v3 is a new transcription choice, but Automatic still uses Scribe v2. On Enterprise drives you can search your footage from inside a project, and Room guests can join from a phone or iPad browser. The roundup does not mention prompt templates or any price change.",
+      source: "Descript changelog (descript.canny.io/changelog/release-roundupdecember-7-2026, publishedAt 2026-12-07T22:55Z; descript.canny.io/changelog index) -- fetched 2026-12-09",
+      date: "2026-12-07",
+    },
+    {
+      description: "Descript said its old prompt templates would switch off on November 30. Skills replace them. Templates you saved do not turn into skills by themselves. To keep one, go to Settings, then Skills, then View templates, and choose Save as skill. Descript has not posted a follow-up, so we cannot confirm the switch-off happened. A one-day Cyber Monday offer of bonus AI credits ran on November 30. Rechecked on Dec 7: the changelog still has nothing newer than Nov 6. Descript's current help article on skills does not mention templates at all, but it does not say they were switched off either. Prices are unchanged, and the Cyber Monday offer is gone from the pricing page. Rechecked on Dec 9: the new Dec 7 roundup does not mention templates either, so the switch-off is still unconfirmed.",
+      source: "Descript changelog (descript.canny.io/changelog, 2026-11-06 entry), descript.com/pricing (read 2026-12-03). Rechecked 2026-12-07: descript.canny.io/changelog, help.descript.com/ai-assistant/skills, descript.com/pricing (Firecrawl). Rechecked 2026-12-09: Dec 7 roundup",
       date: "2026-11-30",
     },
     {
@@ -96,8 +101,10 @@ export const descript: ToolReview = {
   notFor: "Professional video editors who need precise frame-level control and complex compositing.",
   verdict: "Descript genuinely changed how I think about editing. The text-based approach isn't a gimmick -- it's a fundamentally faster way to cut podcasts and talking-head videos. The AI features like filler word removal and Studio Sound save real time. It's not going to replace Premiere for cinematic work, but for content creators who spend most of their time cutting interviews and cleaning up audio, it's the best tool available right now.",
 
-  lastReviewedDate: "2026-12-07",
+  lastReviewedDate: "2026-12-09",
   dataSources: [
+    { name: "Descript changelog: Release roundup, December 7, 2026", url: "https://descript.canny.io/changelog/release-roundupdecember-7-2026", dateAccessed: "2026-12-09" },
+    { name: "Descript changelog (newest entry 2026-12-07 as of 2026-12-09)", url: "https://descript.canny.io/changelog", dateAccessed: "2026-12-09" },
     { name: "Descript pricing page -- Hobbyist $24 ($16 annual), Creator $35 ($24), Business $65 ($50); no Cyber Monday offer shown (Firecrawl)", url: "https://www.descript.com/pricing", dateAccessed: "2026-12-07" },
     { name: "Descript help: Create and use Underlord skills", url: "https://help.descript.com/ai-assistant/skills", dateAccessed: "2026-12-07" },
     { name: "Descript changelog (newest entry still 2026-11-06)", url: "https://descript.canny.io/changelog", dateAccessed: "2026-12-07" },

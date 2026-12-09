@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const lyria: ToolReview = {
   slug: "lyria",
   name: "Lyria 3.5 (Google)",
-  tagline: "Google's AI music maker, which turns a text prompt or a picture into a song of up to 3 minutes. **Lyria 3.5 is free to try in the Gemini app and costs $0.08 per song in the Gemini API.** Every track carries a hidden SynthID watermark.",
+  tagline: "Google's AI music maker, which turns a text prompt or a picture into a song of up to 3 minutes. **Lyria 3.5 is free to try in the Gemini app and costs $0.08 per song in the Gemini API.** Every track carries a hidden SynthID watermark. Lyria RealTime, the live streaming API, ends on December 15, 2026.",
   category: "ai-music-generators",
   url: "https://deepmind.google/models/lyria/",
 
@@ -40,6 +40,11 @@ export const lyria: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Lyria RealTime leaves the Gemini API on December 15, 2026. On December 8 Google marked `lyria-realtime-exp` as deprecated. It is the only model on the Live Music API, and that API and the SDK's `live.music.connect` methods end on the same date. Calls will not be rerouted. Live Music sessions will close with errors and REST calls will return 4xx errors. Google says there is no drop-in real-time replacement. For songs that do not need to stream live, it points to `lyria-3.5` or `lyria-3-clip-preview`. Separately, Google DeepMind released Magenta RealTime 3 the same week. It is an open-weights live accompaniment model with 2.3B parameters that runs on your own device and plays along with live audio. Its weights are under CC BY 4.0 and its code under Apache 2.0.",
+      source: "Gemini API changelog 'December 8, 2026' and deprecations page (aistudio.google.com/docs); Magenta blog 'Magenta RealTime 3' (dated Dec 8, 2026) and Hugging Face model card google/magenta-realtime-3 (created 2026-12-07) -- fetched 2026-12-09",
+      date: "2026-12-08",
+    },
+    {
       description: "Lyria 3.5 price, length and watermark confirmed; old plan prices removed (checked 2026-12-03): This page used to say Google had published no price for Lyria 3.5. It has. The Gemini API lists **$0.08 per song**, and the API release notes date its general release to September 3, 2026. Google's Lyria page says tracks run up to 3 minutes and that every track carries a SynthID watermark. We also removed two plans that Google does not list, a $29.99 'Gemini Pro' and a $99.99 'Gemini Ultra', along with their daily song counts. Google now uses one shared usage limit per plan and gives no song count. Lyria 3 Pro Preview is now labeled a legacy model, and Google suggests lyria-3.5 in its place.",
       source: "Gemini API pricing, release notes 'September 3, 2026' and deprecations (aistudio.google.com/docs); deepmind.google/models/lyria; Gemini Apps Help limits page; gemini.google/subscriptions -- fetched 2026-12-03",
       date: "2026-12-03",
@@ -74,8 +79,12 @@ export const lyria: ToolReview = {
   notFor: "Standalone music creators who don't use Google's ecosystem -- Suno or Udio give you a simpler workflow without subscription bundling.",
   verdict: "Lyria 3.5 is Google's serious entry into AI music. It makes songs of up to 3 minutes, and you can direct the parts of the song. The $0.08 per song API price is the best part for developers. Free Gemini users can try it too. But Google does not say how many songs each plan includes, and you need a Google account. It is worth using if you already pay for a Google AI plan. Otherwise, Suno is still the easier path.",
 
-  lastReviewedDate: "2026-12-03",
+  lastReviewedDate: "2026-12-09",
   dataSources: [
+    { name: "Gemini API deprecations: lyria-realtime-exp shuts down 2026-12-15", url: "https://aistudio.google.com/docs/deprecations", dateAccessed: "2026-12-09" },
+    { name: "Gemini API changelog: December 8, 2026", url: "https://aistudio.google.com/docs/changelog", dateAccessed: "2026-12-09" },
+    { name: "Magenta blog: Magenta RealTime 3 (2026-12-08)", url: "https://magenta.withgoogle.com/magenta-realtime-3", dateAccessed: "2026-12-09" },
+    { name: "Hugging Face: google/magenta-realtime-3 model card", url: "https://huggingface.co/google/magenta-realtime-3", dateAccessed: "2026-12-09" },
     { name: "Gemini API pricing: Lyria 3.5 and Lyria 3 (read 2026-12-03)", url: "https://aistudio.google.com/docs/pricing", dateAccessed: "2026-12-03" },
     { name: "Gemini API release notes: Lyria 3.5 GA (2026-09-03)", url: "https://aistudio.google.com/docs/changelog", dateAccessed: "2026-12-03" },
     { name: "Gemini API deprecations: Lyria models (read 2026-12-03)", url: "https://aistudio.google.com/docs/deprecations", dateAccessed: "2026-12-03" },

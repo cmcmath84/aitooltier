@@ -163,11 +163,12 @@ export const maiImage2: ToolReview = {
     },
   ],
   bestFor: "Microsoft shops already on Azure or M365 Copilot who need a first-party image model without an OpenAI dependency. Also good for any high-volume programmatic image workflow (ad creative, product photography variations) where MAI Image 2.7 Flash's price of about $10 per 1,000 images matters.",
-  notFor: "Stylized artistic work (use Midjourney). Open-weight self-hosting (use FLUX.2 [klein]). Teams that need a generally available model with an exact price sheet: 2.7 is a public preview with approximate prices. Work projects in the free MAI Labs site, which is for personal, non-commercial use only.",
+  notFor: "Stylized artistic work (use Midjourney). Open-weight self-hosting (use FLUX 3 Image Klein). Teams that need a generally available model with an exact price sheet: 2.7 is a public preview with approximate prices. Work projects in the free MAI Labs site, which is for personal, non-commercial use only.",
   verdict: "MAI Image 2.7 is now a serious choice for image editing. Microsoft says it was No. 1 on Artificial Analysis image editing as of November 16, 2026, though only 4 Elo ahead of GPT Image 2.6 Sunburst (max). At about $35 per 1,000 images, Microsoft puts it at one-fifth of that model's price. Flash costs about $10 per 1,000 and suits large batches. Microsoft ranks 2.7 fourth for creating images from text, so it is not the leader there. Both models are public previews, and Azure's price page does not list them yet. Midjourney still wins on stylized art, and Flux wins if you need open weights. The older 2.5 models remain the ones with full published per-token prices.",
 
-  lastReviewedDate: "2026-12-03",
+  lastReviewedDate: "2026-12-09",
   dataSources: [
+    { name: "Black Forest Labs release notes: FLUX 3 Image Klein", url: "https://docs.bfl.ai/release-notes", dateAccessed: "2026-12-09" },
     { name: "Microsoft AI: Introducing MAI Image 2.7 and 2.7 Flash (2026-11-17)", url: "https://microsoft.ai/news/introducing-mai-image-2-7/", dateAccessed: "2026-12-03" },
     { name: "Microsoft AI: Microsoft Ignite 2026 (2026-11-17)", url: "https://microsoft.ai/news/microsoft-ignite-2026/", dateAccessed: "2026-12-03" },
     { name: "Microsoft AI: MAI Image 2.7 model page (MAI Labs)", url: "https://microsoft.ai/models/mai-image-2-7/", dateAccessed: "2026-12-03" },
