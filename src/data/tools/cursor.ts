@@ -74,7 +74,7 @@ export const cursor: ToolReview = {
   knownIssues: [
     {
       description: "Meta's Muse Ember 1.1 joined Grok Build's model list on December 10, 2026. The models and pricing docs say it is free until 4:00 PM PST on December 15, 2026. After that it costs $0.07 per 1M input tokens, $0.002 for cached input and $0.35 per 1M output tokens. Like Muse Wonder, it handles up to 1M tokens in Max Mode at the same rates, with no long-context surcharge. It is not offered with US data residency. The docs page is undated and the Grok Build changelog does not mention the model, so the date here is when we first saw it.",
-      source: "SpaceXSI Docs: Models and pricing (docs.grok.com/build/agents-window/models-and-pricing, reached via cursor.com/docs/models; Muse Ember 1.1 absent at the morning fetch, listed at the afternoon re-check) -- fetched 2026-12-10",
+      source: "SpaceXSI Docs: Models and pricing (docs.grok.com/build/agents-window/models-and-pricing, reached via cursor.com/docs/models; Muse Ember 1.1 absent at 09:02 PST, listed at a 09:18 PST re-check) -- fetched 2026-12-10",
       date: "2026-12-10",
     },
     {

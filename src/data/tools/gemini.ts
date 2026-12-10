@@ -113,7 +113,7 @@ export const gemini: ToolReview = {
   knownIssues: [
     {
       description: "Gemini Transcribe 1 replaces Gemini 3.5 Transcribe (December 10). The new speech-to-text model handles up to 8 hours of audio per request in up to 93 languages. It gives word-level timestamps and labels up to 8 speakers on recordings up to 15 minutes. It costs $1.25 per 1M audio tokens in and $7.50 per 1M text tokens out. Google puts that at about $0.19 per hour of audio, 37% less than the old model. Gemini Transcribe Live 1 streams through the Live API at about $0.38 per hour and handles phone-quality audio. Google cites Artificial Analysis word error rates of 2.2% for Transcribe 1, down from 2.6%, and 2.6% for Live 1 when streaming. Google says the models also power the Gemini app and YouTube automatic captions, and are rolling out to Chrome and Antigravity. The same day, calls to gemini-omni-1.1-flash began going to gemini-omni-1.2-flash at 1.2 prices. Google had first listed that switch for December 3.",
-      source: "Gemini API release notes 'December 10, 2026' (aistudio.google.com/docs/changelog); model pages aistudio.google.com/docs/models/gemini-transcribe-1 and gemini-transcribe-live-1 (pricing tables); deprecations page ('Effective December 10, 2026') -- fetched 2026-12-10 09:02 PST; the main pricing page listed both models at the same prices by the 2026-12-10 afternoon re-check. Google blog 'Gemini Transcribe 1' (blog.google, 2026-12-10T17:00Z).",
+      source: "Gemini API release notes 'December 10, 2026' (aistudio.google.com/docs/changelog); model pages aistudio.google.com/docs/models/gemini-transcribe-1 and gemini-transcribe-live-1 (pricing tables); deprecations page ('Effective December 10, 2026') -- fetched 2026-12-10 09:02 PST; the main pricing page listed both models at the same prices at a 09:18 PST re-check. Google blog 'Gemini Transcribe 1' (blog.google, 2026-12-10T17:00Z).",
       date: "2026-12-10",
     },
     {
@@ -454,7 +454,7 @@ export const gemini: ToolReview = {
   lastReviewedDate: "2026-12-10",
   dataSources: [
     { name: "Google: Gemini Transcribe 1 -- accurate, robust transcription for real-world audio (2026-12-10)", url: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/", dateAccessed: "2026-12-10" },
-    { name: "Gemini API pricing page: Gemini Transcribe 1 and Transcribe Live 1 rows (afternoon re-check)", url: "https://aistudio.google.com/docs/pricing.md", dateAccessed: "2026-12-10" },
+    { name: "Gemini API pricing page: Gemini Transcribe 1 and Transcribe Live 1 rows (09:18 PST re-check)", url: "https://aistudio.google.com/docs/pricing.md", dateAccessed: "2026-12-10" },
     { name: "Gemini API release notes (December 10, 2026: Transcribe 1, Transcribe Live 1, Omni 1.1 Flash routing)", url: "https://aistudio.google.com/docs/changelog", dateAccessed: "2026-12-10" },
     { name: "Gemini API docs: Gemini Transcribe 1 model page and pricing", url: "https://aistudio.google.com/docs/models/gemini-transcribe-1", dateAccessed: "2026-12-10" },
     { name: "Gemini API docs: Gemini Transcribe Live 1 model page and pricing", url: "https://aistudio.google.com/docs/models/gemini-transcribe-live-1", dateAccessed: "2026-12-10" },
