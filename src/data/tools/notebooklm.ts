@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const notebookLm: ToolReview = {
   slug: "notebooklm",
   name: "Gemini Notebook (formerly NotebookLM)",
-  tagline: "Google's free research assistant, called NotebookLM until July 2026. It answers questions from your own documents and can turn them into a podcast. **Since November 16 it can turn your sources into an interactive website, and since December 8 into a comic drawn by Nano Banana 3.**",
+  tagline: "Google's free research assistant, called NotebookLM until July 2026. It answers questions from your own documents and can turn them into a podcast, a website or a comic. **Since December 9 its chat runs on Gemini 4 reasoning models for Google AI subscribers, and Google says that cut hallucinations by 93%.**",
   category: "ai-chatbots",
   url: "https://notebooklm.google.com",
 
@@ -56,6 +56,11 @@ export const notebookLm: ToolReview = {
     "Collaboration is improving via the new Notebooks-in-Gemini integration but team workflows are still thinner than in dedicated research tools",
   ],
   knownIssues: [
+    {
+      description: "Gemini 4 comes to Gemini Notebook chat (December 9, 2026). Google says chat now runs on its Gemini 4 reasoning models for Google AI subscribers. In Google's own NotebookBench tests, people preferred Gemini 4 answers nearly 9 times out of 10 over Gemini 3. Google says total hallucinations fell by 93% and answers cite sources 21% more often. Google says search inside big notebooks, with up to 600 sources, now works better. Notebook also writes and runs code about twice as reliably for sums and averages from spreadsheets. Answers finish 13% faster, and complex ones over 33% faster. A new switch turns off web search so answers come only from your files, and that switch is open to everyone. Faster routing through the Gemini Decisions API is due in the coming weeks. These numbers are Google's own, not independent tests.",
+      source: "Google blog: 'Raising the bar on quality in Gemini Notebook' (blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/, RSS pubDate 2026-12-09) -- fetched 2026-12-10",
+      date: "2026-12-09",
+    },
     {
       description: "Comics in Gemini Notebook (December 8, 2026). Gemini Notebook can now turn your notes or sources into a comic. It uses Nano Banana 3, Google's newest image model, which launched the same day. Open the Studio panel in a new or existing notebook and pick Comic. You choose a visual style, a language, a format and a length. To change a finished comic, open it and select Revise. It works on the web and in the Android and iOS apps. Google's main Nano Banana 3 post also lists Gemini Notebook as one of the places the model runs.",
       source: "Google blog 'Turn notes into comics with Gemini Notebook' (RSS dated 2026-12-08) and 'Nano Banana 3 brings precise creative control to your images' (2026-12-08) -- fetched 2026-12-09",
@@ -147,8 +152,9 @@ export const notebookLm: ToolReview = {
   notFor: "People who want a general-purpose AI chatbot -- NotebookLM deliberately won't answer questions outside your uploaded sources. Also not for teams needing shared workspaces.",
   verdict: "NotebookLM is the rare Google product that's both free and genuinely useful. The source-grounded approach means you can trust the answers more than a general chatbot, and Audio Overviews are a legitimately novel feature. The limitations are real -- the 50-source cap on the free plan, usage limits that Google does not spell out, and no general knowledge -- but for individual research and document synthesis, nothing else is this good at this price (free). It feels like Google's loss leader for Workspace AI, so enjoy it while it lasts.",
 
-  lastReviewedDate: "2026-12-09",
+  lastReviewedDate: "2026-12-10",
   dataSources: [
+    { name: "Google: Raising the bar on quality in Gemini Notebook (2026-12-09) -- Gemini 4 models, 93% fewer hallucinations, web search switch", url: "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/", dateAccessed: "2026-12-10" },
     { name: "Google blog: Turn notes into comics with Gemini Notebook (2026-12-08)", url: "https://blog.google/innovation-and-ai/products/gemini-notebook/comic/", dateAccessed: "2026-12-09" },
     { name: "Google blog: Nano Banana 3 (2026-12-08)", url: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/", dateAccessed: "2026-12-09" },
     { name: "Google: Gemini Notebook turns sources into interactive sites (2026-11-16)", url: "https://blog.google/innovation-and-ai/products/gemini-notebook/interactive-sites/", dateAccessed: "2026-12-03" },

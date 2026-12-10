@@ -2,10 +2,10 @@ import { ToolReview } from "@/lib/types";
 
 export const stepfun: ToolReview = {
   slug: "stepfun",
-  name: "StepFun Step 5 Preview",
-  tagline: "StepFun's (China) agent-focused open-weight family. Step 5 Preview (2026-09-20) is the new flagship: 600B sparse MoE with 27B active, up to 1M context, text and image input (video too on the API), open weights under the StepFun Model License 1.0, API $1.00 input / $2.70 output per 1M tokens. Step 3.7 Flash (198B MoE, Apache 2.0) remains the smaller open model",
+  name: "StepFun Step 5",
+  tagline: "**StepFun released Step 5, the finished version of its agent-focused flagship, on its API by December 1, 2026, at the same $1.00 input / $2.70 output per 1M tokens as Step 5 Preview.** StepFun has not published Step 5 weights, so Step 5 Preview (600B MoE, 27B active, up to 1M context, StepFun Model License 1.0) is still its largest open-weight model. Step 3.7 Flash (198B MoE, Apache 2.0) remains the smaller open model",
   category: "ai-local-models",
-  url: "https://stepfun.ai/research/en/step3",
+  url: "https://platform.stepfun.ai/",
 
   scores: {
     easeOfUse: 6,
@@ -25,24 +25,41 @@ export const stepfun: ToolReview = {
         "Powered by StepFun AI attribution required once a commercial product passes 100M monthly active users or US$20M revenue in a month",
         "Separate commercial licence required for hardware makers shipping the model's capabilities and for MaaS providers above US$20M revenue over twelve months",
         "Step 5 Preview weights on Hugging Face in FP8, BF16 and NVFP4",
+        "Step 5 (December 2026) is API-only so far: no Step 5 repo on Hugging Face as of 2026-12-10",
         "Step 3.7 Flash, Step 3 and Step3-VL-10B stay Apache 2.0",
         "Agent-focused tuning: tool use, planning, multi-step reasoning",
       ],
     },
     {
-      plan: "API (StepFun / OpenRouter)",
+      plan: "API (StepFun Open Platform)",
       price: "$1.00 / $2.70",
-      period: "per 1M tokens (Step 5 Preview input / output)",
+      period: "per 1M tokens (Step 5 and Step 5 Preview input / output)",
       features: [
-        "Step 5 Preview: $1.00 input (cache miss), $0.10 cached input, $2.70 output per 1M tokens",
-        "Output tokens include reasoning; API max output 64K tokens within a 1M-token context",
+        "Step 5 and Step 5 Preview: $1.00 input (cache miss), $0.10 cached input, $2.70 output per 1M tokens",
+        "Step 5: text, image and video input, 1M-token context, 64K max output, reasoning effort from low to max",
+        "Output tokens include reasoning",
         "Step 3.7 Flash: $0.20 input, $0.04 cached input, $1.15 output per 1M tokens",
-        "Available on OpenRouter and select hosted providers",
+        "Step 3.5 Flash: $0.10 input, $0.02 cached input, $0.30 output per 1M tokens",
+        "OpenAI-style Chat Completions and Responses APIs plus an Anthropic-style Messages API",
+        "Step 5 Preview is also on OpenRouter and select hosted providers",
+      ],
+    },
+    {
+      plan: "Step Plan (subscription)",
+      price: "$9.99-$59",
+      period: "month",
+      features: [
+        "Flash Plus $9.99 (1,600M credits), Flash Pro $29 (8,000M) or Flash Max $59 (20,000M) a month, since 2026-11-24",
+        "About $1 of model usage per 7M credits; monthly credits do not roll over, and booster packs cost $6.99 or $9.99",
+        "Covers Step 5, Step 5 Preview, Step 3.7 Flash, Step 3.5 Flash and StepAudio 2.5 TTS and ASR",
+        "Step 5 and Step 5 Preview use twice the credits on weekdays 09:00-12:00 and 14:00-18:00 (UTC+8)",
+        "Works in Claude Code, Cursor, OpenClaw and StepFun's own Step Code agent",
       ],
     },
   ],
 
   pros: [
+    "Step 5 (December 2026) costs the same per token as Step 5 Preview, but StepFun says it uses 53% fewer output tokens per task and cuts the weighted average API cost per task by 36%",
     "Step 5 Preview puts a 600B-class open-weight flagship (27B active, up to 1M context) on a single node: StepFun's card documents FP8 serving on 4 B300 GPUs or 8 H200 GPUs with vLLM or SGLang",
     "Step 3.5 Flash at 196B total / 11B active beats DeepSeek V3.2 on several mainstream benchmarks at 3x smaller total parameter count -- an efficient architecture result that suggests StepFun's MoE routing is unusually well-tuned for agentic workloads",
     "Agent-focused tuning explicitly -- tool use, function calling, and multi-step planning are prioritized in training objectives, not just general chat. For teams building agent systems with Chinese open-weight models, Step 3.5 Flash is a stronger starting point than general-purpose DeepSeek or Qwen base models",
@@ -50,6 +67,7 @@ export const stepfun: ToolReview = {
     "Step3-VL-10B multimodal variant provides a small-footprint vision option in the same family -- 10B size is realistic for consumer GPUs and the vision tower is competitive with Qwen3-VL-10B on standard benchmarks",
   ],
   cons: [
+    "Step 5 itself has no published weights, parameter count or model card yet, so for now it is a hosted API model. Its benchmark gains come from StepFun's own launch post",
     "Step 5 Preview is not Apache 2.0. The StepFun Model License 1.0 adds attribution above 100M monthly users or US$20M monthly revenue and a separate commercial licence for device makers and large MaaS providers. The Hugging Face card also shows its benchmark results only as an image",
     "Smaller Western community than DeepSeek or Qwen -- fewer tutorials, quants, and third-party fine-tunes. Production adoption outside China is still early, which means less Stack Overflow coverage when you hit edge cases",
     "PRC content filters apply -- same category of refusals on politically sensitive topics as DeepSeek, Qwen, GLM. Not a dealbreaker for most commercial work but worth flagging",
@@ -57,6 +75,16 @@ export const stepfun: ToolReview = {
     "Release cadence is fast (Step 3 → Step 3.5 in months) but model naming / versioning is confusing -- expect churn in which specific variant is the 'current best' through Q2 2026",
   ],
   knownIssues: [
+    {
+      description: "Step 5 is out on the API (by December 1, 2026). StepFun calls it an upgraded version of its flagship model for agentic work, built from feedback on Step 5 Preview. It costs the same per token as the Preview: $1.00 input, $0.10 cached input and $2.70 output per 1M tokens. It takes text, image and video with a 1M-token context. StepFun says it scores 40 on the Artificial Analysis Intelligence Index, against 29 for the Preview, while using 53% fewer output tokens per task. On Terminal-Bench 4.1 it reports 44.4%, up from 33.8%. The launch post has no date, parameter count or weights. Step Code's December 1 release notes say Step 5 is live there. StepFun also says Step 5 Pro has finished pre-training.",
+      source: "StepFun: Introducing Step 5 (www.stepfun.com/step-5, undated; Firecrawl copy saved); StepFun docs: Step 5 model page and pricing; Step Code desktop release notes v1.0.0 (platform.stepfun.com, 2026-12-01); Hugging Face stepfun-ai model list -- fetched 2026-12-10",
+      date: "2026-12-01",
+    },
+    {
+      description: "Step Plan tiers changed on November 24, 2026, and voice models became paid. Step Plan now has three tiers: Flash Plus at $9.99, Flash Pro at $29 and Flash Max at $59 a month. Flash Max now gives 20,000M credits a month instead of 40,000M, and Flash Mini is no longer sold. Existing subscribers keep their old terms. Since October 15, Step 5 Preview has used twice the credits in weekday peak hours on Step Plan, and Step 5 follows the same rule. StepAudio 3 voice models ended their free period on November 23. The older stepaudio-2.5-realtime model retires on December 24, 2026.",
+      source: "StepFun docs: Step Plan tier change notice, Step Plan overview, Step Plan usage notice (platform.stepfun.com, zh), Pricing and Rate Limits, Model Lifecycle and Deprecations -- fetched 2026-12-10",
+      date: "2026-11-24",
+    },
     {
       description: "VERSION BUMP (2026-09-20): Step 5 Preview released on Hugging Face (FP8 and BF16 repos; NVFP4 added 2026-10-14) as StepFun's flagship for agentic work, with particular strength in finance per the card. Sparse MoE, 600B total / 27B active, up to 1M context. The card's spec table lists text and image input with text output, while its prose and the API docs also list video. Licence: StepFun Model License 1.0, not Apache 2.0. API: $1.00 input, $0.10 cached input, $2.70 output per 1M tokens, 64K max output",
       source: "Hugging Face (stepfun-ai/Step-5-Preview card and LICENSE.txt), StepFun platform docs and pricing",
@@ -85,10 +113,19 @@ export const stepfun: ToolReview = {
   ],
   bestFor: "Teams building agent systems on Chinese open-weight foundations who want something other than DeepSeek or Qwen, especially if agentic tool-use is the primary workload. Also good for Chinese-market products where StepFun's domestic tuning advantages matter. And for anyone looking to add diversity to their open-weight evaluation matrix beyond the top-3 Chinese labs. Step 5 Preview's card singles out finance tasks that combine quantitative reasoning with financial documents.",
   notFor: "English-first creative writing, non-technical users, or workflows that touch politically sensitive topics (PRC content filters apply). Also not the right pick if you need the absolute best Western-community ecosystem -- Llama, Qwen, or DeepSeek will have more third-party tooling.",
-  verdict: "StepFun is the notable Chinese open-weight lab outside the top three (DeepSeek, Alibaba/Qwen, Zhipu/GLM). Step 5 Preview (September 2026) moves it into the 600B-class flagship tier with 27B active parameters, up to 1M context and open weights, priced at $1.00 input / $2.70 output per 1M tokens on StepFun's API. The licence is the catch: it is Apache-2.0-style but adds attribution and commercial-licence conditions at large scale, so teams that need plain Apache 2.0 should look at Step 3.7 Flash. The Hugging Face card publishes benchmarks only as a chart, and Western community adoption is still early. Worth adding to any Chinese open-weight shortlist alongside DeepSeek and Qwen.",
+  verdict: "StepFun is the notable Chinese open-weight lab outside the top three (DeepSeek, Alibaba/Qwen, Zhipu/GLM). Step 5 Preview (September 2026) moves it into the 600B-class flagship tier with 27B active parameters, up to 1M context and open weights, priced at $1.00 input / $2.70 output per 1M tokens on StepFun's API. Step 5 (December 2026) replaced it as the API flagship at the same price. StepFun's own tests show it doing more with fewer tokens, but its weights are not out. The Preview's licence is the catch: it is Apache-2.0-style but adds attribution and commercial-licence conditions at large scale, so teams that need plain Apache 2.0 should look at Step 3.7 Flash. The Hugging Face card publishes benchmarks only as a chart, and Western community adoption is still early. Worth adding to any Chinese open-weight shortlist alongside DeepSeek and Qwen.",
 
-  lastReviewedDate: "2026-10-29",
+  lastReviewedDate: "2026-12-10",
   dataSources: [
+    { name: "StepFun: Introducing Step 5", url: "https://www.stepfun.com/step-5", dateAccessed: "2026-12-10" },
+    { name: "StepFun docs: Step 5", url: "https://platform.stepfun.ai/docs/en/guides/models/step-5", dateAccessed: "2026-12-10" },
+    { name: "StepFun docs: Pricing and Rate Limits (Step 5, Step 5 Preview, Step 3.7 Flash, Step 3.5 Flash, StepAudio 3)", url: "https://platform.stepfun.ai/docs/en/guides/pricing/details", dateAccessed: "2026-12-10" },
+    { name: "StepFun docs: Step Plan overview", url: "https://platform.stepfun.ai/docs/en/step-plan/overview", dateAccessed: "2026-12-10" },
+    { name: "StepFun docs: Step Plan tier change notice (2026-11-24)", url: "https://platform.stepfun.ai/docs/en/announcements/step-plan-tier-adjustment", dateAccessed: "2026-12-10" },
+    { name: "StepFun docs: Model Lifecycle and Deprecations", url: "https://platform.stepfun.ai/docs/en/guides/model-migration", dateAccessed: "2026-12-10" },
+    { name: "StepFun docs (zh): Step Code desktop release notes (v1.0.0, 2026-12-01)", url: "https://platform.stepfun.com/docs/zh/step-code/desktop/release-notes", dateAccessed: "2026-12-10" },
+    { name: "StepFun Open Platform home page", url: "https://platform.stepfun.ai/", dateAccessed: "2026-12-10" },
+    { name: "Hugging Face: stepfun-ai models", url: "https://huggingface.co/stepfun-ai", dateAccessed: "2026-12-10" },
     { name: "Hugging Face: stepfun-ai/Step-5-Preview model card", url: "https://huggingface.co/stepfun-ai/Step-5-Preview", dateAccessed: "2026-10-29" },
     { name: "Hugging Face: Step 5 Preview LICENSE.txt (StepFun Model License 1.0)", url: "https://huggingface.co/stepfun-ai/Step-5-Preview/blob/main/LICENSE.txt", dateAccessed: "2026-10-29" },
     { name: "StepFun docs: Step 5 Preview", url: "https://platform.stepfun.ai/docs/en/guides/models/step-5-preview", dateAccessed: "2026-10-29" },
@@ -97,7 +134,7 @@ export const stepfun: ToolReview = {
     { name: "Hugging Face: stepfun-ai/step3", url: "https://huggingface.co/stepfun-ai/step3", dateAccessed: "2026-04-17" },
     { name: "aibase news: Step 3.5 Flash", url: "https://news.aibase.com/news/25147", dateAccessed: "2026-04-17" },
   ],
-  affiliateUrl: "https://stepfun.ai/research/en/step3",
+  affiliateUrl: "https://platform.stepfun.ai/",
   status: "active",
   systemRequirements: [
     {
@@ -123,6 +160,6 @@ export const stepfun: ToolReview = {
       max: "1× A100 40 GB FP16",
     },
   ],
-  metaTitle: "StepFun Step 5 Preview Review 2026: 600B Open-Weight Agent Model, 1M Context",
-  metaDescription: "StepFun Step 5 Preview review (Sep 2026). 600B MoE with 27B active, up to 1M context, open weights under the StepFun Model License 1.0. API $1.00 / $2.70 per 1M tokens. Step 3.7 Flash stays Apache 2.0.",
+  metaTitle: "StepFun Step 5 Review 2026: API Flagship, Open-Weight Preview",
+  metaDescription: "StepFun Step 5 review: December 2026 agent flagship at $1.00/$2.70 per 1M tokens, 1M context, no weights yet. Step 5 Preview and Step 3.7 Flash are open-weight.",
 };

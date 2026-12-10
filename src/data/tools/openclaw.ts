@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const openclaw: ToolReview = {
   slug: "openclaw",
   name: "OpenClaw",
-  tagline: "**Tencent joined the donors of the OpenClaw Foundation on Dec 6 and has full-time maintainers working on OpenClaw security.** OpenClaw is a free, open-source personal AI agent from the non-profit OpenClaw Foundation that you message through WhatsApp, Telegram, Discord, Slack, Signal or iMessage. It holds your real passwords and keys, so stay on the current release.",
+  tagline: "**Since Dec 9, people who pay for Google AI Ultra can use Gemini 4 models inside OpenClaw on a separate monthly allowance, in a Google pilot that runs to January 9, 2027.** OpenClaw is a free, open-source personal AI agent from the non-profit OpenClaw Foundation that you message through WhatsApp, Telegram, Discord, Slack, Signal or iMessage. It holds your real passwords and keys, so stay on the current release.",
   category: "ai-personal-agents",
   url: "https://openclaw.ai/",
 
@@ -34,6 +34,7 @@ export const openclaw: ToolReview = {
       period: "usage",
       features: [
         "Use Claude, GPT, DeepSeek, or local models",
+        "Google AI Ultra pilot (2026-12-09 to 2027-01-09): personal Ultra subscribers get a separate monthly Gemini allowance in OpenClaw at no extra charge from Google",
         "Costs depend on model and token volume",
         "Typical power user: $20-$100/month in API fees",
       ],
@@ -53,6 +54,11 @@ export const openclaw: ToolReview = {
     "LLM API costs are entirely on you, and an agent that runs on heartbeats can burn through tokens fast if you don't set explicit budgets",
   ],
   knownIssues: [
+    {
+      description: "Google lets AI Ultra subscribers bring their plan to OpenClaw, in a pilot (2026-12-09). Google started a pilot for OpenClaw and six other coding agents, including Amp, OpenCode and Hermes Agent. It runs through January 9, 2027. You connect your plan in OpenClaw's model settings. You then get a separate monthly allowance for Gemini 4 Neon, Carbon and Hydrogen and Gemini 3.5 Flash-Lite, at no extra charge from Google. Only individual subscribers and family plan managers with a personal @gmail.com account qualify. Workspace, business, Pro and Plus accounts do not. The link can only run model requests, not read your Gmail or Drive. OpenClaw v2026.12.7, out the same day, smooths Ultra sign-in and stops useless retries when the allowance runs out.",
+      source: "Google blog (blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/, JSON-LD datePublished 2026-12-09T22:30Z); OpenClaw changelog 2026.12.7 and 2026.12.6 (raw.githubusercontent.com/openclaw/openclaw/main/CHANGELOG/); GitHub releases (v2026.12.7 published 2026-12-09T23:57Z) -- fetched 2026-12-10",
+      date: "2026-12-09",
+    },
     {
       description: "Focus Weeks bring 33 new agent templates and easier Mac setup (2026-12-08, vendor-primary). The OpenClaw Foundation reported on seven Focus Weeks, where maintainers and volunteers polish one area at a time. There are 33 new agent templates on ClawHub. You can now test a template without publishing it or restarting OpenClaw. On a fresh Mac install, you pick your AI and sign in from one screen. Local models got fixes too, so slow llama.cpp downloads can keep going past 30 minutes. Some fixes landed after their Focus Week, so when you get them depends on your release. A Security Focus Week runs December 7 to 13, and an Updates Focus Week starts December 14.",
       source: "OpenClaw blog (openclaw.ai/blog/openclaw-focus-weeks-progress, JSON-LD datePublished 2026-12-08) -- fetched 2026-12-09",
@@ -128,8 +134,13 @@ export const openclaw: ToolReview = {
   notFor: "Non-technical users, anyone running untested versions, anyone exposing instances to the public internet. Hermes Agent remains a reasonable alternative if you want a smaller security surface. Pair OpenClaw with Paperclip if you need multi-agent orchestration.",
   verdict: "OpenClaw was the viral entry that defined the messaging-first personal agent category, and its UX ideas are broadly correct. But the spring 2026 wave of vulnerability disclosures and reports of exposed public instances revealed that the project's rapid growth outran its security engineering. Developer migration to Hermes Agent has been visible on r/LocalLLaMA and Hacker News throughout March and April. UPDATE November 2026: the project did respond. It now sits under an independent non-profit foundation with a paid core team, publishes its own advisory numbers (722 fixed and published since January, 14 confirmed critical, all fixed), completed an outside security audit in September, and ships desktop apps and near-daily releases. That is a materially better posture than the one this verdict was written against, though the sheer advisory count is its own warning: run current releases, keep it off the public internet, and give it only the credentials it needs.",
 
-  lastReviewedDate: "2026-12-09",
+  lastReviewedDate: "2026-12-10",
   dataSources: [
+    { name: "Google blog: Use your Google AI Ultra plan in eligible coding agents (2026-12-09)", url: "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/", dateAccessed: "2026-12-10" },
+    { name: "OpenClaw changelog 2026.12.7 (Google AI Ultra sign-in and allowance fixes)", url: "https://raw.githubusercontent.com/openclaw/openclaw/main/CHANGELOG/2026.12.7.md", dateAccessed: "2026-12-10" },
+    { name: "OpenClaw changelog 2026.12.6 (Google AI Ultra plan model handling)", url: "https://raw.githubusercontent.com/openclaw/openclaw/main/CHANGELOG/2026.12.6.md", dateAccessed: "2026-12-10" },
+    { name: "GitHub API: openclaw/openclaw releases (v2026.12.7, 2026-12-09 UTC)", url: "https://api.github.com/repos/openclaw/openclaw/releases?per_page=6", dateAccessed: "2026-12-10" },
+    { name: "OpenClaw blog index (newest post still 2026-12-08 as of 2026-12-10)", url: "https://openclaw.ai/blog", dateAccessed: "2026-12-10" },
     { name: "OpenClaw blog: Claws Together Strong -- OpenClaw Focus Weeks Progress (2026-12-08)", url: "https://openclaw.ai/blog/openclaw-focus-weeks-progress", dateAccessed: "2026-12-09" },
     { name: "OpenClaw blog index (newest post 2026-12-08 as of 2026-12-09)", url: "https://openclaw.ai/blog", dateAccessed: "2026-12-09" },
     { name: "OpenClaw blog: Tencent deepens its partnership with the OpenClaw Foundation (2026-12-06)", url: "https://openclaw.ai/blog/tencent-openclaw-foundation-partnership", dateAccessed: "2026-12-07" },
@@ -158,5 +169,5 @@ export const openclaw: ToolReview = {
   affiliateUrl: "https://openclaw.ai/",
   status: "active",
   metaTitle: "OpenClaw Review Dec 2026: Postgres, Foundation, Security",
-  metaDescription: "OpenClaw review. Free open-source AI agent run by a non-profit, now with Tencent as a donor. PostgreSQL storage in beta, ShellBench results, security.",
+  metaDescription: "OpenClaw review. Free open-source AI agent from a non-profit. Google AI Ultra plans work in it in a pilot to Jan 9, 2027. Postgres beta, ShellBench, security.",
 };

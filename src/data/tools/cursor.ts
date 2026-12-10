@@ -73,6 +73,11 @@ export const cursor: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Meta's Muse Ember 1.1 joined Grok Build's model list on December 10, 2026. The models and pricing docs say it is free until 4:00 PM PST on December 15, 2026. After that it costs $0.07 per 1M input tokens, $0.002 for cached input and $0.35 per 1M output tokens. Like Muse Wonder, it handles up to 1M tokens in Max Mode at the same rates, with no long-context surcharge. It is not offered with US data residency. The docs page is undated and the Grok Build changelog does not mention the model, so the date here is when we first saw it.",
+      source: "SpaceXSI Docs: Models and pricing (docs.grok.com/build/agents-window/models-and-pricing, reached via cursor.com/docs/models; Muse Ember 1.1 absent at the morning fetch, listed at the afternoon re-check) -- fetched 2026-12-10",
+      date: "2026-12-10",
+    },
+    {
       description: "Cloud agents became multiplayer on 2026-12-07. You mention @Build in Slack, Microsoft Teams, Linear, GitHub or Jira, and teammates can add context or steer the agent in the thread while it works. The agent posts live progress and asks the right person in the thread when it needs permission. These agents run under a team-owned service account, so personal secrets, files and skills are not loaded. The work runs as the teammate who is steering it, with that person's sign-in, pull request credit and billing. Team Followups must be on in Cloud Agents settings. Starting today, the mention is @Build instead of @Cursor, as SpaceXSI announced on 11/30.",
       source: "Cursor changelog (cursor.com/changelog/multiplayer-slack, 'Dec 7, 2026') and SpaceXSI (grok.com/news/cursor-is-now-grok-build, 'Starting December 7, use @Build in place of @Cursor'), fetched 2026-12-07",
       date: "2026-12-07",
@@ -317,8 +322,9 @@ export const cursor: ToolReview = {
   notFor: "Developers happy with their current editor setup who just want basic autocomplete -- Copilot is still less disruptive for that. Also not for anyone who wants Claude or GPT for every task: those cost extra here, so paying Anthropic or OpenAI directly is simpler.",
   verdict: "Cursor is now Grok Build (renamed 2026-11-30). The app works as before, and models from OpenAI, Anthropic and Google are all still available. What has changed is who sells it and what the price covers. New customers buy The X Subscription, which includes only Grok and Composer models. Claude, GPT and Gemini cost extra at API prices. If you like working with Grok and Composer, Premium at $30 is a fair deal and the agent tools are some of the deepest anywhere: cloud agents, shared Projects, live apps, automatic code review and now a terminal on the same system. If you mainly use Claude or GPT, compare the total cost with paying those companies directly or with GitHub Copilot. Also weigh the October security incident, which Cursor explained openly but which reached some stored agent sessions and support data. For developers going all-in on agents, this is still one of the first tools to try. For everyone else, Claude Code plus Copilot is a simpler setup.",
 
-  lastReviewedDate: "2026-12-09",
+  lastReviewedDate: "2026-12-10",
   dataSources: [
+    { name: "SpaceXSI Docs: Models and pricing -- Muse Ember 1.1 free until 2026-12-15 4 PM PST, then $0.07 / $0.35", url: "https://docs.grok.com/build/agents-window/models-and-pricing", dateAccessed: "2026-12-10" },
     { name: "SpaceXSI: Migrate to post-quantum cryptography with Grok Build (2026-12-04; $1,000 credit offer to January 31, 2027)", url: "https://grok.com/news/post-quantum-migration-with-grok-build", dateAccessed: "2026-12-09" },
     { name: "Grok Build changelog (newest build 2.0.13, Dec 5, 2026)", url: "https://grok.com/product/build/changelog", dateAccessed: "2026-12-09" },
     { name: "SpaceXSI Docs: Grok Build Teams vs Enterprise", url: "https://docs.grok.com/build/agents-window/enterprise/teams-vs-enterprise", dateAccessed: "2026-12-09" },
@@ -381,7 +387,7 @@ export const cursor: ToolReview = {
   ],
   affiliateUrl: "https://cursor.com",
   status: "active",
-  poweredBy: "Included on paid plans: Grok 4.7, 4.6 and 4.5 and Composer 2.5. At API list price on Premium and up: Claude Fable 5.2, Opus 5.5, Sonnet 5.5 and Haiku 5.5; GPT-6 Astra, Sol and Luna, GPT-6.1 Sol and Terra, GPT-6.2 Astra and Sol; Gemini 4 Argon, Carbon, Hydrogen and Neon, Gemini 3.8 Flash and 3.1 Pro; Muse Wonder (model list read 2026-12-03). Voice chat runs on Grok Voice",
+  poweredBy: "Included on paid plans: Grok 4.7, 4.6 and 4.5 and Composer 2.5. At API list price on Premium and up: Claude Fable 5.2, Opus 5.5, Sonnet 5.5 and Haiku 5.5; GPT-6 Astra, Sol and Luna, GPT-6.1 Sol and Terra, GPT-6.2 Astra and Sol; Gemini 4 Argon, Carbon, Hydrogen and Neon, Gemini 3.8 Flash and 3.1 Pro; Muse Wonder (model list read 2026-12-03); Meta's Muse Ember 1.1 added by 2026-12-10. Voice chat runs on Grok Voice",
   metaTitle: "Cursor Review 2026: Now Grok Build, OpenAI Models Stay",
   metaDescription: "Cursor is now Grok Build (Nov 30, 2026). OpenAI models stay after a Dec 2 deal with SpaceX. Sold via The X Subscription: Plus $8, Premium $30, Super $100.",
 };

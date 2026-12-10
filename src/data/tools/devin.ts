@@ -41,6 +41,11 @@ export const devin: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Release notes for Dec 8: Devin Review gets simpler. Devin Review no longer creates or posts flag-level findings. Bugs and security findings are always posted to the pull request, and informational findings stay in the Review screen. The settings for those levels are gone. You can now start a review by adding Devin as a GitHub reviewer, with the same checks as typing /devin review. Findings in a GitHub review body now link back and update when you resolve them. On Bitbucket Cloud, Devin can read failed Bitbucket Pipelines logs if its token has the Pipelines: Read scope. A new official Xbox Development plugin helps build and test Xbox and GDK projects. Devin can also look at images that MCP tools return.",
+      source: "Devin release notes (docs.devin.ai/release-notes/2026, heading 'December 8, 2026') -- fetched 2026-12-10",
+      date: "2026-12-08",
+    },
+    {
       description: "SWE-2.1 stays free on paid plans after 12/8, and it now has a list price. Cognition's model docs say SWE-2.1 is free with no end date in Devin Desktop and the CLI on Pro, Max and Teams. The 12/8 end date applies only to trial plans. From 12/9, trial users pay $0.50 per 1M input tokens and $2.50 per 1M output tokens until January 30, 2027. After that the list price is $2.00 and $10.00. Enterprise plans billed in ACUs follow the same prices. SWE-2.1 Ultrafast is not part of the offer and costs $5 and $25. In Devin Cloud, SWE-2.1 is a preview through January 4, 2027. SWE-2 Flash is also free with no end date on Pro, Max and Teams, and costs $0.10 and $0.50 on the Free and trial plans.",
       source: "Devin docs: AI Models (docs.devin.ai/desktop/models, Self-serve and Enterprise (ACUs) pricing notes) -- fetched 2026-12-09; Cognition's launch post (cognition.com/blog/swe-2-1) still reads 'Free through 12/8 on Desktop and CLI'",
       date: "2026-12-08",
@@ -250,8 +255,9 @@ export const devin: ToolReview = {
   notFor: "Developers who want fast inline suggestions while coding -- Grok Build (the former Cursor) or Copilot are better for that. Also not ready for unsupervised work on critical production systems.",
   verdict: "Devin is the most ambitious AI coding tool available, and at $20/mo it's finally priced for experimentation. When it works, it's like having a junior developer who never sleeps. When it doesn't, it's like watching that junior dev spend three hours on something you could've done in twenty minutes. The key is task selection -- give it clear, bounded work and it impresses. Give it vague requirements and you'll burn credits watching it spin. It's a glimpse of the future, but today it's a supplemental tool, not a replacement for an IDE-integrated copilot.",
 
-  lastReviewedDate: "2026-12-09",
+  lastReviewedDate: "2026-12-10",
   dataSources: [
+    { name: "Devin release notes 2026 (December 8 entry)", url: "https://docs.devin.ai/release-notes/2026", dateAccessed: "2026-12-10" },
     { name: "Devin docs: AI Models (SWE-2.1 free with no end date on Pro, Max and Teams; trial and ACU pricing; list $2 / $10)", url: "https://docs.devin.ai/desktop/models", dateAccessed: "2026-12-09" },
     { name: "Devin release notes 2026 (December 7 entry)", url: "https://docs.devin.ai/release-notes/2026", dateAccessed: "2026-12-09" },
     { name: "Devin blog: Systems engineering at a new pace with OpenMBEE, NASA JPL and Devin (2026-12-08)", url: "https://devin.ai/blog/opensysml", dateAccessed: "2026-12-09" },

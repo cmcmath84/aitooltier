@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const midjourney: ToolReview = {
   slug: "midjourney",
   name: "Midjourney",
-  tagline: "**Midjourney says its V9 image model is getting its finishing touches and asked users to rate test images on Dec 4.** Niji 8, a new anime model, launched on Nov 24. Midjourney is a paid AI image generator known for artistic quality, with plans from $10 to $120 a month. The default model is still V8.2.",
+  tagline: "**Midjourney released V9 on December 9 and made it the default model for everyone.** V9 follows prompts up to four times longer than V8.2, renders longer text and simple diagrams, and adds a Thinking mode and a new 4K upscaler. Midjourney is a paid AI image generator known for artistic quality, with plans from $10 to $120 a month. Niji 8, its anime model, launched on Nov 24.",
   category: "ai-image-generators",
   url: "https://midjourney.com",
 
@@ -44,6 +44,7 @@ export const midjourney: ToolReview = {
   ],
 
   pros: [
+    "V9 (Dec 9, 2026) reads much longer prompts, renders longer text and simple diagrams, and adds a Thinking mode and a 4K upscaler at no change in plan price",
     "Best-in-class image quality, especially for artistic and photorealistic styles",
     "Huge active community for prompt inspiration",
     "Consistent improvements with each version update",
@@ -51,13 +52,24 @@ export const midjourney: ToolReview = {
     "The V8.2 edit model (Aug 2026) finally gives Midjourney instruction-based editing, four-image references, inpainting and outpainting inside its own UI, closing the gap with Nano Banana and FLUX for edits",
   ],
   cons: [
+    "On V9 an HD image uses 2 minutes of fast GPU time (1.3 on V8.2) and a 4K upscale uses 2.5, so fast hours go further on older models",
     "No free tier -- you have to pay to try it",
-    "Tools are spread across midjourney.com, the alpha website and Discord, and new features often reach the alpha site first",
+    "Tools are spread across midjourney.com, legacy.midjourney.com, the alpha website and Discord, and new features often reach the alpha site first",
     "No API access for developers on lower plans",
   ],
   knownIssues: [
     {
-      description: "V9 is coming but has not launched. On December 4 Midjourney wrote that it is putting the finishing touches on its V9 image model and asked users to rate pairs of test images at midjourney.com/rank-v9. This is the first V9 rating party, called Round 0. Midjourney says the test images are not representative of the model it will release soon. No release date or price was given. Until V9 ships, V8.2 stays the default model.",
+      description: "V9 costs more GPU time for big images, and edits still run on the older model. Midjourney's docs list an HD image at 2 minutes of fast GPU time on V9, up from 1.3 minutes on V8.2, and a 4K upscale at 2.5 minutes. Fast time is what each plan rations, so heavy HD users will run out sooner. Editing a V9 image uses the V8.2 edit model, so the edited result is a V8.2 image. Midjourney says that edit model was improved with the V9 release and keeps faces and characters more consistent. V9 does not support Niji, Turbo mode or the quality parameter.",
+      source: "Midjourney docs: Version page, feature compatibility chart (docs.midjourney.com/hc/en-us/articles/32199405667853-Version, read 2026-12-10)",
+      date: "2026-12-09",
+    },
+    {
+      description: "V9 is out and is now the default model. Midjourney moved every user to V9 on December 9, together with a redesigned website. Midjourney says V9 handles prompts up to four times longer than V8.2, writes longer passages of text more reliably, and can draw simple diagrams. A new Thinking mode (--thinking, or a switch in the Image menu) puts more effort into hard prompts. A new 4K upscaler replaces the old Subtle and Creative upscalers and takes SD and HD images to 4096px. V9 also adds --tile x and --tile y for patterns that repeat in one direction. The website now shows a live preview in the prompt bar as you type, and shared folders and workspaces let friends work together. Midjourney says old personalization codes, style reference codes and moodboards should work with V9. You can switch back to V8.2 or to the old site at legacy.midjourney.com. Plan prices did not change.",
+      source: "Midjourney updates: Version 9 (midjourney.com/updates/version-9, 'December 09, 2026 3:26 PM'); Midjourney docs Version page ('V9 released as the default version on December 9, 2026'); Comparing Midjourney Plans (prices unchanged) -- all read 2026-12-10",
+      date: "2026-12-09",
+    },
+    {
+      description: "[V9 shipped on December 9; see the entries above.] On December 4 Midjourney wrote that it is putting the finishing touches on its V9 image model and asked users to rate pairs of test images at midjourney.com/rank-v9. This is the first V9 rating party, called Round 0. Midjourney says the test images are not representative of the model it will release soon. No release date or price was given. Until V9 ships, V8.2 stays the default model.",
       source: "Midjourney updates: V9 Rating Party! (Round 0) (midjourney.com/updates/v9-rating-party-round-0, December 04, 2026)",
       date: "2026-12-04",
     },
@@ -124,15 +136,17 @@ export const midjourney: ToolReview = {
   ],
   bestFor: "Artists, designers, and content creators who need the highest quality AI-generated images.",
   notFor: "Anyone who wants to try before paying, or developers who need API access on a budget.",
-  verdict: "Midjourney is still the gold standard for AI image quality. The output is consistently stunning. It now works on the web as well as Discord, but the lack of a free tier means you can't test it before committing. If image quality is your top priority, it's worth the price. If you want something simpler, look at DALL-E or Leonardo AI.",
+  verdict: "Midjourney is still the gold standard for AI image quality, and V9 (December 2026) closes its old gaps in long prompts and readable text. The output is consistently stunning. It works on the web as well as Discord, but the lack of a free tier means you cannot test it before committing. If image quality is your top priority, it is worth the price. If you want something simpler, look at DALL-E or Leonardo AI.",
 
-  lastReviewedDate: "2026-12-07",
+  lastReviewedDate: "2026-12-10",
   dataSources: [
+    { name: "Midjourney updates: Version 9 (2026-12-09) -- V9 default, Thinking mode, 4K upscaler, website refresh", url: "https://www.midjourney.com/updates/version-9", dateAccessed: "2026-12-10" },
+    { name: "Midjourney docs: Version page (V9 default since 2026-12-09, feature and GPU-cost chart)", url: "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version", dateAccessed: "2026-12-10" },
     { name: "Midjourney updates: V9 Rating Party! (Round 0) (2026-12-04)", url: "https://www.midjourney.com/updates/v9-rating-party-round-0", dateAccessed: "2026-12-07" },
     { name: "Midjourney updates: Niji 8 (2026-11-24)", url: "https://www.midjourney.com/updates/niji-8", dateAccessed: "2026-12-03" },
     { name: "niji journey blog: Welcome to Niji 8 (2026-11-24)", url: "https://nijijourney.com/blog/niji-8", dateAccessed: "2026-12-03" },
     { name: "Midjourney updates: Better style references and moodboards for edit (2026-11-17)", url: "https://www.midjourney.com/updates/better-style-references-and-moodboards-for-edit", dateAccessed: "2026-12-03" },
-    { name: "Midjourney updates index", url: "https://www.midjourney.com/updates", dateAccessed: "2026-12-03" },
+    { name: "Midjourney updates index", url: "https://www.midjourney.com/updates", dateAccessed: "2026-12-10" },
     { name: "Midjourney: Alpha Changelog 10/7/26 -- Thinking mode, shared folders", url: "https://www.midjourney.com/updates/alpha-changelog-10-7-26", dateAccessed: "2026-12-03" },
     { name: "Midjourney: Testing Thinking Mode (2026-10-08)", url: "https://www.midjourney.com/updates/testing-thinking-mode", dateAccessed: "2026-12-03" },
     { name: "Midjourney updates: Edit Model for V8 (2026-08-27) -- instruction edits, 4 image references, inpainting and outpainting", url: "https://www.midjourney.com/updates/edit-model-for-v8", dateAccessed: "2026-12-03" },
@@ -140,13 +154,12 @@ export const midjourney: ToolReview = {
     { name: "Midjourney updates: Version 8.2 (2026-07-24, new default model)", url: "https://www.midjourney.com/updates/version-8-2", dateAccessed: "2026-12-03" },
     { name: "Midjourney updates: Midjourney's First Acquisition (Co-Star, 2026-07-23)", url: "https://www.midjourney.com/updates/midjourneys-first-acquisition", dateAccessed: "2026-12-03" },
     { name: "The Art Newspaper: Midjourney demands Hollywood AI secrets (2026-07-09)", url: "https://www.theartnewspaper.com/2026/07/09/midjourney-demands-hollywood-AI-secrets", dateAccessed: "2026-07-18" },
-    { name: "Midjourney docs: Version page", url: "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version", dateAccessed: "2026-12-03" },
-    { name: "Midjourney docs: Comparing Midjourney Plans", url: "https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans", dateAccessed: "2026-12-03" },
+    { name: "Midjourney docs: Comparing Midjourney Plans", url: "https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans", dateAccessed: "2026-12-10" },
     { name: "Reddit r/midjourney", dateAccessed: "2026-04-21" },
   ],
   affiliateUrl: "https://midjourney.com",
   status: "active",
 
-  metaTitle: "Midjourney Review Dec 2026: V9 Coming, Niji 8, V8.2",
-  metaDescription: "Midjourney review. V9 image model in final testing (Dec 4 rating party). Niji 8 anime model launched Nov 24. V8.2 is the default. Plans $10 to $120 a month.",
+  metaTitle: "Midjourney Review Dec 2026: V9 Released, Niji 8",
+  metaDescription: "Midjourney review. V9 became the default model on Dec 9 with Thinking mode, a 4K upscaler and longer prompts. Niji 8 for anime. Plans $10 to $120 a month.",
 };

@@ -62,6 +62,16 @@ export const chatgpt: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "ChatGPT can now warn, end chats and pause accounts over violence (December 9, 2026). OpenAI is rolling out new steps for conversations that show a persistent and worrying interest in violence. First, an in-chat warning. Next, ChatGPT may end the conversation, explain why and suggest a crisis service. The user can no longer open that chat. If the pattern continues across chats, OpenAI may pause the account for 24 hours. Parents with linked teen accounts may get a safety notice. OpenAI says talking about violence, for example in the news, is not by itself a reason to end a chat. It built these steps with Moonshot, a violence-prevention group. That group is not Moonshot AI, the maker of Kimi. OpenAI plans its first Community Safety Report in early 2027.",
+      source: "OpenAI: 'OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm' (openai.com/index/violence-interventions-in-chatgpt/, publicationDateText 'December 9, 2026') -- fetched 2026-12-10",
+      date: "2026-12-09",
+    },
+    {
+      description: "Lab results and appointment booking in ChatGPT (December 9, 2026). In the US, Health in ChatGPT can now connect lab results from Labcorp and Quest Diagnostics, so you can see how results changed over time or prepare questions for a doctor. ChatGPT can also find open doctor appointments through Zocdoc and lab appointments through Labcorp and Quest. You follow a link to book on their sites. The release notes say this is rolling out to Free, Go, Plus and Pro users in the US.",
+      source: "ChatGPT release notes, 'December 9, 2026' (help.openai.com/en/articles/6825453-chatgpt-release-notes) -- fetched 2026-12-10",
+      date: "2026-12-09",
+    },
+    {
       description: "Email your dot, and a Real Estate Agent plugin (December 8, 2026). A dot can now have its own email address. You can forward it a thread or attachment, or CC it, and tell it what to do. It can email you back with updates. You do not need to connect your inbox, and a dot only acts on email from you. It is rolling out worldwide on Pro and Business. On Enterprise it is off by default during the preview, and admins can turn it on. OpenAI's help center says it is coming soon to Plus. The same day OpenAI added a Real Estate Agent plugin for listing materials, property comparisons, deal deadlines and client follow-ups. It runs on web and desktop for Plus, Pro, and Business Standard and Premium.",
       source: "ChatGPT release notes 'December 8, 2026' (help.openai.com/en/articles/6825453-chatgpt-release-notes); OpenAI Help Center 'Set up and use your dot's email' (help.openai.com/articles/20001732) -- fetched 2026-12-09",
       date: "2026-12-08",
@@ -400,8 +410,10 @@ export const chatgpt: ToolReview = {
   notFor: "Power users who need the absolute best writing quality (Claude) or total privacy (local Llama). Also not for anyone opposed to OpenAI's data practices.",
   verdict: "ChatGPT is the Toyota Camry of AI chatbots. It's not the flashiest or the absolute best at any one thing, but it does everything well, it's reliable, and the ecosystem around it is massive. The free plan is hard to beat, with unlimited text chats. Plus at $20 got much better at the end of 2026: it now has GPT-6.2 in Work and Codex, shared pages in Space, and a dot that can keep working while you are away. Developers get a cheaper top model too, since GPT-6.2 Astra costs 20% less than GPT-6 Astra. Two things to plan for. Custom GPTs and the older voice modes retire on December 11, 2026. And the newest models reach Work and Codex before regular Chat, so the two can feel different. For most people, this is still the only AI chatbot they need.",
 
-  lastReviewedDate: "2026-12-09",
+  lastReviewedDate: "2026-12-10",
   dataSources: [
+    { name: "OpenAI: earlier interventions to help prevent violence-related harm, with Moonshot (2026-12-09)", url: "https://openai.com/index/violence-interventions-in-chatgpt/", dateAccessed: "2026-12-10" },
+    { name: "ChatGPT release notes (December 9, 2026: lab results and appointments in Health)", url: "https://help.openai.com/en/articles/6825453-chatgpt-release-notes", dateAccessed: "2026-12-10" },
     { name: "ChatGPT release notes: December 8, 2026 (dot email, Real Estate Agent) and November 23, 2026 (GPT-6.2 in Chat)", url: "https://help.openai.com/en/articles/6825453-chatgpt-release-notes", dateAccessed: "2026-12-09" },
     { name: "OpenAI Help Center: Set up and use your dot's email", url: "https://help.openai.com/articles/20001732", dateAccessed: "2026-12-09" },
     { name: "OpenAI Deployment Safety Hub: GPT-6.2 in ChatGPT System Card", url: "https://deploymentsafety.openai.com/gpt-6-2-chatgpt", dateAccessed: "2026-12-09" },

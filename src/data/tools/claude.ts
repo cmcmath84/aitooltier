@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const claude: ToolReview = {
   slug: "claude",
   name: "Claude (Anthropic)",
-  tagline: "**Dec 8: Claude Tag, which lets a team hand Claude work by tagging it in Slack, is generally available after a beta that began in June.** **Nov 30: the redesigned Claude projects reached Team and Enterprise plans in beta, so one conversation can run many threads of work at once. Nov 23: Claude Ship launched in beta to review, fix and approve GitHub pull requests.** The top model is Claude Fable 5.2 ($8 / $40 per 1M tokens, launched Nov 9), but Anthropic suggests starting with Claude Opus 5.5 ($4 / $20) for most work.",
+  tagline: "**Dec 9: Explore, a page where Team and Enterprise coworkers find and reuse each other's Claude artifacts, opened in beta, and Security Center became generally available on Enterprise.** **Dec 8: Claude Tag, which lets a team hand Claude work by tagging it in Slack, is generally available.** The top model is Claude Fable 5.2 ($8 / $40 per 1M tokens, launched Nov 9), but Anthropic suggests starting with Claude Opus 5.5 ($4 / $20) for most work.",
   category: "ai-llms",
   url: "https://claude.ai",
 
@@ -112,6 +112,16 @@ export const claude: ToolReview = {
     "Can be overly cautious and refuse requests that are perfectly fine",
   ],
   knownIssues: [
+    {
+      description: "Claude changes from December 9, 2026. Explore is a new page, in beta on web and desktop, where coworkers find artifacts others shared, such as dashboards and calculators. You can use one as is or make your own private copy. It is on by default for Team plans and off on Enterprise until an owner turns it on. A public Explore page also exists, but not in the EU or UK. Security Center is now generally available on Enterprise. It shows each chat, Cowork and Claude Code security setting with a recommended value. Unified Claude now works with customer-managed encryption keys. From December 9, Microsoft 365 write tools that were off by default turn on gradually with Always ask, for Team and Enterprise organizations that added the connector before November 9. Blocked tools stay blocked.",
+      source: "Claude changelog (claude.com/changelog): 'Explore is now in beta', 'Security Center is now generally available', 'Unified Claude now works with your own encryption keys', 'Microsoft 365 connector write tools turning on by default' (all Dec 9, 2026; RSS pubDate Wed, 09 Dec 2026) -- fetched 2026-12-10",
+      date: "2026-12-09",
+    },
+    {
+      description: "Developer and admin updates from December 9, 2026. Async tools are generally available on the Messages API. Your app can tell Claude a tool is still running and send the result later, so Claude keeps working while it waits. They need Claude Opus 4.8 or a newer model and are in public beta on Claude Managed Agents. Custom tools on Managed Agents can now use an auto permission policy, in beta. The server allows calls it judges safe, denies risky ones and asks when unsure. In beta, admins can now read and replace the IP allowlist and approve or deny connector requests through the Admin API. The Compliance API can also show Microsoft Purview sensitivity labels on uploaded files. Separately, Google said on December 9 that business admins can add Claude Opus 5.5 and Claude Sonnet 5.5 to its Gemini agent.",
+      source: "Claude changelog: 'Async tools let Claude keep working while tools run', 'Auto mode for custom tools', 'IP Allowlist API is now available in beta', 'Manage connector requests through the APIs', 'Compliance API now shows Microsoft Purview sensitivity labels in beta' (all Dec 9, 2026); Claude Platform release notes 'December 9, 2026'; Google blog 'Bringing the Gemini agent to businesses everywhere' (2026-12-09) -- fetched 2026-12-10",
+      date: "2026-12-09",
+    },
     {
       description: "Other Claude changes from December 7 and 8, 2026. Intuit QuickBooks is now a Claude plugin on all plans in the US, on web and desktop. It can categorize transactions, match them to invoices and bills, reconcile accounts and pull profit and loss or cash flow reports. You decide when it must ask before changing QuickBooks. Enterprise plans now get one Plugins page for skills, connectors and plugins, replacing Customize in the sidebar. Centralized Management is out of beta, so a parent organization can create Admin API keys that work across all its Claude organizations. Anthropic also opened a beta of workload authorization grants for Claude Managed Agents, which let an agent sign in to an OAuth-protected MCP server as itself, with no stored secret. Anthropic is publishing that as an open standard.",
       source: "Claude changelog: 'Intuit QuickBooks in Claude is now available' (Dec 8, 2026) and 'The Plugins page is now available on Enterprise plans' (Dec 7, 2026); Claude Platform release notes 'December 8, 2026'; Claude blog 'Workload Authorization Grant: an open standard for secure agent access' (JSON-LD 2026-12-08) -- fetched 2026-12-09",
@@ -507,8 +517,17 @@ export const claude: ToolReview = {
   notFor: "People who want an all-in-one platform with image generation, plugins, and browsing built in. ChatGPT's ecosystem is bigger.",
   verdict: "Claude is the LLM you pick when quality matters more than features, and the Claude 5.5 family (Opus 5.5 on 2026-09-22, Sonnet 5.5 on 2026-09-28) is the strongest version of that argument yet. Opus 5.5 does Fable 5.1-level work at $4/$20 with $0.20 cache reads -- 40% cheaper than Opus 5 on typical workloads by Anthropic's measurement -- and leads its own table on Terminal-Bench 4.0, FrontierCode, CursorBench and GDPval-AA, though Anthropic is unusually candid that the real-world gap to Fable 5.1 is narrower than the numbers. Sonnet 5.5 is the bigger practical shift for most people: the $2/$10 model now posts 70.6% on Terminal-Bench 4.0 where Sonnet 5 managed 10.3%, and it does it with fewer tokens and faster. The catch is the safeguard regime that now reaches down to Opus and, for cyber, to Sonnet: most security work is re-routed to older models unless you are verified, and thinking cannot be disabled on Opus 5.5. Fable 5.2 (2026-11-09) is now the top model at $8/$40 for the hardest long-horizon work -- 20% cheaper than Fable 5.1, up to 30% faster, with about 55% fewer safeguard blocks -- and Anthropic itself still recommends starting with Opus 5.5 for most coding and knowledge tasks and moving up to Fable only when the work needs it; for everything else the 5.5 pair is the better buy. Scores held at 8.5 pending third-party verification of the vendor table.",
 
-  lastReviewedDate: "2026-12-09",
+  lastReviewedDate: "2026-12-10",
   dataSources: [
+    { name: "Claude changelog: Explore is now in beta (2026-12-09)", url: "https://claude.com/changelog/explore-is-now-in-beta", dateAccessed: "2026-12-10" },
+    { name: "Claude changelog: Security Center is now generally available (2026-12-09)", url: "https://claude.com/changelog/security-center-is-generally-available", dateAccessed: "2026-12-10" },
+    { name: "Claude changelog: Unified Claude now works with your own encryption keys (2026-12-09)", url: "https://claude.com/changelog/unified-claude-works-with-cmek", dateAccessed: "2026-12-10" },
+    { name: "Claude changelog: Microsoft 365 connector write tools turning on by default (2026-12-09)", url: "https://claude.com/changelog/microsoft-365-write-tools-turning-on", dateAccessed: "2026-12-10" },
+    { name: "Claude changelog: Async tools let Claude keep working while tools run (2026-12-09)", url: "https://claude.com/changelog/async-tools-keep-claude-working", dateAccessed: "2026-12-10" },
+    { name: "Claude changelog: Auto mode for custom tools (2026-12-09)", url: "https://claude.com/changelog/auto-mode-for-custom-tools", dateAccessed: "2026-12-10" },
+    { name: "Claude changelog: IP Allowlist API is now available in beta (2026-12-09)", url: "https://claude.com/changelog/ip-allowlist-api-beta", dateAccessed: "2026-12-10" },
+    { name: "Claude changelog: Manage connector requests through the APIs (2026-12-09)", url: "https://claude.com/changelog/admins-can-now-audit-connectors", dateAccessed: "2026-12-10" },
+    { name: "Claude Platform release notes (December 9, 2026)", url: "https://platform.claude.com/docs/en/release-notes/overview", dateAccessed: "2026-12-10" },
     { name: "Claude blog: Claude Tag is now generally available in Slack (2026-12-08)", url: "https://claude.com/resources/articles/claude-tag-generally-available-in-slack", dateAccessed: "2026-12-09" },
     { name: "Claude changelog: Claude Tag read-only GitHub access (2026-12-07)", url: "https://claude.com/changelog/claude-tag-read-only-github-access", dateAccessed: "2026-12-09" },
     { name: "Claude changelog: Usage Policy and cyber safeguards for cryptanalysis (2026-12-08)", url: "https://claude.com/changelog/cyber-safeguards-cryptanalysis", dateAccessed: "2026-12-09" },
@@ -660,5 +679,5 @@ export const claude: ToolReview = {
     quirks: "More willing than most models to refuse edgy or ambiguous requests, pushes back on premises it disagrees with, and will flag when you are probably asking the wrong question instead of just answering the one you typed.",
   },
   metaTitle: "Claude Review 2026: Fable 5.2, Opus 5.5, Projects and Ship",
-  metaDescription: "Claude review. Fable 5.2 ($8/$40) is the top model and Opus 5.5 ($4/$20) fits most work. New: projects on Team and Enterprise, Claude Ship, Apple Watch.",
+  metaDescription: "Claude review. Fable 5.2 ($8/$40) is the top model and Opus 5.5 ($4/$20) fits most work. New: Explore for shared artifacts, Security Center GA, Claude Tag GA.",
 };

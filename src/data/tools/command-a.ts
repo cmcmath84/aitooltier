@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const commandA: ToolReview = {
   slug: "command-a",
   name: "Cohere Command A",
-  tagline: "Cohere's enterprise-multilingual Command A family. Command A+ (2026-05-20) is the Apache 2.0 successor: a 218B total / 25B active MoE covering 48 languages, with vision input, reasoning and translation in one model that runs on 2x H100 (or 1x B200), priced at $2.50 / $10 per 1M tokens on Cohere's API. The original 111B Command A (256K context, 23 languages) keeps CC-BY-NC 4.0 weights, so commercial self-hosting of that model requires a Cohere enterprise contract",
+  tagline: "**Cohere's pricing page lists Command A+ as free with an API key, but its docs cap newer Command models at 1,000 API calls a month until you talk to sales.** Command A+ (2026-05-20) is an Apache 2.0, 218B total / 25B active MoE covering 48 languages, with vision, reasoning and translation in one model that runs on 2x H100. The original 111B Command A keeps CC-BY-NC 4.0 weights.",
   category: "ai-local-models",
   url: "https://docs.cohere.com/docs/models",
 
@@ -39,23 +39,24 @@ export const commandA: ToolReview = {
     },
     {
       plan: "Cohere API (Command A+)",
-      price: "$2.50 / $10.00",
-      period: "per 1M input / output tokens",
+      price: "$0 / Free",
+      period: "with an API key, rate-limited",
       features: [
         "Model ID command-a-plus-05-2026",
-        "Vision input, reasoning, translation and tool use in one model",
+        "Cohere's pricing page shows $0 / Free for the API key and for the model download",
+        "Docs: 20 requests a minute; trial keys, and production keys on newer models, get 1,000 API calls a month",
+        "Production use: contact Cohere sales",
         "128K input, 64K output context",
-        "Private deployment options for enterprise customers",
       ],
     },
     {
       plan: "Cohere API (Command A and 2025 variants)",
-      price: "Usage-based",
-      period: "per 1M tokens",
+      price: "Not listed",
       features: [
-        "Full commercial deployment via Cohere's hosted API",
+        "Command A, Command A Reasoning and Command A Vision are still Live in Cohere's docs",
+        "cohere.com/pricing shows no per-token price for them",
+        "Production keys get 500 requests a minute on Command A; Reasoning and Vision need a sales contact",
         "Enterprise SLAs, data residency, private deployments available",
-        "Command A Reasoning and Command A Vision (2025) still listed as Live",
       ],
     },
     {
@@ -84,13 +85,23 @@ export const commandA: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Price correction: Cohere lists Command A+ as free, not $2.50 / $10 (checked 2026-12-10). Cohere's pricing table shows Command A+ at '$0 / Free' for an API key and '$0 / Free' for the model download. Earlier versions of this page said $2.50 input and $10 output per 1M tokens, but the live table does not show that price. The catch is usage limits. Cohere's docs allow 20 requests a minute on Command A+. They also say trial keys, and production keys on newer Command models, are limited to 1,000 API calls a month. For production use, Cohere says to contact sales. You can also self-host the Apache 2.0 weights. The original Command A no longer appears in the pricing table.",
+      source: "cohere.com/pricing (Generative models tab, rendered via Firecrawl) + docs.cohere.com/docs/rate-limits + docs.cohere.com/docs/models -- fetched 2026-12-10",
+      date: "2026-12-10",
+    },
+    {
       description: "LICENSE SCOPE (checked 2026-10-29): the original command-a-03-2025 is still Live in Cohere's docs with 256K context, and its Hugging Face weights remain CC-BY-NC 4.0. Command A Reasoning and Command A Vision are also still listed as Live, but Command A+ now covers vision and reasoning in one model. Earlier versions of this page framed CC-BY-NC as covering the whole family.",
       source: "docs.cohere.com/docs/models + huggingface.co/CohereLabs/command-a-03-2025 (license cc-by-nc-4.0), fetched 2026-10-29",
       date: "2026-10-29",
     },
     {
-      description: "COMMAND A+ RELEASED UNDER APACHE 2.0 (2026-05-20, Cohere changelog): Cohere released 'Command A+, the last model in the Command A family of models, combining support for vision inputs, reasoning capabilities, translation capabilities, and agentic tasks all within the same model.' It is Cohere's first mixture-of-experts model, 25B active / 218B total parameters (128 experts, 8 active per token), with 48 languages, 128K input and 64K output context, and it deploys on '1 x B200 or 2 x H100s'. License: Apache 2.0, with bf16, fp8 and w4a4 weights on Hugging Face (CohereLabs). Cohere's pricing page lists it at $2.50 input and $10.00 output per 1M tokens. Model ID: command-a-plus-05-2026.",
-      source: "Cohere changelog (docs.cohere.com/changelog, May 20, 2026) + cohere.com/pricing + huggingface.co/CohereLabs command-a-plus model card, fetched 2026-10-29",
+      description: "Newer Cohere open models use the North name (2026-06-09 and 2026-09-09). Cohere calls Command A+ 'the last model in the Command A family', and no Command model has shipped since. North Mini Code (2026-06-09) is a 30B total, 3B active coding model under Apache 2.0. North Small Translate (2026-09-09) uses the same 218B total, 25B active size as Command A+, but it is built for translation, and its weights are CC BY-NC 4.0, so non-commercial only. Cohere's changelog entries from 2026-10-29 to 2026-12-10 cover Model Vault, Embed 5, Rerank 5 and Transcribe 2, not Command.",
+      source: "Cohere changelog (docs.cohere.com/changelog: June 9, September 9, November 3, November 4 and December 7, 2026 entries) + docs.cohere.com/docs/models -- fetched 2026-12-10",
+      date: "2026-09-09",
+    },
+    {
+      description: "COMMAND A+ RELEASED UNDER APACHE 2.0 (2026-05-20, Cohere changelog): Cohere released 'Command A+, the last model in the Command A family of models, combining support for vision inputs, reasoning capabilities, translation capabilities, and agentic tasks all within the same model.' It is Cohere's first mixture-of-experts model, 25B active / 218B total parameters (128 experts, 8 active per token), with 48 languages, 128K input and 64K output context, and it deploys on '1 x B200 or 2 x H100s'. License: Apache 2.0, with bf16, fp8 and w4a4 weights on Hugging Face (CohereLabs). Model ID: command-a-plus-05-2026. For the current API price, see the 2026-12-10 entry.",
+      source: "Cohere changelog (docs.cohere.com/changelog, May 20, 2026) + huggingface.co/CohereLabs command-a-plus model card, fetched 2026-10-29",
       date: "2026-05-20",
     },
     {
@@ -106,12 +117,15 @@ export const commandA: ToolReview = {
   ],
   bestFor: "Mid-size to large enterprises needing a multilingual open-weight model with low-ish infrastructure requirements (2x H100 for full model). Especially good for retrieval-augmented generation over internal document stores, multi-language customer support, and workflows touching Asian / Middle Eastern / African languages where Command A's coverage materially beats Llama or Mistral. Also a strong pick for teams already in Cohere's enterprise ecosystem. Pick Command A+ if you need Apache 2.0 weights for commercial self-hosting or 48-language coverage.",
   notFor: "Teams that require Apache-2.0 / MIT licensing should skip the original Command A and use Command A+ or other permissive models (Qwen, GLM, Granite, gpt-oss, or Arcee Trinity under OpenMDW-1.1). Also not the right pick for consumer chat or for peak-benchmark chasing; Command A optimizes for enterprise fit, not leaderboard position.",
-  verdict: "Cohere Command A is the most credible enterprise-multilingual open-weight family in 2026, and Command A+ (2026-05-20) fixed its biggest weakness. The original 111B model covers 23 languages and deploys on 2x H100, but its weights are CC-BY-NC 4.0, so commercial self-hosting needs a Cohere enterprise contract. Command A+ is Apache 2.0, covers 48 languages, folds vision and reasoning into one 218B-total / 25B-active MoE that still fits on 2x H100, and costs $2.50 / $10 per 1M tokens on Cohere's API. For new deployments, start with Command A+; the original remains the choice only if you need its 256K context.",
+  verdict: "Cohere Command A is the most credible enterprise-multilingual open-weight family in 2026, and Command A+ (2026-05-20) fixed its biggest weakness. The original 111B model covers 23 languages and deploys on 2x H100, but its weights are CC-BY-NC 4.0, so commercial self-hosting needs a Cohere enterprise contract. Command A+ is Apache 2.0, covers 48 languages, folds vision and reasoning into one 218B-total / 25B-active MoE that still fits on 2x H100, and is listed as free with a rate-limited API key; production API use goes through Cohere sales. For new deployments, start with Command A+; the original remains the choice only if you need its 256K context.",
 
-  lastReviewedDate: "2026-10-29",
+  lastReviewedDate: "2026-12-10",
   dataSources: [
-    { name: "Cohere changelog: Announcing Command A+ (May 20, 2026)", url: "https://docs.cohere.com/changelog", dateAccessed: "2026-10-29" },
-    { name: "Cohere pricing: Command A+ $2.50 / $10.00 per 1M tokens", url: "https://cohere.com/pricing", dateAccessed: "2026-10-29" },
+    { name: "Cohere changelog: Command A+ (May 20, 2026), North models, and entries through Dec 7, 2026", url: "https://docs.cohere.com/changelog", dateAccessed: "2026-12-10" },
+    { name: "Cohere pricing: Command A+ listed as $0 / Free (API key and model download)", url: "https://cohere.com/pricing", dateAccessed: "2026-12-10" },
+    { name: "Cohere docs: API keys and rate limits (Command A+ 20 req/min; 1,000 calls a month on trial keys and newer models)", url: "https://docs.cohere.com/docs/rate-limits.md", dateAccessed: "2026-12-10" },
+    { name: "Cohere docs: Models overview (Command A+, Command A, Reasoning, Vision all Live)", url: "https://docs.cohere.com/docs/models.md", dateAccessed: "2026-12-10" },
+    { name: "Hugging Face: CohereLabs/c4ai-command-a-03-2025 (license cc-by-nc-4.0)", url: "https://huggingface.co/api/models/CohereLabs/c4ai-command-a-03-2025", dateAccessed: "2026-12-10" },
     { name: "Hugging Face CohereLabs (command-a-plus-05-2026 apache-2.0; command-a-03-2025 cc-by-nc-4.0)", url: "https://huggingface.co/CohereLabs", dateAccessed: "2026-10-29" },
     { name: "Cohere: Command A model documentation", url: "https://docs.cohere.com/docs/models", dateAccessed: "2026-04-17" },
     { name: "VentureBeat: Cohere Command A launches", url: "https://venturebeat.com/ai/cohere-targets-global-enterprises-with-new-highly-multilingual-command-a-model-requiring-only-2-gpus", dateAccessed: "2026-04-17" },
@@ -133,5 +147,5 @@ export const commandA: ToolReview = {
     },
   ],
   metaTitle: "Cohere Command A and A+ Review 2026: Enterprise-Multilingual Open-Weight LLM",
-  metaDescription: "Cohere Command A review. Command A+ (May 2026): Apache 2.0, 218B MoE with 25B active, 48 languages, vision and reasoning in one model, 2x H100, $2.50/$10 per 1M tokens. Original 111B Command A: 256K context, CC-BY-NC 4.0.",
+  metaDescription: "Cohere Command A review. Command A+: Apache 2.0 MoE, 25B active of 218B, 48 languages, vision, reasoning, 2x H100, free API key with caps. Original is CC-BY-NC.",
 };

@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const veo: ToolReview = {
   slug: "veo",
   name: "Google Veo 3.1",
-  tagline: "Google's AI video models: Veo 3.1 for 4K clips with sound, and Gemini Omni 1.2 Flash for cheaper 15-second clips you can edit by chatting. **Omni 1.2 Flash costs about $0.07 per second of 720p video in the Gemini API, and anyone with a Google account gets three free 15-second videos a month in Google Vids.** Google lists December 3 as the day calls to Omni 1.1 move to 1.2.",
+  tagline: "Google's AI video models: Veo 3.1 for 4K clips with sound, and Gemini Omni 1.2 Flash for cheaper 15-second clips you can edit by chatting. **Omni 1.2 Flash costs about $0.07 per second of 720p video in the Gemini API, and anyone with a Google account gets three free 15-second videos a month in Google Vids.** Since December 10, API calls to Omni 1.1 Flash run on Omni 1.2 at the lower 1.2 price.",
   category: "ai-video-generators",
   url: "https://deepmind.google/technologies/veo",
 
@@ -95,12 +95,17 @@ export const veo: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "The switch from Omni 1.1 Flash to Omni 1.2 Flash happened on December 10, not December 3. Google's API changelog for December 10 says gemini-omni-1.1-flash is deprecated and can no longer be picked in Google AI Studio. From that day, API requests to it go to gemini-omni-1.2-flash and are billed at 1.2 rates. The deprecations page now gives the same date. For most people this is a price cut, from about $0.10 to about $0.07 per second of 720p video. Code that still names 1.1 keeps working.",
+      source: "Gemini API release notes 'December 10, 2026' (aistudio.google.com/docs/changelog) and deprecations page ('Effective December 10, 2026, API requests to gemini-omni-1.1-flash route to gemini-omni-1.2-flash') -- fetched 2026-12-10",
+      date: "2026-12-10",
+    },
+    {
       description: "Nano Banana 3 and a new image editor in Google Flow (December 8, 2026). Google Flow now uses Nano Banana 3 for images. It accepts up to 14 reference images to keep characters, products and styles the same across shots. It adds curated Style Packs, transparent PNGs, native 1K or 2K output with upscaling up to 8K, and splitting an image into layers. A new image editor lets you select and move objects, control colors and text, and edit up to 5 images at once. Eight new Flow Tools handle jobs like layer splitting, clean SVG export and text edits. Nano Banana 3 works on web and mobile. The editor and the new tools are web only, with more advanced features for AI Pro and Ultra.",
       source: "Google Labs blog 'Bringing Nano Banana 3 to Google Flow' (RSS pubDate 2026-12-08) -- fetched 2026-12-09",
       date: "2026-12-08",
     },
     {
-      description: "Omni 1.1 Flash calls are due to move to 1.2 (2026-12-03): Google's pricing page says that from December 3 all API requests to gemini-omni-1.1-flash automatically go to gemini-omni-1.2-flash, at 1.2 prices. Its deprecations page says the same. That is a price cut, from about $0.10 to about $0.07 per second of 720p video. We read both pages early on December 3 and did not test a call, so treat this as due and not yet confirmed. We checked again on December 7. Both pages had the same wording, and the API changelog had no note that the switch happened, so it is still unconfirmed. We also fixed the AI Ultra price on this page. It is $99.99 or $199.99 a month, not $249.99.",
+      description: "[Resolved: the switch took effect on December 10; see the entry above.] Omni 1.1 Flash calls are due to move to 1.2 (2026-12-03): Google's pricing page says that from December 3 all API requests to gemini-omni-1.1-flash automatically go to gemini-omni-1.2-flash, at 1.2 prices. Its deprecations page says the same. That is a price cut, from about $0.10 to about $0.07 per second of 720p video. We read both pages early on December 3 and did not test a call, so treat this as due and not yet confirmed. We checked again on December 7. Both pages had the same wording, and the API changelog had no note that the switch happened, so it is still unconfirmed. We also fixed the AI Ultra price on this page. It is $99.99 or $199.99 a month, not $249.99.",
       source: "Gemini API pricing (aistudio.google.com/docs/pricing), deprecations (aistudio.google.com/docs/deprecations) and gemini.google/subscriptions -- fetched 2026-12-03",
       date: "2026-12-03",
     },
@@ -169,8 +174,10 @@ export const veo: ToolReview = {
   notFor: "High-volume TikTok / Reels creators where CapCut + Seedance 2.0 beats Veo on workflow friction. Also not ideal for anyone wanting strong stylistic control -- Veo's cinematic default is hard to escape.",
   verdict: "Update 2026-11-05: Gemini Omni 1.2 Flash (GA on Nov 5) is now the cheaper, more editable half of this stack -- 15-second clips you can revise turn by turn at about $0.07 per second in the API -- while Veo 3.1 remains the 4K/60fps quality option. Veo 3.1 solidified Google's video lead after OpenAI shut down Sora in March 2026. Quality-wise it remains the benchmark -- 4K/60fps with synchronized audio, and the April 2026 free rollout to every Google account is a structural shift that puts best-in-class AI video in front of billions overnight. The remaining weaknesses are workflow friction (generation is slow, Google ecosystem lock-in) and stylistic narrowness. The honest read: for pure quality and accessibility, Veo 3.1 is the 2026 default. For short-form social workflows where speed matters more than peak quality, Seedance 2.0 inside CapCut is the more pragmatic choice.",
 
-  lastReviewedDate: "2026-12-09",
+  lastReviewedDate: "2026-12-10",
   dataSources: [
+    { name: "Gemini API release notes (December 10, 2026: Omni 1.1 Flash now routes to Omni 1.2 Flash)", url: "https://aistudio.google.com/docs/changelog", dateAccessed: "2026-12-10" },
+    { name: "Gemini API deprecations (Omni Flash, effective December 10, 2026)", url: "https://aistudio.google.com/docs/deprecations", dateAccessed: "2026-12-10" },
     { name: "Google Labs blog: Bringing Nano Banana 3 to Google Flow (2026-12-08)", url: "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/", dateAccessed: "2026-12-09" },
     { name: "Gemini API pricing: Omni 1.2 Flash and Omni 1.1 Flash (read 2026-12-07, routing notice unchanged)", url: "https://aistudio.google.com/docs/pricing", dateAccessed: "2026-12-07" },
     { name: "Gemini API deprecations (read 2026-12-07, routing notice unchanged)", url: "https://aistudio.google.com/docs/deprecations", dateAccessed: "2026-12-07" },

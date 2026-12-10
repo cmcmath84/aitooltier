@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const githubCopilot: ToolReview = {
   slug: "github-copilot",
   name: "GitHub Copilot",
-  tagline: "**November 2026: GPT-6.2 Astra and Sol, Gemini 4 Neon and Hydrogen, and Microsoft's low-cost MAI Code 2 joined Copilot's model picker. Claude Opus 5 and GPT-5.6 Terra left on November 16, and seven more models leave on December 14 and 18.** GitHub's AI coding assistant works in most editors, and Copilot Fusion can pick the model for you.",
+  tagline: "**December 9, 2026: the GitHub Copilot app can now open Word, Excel and PowerPoint files in a side canvas, in public preview.** GPT-6.2 Astra and Sol, Gemini 4 Neon and Microsoft's low-cost MAI Code 2 joined the model picker in November, and seven older models leave on December 14 and 18. GitHub's AI coding assistant works in most editors, and Copilot Fusion can pick the model for you.",
   category: "ai-code-assistants",
   url: "https://github.com/features/copilot",
 
@@ -77,9 +77,19 @@ export const githubCopilot: ToolReview = {
     "Suggestions can be confidently wrong -- it'll autocomplete plausible-looking code that has subtle bugs",
     "Sometimes suggests code that's clearly copied from public repos, raising licensing questions",
     "Context window for chat is smaller than standalone tools like Claude",
-    "Multi-file refactoring understanding is limited compared to Cursor",
+    "Multi-file refactoring understanding is limited compared to Grok Build (the former Cursor)",
   ],
   knownIssues: [
+    {
+      description: "Office files in the Copilot app, and quieter code reviews. Since December 9, the GitHub Copilot app can work with Word, Excel and PowerPoint files, in public preview. Ask Copilot to create a file, or share a OneDrive or SharePoint link. The file opens in a canvas beside the chat, and others can edit it with you live. You sign in with a Microsoft account. GitHub says users with a Microsoft 365 Copilot licence can have Copilot create or change files directly. It is on by default for individual plans and off for Business and Enterprise. A code review setting also became generally available on December 9. Repository admins can now hide low severity comments, or post only high severity ones.",
+      source: "GitHub Changelog: 2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app, 2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga (fetched 2026-12-10)",
+      date: "2026-12-09",
+    },
+    {
+      description: "Copilot in Visual Studio 2026 got its November update on December 7, on every Copilot plan including Free. The newer Copilot Chat is now the default for eligible accounts. It adds separate conversation modes, tool permissions and multiple tabs. A view called AI Customization lets you manage instruction files, skills and MCP servers, and you can turn single skills or MCP tools on or off. Copilot can also study crash dumps and resolve Git merge conflicts, and it explains its choices before you finish the merge. A feature called Change Groups sorts a large pull request into tagged groups with summaries and review tips.",
+      source: "GitHub Changelog: 2026-12-07-github-copilot-in-visual-studio-november-update-2 (fetched 2026-12-10)",
+      date: "2026-12-07",
+    },
     {
       description: "VS Code's November releases, versions 1.145 to 1.148, added more agent tools. Browser Use, in preview, lets Copilot work in your own Chrome or Edge browser, including signed-in sessions. Chat windows, also in preview, let you open agent chats in separate windows. An experimental Inbox mode sorts agent sessions so the ones that need you come first. When a command asks for a password or passphrase, you can answer it in chat, and the answer goes to the program, not the model. On December 4 the usage metrics API also began showing pull request activity for each user, including work by Copilot cloud agent and code review.",
       source: "GitHub Changelog: 2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases, 2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports (fetched 2026-12-07)",
@@ -465,8 +475,11 @@ export const githubCopilot: ToolReview = {
   notFor: "Teams that pin a single model and expect it to stay: ten models left in October, four more left in November, and seven leave on December 14 and 18. Since 10/22 (rolled out through 10/26) a global default policy switches on new GA features for Business and Enterprise unless an admin configures otherwise. Also not for anyone who wants a fixed monthly bill -- every new frontier model (GPT-6.2, Opus 5.5, Fable 5.2, Gemini 4 Neon, Grok 4.7) is metered at provider list price above the included AI Credits. Individual buyers: the plans page now shows Get started on Pro, Pro+ and Max, but GitHub has not announced the end of the April signup pause, so confirm before you budget around it.",
   verdict: "GitHub Copilot's main strength is choice. You can use new models from Anthropic, OpenAI, Google, Microsoft and SpaceXAI in one tool, often within days of launch. In November 2026 it added GPT-6.2 Astra and Sol, Gemini 4 Neon and Hydrogen, and Microsoft's low-cost MAI Code 2. If you do not want to choose, Copilot Fusion picks and combines models for you, at 30% off model costs on paid plans through December 31, 2026. Individual plans also include more than their price in credits: $15 a month on Pro, $70 on Pro+ and $200 on Max. The costs are churn and spend. Ten models left in October, four in November, and seven more leave on December 14 and 18. Use beyond your credits is billed at per-token rates, and code review starts billing the organization by default on December 30. Anyone who needs one fixed model or one fixed bill should look elsewhere. Scores unchanged.",
 
-  lastReviewedDate: "2026-12-07",
+  lastReviewedDate: "2026-12-10",
   dataSources: [
+    { name: "GitHub Changelog: Work with Word, Excel and PowerPoint files in the GitHub Copilot app (2026-12-09)", url: "https://github.blog/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/", dateAccessed: "2026-12-10" },
+    { name: "GitHub Changelog: Severity filters for Copilot code review (2026-12-09)", url: "https://github.blog/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/", dateAccessed: "2026-12-10" },
+    { name: "GitHub Changelog: Copilot in Visual Studio, November update (2026-12-07)", url: "https://github.blog/changelog/2026-12-07-github-copilot-in-visual-studio-november-update-2/", dateAccessed: "2026-12-10" },
     { name: "GitHub Changelog: Copilot in VS Code, November 2026 releases (2026-12-04)", url: "https://github.blog/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/", dateAccessed: "2026-12-07" },
     { name: "GitHub Changelog: Copilot usage metrics API adds user pull request activity (2026-12-04)", url: "https://github.blog/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/", dateAccessed: "2026-12-07" },
     { name: "GitHub Changelog: Copilot code review dependency vulnerability and license compliance scans (2026-12-03)", url: "https://github.blog/changelog/2026-12-03-copilot-code-review-dependency-scans/", dateAccessed: "2026-12-07" },

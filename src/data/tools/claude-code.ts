@@ -56,6 +56,11 @@ export const claudeCode: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "What changed in Claude Code 2.1.341 (December 9, 2026). **Security:** sandboxed commands no longer read saved SSH, cloud and similar logins by default, and Claude now asks before it uses a worktree of a repository you have not trusted. On Windows, Bash asks before it writes, moves or deletes shortcuts and system files. `claude -p` now stops before it continues another account's session, rolling out. **Admins:** a new `customHeadersHelper` setting adds short-lived headers for gateways, and turning auto mode off now also reaches running sessions. **Speed:** compaction writes its summary directly, and plugins load faster. The release also lists 34 bug fixes, including one for memory growing by a gigabyte or more during many large-file edits. Separately, since December 7 the VS Code extension has a redesigned chat panel called New Look. It is on by default for new installs from version 2.1.339.",
+      source: "Claude Code CHANGELOG.md (section 2.1.341, raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md); npm publish time 2.1.341 2026-12-09T18:20Z; Claude changelog 'New Look is now available in Claude Code for VS Code' (Dec 7, 2026) -- fetched 2026-12-10",
+      date: "2026-12-09",
+    },
+    {
       description: "What changed in Claude Code 2.1.339 and 2.1.340 (December 7 and 8, 2026). **Admins:** a new `lockedEffortLevel` managed setting locks the effort level for the whole organization (2.1.340). Organizations on Vertex AI that are managed in the Enterprise Admin Console can now sign in with Google in `/login`. The gateway can refuse requests from people whose Claude Code has not loaded the company settings. It also warns about four settings that Claude Desktop stops accepting on December 17, 2026. **Models:** Haiku 5.5 is now in `/model` on Bedrock, Vertex and Foundry (2.1.339). **Auto mode:** Claude Code now warns that auto mode's built-in safety check is ending, for sessions that do not get the server-side check that replaces it (2.1.339). **Code Mode:** Remote Control, `/background` and `/fork` now work there (2.1.339). Both releases also fixed many bugs, including messages sometimes being sent and billed twice after a pause.",
       source: "Claude Code CHANGELOG.md (sections 2.1.339 and 2.1.340, raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md); npm publish times (2.1.339 2026-12-07T19:41Z, 2.1.340 2026-12-08T20:08Z) -- fetched 2026-12-09",
       date: "2026-12-08",
@@ -220,9 +225,10 @@ export const claudeCode: ToolReview = {
   notFor: "Beginners who want a visual coding assistant, or anyone who needs predictable monthly costs. If you're looking for autocomplete-style help, Copilot or Cursor are better fits.",
   verdict: "Claude Code is the most capable agentic coding tool available right now. The ability to read entire codebases, execute code, run tests, and iterate on results puts it in a different category than autocomplete-style assistants. The output quality on complex tasks is outstanding. But it's firmly a power-user tool -- the terminal-first design, unpredictable costs, and learning curve mean it's not for everyone. If you're a developer who thinks in terms of terminal workflows and you're working on non-trivial projects, Claude Code is worth every penny. Just keep an eye on your API bill.",
 
-  lastReviewedDate: "2026-12-09",
+  lastReviewedDate: "2026-12-10",
   dataSources: [
-    { name: "Claude Code CHANGELOG (2.1.339 and 2.1.340)", url: "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md", dateAccessed: "2026-12-09" },
+    { name: "Claude changelog: New Look is now available in Claude Code for VS Code (2026-12-07)", url: "https://claude.com/changelog/vs-code-new-look", dateAccessed: "2026-12-10" },
+    { name: "Claude Code CHANGELOG (2.1.339, 2.1.340 and 2.1.341)", url: "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md", dateAccessed: "2026-12-10" },
     { name: "Claude Code CHANGELOG (2.1.336 and 2.1.337)", url: "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md", dateAccessed: "2026-12-07" },
     { name: "npm: @anthropic-ai/claude-code publish times (2.1.336 2026-12-03, 2.1.337 2026-12-04)", url: "https://www.npmjs.com/package/@anthropic-ai/claude-code", dateAccessed: "2026-12-07" },
     { name: "Claude Code CHANGELOG (2.1.323 to 2.1.335)", url: "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md", dateAccessed: "2026-12-03" },

@@ -79,7 +79,12 @@ export const windsurf: ToolReview = {
   ],
   knownIssues: [
     {
-      description: "SWE-2.1 stays free on paid plans after 12/8. Cognition's model docs say SWE-2.1 is free with no end date in Devin Desktop and the CLI on Pro, Max and Teams. The 12/8 end date applies only to trial plans. From 12/9, trial users pay $0.50 per 1M input tokens and $2.50 per 1M output tokens until January 30, 2027. After that the list price is $2.00 and $10.00, which Cognition had not published before. SWE-2.1 Ultrafast is not part of the offer and costs $5 and $25. SWE-2 Flash is also free with no end date on Pro, Max and Teams, and costs $0.10 and $0.50 per 1M on the Free and trial plans. No Devin Desktop release shipped after v3.16.16 (12/03).",
+      description: "Version 3.17.16 (2026-12-09) brings worktrees to remote machines. Devin Local sessions can now start in a git worktree on remote SSH and WSL hosts, from the Worktree menu in the composer. A new SessionTitle hook runs when a new session gets its title, so a hook can change it. A session's menu now lists its plugins and shows when a required one failed to install. You can sign in to local MCP servers from inside the app, and Customize > MCPs has a Re-authenticate option. Settings > Connections now shows a linked ChatGPT plan. Switching between window tabs is also much faster. No price or plan changed.",
+      source: "Devin Desktop changelog (docs.devin.ai/desktop/changelog, entry v3.17.16 'December 9, 2026') -- fetched 2026-12-10",
+      date: "2026-12-09",
+    },
+    {
+      description: "SWE-2.1 stays free on paid plans after 12/8. Cognition's model docs say SWE-2.1 is free with no end date in Devin Desktop and the CLI on Pro, Max and Teams. The 12/8 end date applies only to trial plans. From 12/9, trial users pay $0.50 per 1M input tokens and $2.50 per 1M output tokens until January 30, 2027. After that the list price is $2.00 and $10.00, which Cognition had not published before. SWE-2.1 Ultrafast is not part of the offer and costs $5 and $25. SWE-2 Flash is also free with no end date on Pro, Max and Teams, and costs $0.10 and $0.50 per 1M on the Free and trial plans. When we checked on 12/09, v3.16.16 (12/03) was the newest Devin Desktop release. Version 3.17.16 followed on 12/09; see that entry.",
       source: "Devin docs: AI Models (docs.devin.ai/desktop/models, Self-serve pricing notes); Devin Desktop changelog (docs.devin.ai/desktop/changelog, newest entry v3.16.16) -- fetched 2026-12-09",
       date: "2026-12-08",
     },
@@ -173,8 +178,9 @@ export const windsurf: ToolReview = {
   notFor: "Developers who just want great autocomplete and inline chat -- Grok Build (the former Cursor) or Copilot is simpler, and there is no individual tier between the $20 Pro and $200 Max plans. Also not for teams with strict data-residency needs that preclude Cognition's cloud agents (unless you buy the Enterprise dedicated deployment).",
   verdict: "The Windsurf name is gone. Since June 2, 2026 this product is Devin Desktop, part of one Devin family: you supervise work in the editor, and Devin Cloud works on its own. The editor kept its VS Code base and your extensions still work. Cascade, the old built-in agent, was removed in v3.9.19 (2026-09-08). For agent-heavy work this is a first-tier choice alongside Grok Build (the former Cursor). If you only want autocomplete and chat, Grok Build or Copilot is simpler. Plans are Free, Pro $20, Max $200 and Teams at a flat $80 for up to 100 people, which is now easy to budget for. With $2B raised at a $48B valuation in September 2026, Cognition has the money to keep building.",
 
-  lastReviewedDate: "2026-12-09",
+  lastReviewedDate: "2026-12-10",
   dataSources: [
+    { name: "Devin Desktop changelog (newest entry v3.17.16, 2026-12-09)", url: "https://docs.devin.ai/desktop/changelog", dateAccessed: "2026-12-10" },
     { name: "Devin docs: AI Models (SWE-2.1 and SWE-2 Flash free with no end date on Pro, Max and Teams; list $2 / $10)", url: "https://docs.devin.ai/desktop/models", dateAccessed: "2026-12-09" },
     { name: "Devin Desktop changelog (newest entry v3.16.16, 2026-12-03)", url: "https://docs.devin.ai/desktop/changelog", dateAccessed: "2026-12-09" },
     { name: "Devin: Plans and pricing (Free SWE model on paid plans)", url: "https://devin.ai/pricing", dateAccessed: "2026-12-09" },

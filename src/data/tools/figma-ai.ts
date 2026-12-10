@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const figmaAi: ToolReview = {
   slug: "figma-ai",
   name: "Figma AI",
-  tagline: "**Since Dec 3 you can design with your team on a live Figma canvas inside ChatGPT, and since Dec 4 the Figma agent accepts video references.** Figma AI is a set of AI features inside the design tool many teams already use. It runs on monthly AI credits: 3,000 on a $16 Professional full seat and 500 on the free Starter plan.",
+  tagline: "**Since Dec 10 the Figma agent can build clickable prototypes on the canvas, and outside agents can edit them through Figma's MCP server.** Figma AI is a set of AI features inside the design tool many teams already use. It runs on monthly AI credits: 3,000 on a $16 Professional full seat and 500 on the free Starter plan.",
   category: "ai-design-tools",
   url: "https://www.figma.com",
 
@@ -61,6 +61,11 @@ export const figmaAi: ToolReview = {
     "AI is metered: the Starter plan gets 500 credits a month with a 150-a-day cap, a Make prompt can use roughly 30 to 100+ credits by Figma's own estimates, and the agent started consuming credits when it left beta on 2026-10-06",
   ],
   knownIssues: [
+    {
+      description: "The Figma agent can now build prototypes (2026-12-10, vendor-primary). You can ask the agent to wire frames together into a clickable prototype, edit a prototype that is already wired, or make an interactive component set. Figma's MCP server now lets outside agents such as Codex and Grok Build, the former Cursor, create, read and edit wired prototypes. Those agents can then turn prototype interactions into code in your codebase. The same release added two non-AI controls. Motion variables set the duration, easing and delay of an interaction, and motion can now play and loop on its own. Figma gave no price for these changes.",
+      source: "Figma release notes (figma.com/release-notes/?title=prototype-with-more-creative-control, dated Dec 10, 2026 on the page; feed.json date_modified 2026-12-10) -- fetched 2026-12-10",
+      date: "2026-12-10",
+    },
     {
       description: "Figma inside ChatGPT turns live and shared, and the agent takes video (2026-12-03 and 2026-12-04, vendor-primary). On Dec 3, Figma said you can work together on a live Figma canvas directly inside ChatGPT. Teammates see each other's edits as they happen, change text, shapes and layouts, and review feedback together. You add it by installing the Figma plugin in ChatGPT. One summary line on the note says Codex, but its title, body and install link all say ChatGPT. On Dec 4, the Figma agent began accepting MP4 videos up to 50 MB in chat, as a reference for designs or for Figma Motion. This works only in Figma Design. Audio is not supported yet, and the agent cannot watch videos placed on the canvas. Figma gave no price for either change.",
       source: "Figma release notes (figma.com/release-notes/?title=design-with-your-team-live-on-the-figma-canvas-inside-chatgpt, date 2026-12-03; ?title=attach-videos-to-the-figma-agent, date 2026-12-04; feed.json date_modified) -- fetched 2026-12-07",
@@ -121,8 +126,9 @@ export const figmaAi: ToolReview = {
   notFor: "Anyone expecting AI to generate production-ready designs from a text prompt -- it's not there yet.",
   verdict: "Update, December 2026: the in-canvas Figma agent is now generally available (2026-10-06, and in FigJam and Slides since 2026-11-23) and Figma has added code layers, Motion, Weave tools and shaders around it, so the product is broader than the review below describes; it is also metered, with AI credits attached to every seat. We have not re-tested output quality since the agent left beta, so the assessment that follows is our earlier one. Figma AI is a collection of helpful shortcuts rather than a design revolution. The layer renaming, auto-layout suggestions, and content generation features genuinely save time on busywork. But the generative design features -- creating layouts from prompts -- produce generic results that no serious designer would ship. Think of it as a productivity add-on to an already great tool, not an AI design assistant. The real value is in the small time-savers, not the headline features.",
 
-  lastReviewedDate: "2026-12-07",
+  lastReviewedDate: "2026-12-10",
   dataSources: [
+    { name: "Figma release notes: Prototype with more creative control (2026-12-10)", url: "https://www.figma.com/release-notes/?title=prototype-with-more-creative-control", dateAccessed: "2026-12-10" },
     { name: "Figma release notes feed (entries through 2026-12-04)", url: "https://www.figma.com/release-notes/feed/feed.json", dateAccessed: "2026-12-07" },
     { name: "Figma release notes: Design with your team live on the Figma canvas inside ChatGPT (2026-12-03)", url: "https://www.figma.com/release-notes/?title=design-with-your-team-live-on-the-figma-canvas-inside-chatgpt", dateAccessed: "2026-12-07" },
     { name: "Figma release notes feed (entries through 2026-12-02)", url: "https://www.figma.com/release-notes/feed/feed.json", dateAccessed: "2026-12-03" },

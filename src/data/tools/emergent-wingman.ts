@@ -54,7 +54,7 @@ export const emergentWingman: ToolReview = {
 
   pros: [
     "Wingman's FAQ documents its security setup: AES-256 encryption at rest, TLS in transit, an isolated sandbox per job, SOC 2 Type I via Emergent, a global kill switch, and an April 2026 red-team by Straiker STAR Labs",
-    "Launched 2026-04-15 by the team behind Emergent (8M+ builders, 1.5M MAU), which raised $70M at a $300M valuation, so the backing is real",
+    "Launched 2026-04-15 by Emergent, which raised a $130M Series C led by Creaegis at a $1.5B valuation in July 2026 and has more than 8 million users in 190+ countries, so the backing is real",
     "iMessage, WhatsApp and Telegram are first-class channels, same UX pattern as OpenClaw but with a consumer-polished onboarding -- you can have a working agent in about 3 minutes without a terminal or any config files",
     "Hosted by default so the security-surface risks that have plagued OpenClaw (credential handling, prompt-injection exposure across 135k public instances) don't apply the same way here -- Emergent operates the infrastructure and rotates keys",
     "Backed by a startup with proven distribution in emerging markets (India, Southeast Asia, Latin America) -- same geographies where aitooltier's April 2026 GSC traffic spiked, suggesting real pull for messaging-first AI in non-US markets",
@@ -62,11 +62,16 @@ export const emergentWingman: ToolReview = {
   cons: [
     "Credit metering ties cost to workload. At the FAQ's rates (1-2 credits for a daily brief, 3-5 for research), Growth's 100 monthly credits cover roughly 50 to 100 briefs or 20 to 33 research tasks",
     "Brand new -- no track record yet on uptime, skill ecosystem depth, or whether Emergent can sustain consumer AI pricing at scale (their coding-agent product operates at steep margins)",
-    "Hosted-only as of October 2026. If your core requirement is self-hosting / data sovereignty / bring-your-own-LLM, Hermes Agent or OpenClaw remain the right answer despite their ergonomic tradeoffs",
+    "Hosted-only as of December 2026. If your core requirement is self-hosting / data sovereignty / bring-your-own-LLM, Hermes Agent or OpenClaw remain the right answer despite their ergonomic tradeoffs",
     "Wingman naming collision: several unrelated AI products use 'Wingman' (code-assistant startups, Salesforce plugin, etc.) -- expect SEO and trademark churn over the next year",
     "Skill library is smaller than OpenClaw's community catalog: Wingman lists 100+ skills and 300+ integrations, against the 4,000+ community OpenClaw skills counted in April 2026",
   ],
   knownIssues: [
+    {
+      description: "Prices unchanged, and a business pitch (checked December 10, 2026). Wingman's plans are the same: Starter is free with 10 credits, Growth is $20 a month for 100 credits ($1 the first month), and Pro is $50 a month for 275 credits ($19 the first month). The homepage pitches Wingman as 'The AI agent that runs your business for you' and still says Built by Emergent. Emergent announced a $130M Series C led by Creaegis at a $1.5B valuation on July 16, 2026, and its December 10 news post, citing Analytics India Magazine, puts users at more than eight million in 190+ countries. This page had cited a $70M raise at a $300M valuation from April launch coverage. Emergent's blog has no Wingman post since July 10.",
+      source: "getwingman.com (plans and FAQ); Emergent news: Emergent Wins Startup of the Year at NDTV Indian of the Year 2026 (emergent.sh/news, 2026-12-10); Emergent blog index -- fetched 2026-12-10",
+      date: "2026-12-10",
+    },
     {
       description: "Moved and repriced: emergent.sh/wingman now returns 404 Not Found, and Wingman lives at getwingman.com, marked Built by Emergent. The old Free / Pro $12 / Team $30 per seat plans are replaced by credit plans: Starter free (10 credits), Growth $20/month (100 credits, $1 first month) and Pro $50/month (275 credits, $19 first month). No Team plan is listed on the new site, so the Team row was removed from this page",
       source: "getwingman.com plans and FAQ; emergent.sh/wingman (404), checked 2026-10-29",
@@ -90,11 +95,14 @@ export const emergentWingman: ToolReview = {
   ],
   bestFor: "Users who want the OpenClaw messaging-first UX without running their own infrastructure, especially in India, Southeast Asia, Latin America, and other markets where WhatsApp is the dominant messaging platform. Good for non-technical users who want a real personal agent without the terminal tax.",
   notFor: "Users who want self-hosting, full data sovereignty, or bring-your-own-LLM flexibility -- Hermes Agent and OpenClaw are still the right answers for those requirements despite their ergonomic costs. Also not yet proven for regulated enterprise deployments.",
-  verdict: "Wingman is the most interesting new personal-agent launch of Q2 2026. Emergent's founder team has credibility from their coding-agent product (8M builders, $70M raise, $300M valuation) and they're applying the same playbook to consumer agents: strong onboarding, hosted defaults, messaging-first UX. If it executes, it becomes the 'plug and play' answer in the category where OpenClaw and Hermes still demand real setup effort. If it doesn't, it'll be the usual story of a well-funded launch that doesn't escape its initial hype window. The bet is that a hosted, consumer-polished agent on WhatsApp is what most of the world actually wants. By October 2026 it had its own domain, iMessage support, 300+ integrations and credit plans from $20/month, so Emergent is still investing in it. Uptime and task reliability still lack independent testing.",
+  verdict: "Wingman is the most interesting new personal-agent launch of Q2 2026. Emergent's founder team has credibility from their app-building product (more than 8 million users and a $130M Series C at a $1.5B valuation in July 2026) and they're applying the same playbook to consumer agents: strong onboarding, hosted defaults, messaging-first UX. If it executes, it becomes the 'plug and play' answer in the category where OpenClaw and Hermes still demand real setup effort. If it doesn't, it'll be the usual story of a well-funded launch that doesn't escape its initial hype window. The bet is that a hosted, consumer-polished agent on WhatsApp is what most of the world actually wants. By October 2026 it had its own domain, iMessage support, 300+ integrations and credit plans from $20/month, and those plans were unchanged in December. Uptime and task reliability still lack independent testing.",
 
-  lastReviewedDate: "2026-10-29",
+  lastReviewedDate: "2026-12-10",
   dataSources: [
-    { name: "Wingman (getwingman.com): plans and FAQ", url: "https://getwingman.com/", dateAccessed: "2026-10-29" },
+    { name: "Emergent: Emergent Is Now a Unicorn: $130M Series C at a $1.5B Valuation (2026-07-16)", url: "https://emergent.sh/news/emergent-now-a-unicorn-at-1-5-billion-valuation", dateAccessed: "2026-12-10" },
+    { name: "Wingman (getwingman.com): plans and FAQ", url: "https://getwingman.com/", dateAccessed: "2026-12-10" },
+    { name: "Emergent news: Startup of the Year at NDTV Indian of the Year 2026 (users, Series C)", url: "https://emergent.sh/news/emergent-wins-startup-of-the-year-at-ndtv-indian-of-the-year-2026", dateAccessed: "2026-12-10" },
+    { name: "Emergent blog index", url: "https://emergent.sh/blog", dateAccessed: "2026-12-10" },
     { name: "Emergent blog: Building Security Into Wingman From the Start (2026-07-10)", url: "https://emergent.sh/blog/building-security-into-wingman-from-the-start", dateAccessed: "2026-10-29" },
     { name: "TechCrunch: Emergent Wingman launch", url: "https://techcrunch.com/2026/04/15/indias-vibe-coding-startup-emergent-enters-openclaw-like-ai-agent-space/", dateAccessed: "2026-04-17" },
     { name: "SiliconANGLE: Emergent launches Wingman personal AI agent", url: "https://siliconangle.com/2026/04/15/emergent-launches-wingman-personal-ai-agent-everyone/", dateAccessed: "2026-04-17" },

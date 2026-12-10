@@ -19,7 +19,7 @@ export const perplexity: ToolReview = {
   pricing: [
     { plan: "Free", price: "$0", features: ["Unlimited quick searches", "3 Pro searches a day and 1 research query a month (help center table, 2026-12-01)", "Basic AI model"] },
     { plan: "Pro", price: "$20", period: "month ($200 a year, about $17 a month)", features: ["Computer use every week since 2026-11-25, on the Light setting", "Weekly limits on Pro searches and monthly limits on research queries", "GPT-6.2 Sol and Gemini 4 Neon in Search", "File uploads (PDF/DOC/DOCX/TXT/RTF)", "API access + official Python/TypeScript SDKs", "**Personal Computer included since 2026-05-07** via the Perplexity Mac app (was Max-only at April launch); Windows since 2026-07-28", "**Kimi K3 (2.8T open-weight, 1M context, US-hosted) added 2026-08-04**", "Projects (shared workspaces, replaced Spaces 2026-08-04) + Model Council (2-8 models per question)"] },
-    { plan: "Max", price: "$200", period: "month (about $167 a month billed annually)", features: ["35,000 bonus credits and 10,000 credits a month for Computer", "Multiagent and teammates, including pre-built roles since 2026-12-07","Personal Computer (first access 2026-04-16)", "Highest priority queue", "All frontier models, including GPT-6.2 Astra, Gemini 4 Carbon and Claude Fable 5.2", "Always-on agent orchestrates Mail, Notes, iMessage, Safari, local files", "**Kimi K3 US-hosted added 2026-08-04**", "Projects + Model Council"] },
+    { plan: "Max", price: "$200", period: "month (about $167 a month billed annually)", features: ["35,000 bonus credits and 10,000 credits a month for Computer", "Multiagent and teammates, including pre-built roles since 2026-12-07 and shared multiplayer Projects on the web since 2026-12-09","Personal Computer (first access 2026-04-16)", "Highest priority queue", "All frontier models, including GPT-6.2 Astra, Gemini 4 Carbon and Claude Fable 5.2", "Always-on agent orchestrates Mail, Notes, iMessage, Safari, local files", "**Kimi K3 US-hosted added 2026-08-04**", "Projects + Model Council"] },
   ],
 
   pros: [
@@ -36,6 +36,11 @@ export const perplexity: ToolReview = {
     "The weekly Computer use in Pro runs only on the Light setting. Higher settings need credits",
   ],
   knownIssues: [
+    {
+      description: "Teammates go multiplayer in shared Projects (2026-12-09). Teammates are Perplexity's long-running agents inside Computer. Now you can invite colleagues into a shared Project, or add a Teammate to a Slack channel. People and Teammates then edit the same files, such as campaign plans and account briefs. One Project can hold several Teammates, each with its own instructions and tool permissions. Only invited people can give a Teammate instructions. When a Teammate needs sign-off, only the Project owner is asked. Multiplayer is available on the web for Max subscribers. Enterprise admins can turn on Teammates for their organization in admin settings. Perplexity says broader access rolls out in the coming weeks. No prices changed.",
+      source: "Perplexity (perplexity.ai/hub/blog/multiplayer-teammates, dated Dec 9, 2026 on the post; read via Firecrawl) -- fetched 2026-12-10",
+      date: "2026-12-09",
+    },
     {
       description: "Teammates get ready-made roles and a security version (2026-12-07 and 2026-12-08). Teammates are Perplexity's long-running agents inside Computer. On Dec 7, Perplexity added pre-built Teammates. These are ready-to-use roles, such as Executive Assistant and Sales Prospector, for Max and Enterprise plans. On Dec 8, it made security Teammates and security plugins available on Perplexity Enterprise. They investigate alerts and prepare fixes, then wait for a person to approve big steps. Details are on the Perplexity Computer page. Nothing changed for Free or Pro, and no prices changed.",
       source: "Perplexity (perplexity.ai/hub/blog/pre-built-teammates-get-work-started-faster, hub index date Dec 7, 2026; perplexity.ai/hub/blog/always-on-defense-with-perplexity-teammates, hub index date Dec 8, 2026; read via Firecrawl) -- fetched 2026-12-09",
@@ -166,8 +171,9 @@ export const perplexity: ToolReview = {
   notFor: "Creative writing, brainstorming, or tasks where you need a conversational AI partner. Use Claude or ChatGPT for that.",
   verdict: "Perplexity is the best AI tool for research, period. The citation system means you can actually trust and verify answers instead of blindly hoping the AI didn't hallucinate. It's not trying to be ChatGPT -- it's trying to replace Google for research queries, and it's succeeding. If you do any kind of research work, the Pro plan is worth it.",
 
-  lastReviewedDate: "2026-12-09",
+  lastReviewedDate: "2026-12-10",
   dataSources: [
+    { name: "Perplexity: Teammates now work together, and with your whole team (2026-12-09)", url: "https://www.perplexity.ai/hub/blog/multiplayer-teammates", dateAccessed: "2026-12-10" },
     { name: "Perplexity: Always-on defense with Perplexity Teammates (2026-12-08)", url: "https://www.perplexity.ai/hub/blog/always-on-defense-with-perplexity-teammates", dateAccessed: "2026-12-09" },
     { name: "Perplexity: Pre-built teammates get work started faster (2026-12-07)", url: "https://www.perplexity.ai/hub/blog/pre-built-teammates-get-work-started-faster", dateAccessed: "2026-12-09" },
     { name: "Perplexity blog index (Recently published, read 2026-12-09 via Firecrawl)", url: "https://www.perplexity.ai/hub/blog", dateAccessed: "2026-12-09" },

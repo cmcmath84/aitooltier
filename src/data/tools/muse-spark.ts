@@ -51,6 +51,11 @@ export const museSpark: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Muse for Small Business arrives in Australia with six new connectors (2026-12-10, vendor-primary). The new connectors are Xero, Adobe, Hootsuite, HubSpot, Gusto and Zendesk. They join the existing Shopify, Canva and Google Workspace connectors. Owners can link an Instagram professional account, Facebook Pages and Meta ad accounts in one step through Meta Business Manager. Muse can then draft replies to comments, plan Facebook posts, explain audience numbers and show which ads need work. It keeps working after you close the app. Muse asks for approval before it publishes, sends or spends money for you. It is free to start. Meta says the features and connectors you get depend on your market and account.",
+      source: "Meta newsroom (about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/, JSON-LD datePublished 2026-12-10) -- fetched 2026-12-10",
+      date: "2026-12-10",
+    },
+    {
       description: "Muse Ember 1.1 launched on December 8, 2026. Meta says it is better at agents, coding and multimodal work, at about half the cost per task of Muse Ember 1.0. Meta cut new input and output prices by 30% and cached input reads by 50%, and removed the long-context premium. After a free week that ends at 11:59pm PT on December 15, it costs $0.07 per 1M input tokens, $0.35 per 1M output and $0.002 per 1M cached input, at any prompt length. While free it is limited to 150 requests and 3 million tokens a minute. It keeps a 1M-token context and up to 512K output tokens. Meta's chart compares it with Claude Haiku 5.5 and GPT-6 Luna on Artificial Analysis cost per task, but the scores are in images, so we list no numbers. It is also on Google Cloud, Cloudflare, Oracle, OpenRouter, Vercel and Box.",
       source: "Meta AI Research 'Muse Ember 1.1: Pushing the Intelligence-Efficiency Frontier' (research.meta.ai/blog/muse-ember-1-1, JSON-LD 2026-12-08); Meta Model API pricing and rate limits (dev.meta.ai/docs/pricing-rate-limits) -- fetched 2026-12-09",
       date: "2026-12-08",
@@ -140,8 +145,9 @@ export const museSpark: ToolReview = {
   notFor: "Anyone who needs Meta's very best model over an API (Wonder Full is subscription-only in Muse Code), anyone unwilling to opt out of Contributor mode training, and people outside the US, UK, EU, Canada, Australia and Singapore who want the Muse app today.",
   verdict: "Six months ago Muse Spark was a free chatbot with no API. It is now a full Meta stack: a frontier model (Muse Wonder), a cheap agentic workhorse (Spark 1.3), a small model for sub-agents (Muse Ember, 2026-11-09, now 1.1 at $0.07 / $0.35), the strongest US open-weight model at launch (Spark Open), an Apache-licensed local model (Glimmer), a terminal coding agent (Muse Code) and a consumer agent app (Muse). The pricing is aggressive and the open-weight releases are serious. The catches are that Meta's best model stays behind a Muse Code subscription, and that the cheapest prices come from letting Meta train on your content.",
 
-  lastReviewedDate: "2026-12-09",
+  lastReviewedDate: "2026-12-10",
   dataSources: [
+    { name: "Meta newsroom: Muse for Small Business launches in Australia (2026-12-10)", url: "https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/", dateAccessed: "2026-12-10" },
     { name: "Meta AI Research: Muse Ember 1.1 (2026-12-08)", url: "https://research.meta.ai/blog/muse-ember-1-1", dateAccessed: "2026-12-09" },
     { name: "Meta Model API: Pricing and rate limits (Muse Ember 1.1 rows read 2026-12-09)", url: "https://dev.meta.ai/docs/pricing-rate-limits", dateAccessed: "2026-12-09" },
     { name: "Meta newsroom: Meet Muse, now in the EU (2026-12-07)", url: "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/", dateAccessed: "2026-12-07" },
