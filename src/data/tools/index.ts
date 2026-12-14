@@ -177,6 +177,7 @@ import { hermesAgent } from "./hermes-agent";
 import { manusAi } from "./manus-ai";
 import { chatgptWork } from "./chatgpt-work";
 import { perplexityComputer } from "./perplexity-computer";
+import { claudeDuet } from "./claude-duet";
 import { emergentWingman } from "./emergent-wingman";
 import { perplexityComet } from "./perplexity-comet";
 
@@ -346,6 +347,7 @@ export const tools: ToolReview[] = [
   manusAi,
   chatgptWork,
   perplexityComputer,
+  claudeDuet,
   emergentWingman,
   perplexityComet,
   // Agent Orchestration

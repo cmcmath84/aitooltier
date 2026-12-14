@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const chatgptWork: ToolReview = {
   slug: "chatgpt-work",
   name: "ChatGPT Work",
-  tagline: "OpenAI's long-running work agent. It gathers information from your connected apps, works for hours, and returns finished documents, sheets, slides and web apps. **GPT-6.2 Astra and GPT-6.2 Sol arrived in Work on 2026-11-17, and on 2026-12-02 dots, OpenAI's always-on assistants, opened to Plus and to Europe.**",
+  tagline: "OpenAI's long-running work agent. It gathers information from your connected apps, works for hours, and returns finished documents, sheets, slides and web apps. **GPT-6.3 Astra started rolling out in Work on December 11, 2026, and it can watch videos and listen to recordings you attach.** Dots, OpenAI's always-on assistants, are included from Plus up.",
   category: "ai-personal-agents",
   url: "https://openai.com/index/chatgpt-for-your-most-ambitious-work/",
 
@@ -24,9 +24,9 @@ export const chatgptWork: ToolReview = {
         "Web + mobile: rolling out 2026-07-09 to Pro, Enterprise, and Edu first; Plus + Business 'over the next few days'",
         "Desktop app (Mac + Windows): Chat, Work, and Codex available on EVERY plan including Free, globally, day one",
         "Usage is metered like Codex -- complex tasks draw more of your plan's included usage (same structure as Codex per OpenAI's help docs)",
-        "GPT-6.2 Astra and GPT-6.2 Sol in Work from 2026-11-17 on Plus, Pro, Business, Enterprise and Edu; off by default in Enterprise and Edu",
-        "New Work chats start on GPT-6.2 Sol: Light effort on personal plans, Medium in Enterprise",
-        "Estimated local messages per 5 hours on Plus and Business Standard: GPT-6.2 Astra 6-50, GPT-6.2 Sol 17-180",
+        "GPT-6.3 Astra in Work from 2026-12-11 on Plus, Pro, Business, Enterprise and Edu, rolling out in stages; in managed workspaces access depends on model settings",
+        "New Work chats can start on GPT-6.3 Astra on Plus (Light) and Pro (Medium); Business and Enterprise start on GPT-6.2 Sol at Medium",
+        "Estimated local messages per 5 hours on Plus and Business Standard: GPT-6.3 Astra 18-150, GPT-6.2 Astra 6-50, GPT-6.2 Sol 17-180",
         "dots (always-on assistants): Plus, Pro, Business Standard and Business Premium worldwide from 2026-12-02; on by default in Enterprise",
         "Business Premium seats: $125 a month, or $100 billed annually, with 5x the Standard usage and no five-hour limit (available since 2026-08-25)",
         "GPT-6.1 Terra in Work from 2026-10-26 on Plus, Pro, Business, Enterprise and Edu (plan usage limits unchanged; not available with UAE inference residency)",
@@ -46,13 +46,18 @@ export const chatgptWork: ToolReview = {
     "Aggressively distributed: the desktop app with Work + Codex is free on every plan from day one",
   ],
   cons: [
-    "The newest models do not reach every surface at once. GPT-6.2 came to Work first and is still rolling out in the regular Chat tab",
+    "The newest models do not reach every surface at once. GPT-6.3 Astra is in Work and Codex but not in the regular Chat tab",
     "Usage-metered like Codex, so a long multi-hour run can eat a meaningful chunk of a $20 Plus plan's included usage -- and tasks your dot starts in Work or Codex count too",
     "An agent that reads your CRM, email, and files and then acts on them is a large trust surface -- OpenAI's own mitigation (auto-review of important actions) blocked 100% of red-team exfiltration attempts, but prompt-injection risk on connected-tool agents is structural, not solved",
     "Ships with a casualty: OpenAI replaced the standalone Atlas browser with the ChatGPT desktop app's built-in browser and a Chrome-sidebar extension",
-    "Enterprise admins have a lot to switch on and watch: GPT-6.2 is off by default, dots are on by default, and dots billing starts on January 14, 2027",
+    "Enterprise admins have a lot to watch: access to new models depends on workspace settings, dots are on by default, and dots billing starts on January 14, 2027",
   ],
   knownIssues: [
+    {
+      description: "GPT-6.3 Astra came to Work on December 11, 2026 for Plus, Pro, Business, Enterprise and Edu, in stages. You can attach a video or an audio file and ask about it, for example what changed on screen just before an alert sounded. Videos can be MP4 or WebM and up to 512 MB. OpenAI warns that timestamps, speaker names and small text can be wrong, so check important details against the recording. On Plus and Pro, new Work chats can now start on GPT-6.3 Astra if you have not saved another model. Plus, Pro and Business get three times the usage of GPT-6.2 Astra. OpenAI says the model is stronger at financial modeling and at connecting facts across documents, images, video and apps such as Slack. In OpenAI's own table it scores 71.7% on the Vals Index of professional work, against 70.4% for Claude Fable 5.2.",
+      source: "OpenAI: Introducing GPT-6.3 Astra (openai.com/index/introducing-gpt-6-3-astra/, Dec 11, 2026); ChatGPT release notes 'December 11, 2026'; OpenAI Help Center articles 20001708, 20001743 and 20001354; learn.chatgpt.com/docs/pricing -- fetched 2026-12-14",
+      date: "2026-12-11",
+    },
     {
       description: "Dots can now get their own email address (December 8, 2026). You can forward a thread or attachment to your dot, or CC it on a conversation, and tell it how to help. It can email you back and send updates. You do not need to connect your inbox, and the dot only responds to email from you. The feature is rolling out worldwide on Pro and Business plans. On Enterprise it is off by default during the preview, and admins can switch it on in Workspace settings. OpenAI says it is coming soon to Plus. You set it up by asking your dot, or from the dot's profile on web and desktop.",
       source: "ChatGPT release notes 'December 8, 2026: Email your dot' (help.openai.com/en/articles/6825453-chatgpt-release-notes); OpenAI Help Center article 20001732 -- fetched 2026-12-09",
@@ -191,10 +196,15 @@ export const chatgptWork: ToolReview = {
   ],
   bestFor: "Knowledge workers with recurring, multi-source deliverables -- month-end close, launch checklists, account plans, competitive research -- who already live in ChatGPT and want the agent to assemble the finished artifact rather than a draft answer. Desktop users get the most complete version.",
   notFor: "Anyone who needs automation that behaves the same way every time, teams on non-OpenAI stacks, or privacy-sensitive orgs not ready to hand an agent connected-app access. For pure coding, Codex/Claude Code/Cursor remain the sharper tools.",
-  verdict: "ChatGPT Work takes the approach of OpenAI's coding agent and applies it to everyday office work. It connects to your apps through one plugin directory, runs for hours, asks before important steps, and publishes finished files and Sites. GPT-6.2 made it better and cheaper to use: Sol is the sensible default and Astra is for the hardest projects. Dots add a second way to work, and since 2026-12-02 they come with Plus. There are two main cautions. Heavy runs use up a Plus plan quickly. And any agent that reads your email and files can be tricked by hidden instructions, a risk OpenAI has reduced but not removed. Plus, Pro and Business users should try it. Enterprise admins should decide on GPT-6.2 and dots settings before January 14, 2027, when dots billing starts.",
+  verdict: "ChatGPT Work takes the approach of OpenAI's coding agent and applies it to everyday office work. It connects to your apps through one plugin directory, runs for hours, asks before important steps, and publishes finished files and Sites. GPT-6.3 Astra, added on December 11, 2026, is the model for the hardest projects and can take in video and audio. GPT-6.2 Sol is the cheaper default for everyday work. Dots add a second way to work, and since 2026-12-02 they come with Plus. There are two main cautions. Heavy runs use up a Plus plan quickly. And any agent that reads your email and files can be tricked by hidden instructions, a risk OpenAI has reduced but not removed. Plus, Pro and Business users should try it. Enterprise admins should decide on model and dots settings before January 14, 2027, when dots billing starts.",
 
-  lastReviewedDate: "2026-12-09",
+  lastReviewedDate: "2026-12-14",
   dataSources: [
+    { name: "OpenAI: Introducing GPT-6.3 Astra (December 11, 2026)", url: "https://openai.com/index/introducing-gpt-6-3-astra/", dateAccessed: "2026-12-14" },
+    { name: "ChatGPT release notes (December 11, 2026)", url: "https://help.openai.com/en/articles/6825453-chatgpt-release-notes", dateAccessed: "2026-12-14" },
+    { name: "OpenAI Help Center: Analyze uploaded videos with Video Understanding (512 MB limit)", url: "https://help.openai.com/articles/20001708", dateAccessed: "2026-12-14" },
+    { name: "OpenAI Help Center: Analyze uploaded audio with Audio Understanding", url: "https://help.openai.com/articles/20001743", dateAccessed: "2026-12-14" },
+    { name: "OpenAI Help Center: Choosing a model in ChatGPT (Work defaults and GPT-6.3 Astra access)", url: "https://help.openai.com/en/articles/20001354", dateAccessed: "2026-12-14" },
     { name: "ChatGPT release notes: December 8, 2026 (Email your dot)", url: "https://help.openai.com/en/articles/6825453-chatgpt-release-notes", dateAccessed: "2026-12-09" },
     { name: "OpenAI Help Center: Set up and use your dot's email", url: "https://help.openai.com/articles/20001732", dateAccessed: "2026-12-09" },
     { name: "OpenAI API pricing: Private Inference at a 40% uplift on standard token rates", url: "https://developers.openai.com/api/docs/pricing.md", dateAccessed: "2026-12-07" },
@@ -242,7 +252,7 @@ export const chatgptWork: ToolReview = {
   ],
   affiliateUrl: "https://chatgpt.com/download/",
   status: "active",
-  poweredBy: "GPT-6.2 Astra and GPT-6.2 Sol (since 2026-11-17), with GPT-6 Astra, GPT-6.1 Sol, GPT-6.1 Terra, GPT-6 Sol and GPT-6 Luna (Free and Go get Luna on desktop); dots use GPT-6 Astra and GPT-6.1 Terra",
-  metaTitle: "ChatGPT Work Review (2026): GPT-6.2, dots on Plus, Limits",
-  metaDescription: "ChatGPT Work review: GPT-6.2 Astra and Sol are in Work since Nov 17, 2026, and dots opened to Plus on Dec 2. Plans, limits and Enterprise rates.",
+  poweredBy: "GPT-6.3 Astra (since 2026-12-11) and GPT-6.2 Sol, with GPT-6.2 Astra, GPT-6 Astra, GPT-6.1 Sol, GPT-6.1 Terra, GPT-6 Sol and GPT-6 Luna (Free and Go get Luna on desktop); dots use GPT-6 Astra and GPT-6.1 Terra",
+  metaTitle: "ChatGPT Work Review (2026): GPT-6.3 Astra, Dots, Limits",
+  metaDescription: "ChatGPT Work review: GPT-6.3 Astra arrived Dec 11, 2026 with video and audio understanding and 3x the usage. Plans, dots, limits and Enterprise notes.",
 };

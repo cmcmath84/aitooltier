@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const perplexityComputer: ToolReview = {
   slug: "perplexity-computer",
   name: "Perplexity Computer",
-  tagline: "**Perplexity Computer is an AI agent that does tasks on a computer for you, and since 2026-11-25 paid Pro plans include some use each week.** The included use runs on the Light setting, and higher settings need credits. Max and Enterprise users also get Teammates, long-running agents that since Dec 7 come as ready-made roles you can set up in minutes.",
+  tagline: "**Perplexity Computer is an AI agent that does tasks on a computer for you, and since 2026-11-25 paid Pro plans include some use each week.** The included use runs on the Light setting, and higher settings need credits. Max and Enterprise users also get Teammates, long-running agents that come as ready-made roles and, since Dec 9, can work with several people in one shared Project.",
   category: "ai-personal-agents",
   url: "https://www.perplexity.ai/hub/blog/introducing-perplexity-computer",
 
@@ -38,6 +38,7 @@ export const perplexityComputer: ToolReview = {
         "Multiagent: up to 16 agents on different models work on one job",
         "Teammates on web, Mac, iOS and Android, with voice calls",
         "Pre-built Teammates since 2026-12-07 on the web, iOS and the Mac app. Perplexity says Android is coming soon",
+        "Shared Projects where colleagues and several Teammates work together, on the web since 2026-12-09",
         "Unlimited Deep Research",
         "Advanced Comet browser",
         "Long-running workflows (hours to months)",
@@ -70,6 +71,11 @@ export const perplexityComputer: ToolReview = {
     "Perplexity changes the models behind Computer often. In September 2026 it said sessions ran on GLM 5.2, and in November it moved the Light and High settings to GPT-6.2 models. You can check the setting, but you cannot see every helper model it uses",
   ],
   knownIssues: [
+    {
+      description: "Several people can now work with the same Teammates (2026-12-09). You invite colleagues into a shared Project, or add a Teammate to a Slack channel. Everyone can then edit the same files, and one Project can hold several Teammates with different jobs and permissions. Only invited people can give instructions. When a Teammate needs sign-off, only the Project owner is asked, so pick that person with care. It is on the web for Max subscribers, and Enterprise admins can turn on Teammates for their organization. Perplexity says wider access comes in the weeks after launch. As of December 14, its app changelog does not mention GPT-6.3 Astra, so we still list GPT-6.2 models for the Light and High settings.",
+      source: "Perplexity (perplexity.ai/hub/blog/multiplayer-teammates, dated Dec 9, 2026); Perplexity changelog (perplexity.ai/changelog, newest entry 11/24/26) -- both read via Firecrawl, fetched 2026-12-14",
+      date: "2026-12-09",
+    },
     {
       description: "Security Teammates for Enterprise (2026-12-08). Perplexity made its security Teammates and security plugins available to Perplexity Enterprise customers. Admins connect their security tools through built-in plugins and choose what each Teammate may do. There are six roles, including Security Triage Analyst, Dependency Security Engineer and Cloud Security Engineer. They investigate alerts, gather evidence and prepare tested fixes. They ask a person before any major step, such as locking a device or merging code. Each task runs in its own sandbox, and several AI models check each other's findings. Perplexity says its own security team already uses them for nearly all daily work. No price was given.",
       source: "Perplexity (perplexity.ai/hub/blog/always-on-defense-with-perplexity-teammates, hub index date Dec 8, 2026; read via Firecrawl) -- fetched 2026-12-09",
@@ -135,8 +141,10 @@ export const perplexityComputer: ToolReview = {
   notFor: "People who need heavy agent use at a low price, because higher settings need credits. It is also a poor fit if your data must stay on your own systems, unless you run it locally or through Valarian. It works in the browser, in apps, by email and in Slack, but not in chat apps such as Telegram.",
   verdict: "Perplexity Computer is one of the most capable hosted personal agents in 2026. It got easier to try in November, when paid Pro plans started to include some use each week. Heavy users still need credits or the $200 Max plan. The main worries are cost, and the risk that a web page tricks the agent with hidden instructions. Try it on Pro first. Choose OpenClaw or Hermes with your own API key if you want lower cost or more control.",
 
-  lastReviewedDate: "2026-12-09",
+  lastReviewedDate: "2026-12-14",
   dataSources: [
+    { name: "Perplexity: Teammates now work together, and with your whole team (2026-12-09)", url: "https://www.perplexity.ai/hub/blog/multiplayer-teammates", dateAccessed: "2026-12-14" },
+    { name: "Perplexity changelog (newest entry still 11/24/26)", url: "https://www.perplexity.ai/changelog", dateAccessed: "2026-12-14" },
     { name: "Perplexity: Always-on defense with Perplexity Teammates (2026-12-08)", url: "https://www.perplexity.ai/hub/blog/always-on-defense-with-perplexity-teammates", dateAccessed: "2026-12-09" },
     { name: "Perplexity: Pre-built teammates get work started faster (2026-12-07)", url: "https://www.perplexity.ai/hub/blog/pre-built-teammates-get-work-started-faster", dateAccessed: "2026-12-09" },
     { name: "Perplexity hub blog index -- post dates (via Firecrawl, 2026-12-09)", url: "https://www.perplexity.ai/hub/blog", dateAccessed: "2026-12-09" },

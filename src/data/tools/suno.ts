@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const suno: ToolReview = {
   slug: "suno",
   name: "Suno",
-  tagline: "Type a sentence and get a full song with vocals and instruments. **On Nov 17, 2026, Suno added Visuals, which makes images and short videos for your songs. Visual credits are sold separately, from $14.99.** **A new Platinum plan costs $120 a month, or $100 a month billed yearly.** Downloads stay limited: 20 a month on Pro, 60 on Premier and 120 on Platinum.",
+  tagline: "Type a sentence and get a full song with vocals and instruments. **On December 14, 2026, Suno released v6.1 and v6.1-wild for paying subscribers. Suno says vocals are clearer and long songs no longer lose quality toward the end.** Paid plans run from $10 to $120 a month, and downloads stay limited: 20 songs a month on Pro, 60 on Premier and 120 on Platinum. Short videos for your songs need separate credits.",
   category: "ai-music-generators",
   url: "https://suno.com",
 
@@ -21,7 +21,7 @@ export const suno: ToolReview = {
       plan: "Free",
       price: "$0",
       features: [
-        "50 credits renew daily (10 songs) -- v6-mini is the free model since 2026-09-09 (pricing page: 'Best free model (v6-mini)'; v6 and v6-wild are Pro/Premier only)",
+        "50 credits renew daily (10 songs) -- v6-mini is the free model since 2026-09-09 (pricing page: 'Best free model (v6-mini)'; v6, v6.1 and the wild versions are for paying plans only)",
         "**No monthly song downloads** -- 7 lifetime trial downloads only, personal use (since 2026-09-03)",
         "Non-commercial use only",
         "4 concurrent generations (shared queue)",
@@ -34,7 +34,7 @@ export const suno: ToolReview = {
       period: "month",
       features: [
         "**$8/mo billed annually (save 20%)** -- the pricing page renders the annual view by default",
-        "2,500 credits/mo (up to 500 songs) -- v6 and v6-wild (since 2026-09-09); v5.5 and earlier still listed but being retired",
+        "2,500 credits/mo (up to 500 songs) -- v6.1 and v6.1-wild (rolling out since 2026-12-14), plus v6 and v6-wild; v5.5 and earlier are being retired",
         "**20 song downloads per month** (since 2026-09-03)",
         "Commercial use rights for new songs made",
         "2 stem separation types; upload up to 30 min of audio; custom models",
@@ -47,7 +47,7 @@ export const suno: ToolReview = {
       period: "month",
       features: [
         "**$24/mo billed annually (save 20%)** -- the pricing page renders the annual view by default",
-        "10,000 credits/mo (up to 2,000 songs) -- v6 and v6-wild (since 2026-09-09); v5.5 and earlier still listed but being retired",
+        "10,000 credits/mo (up to 2,000 songs) -- v6.1 and v6.1-wild (rolling out since 2026-12-14), plus v6 and v6-wild; v5.5 and earlier are being retired",
         "**60 song downloads per month** -- unlimited when downloading via Suno Studio (since 2026-09-03)",
         "Access to Suno Studio 2.0 (MIDI, effects, automation, custom plugins)",
         "Commercial use rights for new songs made",
@@ -64,7 +64,7 @@ export const suno: ToolReview = {
         "$100/mo billed annually ($1,200 a year)",
         "15,000 song credits and 20,000 visual credits a month",
         "120 song downloads per month",
-        "Suno Studio, v6 and v6-wild, 3 stem separation types, upload up to 30 min of audio",
+        "Suno Studio, v6.1 and v6.1-wild, v6 and v6-wild, 3 stem separation types, upload up to 30 min of audio",
       ],
     },
     {
@@ -93,6 +93,11 @@ export const suno: ToolReview = {
     "Audio quality tops out around demo-level -- don't expect anything you'd put on a commercial release without heavy post-production",
   ],
   knownIssues: [
+    {
+      description: "Suno released v6.1 and v6.1-wild (December 14, 2026). They are rolling out to paying subscribers. Suno says they fix two common complaints about v6: muffled sound and songs that got worse toward the end. Words should be clearer across languages. Separate tracks, called stems, should have less sound leaking between them. v6.1 also follows long prompts and MIDI files more closely. You can put a direction in brackets to make something happen at one moment in a song, and duets hand off between singers more reliably. v6.1-wild is for exploring. It gives more varied melodies but is less predictable. These are Suno's own claims, and it published no test scores. Free users stay on v6-mini.",
+      source: "Suno (suno.com/blog/v6-1-and-v6-1-wild-crisper-vocals-more-control-and-bigger-exploration, JSON-LD datePublished 2026-12-14; suno.com/pricing) -- fetched 2026-12-14",
+      date: "2026-12-14",
+    },
     {
       description: "Suno responds to plans to stop paying for fully AI-made songs (2026-12-07, vendor-primary). Suno says YouTube and other streaming platforms recently outlined plans to exclude tracks that are fully AI-generated from monetization. Suno says it agrees with 'the spirit of YouTube's decision'. It argues that whether music can earn money should depend on 'human effort and intent, not purely the tools they use'. It also says a simple disclosure should be required when one low-effort prompt makes a whole song. In the coming weeks, Suno plans Liner Notes, which are private links that show how much human work went into a song. Songs with a minimum verifiable amount of human creativity can get an optional human-authored badge. This is useful context for anyone earning money from Suno songs.",
       source: "Suno (suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem, JSON-LD datePublished 2026-12-07) -- fetched 2026-12-09",
@@ -219,10 +224,12 @@ export const suno: ToolReview = {
   notFor:
     "Serious musicians who want fine-grained control over arrangement, mixing, and mastering.",
   verdict:
-    "Update 2026-12-03: Suno is growing past songs. Visuals makes short videos for your music, and Bridge puts Suno inside Ableton Live. Both cost extra: Visuals needs its own credits and Bridge needs the $30 Premier plan. Update 2026-09-14: v6 (Sept 9) is the industry-partnered generation Suno promised, and the first time the free tier gets a current-generation model (v6-mini); the editing, mashup and sampling prompts address the control complaint below head-on, but they are vendor claims until independently tested, and the v4-v5.5 retirement is now in motion. Original verdict: Suno is the fastest way to go from an idea to a full song, and for casual use it's genuinely fun. But the lack of editing control and the inconsistent vocal quality mean it's better suited for content creators and hobbyists than anyone trying to produce polished tracks. The free tier is worth trying -- just don't expect studio quality.",
+    "Update 2026-12-14: v6.1 goes after the two loudest complaints about v6, muffled vocals and songs that fall apart near the end. Try it on a long song before you decide if a paid plan is worth it. Update 2026-12-03: Suno is growing past songs. Visuals makes short videos for your music, and Bridge puts Suno inside Ableton Live. Both cost extra: Visuals needs its own credits and Bridge needs the $30 Premier plan. Update 2026-09-14: v6 (Sept 9) is the industry-partnered generation Suno promised, and the first time the free tier gets a current-generation model (v6-mini); the editing, mashup and sampling prompts address the control complaint below head-on, but they are vendor claims until independently tested, and the v4-v5.5 retirement is now in motion. Original verdict: Suno is the fastest way to go from an idea to a full song, and for casual use it's genuinely fun. But the lack of editing control and the inconsistent vocal quality mean it's better suited for content creators and hobbyists than anyone trying to produce polished tracks. The free tier is worth trying -- just don't expect studio quality.",
 
-  lastReviewedDate: "2026-12-09",
+  lastReviewedDate: "2026-12-14",
   dataSources: [
+    { name: "Suno: v6.1 and v6.1-wild -- crisper vocals and more control (2026-12-14)", url: "https://suno.com/blog/v6-1-and-v6-1-wild-crisper-vocals-more-control-and-bigger-exploration", dateAccessed: "2026-12-14" },
+    { name: "Suno pricing (v6, v6.1, v6-wild and v6.1-wild listed for paying plans; v6-mini free)", url: "https://suno.com/pricing", dateAccessed: "2026-12-14" },
     { name: "Suno: Promoting Human Artistry and a Healthy Music Ecosystem (2026-12-07)", url: "https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem", dateAccessed: "2026-12-09" },
     { name: "Suno blog index (newest post 2026-12-07 as of 2026-12-09)", url: "https://suno.com/blog", dateAccessed: "2026-12-09" },
     { name: "Suno: Introducing Visuals (2026-11-17)", url: "https://suno.com/blog/introducing-visuals", dateAccessed: "2026-12-03" },
@@ -257,6 +264,6 @@ export const suno: ToolReview = {
   ],
   affiliateUrl: "https://suno.com",
   status: "active",
-  metaTitle: "Suno Review 2026: v6 Songs, Visuals and Platinum Plan",
-  metaDescription: "Suno review, December 2026. v6 songs, new Visuals videos (packs from $14.99), a $120 Platinum plan and monthly download limits on every plan.",
+  metaTitle: "Suno Review 2026: v6.1 Songs, Visuals and Plan Prices",
+  metaDescription: "Suno review, December 2026. v6.1 brings clearer vocals to paid plans ($10 to $120 a month). Visuals videos, monthly download limits and the free plan.",
 };

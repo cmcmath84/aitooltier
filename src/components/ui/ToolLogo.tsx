@@ -20,6 +20,7 @@ const logoMap: Record<string, string> = {
   claude: "/logos/anthropic.png",
   "claude-mythos": "/logos/anthropic.png",
   "claude-science": "/logos/anthropic.png",
+  "claude-duet": "/logos/anthropic.png",
   longcat: "/logos/meituan.png",
   inkling: "/logos/thinkingmachines.png",
   "bonsai-27b": "/logos/prismml.png",

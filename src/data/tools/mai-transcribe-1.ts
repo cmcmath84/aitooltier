@@ -23,7 +23,7 @@ export const maiTranscribe1: ToolReview = {
       period: "per hour of audio (Microsoft launch post and model page)",
       features: [
         "65 languages, speaker labels, word-level timestamps and up to 10,000 custom keywords per request",
-        "Microsoft gives no end date for this price. Azure's price page has no 2.5 row yet and still marks the MAI Transcribe-2 price as a promotion until 12/31/2026",
+        "Microsoft's model page labels this a 'limited time' price but gives no end date. Azure's price page has no 2.5 row yet (checked 2026-12-14) and still marks the MAI Transcribe-2 price as a promotion until 12/31/2026",
         "Available through Microsoft Foundry, OpenRouter, Microsoft Labs and Vercel",
         "No. 1 on FLEURS across 64 languages, with a 4.5% average word error rate (Microsoft)",
       ],
@@ -92,13 +92,18 @@ export const maiTranscribe1: ToolReview = {
     "Already used at scale: Microsoft says Dragon Copilot Transcribe, built on MAI-Transcribe-2, handles 10 million patient visits a month",
   ],
   cons: [
-    "The price for 2027 is unclear. Microsoft now lists $0.10 with no end date, but Azure still marks it as a promotion until December 31. The $0.54 streaming price is promised only through the end of 2026",
+    "The price for 2027 is unclear. Microsoft's model page calls $0.10 a 'limited time' price with no end date, and Azure marks it as a promotion until December 31. The $0.54 streaming price is promised only through the end of 2026",
     "Competes with the raw-model tier (Whisper, gpt-4o-transcribe, Scribe v2, Gemini Flash-Lite) -- NOT with meeting apps like Otter, Fireflies, or Descript, which sit higher in the stack and would likely adopt MAI Transcribe as a backend option rather than compete with it. If you want a meeting UX, stay with your current app",
     "Built for developers. You call it through Microsoft Foundry or OpenRouter, so expect some engineering work. Otter.ai, Fireflies, and Descript remain the right answer for end-user transcription",
     "The FLEURS numbers come from Microsoft's own tests",
     "The free MAI Labs site is for personal, non-commercial use only, so you cannot use it for school or work",
   ],
   knownIssues: [
+    {
+      description: "Microsoft shares results from MAI Transcribe in Dragon Copilot (2026-12-14). Dragon Copilot is its tool that writes notes for doctors. Since November, a medical version called MAI Transcribe for Dragon has handled every visit it records, more than 10 million a month in 59 languages. Microsoft says it gets medical terms right 20% more often than the model it replaced. It also says it had the lowest error rate on three public medical tests, ahead of ElevenLabs' Scribe v2 Medical and Gemini 3.5 Transcribe. Microsoft ran those tests itself and does not mention ElevenLabs' newer Scribe v3 Live Medical. Doctors who dictate notes will get it next, with no date given. The post does not offer this version to other developers.",
+      source: "Microsoft AI (microsoft.ai/news/mai-transcribe-in-dragon-copilot/, JSON-LD datePublished 2026-12-14) -- fetched 2026-12-14",
+      date: "2026-12-14",
+    },
     {
       description: "MAI Transcribe 2.5 released (2026-12-03). Microsoft says it beats MAI Transcribe 2 on speed and accuracy at the same $0.10 per hour of audio. It covers 65 languages, up from 60. It accepts up to 10,000 custom keywords in one request, such as drug names or product codes. Microsoft says word errors fall 23% versus version 2, and speaker mix-ups fall 66% in complex meetings. It transcribes an hour of audio in under 6 seconds. It is on Microsoft Foundry, OpenRouter, Microsoft Labs and Vercel. On December 7 Microsoft removed the limited-time wording from its MAI Transcribe 2 post. Azure's price page still marks that price as a promotion until December 31, 2026.",
       source: "Microsoft AI (microsoft.ai/news/mai-transcribe-2-5/, JSON-LD datePublished 2026-12-03); microsoft.ai/models/mai-transcribe-2-5/; MAI Transcribe 2 post (dateModified 2026-12-07, compared with the copy fetched 2026-12-03); Azure Speech pricing page via Firecrawl -- fetched 2026-12-07",
@@ -142,10 +147,13 @@ export const maiTranscribe1: ToolReview = {
   ],
   bestFor: "Developers and enterprises who need best-in-class multilingual speech-to-text for high-volume use cases (meeting recording pipelines, call-center transcription, accessibility captioning at scale, multilingual audio indexing). Especially relevant for Azure shops already on Microsoft infrastructure.",
   notFor: "End-user meeting transcription -- use Otter.ai, Fireflies, or Descript for that. Also not the right answer for on-device / edge transcription -- use Whisper-tiny or a compressed local model there. MAI-Transcribe is a cloud service. Teams that need a fixed price into 2027 should check first, because Azure still marks the $0.10 price as a promotion that ends with 2026.",
-  verdict: "MAI Transcribe 2.5 is a strong and very cheap way for developers to turn speech into text. It costs $0.10 per hour of audio, covers 65 languages, labels speakers, adds word-level timestamps and takes up to 10,000 custom keywords. If you need live text, MAI-Transcribe-2-Streaming costs $0.54 per hour. Check the price before you plan for 2027: Microsoft lists $0.10 with no end date, but Azure still calls it a promotion that ends with 2026. The accuracy claims are mostly Microsoft's own, but the model already runs every Dragon Copilot conversation, about 10 million patient visits a month. If you just want meeting notes, use Otter, Fireflies or Descript instead.",
+  verdict: "MAI Transcribe 2.5 is a strong and very cheap way for developers to turn speech into text. It costs $0.10 per hour of audio, covers 65 languages, labels speakers, adds word-level timestamps and takes up to 10,000 custom keywords. If you need live text, MAI-Transcribe-2-Streaming costs $0.54 per hour. Check the price before you plan for 2027: Microsoft calls $0.10 a 'limited time' price without an end date, and Azure calls it a promotion that ends with 2026. The accuracy claims are mostly Microsoft's own, but a medical version of the model already handles every patient visit recorded in Dragon Copilot, more than 10 million a month. If you just want meeting notes, use Otter, Fireflies or Descript instead.",
 
-  lastReviewedDate: "2026-12-07",
+  lastReviewedDate: "2026-12-14",
   dataSources: [
+    { name: "Microsoft AI: MAI Transcribe in Dragon Copilot (2026-12-14)", url: "https://microsoft.ai/news/mai-transcribe-in-dragon-copilot/", dateAccessed: "2026-12-14" },
+    { name: "Microsoft AI: MAI Transcribe 2.5 model page ('Pricing (limited time)', $0.10 per hour; streaming $0.54)", url: "https://microsoft.ai/models/mai-transcribe-2-5/", dateAccessed: "2026-12-14" },
+    { name: "Microsoft Azure: Azure Speech pricing (MAI Transcribe-2 promotion until 12/31/2026, no 2.5 row)", url: "https://azure.microsoft.com/en-us/pricing/details/speech/", dateAccessed: "2026-12-14" },
     { name: "Microsoft AI: MAI Transcribe 2.5 -- the new frontier of speech recognition (2026-12-03)", url: "https://microsoft.ai/news/mai-transcribe-2-5/", dateAccessed: "2026-12-07" },
     { name: "Microsoft AI: MAI Transcribe 2.5 model page ($0.10 per hour of audio)", url: "https://microsoft.ai/models/mai-transcribe-2-5/", dateAccessed: "2026-12-07" },
     { name: "Microsoft Azure: Azure Speech pricing (MAI Transcribe-2 promotion footnote, MAI Transcribe-1.5)", url: "https://azure.microsoft.com/en-us/pricing/details/speech/", dateAccessed: "2026-12-07" },

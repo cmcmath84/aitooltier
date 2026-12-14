@@ -73,17 +73,28 @@ export const grok: ToolReview = {
 
   pros: [
     "Real-time access to X/Twitter data is genuinely useful for tracking breaking news and trending topics",
-    "Grok 4.7 (2026-09-21) is a genuine frontier contender priced at $2/$6 per 1M -- a quarter of the input price of GPT-6.2 Astra or Claude Fable 5.2 ($8) -- and it shipped on day one in Grok Build, Cursor and GitHub Copilot. The price has stayed flat across 4.5, 4.6 and 4.7",
+    "Grok 4.7 (2026-09-21) is a genuine frontier contender priced at $2/$6 per 1M -- a quarter of the input price of GPT-6.3 Astra or Claude Fable 5.2 ($8) -- and it shipped on day one in Grok Build, Cursor and GitHub Copilot. The price has stayed flat across 4.5, 4.6 and 4.7",
     "The personality is refreshing if you're tired of overly cautious AI assistants -- it'll actually joke around",
     "DeepSearch mode does solid multi-step research, pulling from web and X data simultaneously",
   ],
   cons: [
     "The snarky personality gets old fast when you're trying to get serious work done",
+    "Grok Bot can spend your money without a final Pay tap if you turn on purchase auto-approve. Set low order limits before you use it",
     "Tied to the X ecosystem -- you need an X account, and the real-time data skews toward X's user base",
     "The X Subscription bundle is good value only if you use the pieces: Premium at $30 is cheap for Grok plus Grok Build (the former Cursor) plus X benefits, but a Grok-only user pays $10 more than Claude Pro or ChatGPT Plus, and the shared pool means heavy coding eats your Grok allowance (and vice versa)",
     "Image generation is no longer the weak spot it was -- Imagine Image 2.0 (2026-08-07) added region editing, segmentation, background removal and 5-image multi-ref, and its maker said it ranked #2 on both Arena image boards at launch; the remaining gap vs ChatGPT/Gemini is analysis and document understanding, not generation",
   ],
   knownIssues: [
+    {
+      description: "Grok Bot can now be told to buy things without stopping at a Pay button. In version 1.11.1 (Dec 11) you can turn purchase auto-approve on or off in chat, or say 'pay now, auto approve' to approve an order on the spot, even one with several items. Since 1.10.0 (Dec 9), purchases you set to approve automatically can also pay for a one-item order you asked for even if you never saw its product card. They must stay within your order limits. An order that does not match still waits for you to press Pay. If you do not want one chat message to be enough to spend money, keep auto-approve off or set low limits. Version 1.11.1 also adds Point and Chat on Mac, which lets you point a Bot at anything on your screen.",
+      source: "Grok Bot changelog (grok.com/product/bot/changelog, '1.11.1' Dec 11, which includes 1.11.0, and '1.10.0' Dec 9, 2026) -- fetched 2026-12-14",
+      date: "2026-12-11",
+    },
+    {
+      description: "Grok Bot 1.10.0 to 1.10.2 (Dec 9 and 10) changes how teams share Bots and how Bots reach you. A Team Bot can be shared with another team or the whole organization, and an admin can hand it to a new owner. You can write rules for the messages a Bot starts on its own: what to raise, what to skip and how often. A Bot now refuses to call numbers on the Do Not Call list. Before it signs in to a site for the first time, it asks whether to use your account or make a new one. Settings moved into a larger window with fewer pages. No price changed in these notes.",
+      source: "Grok Bot changelog (grok.com/product/bot/changelog, '1.10.0' Dec 9 and '1.10.2' Dec 10, which includes 1.10.1) -- fetched 2026-12-14",
+      date: "2026-12-10",
+    },
     {
       description: "Grok Bot 1.9.0 (Dec 8) adds a shopping cart inside the chat. When a product offers Add to cart, a Cart button appears in the chat header, and Checkout asks the Bot to buy the items. Flight details now spell out bag and change rules, and a search can list fares that include a bag or change you asked for. With Outlook connected, the Bot can save a whole email as an .eml file. A new Trusted CA certificates setting lets you choose which certificate authorities the Bot's computer and your connectors trust. Connect apps now shows each app's state, such as Connected or Blocked by team admin. Version 1.7.0 (Dec 3) let Pages pull live data from connected apps and run routines from buttons, and opened Pages to Enterprise teams.",
       source: "Grok Bot changelog (grok.com/product/bot/changelog, '1.9.0, Dec 8, 2026', which includes 1.8.0; 1.7.0 'Dec 3'); Grok release notes (grok.com/product/changelog) -- fetched 2026-12-09",
@@ -289,8 +300,12 @@ export const grok: ToolReview = {
   notFor: "Enterprise users who need reliable, consistent outputs. Also not the best pick if you don't use X -- the real-time data advantage disappears and you're left with a solid-but-not-best-in-class LLM.",
   verdict: "Grok has come a long way from being dismissed as Elon's pet project. With Grok 4.7 (2026-09-21) SpaceXSI (formerly xAI) has a frontier-class coding and knowledge-work model at $2/$6 per 1M. It is in Grok Build and GitHub Copilot as well as the API, and cheap tokens are the strongest part of the story. The consumer side is less clear-cut: Premium at $30/mo is a bundle that also includes Grok Build (the former Cursor) and X benefits. A Grok-only user still pays more than for Claude Pro or ChatGPT Plus, and SpaceXSI still publishes its benchmark comparisons as charts rather than tables, so independent verification lags every launch. If real-time X data or cheap frontier tokens matter to you, Grok is a serious pick. If not, Claude or ChatGPT still give you more polish for the money.",
 
-  lastReviewedDate: "2026-12-09",
+  lastReviewedDate: "2026-12-14",
   dataSources: [
+    { name: "Grok Bot changelog (1.10.0, Dec 9, to 1.11.1, Dec 11, 2026)", url: "https://grok.com/product/bot/changelog", dateAccessed: "2026-12-14" },
+    { name: "Grok release notes (Grok Bot 1.11.1 newest, Dec 11, 2026)", url: "https://grok.com/product/changelog", dateAccessed: "2026-12-14" },
+    { name: "SpaceXSI Docs: API pricing (Grok 4.7, 4.5 and 4.3 checked, unchanged)", url: "https://docs.grok.com/developers/pricing", dateAccessed: "2026-12-14" },
+    { name: "OpenAI: Introducing GPT-6.3 Astra (2026-12-11; $8 input price used for comparison)", url: "https://openai.com/index/introducing-gpt-6-3-astra/", dateAccessed: "2026-12-14" },
     { name: "Grok Bot changelog (1.7.0, Dec 3, to 1.9.0, Dec 8, 2026)", url: "https://grok.com/product/bot/changelog", dateAccessed: "2026-12-09" },
     { name: "Grok release notes (Grok Bot 1.9.0)", url: "https://grok.com/product/changelog", dateAccessed: "2026-12-09" },
     { name: "SpaceXSI: Cursor is now Grok Build (2026-11-30)", url: "https://grok.com/news/cursor-is-now-grok-build", dateAccessed: "2026-12-03" },

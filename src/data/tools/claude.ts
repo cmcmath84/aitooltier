@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const claude: ToolReview = {
   slug: "claude",
   name: "Claude (Anthropic)",
-  tagline: "**Dec 9: Explore, a page where Team and Enterprise coworkers find and reuse each other's Claude artifacts, opened in beta, and Security Center became generally available on Enterprise.** **Dec 8: Claude Tag, which lets a team hand Claude work by tagging it in Slack, is generally available.** The top model is Claude Fable 5.2 ($8 / $40 per 1M tokens, launched Nov 9), but Anthropic suggests starting with Claude Opus 5.5 ($4 / $20) for most work.",
+  tagline: "Anthropic's AI assistant, known for strong writing and coding. **Dec 10: Claude Duet, an agent app that checks your email and calendar and picks up tasks by itself, left research preview. It is open to Pro, Max, Ultra and Team plans in over 150 countries, with no waitlist.** **Dec 14: Claude Enterprise got Auto, which picks the model for each chat.** The top model is Claude Fable 5.2 ($8 / $40 per 1M tokens), but Anthropic suggests starting with Claude Opus 5.5 ($4 / $20) for most work.",
   category: "ai-llms",
   url: "https://claude.ai",
 
@@ -26,13 +26,13 @@ export const claude: ToolReview = {
       plan: "Pro",
       price: "$20",
       period: "month",
-      features: ["5x more usage than Free", "Fable models are paid with usage credits (the Fable 5.2 launch-week allowance ended 2026-11-16)", "Claude Sheets and Claude Whiteboards (beta) and Claude Data on all paid plans from 2026-11-10", "Claude Duet research preview (waitlist; US, India, Indonesia, Brazil and Japan): proactive agent app, same usage limits","Claude Opus 5.5 (2026-09-22) -- the new leading Claude model, Fable 5.1-level on most work; Opus 5 remains", "Sonnet 5 / Sonnet 5.5 (2026-09-28) for everyday work", "Five-hour usage limits raised 2026-09-22 plus a saveable rate-limit reset", "Effort control + extended thinking", "Priority access"],
+      features: ["5x more usage than Free", "Fable models are paid with usage credits (the Fable 5.2 launch-week allowance ended 2026-11-16)", "Claude Sheets and Claude Whiteboards (beta) and Claude Data on all paid plans from 2026-11-10", "Claude Duet agent app (no waitlist since 2026-12-10; not in the EEA, UK or Switzerland); shares the same usage limits","Claude Opus 5.5 (2026-09-22) -- the new leading Claude model, Fable 5.1-level on most work; Opus 5 remains", "Sonnet 5 / Sonnet 5.5 (2026-09-28) for everyday work", "Five-hour usage limits raised 2026-09-22 plus a saveable rate-limit reset", "Effort control + extended thinking", "Priority access"],
     },
     {
       plan: "Max",
       price: "$100",
       period: "month",
-      features: ["5x Pro usage every 5 hours and every week", "Fable included, up to half your weekly limit (new, late October 2026); Fable 5.2 since 2026-11-09, with one to three launch Fable limit resets by subscription length (expire 2027-03-08)","$100 a month in Claude Platform API credits (claim by linking a Console organization)", "Priority access at high traffic times", "Claude Duet research preview (waitlist; US, India, Indonesia, Brazil and Japan)", "Monthly billing only"],
+      features: ["5x Pro usage every 5 hours and every week", "Fable included, up to half your weekly limit (new, late October 2026); Fable 5.2 since 2026-11-09, with one to three launch Fable limit resets by subscription length (expire 2027-03-08)","$100 a month in Claude Platform API credits (claim by linking a Console organization)", "Priority access at high traffic times", "Claude Duet agent app (no waitlist since 2026-12-10; not in the EEA, UK or Switzerland)", "Monthly billing only"],
     },
     {
       plan: "Ultra (formerly Max 20x)",
@@ -112,6 +112,26 @@ export const claude: ToolReview = {
     "Can be overly cautious and refuse requests that are perfectly fine",
   ],
   knownIssues: [
+    {
+      description: "Claude Enterprise can now choose the model for you (December 14, 2026, beta). When an admin turns on Auto, Claude reads the first message of each new chat and picks Haiku 5.5, Sonnet 5.5 or Opus 5.5 and an effort level. People can still switch by hand. There is no extra charge, and each chat is billed at the normal rate for the model it lands on. Do not expect big savings. Anthropic says Auto was roughly cost neutral in its tests, and companies that used smaller models by default tended to pay slightly more. Auto also overrides limits an admin set for those three models. It is not available yet for organizations with zero data retention, a HIPAA-ready setup or their own encryption keys.",
+      source: "Claude blog: 'Introducing a model router for Claude Enterprise' (claude.com/resources/articles/auto-model-router, 2026-12-14) -- fetched 2026-12-14",
+      date: "2026-12-14",
+    },
+    {
+      description: "Claude Duet is out of research preview (December 10, 2026). Claude Duet is a separate app that watches your connected email, calendar and chats and starts work without being asked. It is now open to every Pro, Max, Ultra and Team subscriber on iPhone, Android, Mac and the web, with no waitlist. The EEA, the UK and Switzerland are not included yet. Team plans get it switched on December 17, and owners can turn it on sooner or keep it off. Enterprise plans can ask for a private beta. It runs on Claude Opus 5.5 and uses the same limits as the rest of your plan, so big jobs can use them up faster. See /tools/claude-duet for the full review.",
+      source: "Claude blog: 'Work has a new rhythm with Claude Duet' (claude.com/resources/articles/claude-duet-waitlist-lifted) and Claude changelog 'Claude Duet is out of research preview' (Dec 10, 2026) -- fetched 2026-12-14",
+      date: "2026-12-10",
+    },
+    {
+      description: "Dispatch in Claude Cowork is retired (December 11, 2026). Dispatch let you send tasks from your phone to Claude on your computer. You can no longer send Dispatch messages, and tasks you scheduled there no longer run. Cowork now runs in the cloud instead, so you can start and check tasks from the web, desktop or phone. Your Dispatch memory and chats do not move by themselves. To save them, open Settings, then Desktop app, on the computer you used. Anthropic keeps that option for at least 30 days after your retirement notice.",
+      source: "Claude changelog: 'Dispatch in Claude Cowork is now retired' (claude.com/changelog, Dec 11, 2026) -- fetched 2026-12-14",
+      date: "2026-12-11",
+    },
+    {
+      description: "Other Claude changes from December 10 to 12, 2026. Uptime on Claude's status page is now the share of requests that succeed, shown separately for each model class, claude.ai and Claude Code. Enterprise organizations can set project tags through the Admin API, in beta, so cost reports match their own codes. You can now accept an artifact invite with your existing Claude account, even if it went to a different email address. The older QuickBooks connector is also on its way out. It leaves the marketplace on December 22 and stops working in January 2027, so move to the new QuickBooks plugin.",
+      source: "Claude changelog (claude.com/changelog), entries dated Dec 7 and Dec 10 to 12, 2026 -- fetched 2026-12-14",
+      date: "2026-12-11",
+    },
     {
       description: "Claude changes from December 9, 2026. Explore is a new page, in beta on web and desktop, where coworkers find artifacts others shared, such as dashboards and calculators. You can use one as is or make your own private copy. It is on by default for Team plans and off on Enterprise until an owner turns it on. A public Explore page also exists, but not in the EU or UK. Security Center is now generally available on Enterprise. It shows each chat, Cowork and Claude Code security setting with a recommended value. Unified Claude now works with customer-managed encryption keys. From December 9, Microsoft 365 write tools that were off by default turn on gradually with Always ask, for Team and Enterprise organizations that added the connector before November 9. Blocked tools stay blocked.",
       source: "Claude changelog (claude.com/changelog): 'Explore is now in beta', 'Security Center is now generally available', 'Unified Claude now works with your own encryption keys', 'Microsoft 365 connector write tools turning on by default' (all Dec 9, 2026; RSS pubDate Wed, 09 Dec 2026) -- fetched 2026-12-10",
@@ -403,7 +423,7 @@ export const claude: ToolReview = {
       date: "2026-06-12",
     },
     {
-      description: "FABLE 5 DAY-3 (2026-06-11, PRE-SUSPENSION): **#1 on LMArena** -- claude-fable-5 now holds the top text/overall Elo at **1510±11** (next: Opus 4.6-thinking 1504, Opus 4.7-thinking 1502; GPT-5.5-high sits at 1481). Also **#1 on the Artificial Analysis Intelligence Index at 65** (Opus 4.8 second at 61, GPT-5.5-xhigh 60) -- note AA scores the 'Adaptive Reasoning, Max Effort, Opus 4.8 Fallback' configuration. Counterpoint worth knowing: Endor Labs published a critique finding 'mid-tier results on coding tasks' (109 points on HN) -- benchmark dominance is not unanimous across third-party evals. API housekeeping from the deprecations page: `temperature`/`top_p`/`top_k` now return HTTP 400 on Opus 4.7+ models (remove them from request bodies), and **Claude Mythos Preview retires June 30, 2026** (migrate to claude-mythos-5). Still NOT in Cursor as of day 3",
+      description: "FABLE 5 DAY-3 (2026-06-11, PRE-SUSPENSION): **#1 on LMArena** -- claude-fable-5 now holds the top text/overall Elo at **1510±11** (next: Opus 4.6-thinking 1504, Opus 4.7-thinking 1502; GPT-5.5-high sits at 1481). Also **#1 on the Artificial Analysis Intelligence Index at 65** (Opus 4.8 second at 61, GPT-5.5-xhigh 60) -- note AA scores the 'Adaptive Reasoning, Max Effort, Opus 4.8 Fallback' configuration. Counterpoint worth knowing: Endor Labs published a critique finding 'mid-tier results on coding tasks' (109 points on HN) -- benchmark dominance is not unanimous across third-party evals. API housekeeping from the deprecations page: `temperature`/`top_p`/`top_k` now return HTTP 400 on Opus 4.7+ models (remove them from request bodies), and **Claude Mythos Preview retires June 30, 2026** (migrate to claude-mythos-5) [Correction 2026-12-14: Anthropic's deprecations page now gives its retirement date as 'To be announced']. Still NOT in Cursor as of day 3",
       source: "LMArena leaderboard (lmarena.ai, now redirecting to arena.ai), Artificial Analysis (artificialanalysis.ai/models), Endor Labs via HN, Anthropic deprecations page",
       date: "2026-06-11",
     },
@@ -517,8 +537,11 @@ export const claude: ToolReview = {
   notFor: "People who want an all-in-one platform with image generation, plugins, and browsing built in. ChatGPT's ecosystem is bigger.",
   verdict: "Claude is the LLM you pick when quality matters more than features, and the Claude 5.5 family (Opus 5.5 on 2026-09-22, Sonnet 5.5 on 2026-09-28) is the strongest version of that argument yet. Opus 5.5 does Fable 5.1-level work at $4/$20 with $0.20 cache reads -- 40% cheaper than Opus 5 on typical workloads by Anthropic's measurement -- and leads its own table on Terminal-Bench 4.0, FrontierCode, CursorBench and GDPval-AA, though Anthropic is unusually candid that the real-world gap to Fable 5.1 is narrower than the numbers. Sonnet 5.5 is the bigger practical shift for most people: the $2/$10 model now posts 70.6% on Terminal-Bench 4.0 where Sonnet 5 managed 10.3%, and it does it with fewer tokens and faster. The catch is the safeguard regime that now reaches down to Opus and, for cyber, to Sonnet: most security work is re-routed to older models unless you are verified, and thinking cannot be disabled on Opus 5.5. Fable 5.2 (2026-11-09) is now the top model at $8/$40 for the hardest long-horizon work -- 20% cheaper than Fable 5.1, up to 30% faster, with about 55% fewer safeguard blocks -- and Anthropic itself still recommends starting with Opus 5.5 for most coding and knowledge tasks and moving up to Fable only when the work needs it; for everything else the 5.5 pair is the better buy. Scores held at 8.5 pending third-party verification of the vendor table.",
 
-  lastReviewedDate: "2026-12-10",
+  lastReviewedDate: "2026-12-14",
   dataSources: [
+    { name: "Claude: Introducing a model router for Claude Enterprise (2026-12-14)", url: "https://claude.com/resources/articles/auto-model-router", dateAccessed: "2026-12-14" },
+    { name: "Claude: Work has a new rhythm with Claude Duet (2026-12-10)", url: "https://claude.com/resources/articles/claude-duet-waitlist-lifted", dateAccessed: "2026-12-14" },
+    { name: "Claude changelog (December 10 to 14, 2026 entries: Duet, Dispatch retired, status page, project tags)", url: "https://claude.com/changelog", dateAccessed: "2026-12-14" },
     { name: "Claude changelog: Explore is now in beta (2026-12-09)", url: "https://claude.com/changelog/explore-is-now-in-beta", dateAccessed: "2026-12-10" },
     { name: "Claude changelog: Security Center is now generally available (2026-12-09)", url: "https://claude.com/changelog/security-center-is-generally-available", dateAccessed: "2026-12-10" },
     { name: "Claude changelog: Unified Claude now works with your own encryption keys (2026-12-09)", url: "https://claude.com/changelog/unified-claude-works-with-cmek", dateAccessed: "2026-12-10" },
@@ -678,6 +701,6 @@ export const claude: ToolReview = {
     tone: "Measured, careful, and slightly formal. Claude explains tradeoffs rather than handing back one-liner answers, asks clarifying questions when a request is ambiguous, and hedges openly when it is not confident.",
     quirks: "More willing than most models to refuse edgy or ambiguous requests, pushes back on premises it disagrees with, and will flag when you are probably asking the wrong question instead of just answering the one you typed.",
   },
-  metaTitle: "Claude Review 2026: Fable 5.2, Opus 5.5, Projects and Ship",
-  metaDescription: "Claude review. Fable 5.2 ($8/$40) is the top model and Opus 5.5 ($4/$20) fits most work. New: Explore for shared artifacts, Security Center GA, Claude Tag GA.",
+  metaTitle: "Claude Review 2026: Claude Duet, Fable 5.2 and Opus 5.5",
+  metaDescription: "Claude review. Claude Duet is open to paid plans since Dec 10. Fable 5.2 ($8/$40) is the top model, and Opus 5.5 ($4/$20) fits most work. Plans compared.",
 };

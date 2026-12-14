@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const claudeDesign: ToolReview = {
   slug: "claude-design",
   name: "Claude Design (Anthropic)",
-  tagline: "**The standalone Claude Design site (claude.ai/design) closes on December 14, 2026. Move or download your projects before then, because chats and comments will not move.** Claude Design now lives inside Claude on every plan, including Free, where it makes designs, design systems, prototypes and slide decks.",
+  tagline: "**The old Claude Design site (claude.ai/design) was due to close on December 14, 2026. If it still opens for you, move or download your projects right away.** Claude Design now lives inside Claude on every plan, including Free, where it makes designs, prototypes and slide decks.",
   category: "ai-design-tools",
   url: "https://claude.com/product/claude-design",
 
@@ -20,7 +20,7 @@ export const claudeDesign: ToolReview = {
     {
       plan: "Claude Free",
       price: "$0",
-      features: ["Claude Design is available on the Free plan", "New designs, design systems and slide decks are created as artifacts in Claude", "Standalone claude.ai/design usable until 2026-12-14"],
+      features: ["Claude Design is available on the Free plan", "New designs and slide decks are created as artifacts in Claude", "No design systems in Claude on this plan, but you can download ones you own from the old site while it is open", "The old claude.ai/design site was due to close on 2026-12-14"],
     },
     {
       plan: "Claude Pro (via claude.ai)",
@@ -48,12 +48,23 @@ export const claudeDesign: ToolReview = {
     "Included on every Claude plan, Free through Enterprise, and now built into the Claude app as artifacts -- if you use Claude, you already have it. No new subscription to evaluate",
   ],
   cons: [
-    "The standalone claude.ai/design site closes on 2026-12-14. You have to move or download your projects yourself, and chats and comments cannot move",
+    "The old claude.ai/design site was due to close on 2026-12-14. You have to move or download your projects yourself, and chats and comments cannot move",
+    "A project you move into Claude loses its canvas and drawing tools at first. You must convert each page to get them back, and that counts toward your usage limits",
     "On Enterprise plans, design systems stay off until an owner turns them on, so people may not be able to move theirs yet",
     "Not a full Figma/Canva replacement. The workflow is: Claude Design generates the starting point, you edit in Figma. If you were hoping to abandon Figma, you won't",
     "Anthropic's CPO leaving Figma's board the same week (per TechCrunch) signals the competitive positioning is intentional and adversarial. Figma, Canva, and Adobe will respond -- expect feature leapfrogging through 2026",
   ],
   knownIssues: [
+    {
+      description: "The old Claude Design site was due to close on December 14, 2026. Anthropic had not posted a notice that it has closed when we checked that day. If claude.ai/design still opens, act now. To move several projects, open the Artifacts page in Claude and click 'Move' in the 'Claude Design lives here now' banner. To keep copies instead, click 'Download' on the old site's home page, then 'Download everything'. Downloads leave out chats and comments, so save those by hand. Only a project's owner can move it, but owners of Team and Enterprise plans can pick 'Move everything'. Anthropic deletes whatever is left some time after closing. It gives no exact date.",
+      source: "Claude Help Center: Move from standalone Claude Design to Claude (support.claude.com/en/articles/17440474, dateModified 2026-12-10) and Claude changelog (claude.com/changelog) -- fetched 2026-12-14",
+      date: "2026-12-14",
+    },
+    {
+      description: "What changes once the old site closes (help article updated December 10). Claude Code can no longer read or change projects on the old site through its MCP server, `/design-login` or `/design-sync`. You can still use `/design-sync` to publish a design system to Claude, with Claude Code 2.1.329 or later. The `/design` command keeps working. Pages you shared with 'Publish as artifact' also keep their links. A moved project opens one page at a time with no canvas. To edit by hand again, open a page and click 'Convert to Artboards'. Claude makes a new copy, which counts toward your usage limits.",
+      source: "Claude Help Center: Move from standalone Claude Design to Claude (support.claude.com/en/articles/17440474, dateModified 2026-12-10) -- fetched 2026-12-14",
+      date: "2026-12-10",
+    },
     {
       description: "Projects now have to be moved too, before December 14, 2026 (help article updated 2026-12-02). Earlier advice said projects needed no action. Now each project's owner opens it on claude.ai/design, reads a review of what moves, and confirms. It then becomes an artifact in Claude. The old copy turns read-only, and this cannot be undone. On Team and Enterprise plans an owner can use 'Move everything' for projects, templates and design systems. Chats and comments do not move, and Anthropic deletes them some time after the site closes. Anything that cannot move should be downloaded first. The move and the bulk download are still rolling out, so you may not see them yet.",
       source: "Claude Help Center (support.claude.com/en/articles/17440474-migrate-from-standalone-claude-design-to-claude, dateModified 2026-12-02) -- fetched 2026-12-03",
@@ -82,10 +93,14 @@ export const claudeDesign: ToolReview = {
   ],
   bestFor: "Designers who use Claude Pro or Max and want an AI starting point for design systems, prototypes, slide decks, or one-pagers -- especially when the design decisions need to be internally consistent across many screens or slides. Also good for non-designer product managers and founders who need credible deliverables without hiring.",
   notFor: "Full production design workflows that end at Claude Design rather than continue in Figma or Canva. Also not ideal for heavily visual/illustrative work where Midjourney, Nano Banana 2, or a human illustrator will outperform on the image side. Use Gamma or Canva AI for pure slide generation if you do not already live in the Claude ecosystem.",
-  verdict: "Claude Design is the most credible move into AI-native design tooling since Figma AI and Canva AI shipped in 2024. Launching the day after Opus 4.7, on the same Anthropic reasoning stack, gives it a quality foundation the pure-play AI design startups cannot match. The 'replaces the starting point, not the workflow' positioning is exactly right -- Anthropic is not trying to be your whole design stack, just the one that eliminates the blank canvas. For anyone already paying for Claude, it is essentially a free new capability worth trying in week one. For serious designers, expect this to become a routine ideation layer feeding into Figma, not a Figma replacement. If you used the standalone site, move your projects before it closes on December 14, 2026.",
+  verdict: "Claude Design is the most credible move into AI-native design tooling since Figma AI and Canva AI shipped in 2024. Launching the day after Opus 4.7, on the same Anthropic reasoning stack, gives it a quality foundation the pure-play AI design startups cannot match. The 'replaces the starting point, not the workflow' positioning is exactly right -- Anthropic is not trying to be your whole design stack, just the one that eliminates the blank canvas. For anyone already paying for Claude, it is essentially a free new capability worth trying in week one. For serious designers, expect this to become a routine ideation layer feeding into Figma, not a Figma replacement. If you used the old standalone site, it was due to close on December 14, 2026, so check claude.ai/design now and move or download anything you still need.",
 
-  lastReviewedDate: "2026-12-03",
+  lastReviewedDate: "2026-12-14",
   dataSources: [
+    { name: "Claude Help Center: Move from standalone Claude Design to Claude (modified 2026-12-10)", url: "https://support.claude.com/en/articles/17440474-move-from-standalone-claude-design-to-claude", dateAccessed: "2026-12-14" },
+    { name: "Claude Help Center: Get started with Claude Design (modified 2026-12-10) -- plans, no design systems on Free", url: "https://support.claude.com/en/articles/14604416-get-started-with-claude-design", dateAccessed: "2026-12-14" },
+    { name: "Claude changelog -- no closing notice for the old site as of 2026-12-14", url: "https://claude.com/changelog", dateAccessed: "2026-12-14" },
+    { name: "Claude pricing: Claude Design on every plan, Pro $20, Max $100, Ultra $200 (unchanged)", url: "https://claude.com/pricing", dateAccessed: "2026-12-14" },
     { name: "Claude Help Center: Move from standalone Claude Design to Claude (modified 2026-12-02)", url: "https://support.claude.com/en/articles/17440474-migrate-from-standalone-claude-design-to-claude", dateAccessed: "2026-12-03" },
     { name: "Claude pricing: Claude Design listed on every plan, Pro $20, Max $100, Ultra $200", url: "https://claude.com/pricing", dateAccessed: "2026-12-03" },
     { name: "Claude: More ways to work with Claude -- Sheets, Whiteboards and interactive connectors (2026-11-10)", url: "https://claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors", dateAccessed: "2026-11-11" },
@@ -101,6 +116,6 @@ export const claudeDesign: ToolReview = {
   ],
   affiliateUrl: "https://claude.com/product/claude-design",
   status: "active",
-  metaTitle: "Claude Design Review 2026: Old Site Closes Dec 14",
-  metaDescription: "Claude Design review. Anthropic's design tool now lives in Claude on every plan, Free included. The old site closes December 14, 2026: how to move projects.",
+  metaTitle: "Claude Design Review 2026: Old Site Closing, What to Do",
+  metaDescription: "Claude Design now lives in Claude on every plan, Free included. The old site was due to close December 14, 2026. How to keep your projects.",
 };

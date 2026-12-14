@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const magnificAi: ToolReview = {
   slug: "magnific-ai",
   name: "Magnific (formerly Magnific AI / Freepik)",
-  tagline: "AI image upscaler that hallucinates new detail into low-res images -- not just enlarging, but reimagining. Since Freepik rebranded to Magnific on 2026-04-28 the upscaler is one tool inside magnific.com, and the standalone magnific.ai site is a legacy service for existing users only. New users get it through Magnific plans from $20/month (Premium) to $110/month (Pro Starter), alongside image, video, audio, and stock tools",
+  tagline: "AI image upscaler that invents new detail in low-res images instead of just enlarging them. It is now one tool inside Magnific, the creative suite that used to be called Freepik. Paid plans start at $20 a month, and there is a small free plan for trying it out.",
   category: "ai-photo-editing",
   url: "https://www.magnific.com",
 
@@ -15,8 +15,18 @@ export const magnificAi: ToolReview = {
     overall: 6.3,
   },
 
-  hasFreeTier: false,
+  hasFreeTier: true,
   pricing: [
+    {
+      plan: "Free",
+      price: "$0",
+      features: [
+        "Up to 20 AI images per day with Magnific's in-house model",
+        "10 stock downloads per day",
+        "Personal use only, and you must credit Magnific",
+        "No credit balance; other AI tools are off or heavily limited",
+      ],
+    },
     {
       plan: "Premium",
       price: "$20",
@@ -26,28 +36,48 @@ export const magnificAi: ToolReview = {
         "Magnific image and video upscalers included",
         "Image, video, and audio models plus Spaces canvas",
         "Commercial AI license and 250M+ stock assets",
+        "No Relax mode and no extra credit packs",
       ],
     },
     {
-      plan: "Premium+",
+      plan: "Plus (was Premium+)",
       price: "$45",
       period: "month",
       features: [
         "45K credits/month billed monthly; or $33.75/month billed annually with 600K credits/year",
-        "Unlimited generations on selected models",
+        "Relax mode: selected models run without using credits (upscaling still uses credits)",
         "Magnific and Topaz upscalers",
-        "Commercial AI license plus music rights",
+        "Commercial AI license; extra credit packs available",
       ],
     },
     {
-      plan: "Pro Starter",
+      plan: "Pro",
       price: "$110",
       period: "month",
       features: [
-        "112.5K credits/month billed monthly (300K tier also offered); or $82.50/month billed annually with 1.5M credits/year (4M tier also offered)",
-        "Everything in Premium+",
+        "112.5K credits/month billed monthly; or $82.50/month billed annually with 1.5M credits/year",
+        "Larger tier: $280/month for 300K credits, or $2,520/year for 4M credits",
+        "Relax mode on more image models than Plus",
+        "Merchandise License and priority access to new models",
         "Annual credits valid for 1 year, no monthly resets",
-        "API access with credit-based usage",
+      ],
+    },
+    {
+      plan: "Business",
+      price: "$69",
+      period: "seat/month",
+      features: [
+        "$55/seat/month billed annually; 2 to 100 people",
+        "45K credits per seat per month, shared across the team",
+        "Relax mode, single sign-on, usage reports, and central billing",
+      ],
+    },
+    {
+      plan: "Enterprise",
+      price: "Custom",
+      features: [
+        "Unlimited seats and a custom credit pool",
+        "Custom SSO, audit logs, credit limits per member, and a dedicated success manager",
       ],
     },
     {
@@ -67,18 +97,40 @@ export const magnificAi: ToolReview = {
     "Best tool available for making AI-generated images look higher resolution and more detailed",
     "Web-based, no GPU required -- runs in your browser, which keeps the barrier to entry low",
     "Multiple creativity sliders let you control how much the AI invents vs. preserves",
+    "Goes very large: up to 16x and 400 megapixels, and a separate Precision mode stays closer to the original photo",
     "Now bundled with a full creative suite -- every paid Magnific plan includes the Magnific image and video upscalers plus image, video, and audio models and 250M+ stock assets, starting at $20/month ($14.50/month billed annually)",
   ],
   cons: [
-    "No free plan on the magnific.com pricing page -- the entry Premium plan is $20/month ($14.50/month billed annually), and you pay for a whole creative suite even if you only want upscaling",
-    "Credit-based usage -- upscales draw from the same credit pool as every other Magnific tool; annual plans state credits stay valid for 1 year with no monthly resets, monthly plans grant credits each month",
+    "The free plan is only a taster, with no credit balance and personal use only. For real upscaling work you need Premium at $20/month ($14.50/month billed annually), and you pay for a whole creative suite even if you only want the upscaler",
+    "On paid plans, upscaling always costs credits, even if you have Relax mode. Magnific says Creative and Precision upscales at higher resolutions can cost 200 to 1,000+ credits each",
+    "Unused credits on monthly plans expire at the next refresh. Credits on annual plans stay valid for 1 year",
     "Results on photorealistic portraits can look overcooked -- faces get weird artifacts",
     "Processing is slow during peak hours, even on paid plans",
     "Requires trial and error to dial in settings, which burns through credits fast",
   ],
   knownIssues: [
     {
-      description: "Standalone magnific.ai withdrawn for new users (checked 2026-11-02): magnific.ai now 301-redirects to www.magnific.com, and magnific.ai/legacy says the old site 'is still fully operational for all existing users' but 'New registrations are only available on magnific.com.' The standalone upscaler tiers this page used to list (Pro $39, Premium $99, Business $299) are not sold to new users; new pricing is the unified Magnific lineup -- Premium $20, Premium+ $45, Pro Starter $110 per month, or $14.50 / $33.75 / $82.50 per month billed annually",
+      description: "Magnific has renamed two things. The Premium+ plan is now Plus. Unlimited is now called Relax mode, which lets you use selected models without spending credits. Magnific says prices, credits and benefits stay the same. Separately, the pricing page says Nano Banana Pro and five other image models or settings are moving from Relax mode to credits on Plus and Business. Current subscribers keep them free until their next renewal. New subscribers pay credits from day one. Pro keeps Nano Banana Pro free. The upscaler is not part of Relax mode on any plan. Magnific gives no date for these changes.",
+      source: "Magnific Docs: Plans and pricing; magnific.com/pricing",
+      date: "2026-12",
+    },
+    {
+      description: "HappyWan, a video model from Alibaba, arrived in Magnific on 2026-12-07. It makes clips up to 45 seconds long in one go, with sound. You can guide it with up to 70 reference files. It uses credits, starting at 280 credits for 2 seconds at 720p on the pricing page.",
+      source: "Magnific blog: HappyWan; magnific.com/pricing",
+      date: "2026-12-07",
+    },
+    {
+      description: "Magnific opened version 2 of its API to people on the Premium, Premium+ (now Plus) and Pro plans on 2026-12-03. Before that, the beta was only for Business and Enterprise. Calls use the credits in your plan. The Crystal upscaler, which enlarges images by 2x to 20x, joined the API the same day, but only for some accounts so far.",
+      source: "Magnific API changelog (docs.magnific.com/changelog/2026)",
+      date: "2026-12-03",
+    },
+    {
+      description: "Magnific launched Magnific Move on 2026-10-28. You describe a motion graphic and an AI agent builds it, with text, music and voiceover. You then ask for changes in plain words. It exports MP4 files in 1080p or 4K, up to 180 seconds long.",
+      source: "Magnific blog: Meet Magnific Move",
+      date: "2026-10-28",
+    },
+    {
+      description: "The old magnific.ai site is closed to new users. Its address now leads to www.magnific.com. Magnific says the old service 'is still fully operational for all existing users'. People who already have an account can log in at magnific.ai/legacy. The old upscaler-only plans (Pro $39, Premium $99, Business $299) are not sold to new users. New users choose from the Magnific plans listed above. We checked again on 2026-12-14 and this had not changed.",
       source: "magnific.ai/legacy, magnific.com/pricing",
       date: "2026-11-02",
     },
@@ -104,13 +156,20 @@ export const magnificAi: ToolReview = {
     },
   ],
   bestFor: "AI artists and designers who need to upscale AI-generated images to print resolution with added detail. If you're making art with Midjourney or Stable Diffusion, Magnific is the finishing step -- and it now makes most sense if you also want Magnific's image, video, and stock tools in the same subscription.",
-  notFor: "Photographers looking for clean, faithful upscaling of real photos. Topaz gives you more accurate results (Topaz upscalers are also bundled in Magnific Premium+ and up). Also not worth it if you only upscale a few images a month.",
-  verdict: "Magnific does something no other tool does as well: it invents plausible detail when upscaling, making low-res AI art look stunning at high resolution. The quality ceiling is high. Since the Freepik rebrand the upscaler is no longer sold as a standalone subscription to new users -- it comes bundled in Magnific suite plans from $20 to $110/month, with no free plan. If you're an AI artist producing work regularly, or you want the wider creative suite anyway, it's worth it. If you only want occasional upscaling, paying for the whole suite is hard to justify.",
+  notFor: "Photographers looking for clean, faithful upscaling of real photos. Topaz gives you more accurate results (Topaz upscalers are also bundled in Magnific Plus and Pro). Also not worth it if you only upscale a few images a month.",
+  verdict: "Magnific does something no other tool does as well: it invents plausible detail when upscaling, making low-res AI art look stunning at high resolution. The quality ceiling is high. Since the Freepik rebrand the upscaler is no longer sold on its own to new users. It comes bundled in Magnific plans that start at $20 a month. There is a free plan, but it is only big enough for a quick look. If you're an AI artist producing work regularly, or you want the wider creative suite anyway, it's worth it. If you only want occasional upscaling, paying for the whole suite is hard to justify.",
 
-  lastReviewedDate: "2026-11-02",
+  lastReviewedDate: "2026-12-14",
   dataSources: [
-    { name: "Magnific pricing (magnific.com, formerly Freepik)", url: "https://www.magnific.com/pricing", dateAccessed: "2026-11-02" },
-    { name: "Magnific.ai legacy service notice", url: "https://magnific.ai/legacy/", dateAccessed: "2026-11-02" },
+    { name: "Magnific pricing (magnific.com, formerly Freepik)", url: "https://www.magnific.com/pricing", dateAccessed: "2026-12-14" },
+    { name: "Magnific Docs: Plans and pricing", url: "https://www.magnific.com/ai/docs/plans-and-pricing", dateAccessed: "2026-12-14" },
+    { name: "Magnific Docs: AI credits and limits", url: "https://www.magnific.com/ai/docs/ai-credits-and-limits", dateAccessed: "2026-12-14" },
+    { name: "Magnific Docs: Image Upscaler", url: "https://www.magnific.com/ai/docs/image-upscaler", dateAccessed: "2026-12-14" },
+    { name: "Magnific Docs: Freepik is now Magnific", url: "https://www.magnific.com/ai/docs/freepik-is-now-magnific", dateAccessed: "2026-12-14" },
+    { name: "Magnific blog: HappyWan (2026-12-07)", url: "https://www.magnific.com/blog/happywan/", dateAccessed: "2026-12-14" },
+    { name: "Magnific blog: Meet Magnific Move (2026-10-28)", url: "https://www.magnific.com/blog/meet-magnific-move/", dateAccessed: "2026-12-14" },
+    { name: "Magnific API changelog 2026", url: "https://docs.magnific.com/changelog/2026", dateAccessed: "2026-12-14" },
+    { name: "Magnific.ai legacy service notice", url: "https://magnific.ai/legacy/", dateAccessed: "2026-12-14" },
     { name: "PRNewswire: Freepik becomes Magnific (2026-04-28)", url: "https://www.prnewswire.com/news-releases/freepik-becomes-magnific-hits-230m-arr-and-introduces-the-no-collar-creative-economy-302755376.html", dateAccessed: "2026-11-02" },
     { name: "Product Hunt Reviews", dateAccessed: "2026-04-02" },
     { name: "Reddit r/StableDiffusion", dateAccessed: "2026-04-02" },
@@ -118,6 +177,6 @@ export const magnificAi: ToolReview = {
   ],
   affiliateUrl: "https://www.magnific.com",
   status: "active",
-  metaTitle: "Magnific Review 2026: The AI Upscaler, Now Inside Magnific (formerly Freepik)",
-  metaDescription: "Magnific review after the Freepik rebrand. The detail-hallucinating upscaler now ships inside magnific.com plans from $20/mo; magnific.ai is legacy for existing users. No free plan. November 2026.",
+  metaTitle: "Magnific Review 2026: AI Upscaler, Formerly Freepik",
+  metaDescription: "Magnific review after the Freepik rebrand. The AI upscaler that invents detail now comes with plans from $20 a month, plus a small free plan. Prices and limits.",
 };

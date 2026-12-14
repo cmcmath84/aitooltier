@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const gemini: ToolReview = {
   slug: "gemini",
   name: "Gemini (Google)",
-  tagline: "Google's AI assistant and model family. **On December 10 Google released Gemini Transcribe 1, a speech-to-text API model about 37% cheaper than the one it replaces, and intelligent eyewear with Gemini went on sale.** Gemini 4 Neon costs $3 / $15 per 1M tokens and Hydrogen $1.50 / $7.50 with a free API tier, and Argon calls move to Carbon ($4 / $20) on December 15.",
+  tagline: "Google's AI assistant and model family. **On December 14 Google launched the new Gemini agent, a free assistant that runs errands across Gmail, Calendar and the web in one ongoing conversation. It starts in the US, Canada, Australia and South Korea. Gemini Live can now do tasks while you talk.** For developers, Gemini 4 Neon costs $3 / $15 per 1M tokens and Hydrogen $1.50 / $7.50 with a free API tier. Argon calls move to Carbon ($4 / $20) on December 15.",
   category: "ai-llms",
   url: "https://gemini.google.com",
 
@@ -62,7 +62,7 @@ export const gemini: ToolReview = {
     {
       plan: "Free",
       price: "$0",
-      features: ["Gemini 4 Hydrogen, used when Gemini's automatic model picker chooses it", "Image generation and editing, Deep Research and Gemini Live", "Tasks in Gemini in the US, Japan, Korea, Canada, Australia and India (from 2026-11-17)", "32K-token context window", "15 GB of storage"],
+      features: ["Gemini 4 Hydrogen, used when Gemini's automatic model picker chooses it", "New Gemini agent in the US, Canada, Australia and South Korea (rolling out from 2026-12-14)", "Image generation and editing, Deep Research and Gemini Live", "Tasks in Gemini in the US, Japan, Korea, Canada, Australia and India (from 2026-11-17)", "32K-token context window", "15 GB of storage"],
     },
     {
       plan: "Google AI Plus",
@@ -91,6 +91,7 @@ export const gemini: ToolReview = {
   ],
 
   pros: [
+    "The new Gemini agent (2026-12-14) is free. It can sort your inbox, plan your day and run web errands in the background, with no extra setup if you already use Gmail and Calendar",
     "Gemini 4 Carbon (GA 2026-11-10) is open to every paying API developer, and Google says it ranks #1 on CursorBench 4.0, Perplexity's WANDR and Zapier's AutomationBench (vendor-reported ranks as of 2026-11-10)",
     "Gemini 4 Neon costs less than Carbon ($3 / $15 against $4 / $20), and Google says it ranks #3 on the Artificial Analysis Intelligence Index with a score of 61 (vendor-reported, as of 2026-11-18)",
     "Gemini 4 Hydrogen brings the Gemini 4 generation to free users in the Gemini app, Search and the API",
@@ -111,6 +112,26 @@ export const gemini: ToolReview = {
     "The Gemini app UI feels like Google slapped AI onto an existing product",
   ],
   knownIssues: [
+    {
+      description: "Google launched the new Gemini agent on December 14, 2026. It lives in a new Agent tab and keeps one long conversation going, so you do not start over for each task. Every morning it can send a short rundown of your inbox and calendar, then message you during the day only when something matters. It can draft replies, compare prices, sign in to sites with Google Password Manager, buy things with Google Pay and phone businesses for you. Google says it asks before it sends messages or buys anything. It is free for adults with a personal Google account in the US, Canada, Australia and South Korea, on phones, web, Mac and Windows. The rollout takes several days, and more countries come early next year. Buying works only in the US, and calls only in the US, Canada, Australia and New Zealand. Regular chats stay as they were.",
+      source: "Google blog: 'Meet the new Gemini agent, built to stay steps ahead' (blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/, RSS 2026-12-14); Gemini Apps Help -- fetched 2026-12-14",
+      date: "2026-12-14",
+    },
+    {
+      description: "Gemini Live got its biggest upgrade yet (December 14, 2026). Gemini Live is the voice mode in the Gemini app. It now runs on the new Gemini 4 Live model and can work on several tasks while you keep talking. You can hang up or lock your phone, and it finishes the job and sends you a notification. You can also point your camera at things, or share your screen, and have Gemini put what it sees into a Google Doc or Sheet. Google says voice replies are more than 30% faster than six months ago. It is free on Android and iOS in more than 70 languages. Gemini is designed to ask before it sends an email or edits a shared document.",
+      source: "Google blog: 'The biggest upgrade to Gemini Live yet' (blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/, RSS 2026-12-14) -- fetched 2026-12-14",
+      date: "2026-12-14",
+    },
+    {
+      description: "Skills in Gemini in Chrome got three updates (December 10, 2026). A skill is a saved set of instructions for a task you repeat. You can now attach reference files, such as a style guide, so Gemini uses them each time. You can build a new skill by chatting with Gemini. And Gemini can pick and apply the right skill for you.",
+      source: "Google blog: 'Get more done in Chrome with 3 updates to skills' (blog.google, RSS 2026-12-10) -- fetched 2026-12-14",
+      date: "2026-12-10",
+    },
+    {
+      description: "Gemini 4 prompt caching gets a new price on January 12, 2027. Prompt caching lets an app reuse the same long prompt for less money. From that date, writing to the cache costs 1.25 times the normal input price on every Gemini 4 model. In return, cached prompts stay available for at least 5 minutes by default, and reading them still costs 95% less than normal input. Google says the change makes caching more predictable. Apps that send the same long prompt many times should come out ahead. Apps that send each prompt once could pay more, and Google's docs explain how to opt out ahead of time.",
+      source: "Gemini API release notes 'December 11, 2026' (aistudio.google.com/docs/changelog) and pricing page (aistudio.google.com/docs/pricing.md) -- fetched 2026-12-14",
+      date: "2026-12-11",
+    },
     {
       description: "Gemini Transcribe 1 replaces Gemini 3.5 Transcribe (December 10). The new speech-to-text model handles up to 8 hours of audio per request in up to 93 languages. It gives word-level timestamps and labels up to 8 speakers on recordings up to 15 minutes. It costs $1.25 per 1M audio tokens in and $7.50 per 1M text tokens out. Google puts that at about $0.19 per hour of audio, 37% less than the old model. Gemini Transcribe Live 1 streams through the Live API at about $0.38 per hour and handles phone-quality audio. Google cites Artificial Analysis word error rates of 2.2% for Transcribe 1, down from 2.6%, and 2.6% for Live 1 when streaming. Google says the models also power the Gemini app and YouTube automatic captions, and are rolling out to Chrome and Antigravity. The same day, calls to gemini-omni-1.1-flash began going to gemini-omni-1.2-flash at 1.2 prices. Google had first listed that switch for December 3.",
       source: "Gemini API release notes 'December 10, 2026' (aistudio.google.com/docs/changelog); model pages aistudio.google.com/docs/models/gemini-transcribe-1 and gemini-transcribe-live-1 (pricing tables); deprecations page ('Effective December 10, 2026') -- fetched 2026-12-10 09:02 PST; the main pricing page listed both models at the same prices at a 09:18 PST re-check. Google blog 'Gemini Transcribe 1' (blog.google, 2026-12-10T17:00Z).",
@@ -449,10 +470,13 @@ export const gemini: ToolReview = {
   ],
   bestFor: "Google Workspace power users. If you live in Gmail, Docs, and Drive, Gemini integrates directly into your workflow. Also great for developers who want a low-cost API with a 1M-token context window.",
   notFor: "Anyone who needs the best raw output quality. Claude and GPT-4 both write better. Also not for anyone spooked by Google's history of abandoning products.",
-  verdict: "Gemini's strength is the ecosystem play. The 1M context window is genuinely useful for long documents, and the Google Workspace integration is something neither OpenAI nor Anthropic can match. But purely as an LLM, the output quality is a step behind Claude and GPT-4. Pick Gemini if you're deep in Google's ecosystem. Otherwise, the other two are better standalone. As of December 3, 2026 there are three Gemini 4 models to choose from. Carbon ($4 / $20 per 1M tokens) is for the hardest work, and needs AI Ultra in the Gemini app. Neon ($3 / $15) comes with AI Pro and suits most serious work. Hydrogen ($1.50 / $7.50) is fast and has a free tier. Skip Argon: its calls move to Carbon on December 15.",
+  verdict: "Gemini's strength is the ecosystem play. The 1M context window is genuinely useful for long documents, and the Google Workspace integration is something neither OpenAI nor Anthropic can match. But purely as an LLM, the output quality is a step behind Claude and GPT-4. Pick Gemini if you're deep in Google's ecosystem. Otherwise, the other two are better standalone. The new Gemini agent (December 14, 2026) makes the case stronger, because it is free and already sits next to your mail and calendar. As of December 3, 2026 there are three Gemini 4 models to choose from. Carbon ($4 / $20 per 1M tokens) is for the hardest work, and needs AI Ultra in the Gemini app. Neon ($3 / $15) comes with AI Pro and suits most serious work. Hydrogen ($1.50 / $7.50) is fast and has a free tier. Skip Argon: its calls move to Carbon on December 15.",
 
-  lastReviewedDate: "2026-12-10",
+  lastReviewedDate: "2026-12-14",
   dataSources: [
+    { name: "Google: Meet the new Gemini agent, built to stay steps ahead (2026-12-14)", url: "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/", dateAccessed: "2026-12-14" },
+    { name: "Google: The biggest upgrade to Gemini Live yet (2026-12-14)", url: "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/", dateAccessed: "2026-12-14" },
+    { name: "Gemini API release notes (December 11, 2026: Gemini 4 cache-write pricing from January 12, 2027)", url: "https://aistudio.google.com/docs/changelog", dateAccessed: "2026-12-14" },
     { name: "Google: Gemini Transcribe 1 -- accurate, robust transcription for real-world audio (2026-12-10)", url: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/", dateAccessed: "2026-12-10" },
     { name: "Gemini API pricing page: Gemini Transcribe 1 and Transcribe Live 1 rows (09:18 PST re-check)", url: "https://aistudio.google.com/docs/pricing.md", dateAccessed: "2026-12-10" },
     { name: "Gemini API release notes (December 10, 2026: Transcribe 1, Transcribe Live 1, Omni 1.1 Flash routing)", url: "https://aistudio.google.com/docs/changelog", dateAccessed: "2026-12-10" },
@@ -584,6 +608,6 @@ export const gemini: ToolReview = {
     tone: "Neutral, thorough, and slightly corporate. Gemini leans academic, cites sources readily in Deep Research mode, and keeps its tone even across topics -- rarely funny, rarely snarky.",
     quirks: "Tightly integrated with Google products -- pulls from Search and Workspace by default, which is useful for grounded answers but means you hear Google's worldview. Can feel evasive or overly safe on opinionated or politically charged questions.",
   },
-  metaTitle: "Gemini Review 2026: Gemini 4 Neon, Hydrogen and Carbon",
-  metaDescription: "Gemini review: Transcribe 1 (Dec 10) at about $0.19/hour; Neon $3/$15, Hydrogen $1.50/$7.50, Carbon $4/$20 per 1M tokens; AI Pro $19.99, Ultra from $99.99.",
+  metaTitle: "Gemini Review 2026: New Gemini Agent, Live and Gemini 4",
+  metaDescription: "Gemini review: the new Gemini agent (Dec 14) is free in 4 countries. Neon $3/$15, Hydrogen $1.50/$7.50, Carbon $4/$20 per 1M tokens; AI Pro $19.99.",
 };

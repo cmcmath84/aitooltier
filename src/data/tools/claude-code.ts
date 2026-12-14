@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const claudeCode: ToolReview = {
   slug: "claude-code",
   name: "Claude Code",
-  tagline: "**Nov 23: the new /ship command opens a GitHub pull request, then Claude reviews your change and works on failing checks so it is ready for you to merge.** Claude Code is Anthropic's coding agent: it reads your whole project, edits files and runs tests. The default models are Claude Opus 5.5 ($4 / $20 per 1M tokens) for Opus and Claude Fable 5.2 ($8 / $40) for Fable, and the latest version is 2.1.340 (Dec 8), which lets admins lock the effort level for everyone.",
+  tagline: "**Nov 23: the new /ship command opens a GitHub pull request, then Claude reviews your change and works on failing checks so it is ready for you to merge.** Claude Code is Anthropic's coding agent: it reads your whole project, edits files and runs tests. The default models are Claude Opus 5.5 ($4 / $20 per 1M tokens) for Opus and Claude Fable 5.2 ($8 / $40) for Fable, and version 2.1.346 (Dec 11) fixed more than 50 bugs, including one where Claude ignored your next message after you pressed Esc.",
   category: "ai-code-assistants",
   url: "https://docs.anthropic.com/en/docs/claude-code",
 
@@ -55,6 +55,11 @@ export const claudeCode: ToolReview = {
     "Learning curve is real -- you need to understand how to write good prompts and set appropriate boundaries",
   ],
   knownIssues: [
+    {
+      description: "What changed in Claude Code 2.1.345 and 2.1.346 (December 10 and 11, 2026). **Workflows:** press `p` in `/workflows` to resume one that failed or that you stopped, without rerunning the finished agents (2.1.345). **Speed:** the prompt can appear up to 2 seconds sooner. **Safeguards:** messages flagged as cryptanalysis now switch models by themselves, from Fable 5.2 to Fable 5.1 and from Opus 5.5 to Opus 5. **Installing:** `npm install` on Node.js 18 and 20 gave people a version from June, and that is fixed. **Fixes in 2.1.346:** Claude often ignored your next message after you pressed Esc on `/compact`. Deleting a background session could delete another session's worktree along with unsaved changes. Grep missed some matches in files with Windows line endings. **Admins:** only admins can now decide which commands skip the sandbox, if you turn that setting on. Separately, since December 13 the VS Code extension lets you ask Claude about recent commands and output in your VS Code terminal.",
+      source: "Claude Code CHANGELOG.md (sections 2.1.345 and 2.1.346, raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md); npm publish times (2.1.345 2026-12-10T19:01Z, 2.1.346 2026-12-11T18:45Z); Claude changelog 'Ask about your VS Code terminal' (Dec 13, 2026) -- fetched 2026-12-14",
+      date: "2026-12-11",
+    },
     {
       description: "What changed in Claude Code 2.1.341 (December 9, 2026). **Security:** sandboxed commands no longer read saved SSH, cloud and similar logins by default, and Claude now asks before it uses a worktree of a repository you have not trusted. On Windows, Bash asks before it writes, moves or deletes shortcuts and system files. `claude -p` now stops before it continues another account's session, rolling out. **Admins:** a new `customHeadersHelper` setting adds short-lived headers for gateways, and turning auto mode off now also reaches running sessions. **Speed:** compaction writes its summary directly, and plugins load faster. The release also lists 34 bug fixes, including one for memory growing by a gigabyte or more during many large-file edits. Separately, since December 7 the VS Code extension has a redesigned chat panel called New Look. It is on by default for new installs from version 2.1.339.",
       source: "Claude Code CHANGELOG.md (section 2.1.341, raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md); npm publish time 2.1.341 2026-12-09T18:20Z; Claude changelog 'New Look is now available in Claude Code for VS Code' (Dec 7, 2026) -- fetched 2026-12-10",
@@ -225,8 +230,10 @@ export const claudeCode: ToolReview = {
   notFor: "Beginners who want a visual coding assistant, or anyone who needs predictable monthly costs. If you're looking for autocomplete-style help, Copilot or Cursor are better fits.",
   verdict: "Claude Code is the most capable agentic coding tool available right now. The ability to read entire codebases, execute code, run tests, and iterate on results puts it in a different category than autocomplete-style assistants. The output quality on complex tasks is outstanding. But it's firmly a power-user tool -- the terminal-first design, unpredictable costs, and learning curve mean it's not for everyone. If you're a developer who thinks in terms of terminal workflows and you're working on non-trivial projects, Claude Code is worth every penny. Just keep an eye on your API bill.",
 
-  lastReviewedDate: "2026-12-10",
+  lastReviewedDate: "2026-12-14",
   dataSources: [
+    { name: "Claude Code CHANGELOG.md (sections 2.1.345 and 2.1.346)", url: "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md", dateAccessed: "2026-12-14" },
+    { name: "Claude changelog: Ask about your VS Code terminal (December 13, 2026)", url: "https://claude.com/changelog", dateAccessed: "2026-12-14" },
     { name: "Claude changelog: New Look is now available in Claude Code for VS Code (2026-12-07)", url: "https://claude.com/changelog/vs-code-new-look", dateAccessed: "2026-12-10" },
     { name: "Claude Code CHANGELOG (2.1.339, 2.1.340 and 2.1.341)", url: "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md", dateAccessed: "2026-12-10" },
     { name: "Claude Code CHANGELOG (2.1.336 and 2.1.337)", url: "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md", dateAccessed: "2026-12-07" },

@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const devin: ToolReview = {
   slug: "devin",
   name: "Devin",
-  tagline: "Devin is Cognition's AI software engineer: it works on its own cloud machine and sends you pull requests. **Devin Red Teaming launched on 2026-12-07 and attacks your own live systems before real attackers do, and Cognition raised over $3 billion at a $78 billion valuation on 2026-12-03.** Teams is a flat $80 a month for up to 100 people. The SWE-2.1 model stays free in Devin Desktop and the CLI on Pro, Max and Teams, with no end date.",
+  tagline: "Devin is Cognition's AI software engineer: it works on its own cloud machine and sends you pull requests. **GPT-6.3 Astra joined Devin Desktop and the CLI on 2026-12-11, and Cognition says it codes as well as GPT-6.2 Astra for about three-quarters of the cost.** Devin Red Teaming, launched on 2026-12-07, attacks your own live systems before real attackers do. Teams is a flat $80 a month for up to 100 people, and the SWE-2.1 model is free in Desktop and the CLI on Pro, Max and Teams.",
   category: "ai-code-assistants",
   url: "https://devin.ai",
 
@@ -18,7 +18,7 @@ export const devin: ToolReview = {
   hasFreeTier: true,
   pricing: [
     { plan: "Free", price: "$0", features: ["Light quota to code with agents", "Limited model availability", "Unlimited inline edits and Tab completions"] },
-    { plan: "Pro", price: "$20", period: "month", features: ["Frontier models from OpenAI, Anthropic, Google and SpaceXSI (formerly xAI), plus open models. Gemini 4 Hydrogen (2026-11-11) and Gemini 4 Neon (2026-11-18) are the newest", "Free SWE model in Devin Desktop and CLI", "2 Free-mode sessions at a time", "Cloud agents (Devin Cloud)", "Can use your ChatGPT plan", "Extra usage at API pricing"] },
+    { plan: "Pro", price: "$20", period: "month", features: ["Frontier models from OpenAI, Anthropic, Google and SpaceXSI (formerly xAI), plus open models. GPT-6.3 Astra (2026-12-11) is the newest, after Gemini 4 Neon (2026-11-18)", "Free SWE model in Devin Desktop and CLI", "2 Free-mode sessions at a time", "Cloud agents (Devin Cloud)", "Can use your ChatGPT plan", "Extra usage at API pricing"] },
     { plan: "Max", price: "$200", period: "month", features: ["Everything in Pro", "Devin Bots (2026-11-17)", "Significantly higher quotas", "4 Free-mode sessions at a time"] },
     { plan: "Teams", price: "$80", period: "month flat, up to 100 members (no per-seat price)", features: ["The $80 becomes shared on-demand credits each month; use beyond that needs admin top-ups", "Devin Desktop and Devin Bots for everyone", "2 Free-mode sessions at a time per user", "SAML/OIDC single sign-on and cost controls with 3 usage tiers", "Multiplayer sessions, centralized billing and Slack channel support"] },
     { plan: "Enterprise", price: "Custom", features: ["SCIM, role-based access and enterprise admin controls", "Dedicated deployment option", "Devin Bots", "Dedicated account management"] },
@@ -40,6 +40,21 @@ export const devin: ToolReview = {
     "ACU consumption is unpredictable -- a task you think is simple can eat through credits if Devin hits a snag",
   ],
   knownIssues: [
+    {
+      description: "The old Teams quota seats were due to retire around December 12, 2026. Cognition wrote on November 12 that it was 'retiring quota seats on the Teams plan in 30 days'. We found no later post or release note that confirms it happened. Devin's plan docs no longer describe quota seats on Teams. They say Teams has no per-member allowance, and all use draws from the shared credits that the $80 a month pays for. If your team was on quota seats, check your plan page and your credit balance now. When credits run out, Automations stop and Devin Review goes back to a plain diff viewer.",
+      source: "Devin blog (devin.ai/blog/devin-teams-plan, JSON-LD datePublished 2026-11-12, unedited); Devin docs: self-serve plans (docs.devin.ai/admin/billing/self-serve); devin.ai/pricing -- fetched 2026-12-14",
+      date: "2026-12-12",
+    },
+    {
+      description: "GPT-6.3 Astra is in Devin Desktop and the Devin CLI (2026-12-11). On FrontierCode 2.0, Cognition's own coding test, it scores 44.1%. That is level with GPT-6.2 Astra at 44.2%. It is cheaper to run: $4.56 per task against $5.97, with 18% fewer output tokens. At the xhigh effort setting it scores 43.9% for $2.89 per task, less than half of what GPT-6.2 Astra costs at max effort. So xhigh looks like the better buy for most work. The post does not mention Devin's cloud sessions, so check the model picker there.",
+      source: "Devin blog (devin.ai/blog/gpt-6-3-astra, JSON-LD datePublished 2026-12-11) -- fetched 2026-12-14",
+      date: "2026-12-11",
+    },
+    {
+      description: "Release notes for Dec 9 and Dec 10. Plugins you install from the official marketplace now update themselves by default. You can pin a plugin to one version if you want to check updates first. Enterprise admins can let only admins share Bots (Dec 10). Penetration test reports now show whether each problem is fixed and whether the fix was retested. Devin Review can request whole GitHub teams as reviewers, and it works better with Azure DevOps (Dec 9). In Microsoft Teams, Devin now reads message links and follows the same session controls as Slack. The Computer viewer can pass up to four game controllers to Devin's machine.",
+      source: "Devin release notes (docs.devin.ai/release-notes/2026, headings 'December 9, 2026' and 'December 10, 2026') -- fetched 2026-12-14",
+      date: "2026-12-10",
+    },
     {
       description: "Release notes for Dec 8: Devin Review gets simpler. Devin Review no longer creates or posts flag-level findings. Bugs and security findings are always posted to the pull request, and informational findings stay in the Review screen. The settings for those levels are gone. You can now start a review by adding Devin as a GitHub reviewer, with the same checks as typing /devin review. Findings in a GitHub review body now link back and update when you resolve them. On Bitbucket Cloud, Devin can read failed Bitbucket Pipelines logs if its token has the Pipelines: Read scope. A new official Xbox Development plugin helps build and test Xbox and GDK projects. Devin can also look at images that MCP tools return.",
       source: "Devin release notes (docs.devin.ai/release-notes/2026, heading 'December 8, 2026') -- fetched 2026-12-10",
@@ -106,7 +121,7 @@ export const devin: ToolReview = {
       date: "2026-11-13",
     },
     {
-      description: "The Teams plan is now a flat $80 a month (2026-11-12). Devin's pricing page says it covers up to 100 members 'with no per-seat price'. This page used to say $80 plus $40 per seat and up to 200 users. The $80 goes into shared on-demand credits each month, and members have no allowance of their own. Everyone gets Devin Desktop and 2 Free-mode sessions at a time. Teams also gains single sign-on, per-user spending limits and a standard health-data agreement (BAA). **Two warnings for existing teams: the old quota seats retire 30 days after the post, around 2026-12-12, and the limit drops from 200 seats to 100.** Startups can apply for up to $65k in credits.",
+      description: "The Teams plan is now a flat $80 a month (2026-11-12). Devin's pricing page says it covers up to 100 members 'with no per-seat price'. This page used to say $80 plus $40 per seat and up to 200 users. The $80 goes into shared on-demand credits each month, and members have no allowance of their own. Everyone gets Devin Desktop and 2 Free-mode sessions at a time. Teams also gains single sign-on, per-user spending limits and a standard health-data agreement (BAA). **Two warnings for existing teams: the old quota seats retire 30 days after the post, around 2026-12-12, and the limit drops from 200 seats to 100.** Startups can apply for up to $65k in credits. Update 2026-12-14: that date has passed, and Cognition has not posted a confirmation. See the 12/12 entry.",
       source: "Devin blog (devin.ai/blog/devin-teams-plan, JSON-LD datePublished 2026-11-12); devin.ai/pricing, read via Firecrawl 2026-12-03",
       date: "2026-11-12",
     },
@@ -255,8 +270,13 @@ export const devin: ToolReview = {
   notFor: "Developers who want fast inline suggestions while coding -- Grok Build (the former Cursor) or Copilot are better for that. Also not ready for unsupervised work on critical production systems.",
   verdict: "Devin is the most ambitious AI coding tool available, and at $20/mo it's finally priced for experimentation. When it works, it's like having a junior developer who never sleeps. When it doesn't, it's like watching that junior dev spend three hours on something you could've done in twenty minutes. The key is task selection -- give it clear, bounded work and it impresses. Give it vague requirements and you'll burn credits watching it spin. It's a glimpse of the future, but today it's a supplemental tool, not a replacement for an IDE-integrated copilot.",
 
-  lastReviewedDate: "2026-12-10",
+  lastReviewedDate: "2026-12-14",
   dataSources: [
+    { name: "Devin blog: GPT-6.3 Astra is now available in Devin (2026-12-11)", url: "https://devin.ai/blog/gpt-6-3-astra", dateAccessed: "2026-12-14" },
+    { name: "Devin release notes 2026 (December 9 and 10 entries)", url: "https://docs.devin.ai/release-notes/2026", dateAccessed: "2026-12-14" },
+    { name: "Devin docs: Self-serve plans (Teams has no per-member allowance)", url: "https://docs.devin.ai/admin/billing/self-serve", dateAccessed: "2026-12-14" },
+    { name: "Devin blog: The new Teams plan (2026-11-12; quota seats retire in 30 days)", url: "https://devin.ai/blog/devin-teams-plan", dateAccessed: "2026-12-14" },
+    { name: "Devin: Plans and pricing (checked, unchanged)", url: "https://devin.ai/pricing", dateAccessed: "2026-12-14" },
     { name: "Devin release notes 2026 (December 8 entry)", url: "https://docs.devin.ai/release-notes/2026", dateAccessed: "2026-12-10" },
     { name: "Devin docs: AI Models (SWE-2.1 free with no end date on Pro, Max and Teams; trial and ACU pricing; list $2 / $10)", url: "https://docs.devin.ai/desktop/models", dateAccessed: "2026-12-09" },
     { name: "Devin release notes 2026 (December 7 entry)", url: "https://docs.devin.ai/release-notes/2026", dateAccessed: "2026-12-09" },
@@ -320,7 +340,7 @@ export const devin: ToolReview = {
   ],
   affiliateUrl: "https://devin.ai",
   status: "active",
-  poweredBy: "Cognition proprietary orchestration over Claude / GPT / Gemini + Devin's own models (SWE-2.1 since 2026-11-24, SWE-2, SWE-2 Flash). Claude Fable 5.2, Gemini 4 Carbon, Gemini 4 Hydrogen and Gemini 4 Neon are selectable. Devin Security scans with SWE-2.1 Cyber, and with Claude Mythos 5.2 for eligible enterprises",
+  poweredBy: "Cognition proprietary orchestration over Claude / GPT / Gemini + Devin's own models (SWE-2.1 since 2026-11-24, SWE-2, SWE-2 Flash). GPT-6.3 Astra (since 2026-12-11), Claude Fable 5.2, Gemini 4 Carbon, Gemini 4 Hydrogen and Gemini 4 Neon are selectable. Devin Security scans with SWE-2.1 Cyber, and with Claude Mythos 5.2 for eligible enterprises",
   metaTitle: "Devin Review 2026: Red Teaming, Devin Bots, Teams at $80",
   metaDescription: "Devin review. Red Teaming tests your own live systems (Dec 7). Teams is a flat $80 for up to 100 people. SWE-2.1 stays free on paid plans. Pro $20, Max $200.",
 };

@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const windsurf: ToolReview = {
   slug: "windsurf",
   name: "Devin Desktop (formerly Windsurf)",
-  tagline: "Devin Desktop is the VS Code-based editor that was called Windsurf until June 2, 2026. **Since 2026-11-12 the Teams plan is a flat $80 a month for up to 100 people, and nobody pays for an extra Devin Desktop seat.** The 2026-11-25 release added an in-app browser that the agent can control, and Cognition's SWE-2.1 model stays free here on Pro, Max and Teams, with no end date.",
+  tagline: "Devin Desktop is the VS Code-based editor that was called Windsurf until June 2, 2026. **OpenAI's GPT-6.3 Astra arrived in the model list on 2026-12-11, and Cognition's own SWE-2.1 model stays free here on Pro, Max and Teams with no end date.** Teams is a flat $80 a month for up to 100 people, with no extra charge for editor seats.",
   category: "ai-code-assistants",
   url: "https://devin.ai/desktop",
 
@@ -69,7 +69,7 @@ export const windsurf: ToolReview = {
     "The Agent Command Center lets you supervise local and cloud agents from one window. Since v3.13.4 (2026-11-17) it has tabs, and local sessions keep running after you close the app",
     "Devin's cloud agent is built in, so it can work in the background while you edit. Devin Bots joined in v3.14.30819 (2026-11-17), and an in-app browser the agent can control in v3.15.14 (2026-11-25)",
     "Autocomplete remains fast and accurate -- on par with GitHub Copilot and sometimes better for boilerplate code. Free tier is still among the most generous in the category",
-    "Built on VS Code like Grok Build (the former Cursor), so your extensions and keybindings carry over without friction. Cognition keeps investing -- weekly Devin Desktop releases through autumn 2026, a free SWE model on paid plans, and a $2B Series E at a $48B valuation (2026-09-08)",
+    "Built on VS Code like Grok Build (the former Cursor), so your extensions and keybindings carry over without friction. Cognition keeps investing -- weekly Devin Desktop releases through autumn 2026, a free SWE model on paid plans, and over $3 billion raised at a $78 billion valuation (2026-12-03)",
   ],
   cons: [
     "Migration churn for long-time Windsurf users -- Cascade was removed in v3.9.19 (2026-09-08), workflows are being deprecated in favor of skills, and legacy entry points (Vibe & Replace, Deploy, workflow commands) were stripped in v3.10.23; hooks, workflows and memories have to go through the Cascade Migration Wizard",
@@ -78,6 +78,16 @@ export const windsurf: ToolReview = {
     "Community / third-party skill ecosystem is smaller than that of Grok Build (the former Cursor), and the product is changing fast enough that third-party tutorials age quickly",
   ],
   knownIssues: [
+    {
+      description: "The old Teams quota seats were due to retire around December 12, 2026. Cognition set that deadline in its November 12 post. We found no later post, changelog entry or release note that confirms it happened. Devin's plan docs now say Teams has no per-member allowance, and everyone draws from shared credits. If your team still had quota seats, check your plan and credit balance before you rely on them. As of December 14, the newest Devin Desktop version is still 3.17.16, released on December 9, and the plan prices have not changed.",
+      source: "Devin blog (devin.ai/blog/devin-teams-plan, 2026-11-12); Devin docs: self-serve plans (docs.devin.ai/admin/billing/self-serve); Devin Desktop changelog; devin.ai/pricing -- fetched 2026-12-14",
+      date: "2026-12-12",
+    },
+    {
+      description: "You can now pick GPT-6.3 Astra in Devin Desktop and the Devin CLI (2026-12-11). On Cognition's own coding test, FrontierCode 2.0, it scores 44.1%, level with GPT-6.2 Astra at 44.2%. It costs less to get there: $4.56 per task against $5.97. Set to xhigh effort, it scores 43.9% for $2.89 per task. If you were using GPT-6.2 Astra here, trying GPT-6.3 Astra at xhigh is an easy way to save money. These are Cognition's own numbers, at list API prices.",
+      source: "Devin blog (devin.ai/blog/gpt-6-3-astra, JSON-LD datePublished 2026-12-11) -- fetched 2026-12-14",
+      date: "2026-12-11",
+    },
     {
       description: "Version 3.17.16 (2026-12-09) brings worktrees to remote machines. Devin Local sessions can now start in a git worktree on remote SSH and WSL hosts, from the Worktree menu in the composer. A new SessionTitle hook runs when a new session gets its title, so a hook can change it. A session's menu now lists its plugins and shows when a required one failed to install. You can sign in to local MCP servers from inside the app, and Customize > MCPs has a Re-authenticate option. Settings > Connections now shows a linked ChatGPT plan. Switching between window tabs is also much faster. No price or plan changed.",
       source: "Devin Desktop changelog (docs.devin.ai/desktop/changelog, entry v3.17.16 'December 9, 2026') -- fetched 2026-12-10",
@@ -109,7 +119,7 @@ export const windsurf: ToolReview = {
       date: "2026-11-17",
     },
     {
-      description: "Teams no longer pay for Devin Desktop seats (2026-11-12). Cognition's post says 'You no longer need to pay for Devin Desktop seats'. The pricing page now says Teams is 'a flat $80/month for up to 100 members, with no per-seat price'. This page used to list $80 plus $40 for each full developer seat. The $80 becomes shared on-demand credits each month. Members have no allowance of their own, but each gets 2 Free-mode sessions at a time. **If you are on the old Teams plan, act soon: quota seats retire 30 days after the post, around 2026-12-12, and the limit fell from 200 seats to 100.**",
+      description: "Teams no longer pay for Devin Desktop seats (2026-11-12). Cognition's post says 'You no longer need to pay for Devin Desktop seats'. The pricing page now says Teams is 'a flat $80/month for up to 100 members, with no per-seat price'. This page used to list $80 plus $40 for each full developer seat. The $80 becomes shared on-demand credits each month. Members have no allowance of their own, but each gets 2 Free-mode sessions at a time. **If you are on the old Teams plan, act soon: quota seats retire 30 days after the post, around 2026-12-12, and the limit fell from 200 seats to 100.** Update 2026-12-14: that date has passed without a confirmation from Cognition. See the 12/12 entry.",
       source: "Devin blog (devin.ai/blog/devin-teams-plan, JSON-LD datePublished 2026-11-12); devin.ai/pricing, read via Firecrawl 2026-12-03",
       date: "2026-11-12",
     },
@@ -176,10 +186,15 @@ export const windsurf: ToolReview = {
   ],
   bestFor: "Developers who want agent-first coding (background + inline) inside a familiar VS Code-based editor, and who value Cognition's Devin integration as a core part of the workflow. It is a direct alternative to Grok Build (the former Cursor) for this use case.",
   notFor: "Developers who just want great autocomplete and inline chat -- Grok Build (the former Cursor) or Copilot is simpler, and there is no individual tier between the $20 Pro and $200 Max plans. Also not for teams with strict data-residency needs that preclude Cognition's cloud agents (unless you buy the Enterprise dedicated deployment).",
-  verdict: "The Windsurf name is gone. Since June 2, 2026 this product is Devin Desktop, part of one Devin family: you supervise work in the editor, and Devin Cloud works on its own. The editor kept its VS Code base and your extensions still work. Cascade, the old built-in agent, was removed in v3.9.19 (2026-09-08). For agent-heavy work this is a first-tier choice alongside Grok Build (the former Cursor). If you only want autocomplete and chat, Grok Build or Copilot is simpler. Plans are Free, Pro $20, Max $200 and Teams at a flat $80 for up to 100 people, which is now easy to budget for. With $2B raised at a $48B valuation in September 2026, Cognition has the money to keep building.",
+  verdict: "The Windsurf name is gone. Since June 2, 2026 this product is Devin Desktop, part of one Devin family: you supervise work in the editor, and Devin Cloud works on its own. The editor kept its VS Code base and your extensions still work. Cascade, the old built-in agent, was removed in v3.9.19 (2026-09-08). For agent-heavy work this is a first-tier choice alongside Grok Build (the former Cursor). If you only want autocomplete and chat, Grok Build or Copilot is simpler. Plans are Free, Pro $20, Max $200 and Teams at a flat $80 for up to 100 people, which is now easy to budget for. Cognition raised over $3 billion at a $78 billion valuation in December 2026, so it has the money to keep building.",
 
-  lastReviewedDate: "2026-12-10",
+  lastReviewedDate: "2026-12-14",
   dataSources: [
+    { name: "Devin blog: GPT-6.3 Astra is now available in Devin (2026-12-11)", url: "https://devin.ai/blog/gpt-6-3-astra", dateAccessed: "2026-12-14" },
+    { name: "Devin Desktop changelog (newest entry still v3.17.16, 2026-12-09)", url: "https://docs.devin.ai/desktop/changelog", dateAccessed: "2026-12-14" },
+    { name: "Devin docs: Self-serve plans (Teams has no per-member allowance)", url: "https://docs.devin.ai/admin/billing/self-serve", dateAccessed: "2026-12-14" },
+    { name: "Devin: Plans and pricing (checked, unchanged)", url: "https://devin.ai/pricing", dateAccessed: "2026-12-14" },
+    { name: "Cognition at $78B (2026-12-03)", url: "https://cognition.com/blog/cognition-at-78b", dateAccessed: "2026-12-14" },
     { name: "Devin Desktop changelog (newest entry v3.17.16, 2026-12-09)", url: "https://docs.devin.ai/desktop/changelog", dateAccessed: "2026-12-10" },
     { name: "Devin docs: AI Models (SWE-2.1 and SWE-2 Flash free with no end date on Pro, Max and Teams; list $2 / $10)", url: "https://docs.devin.ai/desktop/models", dateAccessed: "2026-12-09" },
     { name: "Devin Desktop changelog (newest entry v3.16.16, 2026-12-03)", url: "https://docs.devin.ai/desktop/changelog", dateAccessed: "2026-12-09" },
@@ -205,7 +220,7 @@ export const windsurf: ToolReview = {
   ],
   affiliateUrl: "https://devin.ai/desktop",
   status: "active",
-  poweredBy: "Cognition SWE-2.1 (since 2026-11-24) and SWE-2 + frontier models from OpenAI, Anthropic, Google and SpaceXSI (formerly xAI) plus open source models (user selects) + Devin Cloud agent",
+  poweredBy: "Cognition SWE-2.1 (since 2026-11-24) and SWE-2 + frontier models from OpenAI (GPT-6.3 Astra since 2026-12-11), Anthropic, Google and SpaceXSI (formerly xAI) plus open source models (user selects) + Devin Cloud agent",
   metaTitle: "Devin Desktop (Formerly Windsurf) Review: What Changed",
-  metaDescription: "Windsurf is now Devin Desktop. Teams is a flat $80 a month for up to 100 people. New: agent-controlled browser and Devin Bots. Free, Pro $20, Max $200.",
+  metaDescription: "Windsurf is now Devin Desktop. New: GPT-6.3 Astra and an agent-controlled browser. Free, Pro $20, Max $200, Teams a flat $80 for up to 100 people.",
 };

@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const githubCopilot: ToolReview = {
   slug: "github-copilot",
   name: "GitHub Copilot",
-  tagline: "**December 9, 2026: the GitHub Copilot app can now open Word, Excel and PowerPoint files in a side canvas, in public preview.** GPT-6.2 Astra and Sol, Gemini 4 Neon and Microsoft's low-cost MAI Code 2 joined the model picker in November, and seven older models leave on December 14 and 18. GitHub's AI coding assistant works in most editors, and Copilot Fusion can pick the model for you.",
+  tagline: "**Since December 11, 2026, GitHub Copilot offers GPT-6.3 Astra, OpenAI's newest flagship, on Pro+ and up at the same price as GPT-6.2 Astra.** Copilot can now also make images for your project, and six older models are scheduled to leave on December 14. GitHub's AI coding assistant works in most editors, and Copilot Fusion can pick the model for you.",
   category: "ai-code-assistants",
   url: "https://github.com/features/copilot",
 
@@ -26,13 +26,13 @@ export const githubCopilot: ToolReview = {
       plan: "Pro",
       price: "$10",
       period: "month",
-      features: ["$15 in monthly AI Credits: $10 base plus a $5 flex allotment that GitHub can change", "Models include Claude Sonnet 5.5, Claude Haiku 5.5, GPT-6 Luna, GPT-6.1 Terra, Gemini 4 Hydrogen, Grok 4.7 and MAI Code 2", "Claude Opus and Fable, GPT-6.2 and Gemini 4 Neon need Pro+ or higher", "Copilot cloud agents and code review", "Plans page shows a Get started button as of 2026-12-03 (signups were paused 2026-04-20; GitHub never announced a reopening)"],
+      features: ["$15 in monthly AI Credits: $10 base plus a $5 flex allotment that GitHub can change", "Models include Claude Sonnet 5.5, Claude Haiku 5.5, GPT-6 Luna, GPT-6.1 Terra, Gemini 4 Hydrogen, Grok 4.7 and MAI Code 2", "Claude Opus and Fable, GPT-6.3 Astra, GPT-6.2 and Gemini 4 Neon need Pro+ or higher", "Image generation with GPT Image 2.5 Flare (generally available 2026-12-10), billed from AI credits", "Copilot cloud agents and code review", "Plans page shows a Get started button as of 2026-12-03 (signups were paused 2026-04-20; GitHub never announced a reopening)"],
     },
     {
       plan: "Pro+",
       price: "$39",
       period: "month",
-      features: ["$70 in monthly AI Credits: $39 base plus a $31 flex allotment that GitHub can change", "Full model picker: Claude Opus 5.5 and Fable 5.2, GPT-6.2 Astra and Sol, Gemini 4 Carbon and Neon", "Copilot Fusion at Standard, High and Max effort", "Plans page shows a Get started button as of 2026-12-03 (signups were paused 2026-04-20; GitHub never announced a reopening)"],
+      features: ["$70 in monthly AI Credits: $39 base plus a $31 flex allotment that GitHub can change", "Full model picker: Claude Opus 5.5 and Fable 5.2, GPT-6.3 Astra (2026-12-11), GPT-6.2 Astra and Sol, Gemini 4 Carbon and Neon", "Copilot Fusion at Standard, High and Max effort", "Plans page shows a Get started button as of 2026-12-03 (signups were paused 2026-04-20; GitHub never announced a reopening)"],
     },
     {
       plan: "Copilot Max",
@@ -62,7 +62,8 @@ export const githubCopilot: ToolReview = {
 
   pros: [
     "Copilot Fusion (GA 2026-10-28, all plans) picks and combines models per task at Standard, High or Max effort, so you stop hand-picking a model for every prompt, and it is 30% off model costs on paid plans through December 31, 2026",
-    "New models arrive fast. GPT-6.2 Astra and Sol joined on 2026-11-17 and Gemini 4 Neon on 2026-11-18, next to Claude Opus 5.5 and Fable 5.2",
+    "New models arrive fast. GPT-6.3 Astra joined on 2026-12-11, the same day OpenAI launched it, next to Claude Opus 5.5, Fable 5.2 and Gemini 4 Neon",
+    "You can ask for a mockup or illustration in chat and Copilot saves the image to your project. This became generally available on 2026-12-10",
     "MAI Code 2 and MAI Code 2 Flash give you very cheap coding models: $0.50 / $2.50 and $0.05 / $0.25 per 1M input / output tokens until May 17, 2027",
     "Code review can now flag a risky new package in the pull request that adds it, for known security advisories and unusual licenses. The scans are in public preview since 2026-12-03 and are off by default",
     "Inline code completions feel magical -- it predicts what you're about to type with scary accuracy",
@@ -72,14 +73,34 @@ export const githubCopilot: ToolReview = {
   ],
   cons: [
     "Copilot included with GitHub Enterprise carries no per-seat AI credits: Chat, code review and cloud agents stop when the enterprise budget runs out (completions keep working), so budget alerts now matter more than seat counts",
-    "Copilot drops older models on about a month of notice. Claude Opus 5 and GPT-5.6 Terra left on 2026-11-16. Claude Fable 5, Haiku 4.5, Gemini 3.8 Flash, Gemini 4 Argon, Grok 4.6 and Kimi K3 leave on 2026-12-14, and Kimi K3 has no named replacement",
-    "The strongest models are not on the $10 Pro plan: Claude Opus 5.5, Fable 5.2, GPT-6.2 and Gemini 4 Neon need Pro+ or higher",
+    "Copilot drops older models on about a month of notice. Claude Opus 5 and GPT-5.6 Terra left on 2026-11-16. Claude Fable 5, Haiku 4.5, Gemini 3.8 Flash, Gemini 4 Argon, Grok 4.6 and Kimi K3 are scheduled to leave on 2026-12-14, and Kimi K3 has no named replacement",
+    "The strongest models are not on the $10 Pro plan: Claude Opus 5.5, Fable 5.2, GPT-6.3 Astra, GPT-6.2 and Gemini 4 Neon need Pro+ or higher",
     "Suggestions can be confidently wrong -- it'll autocomplete plausible-looking code that has subtle bugs",
     "Sometimes suggests code that's clearly copied from public repos, raising licensing questions",
     "Context window for chat is smaller than standalone tools like Claude",
     "Multi-file refactoring understanding is limited compared to Grok Build (the former Cursor)",
   ],
   knownIssues: [
+    {
+      description: "Six models are scheduled to leave Copilot on December 14, 2026: Claude Fable 5, Claude Haiku 4.5, Gemini 3.8 Flash, Gemini 4 Argon, Grok 4.6 and Kimi K3. When we checked that morning, GitHub's model list still showed all six, and its retirement table did not include them yet. Treat them as leaving at any moment. If a script, agent or team setting names one of these models, switch it now. Subscribers on annual individual plans keep Haiku 4.5. GitHub has not named a replacement for Kimi K3. A seventh model, the cloud version of MAI-Code-1.1-Flash, is scheduled to leave on December 18.",
+      source: "GitHub Docs: Supported AI models in GitHub Copilot (all six still listed as GA); GitHub Changelog: 2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december, 2026-11-17-upcoming-deprecation-of-mai-code-1-1-flash-in-december -- fetched 2026-12-14 (docs and the 11/13 post) and 2026-12-03 (the 11/17 post)",
+      date: "2026-12-14",
+    },
+    {
+      description: "Copilot can now make quick decisions for scripts, and its usage reports count differently. Decision models answer yes-or-no, multiple-choice and scoring questions, with a probability for each answer. They are in public preview on every plan since December 12. You call them from the Copilot SDK or the command line, and they do not show up in the model picker. Separately, GitHub fixed two counting errors in its usage reports. Code reviews no longer count as cloud agent activity, and each review counts as one session. From December 10, your cloud agent and review numbers may look lower. GitHub says real usage and billing have not changed.",
+      source: "GitHub Changelog: 2026-12-12-decision-models-in-github-copilot-cli-and-sdk, 2026-12-11-two-fixes-to-copilot-usage-reporting-ga (fetched 2026-12-14)",
+      date: "2026-12-12",
+    },
+    {
+      description: "GPT-6.3 Astra is in Copilot for Pro+, Max, Business and Enterprise. It became generally available on December 11, 2026, the day OpenAI launched it. GitHub says it matched or beat GPT-6.2 Astra on terminal tasks in early testing while using far fewer tokens and steps. It also caught nearly twice as many real issues in code review as GPT-6.1 Sol. These are GitHub's own tests. The price per 1M tokens is the same as GPT-6.2 Astra: $8 input, $0.40 cached input and $40 output. Prompts above 272K tokens cost $16 and $60. Business and Enterprise get it switched on automatically unless an admin has turned off that default. The rollout is gradual.",
+      source: "GitHub Changelog: 2026-12-11-gpt-6-3-astra-in-github-copilot; GitHub Docs: Models and pricing for GitHub Copilot (fetched 2026-12-14)",
+      date: "2026-12-11",
+    },
+    {
+      description: "Copilot can make images, and three more December 10 releases. Image generation is now generally available. You describe a picture in VS Code, the Copilot app, the command line or Copilot on github.com, and GPT Image 2.5 Flare makes it and saves it to your project. Images use AI credits on top of your session's model. GitHub's post names Pro, Pro+, Business and Enterprise. Programmatic tool calling, in public preview and off by default, lets the model run several tool steps in one short script, which saves tokens. GitHub Desktop 4.0 can split your changes into separate commits, and each account now uses its own name and email. Issue artifacts, generally available, let you attach agent plans and mockups to an issue.",
+      source: "GitHub Changelog: 2026-12-10-image-generation-in-copilot-ga, 2026-12-10-programmatic-tool-calling-in-github-copilot, 2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga, 2026-12-10-issue-artifacts-ga (fetched 2026-12-14)",
+      date: "2026-12-10",
+    },
     {
       description: "Office files in the Copilot app, and quieter code reviews. Since December 9, the GitHub Copilot app can work with Word, Excel and PowerPoint files, in public preview. Ask Copilot to create a file, or share a OneDrive or SharePoint link. The file opens in a canvas beside the chat, and others can edit it with you live. You sign in with a Microsoft account. GitHub says users with a Microsoft 365 Copilot licence can have Copilot create or change files directly. It is on by default for individual plans and off for Business and Enterprise. A code review setting also became generally available on December 9. Repository admins can now hide low severity comments, or post only high severity ones.",
       source: "GitHub Changelog: 2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app, 2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga (fetched 2026-12-10)",
@@ -471,12 +492,22 @@ export const githubCopilot: ToolReview = {
       date: "2026-03",
     },
   ],
-  bestFor: "Teams already on GitHub who want the broadest frontier-model picker in any coding tool (GPT-6.2 Astra and Sol, Claude Opus 5.5, Sonnet 5.5 and Fable 5.2, Gemini 4 Carbon and Neon, Grok 4.7 and MAI Code 2 as of 2026-12-03) with enterprise-managed defaults, agent-operation guardrails and usage analytics. Business/Enterprise signups reopened 2026-09-03; Free-tier users still get best-in-class inline completions.",
-  notFor: "Teams that pin a single model and expect it to stay: ten models left in October, four more left in November, and seven leave on December 14 and 18. Since 10/22 (rolled out through 10/26) a global default policy switches on new GA features for Business and Enterprise unless an admin configures otherwise. Also not for anyone who wants a fixed monthly bill -- every new frontier model (GPT-6.2, Opus 5.5, Fable 5.2, Gemini 4 Neon, Grok 4.7) is metered at provider list price above the included AI Credits. Individual buyers: the plans page now shows Get started on Pro, Pro+ and Max, but GitHub has not announced the end of the April signup pause, so confirm before you budget around it.",
-  verdict: "GitHub Copilot's main strength is choice. You can use new models from Anthropic, OpenAI, Google, Microsoft and SpaceXAI in one tool, often within days of launch. In November 2026 it added GPT-6.2 Astra and Sol, Gemini 4 Neon and Hydrogen, and Microsoft's low-cost MAI Code 2. If you do not want to choose, Copilot Fusion picks and combines models for you, at 30% off model costs on paid plans through December 31, 2026. Individual plans also include more than their price in credits: $15 a month on Pro, $70 on Pro+ and $200 on Max. The costs are churn and spend. Ten models left in October, four in November, and seven more leave on December 14 and 18. Use beyond your credits is billed at per-token rates, and code review starts billing the organization by default on December 30. Anyone who needs one fixed model or one fixed bill should look elsewhere. Scores unchanged.",
+  bestFor: "Teams already on GitHub who want the broadest frontier-model picker in any coding tool (GPT-6.3 Astra, GPT-6.2 Sol, Claude Opus 5.5, Sonnet 5.5 and Fable 5.2, Gemini 4 Carbon and Neon, Grok 4.7 and MAI Code 2 as of 2026-12-14) with enterprise-managed defaults, agent-operation guardrails and usage analytics. Business/Enterprise signups reopened 2026-09-03; Free-tier users still get best-in-class inline completions.",
+  notFor: "Teams that pin a single model and expect it to stay: ten models left in October, four more left in November, and seven are scheduled to leave on December 14 and 18. Since 10/22 (rolled out through 10/26) a global default policy switches on new GA features for Business and Enterprise unless an admin configures otherwise. Also not for anyone who wants a fixed monthly bill -- every new frontier model (GPT-6.3 Astra, Opus 5.5, Fable 5.2, Gemini 4 Neon, Grok 4.7) is metered at provider list price above the included AI Credits. Individual buyers: the plans page now shows Get started on Pro, Pro+ and Max, but GitHub has not announced the end of the April signup pause, so confirm before you budget around it.",
+  verdict: "GitHub Copilot's main strength is choice. You can use new models from Anthropic, OpenAI, Google, Microsoft and SpaceXAI in one tool, often within days of launch. GPT-6.3 Astra arrived on its launch day, December 11, 2026. November added GPT-6.2 Sol, Gemini 4 Neon and Hydrogen, and Microsoft's low-cost MAI Code 2. If you do not want to choose, Copilot Fusion picks and combines models for you, at 30% off model costs on paid plans through December 31, 2026. Individual plans also include more than their price in credits: $15 a month on Pro, $70 on Pro+ and $200 on Max. The costs are churn and spend. Ten models left in October, four in November, and seven more are scheduled to leave on December 14 and 18. Use beyond your credits is billed at per-token rates, and code review starts billing the organization by default on December 30. Anyone who needs one fixed model or one fixed bill should look elsewhere. Scores unchanged.",
 
-  lastReviewedDate: "2026-12-10",
+  lastReviewedDate: "2026-12-14",
   dataSources: [
+    { name: "GitHub Changelog: Decision models in GitHub Copilot (2026-12-12)", url: "https://github.blog/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/", dateAccessed: "2026-12-14" },
+    { name: "GitHub Changelog: GPT-6.3 Astra in GitHub Copilot (2026-12-11)", url: "https://github.blog/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/", dateAccessed: "2026-12-14" },
+    { name: "GitHub Changelog: Improvements to GitHub Copilot usage reporting (2026-12-11)", url: "https://github.blog/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/", dateAccessed: "2026-12-14" },
+    { name: "GitHub Changelog: Image generation in GitHub Copilot is generally available (2026-12-10)", url: "https://github.blog/changelog/2026-12-10-image-generation-in-copilot-ga/", dateAccessed: "2026-12-14" },
+    { name: "GitHub Changelog: Programmatic tool calling in GitHub Copilot (2026-12-10)", url: "https://github.blog/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/", dateAccessed: "2026-12-14" },
+    { name: "GitHub Changelog: GitHub Desktop 4.0 (2026-12-10)", url: "https://github.blog/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/", dateAccessed: "2026-12-14" },
+    { name: "GitHub Changelog: Issue artifacts are now generally available (2026-12-10)", url: "https://github.blog/changelog/2026-12-10-issue-artifacts-ga/", dateAccessed: "2026-12-14" },
+    { name: "GitHub Docs: Models and pricing for GitHub Copilot (GPT-6.3 Astra and GPT Image 2.5 Flare rates)", url: "https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing", dateAccessed: "2026-12-14" },
+    { name: "OpenAI: Introducing GPT-6.3 Astra (2026-12-11)", url: "https://openai.com/index/introducing-gpt-6-3-astra/", dateAccessed: "2026-12-14" },
+    { name: "GitHub Docs: Supported AI models in GitHub Copilot (December 14 removals not yet shown)", url: "https://docs.github.com/en/copilot/reference/ai-models/supported-models", dateAccessed: "2026-12-14" },
     { name: "GitHub Changelog: Work with Word, Excel and PowerPoint files in the GitHub Copilot app (2026-12-09)", url: "https://github.blog/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/", dateAccessed: "2026-12-10" },
     { name: "GitHub Changelog: Severity filters for Copilot code review (2026-12-09)", url: "https://github.blog/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/", dateAccessed: "2026-12-10" },
     { name: "GitHub Changelog: Copilot in Visual Studio, November update (2026-12-07)", url: "https://github.blog/changelog/2026-12-07-github-copilot-in-visual-studio-november-update-2/", dateAccessed: "2026-12-10" },
@@ -636,7 +667,7 @@ export const githubCopilot: ToolReview = {
   ],
   affiliateUrl: "https://github.com/features/copilot",
   status: "active",
-  poweredBy: "Multi-model picker: Gemini 4 Neon (Pro+ and up, added 2026-11-18), GPT-6.2 Astra and GPT-6.2 Sol (Pro+ and up, 2026-11-17), MAI Code 2 (Pro and up, 2026-11-17), MAI Code 2 Flash (every plan, 2026-11-17), Gemini 4 Hydrogen (Pro and up, 2026-11-13), Gemini 4 Carbon (Pro+ and up, 2026-11-10), Claude Fable 5.2 (Pro+ and up, added 2026-11-09; policy off by default, data retention required), GPT-6.1 Terra (Pro and up, added 2026-10-26), GPT-6.1 Sol (Pro+ and up, added 2026-09-29), Claude Sonnet 5.5 (Pro and up, 2026-09-28), Claude Opus 5.5 (Pro+ and up, 2026-09-22), GPT-6 Sol (Pro+ and up, 2026-09-22), GPT-6 Luna (Pro and up, 2026-09-22), Grok 4.7 (all paid plans, 2026-09-21), GPT-6 Astra, Claude Fable 5.1 and earlier models per the model policy. Copilot Fusion (GA 2026-10-28) routes and combines them. Leaving on 2026-12-14: Claude Fable 5, Claude Haiku 4.5, Gemini 3.8 Flash, Gemini 4 Argon, Grok 4.6 and Kimi K3. Leaving on 2026-12-18: MAI-Code-1.1-Flash (cloud). Claude Opus 5, Claude Opus 4.8 (except annual individual plans) and GPT-5.6 Terra were removed on 2026-11-16",
-  metaTitle: "GitHub Copilot Review 2026: GPT-6.2, MAI Code 2, Plan Prices",
-  metaDescription: "GitHub Copilot review. GPT-6.2, Gemini 4 Neon and MAI Code 2 arrived in November 2026. Seven models leave in December. Plans, AI credits and prices checked.",
+  poweredBy: "Multi-model picker: GPT-6.3 Astra (Pro+ and up, added 2026-12-11), Gemini 4 Neon (Pro+ and up, added 2026-11-18), GPT-6.2 Astra and GPT-6.2 Sol (Pro+ and up, 2026-11-17), MAI Code 2 (Pro and up, 2026-11-17), MAI Code 2 Flash (every plan, 2026-11-17), Gemini 4 Hydrogen (Pro and up, 2026-11-13), Gemini 4 Carbon (Pro+ and up, 2026-11-10), Claude Fable 5.2 (Pro+ and up, added 2026-11-09; policy off by default, data retention required), GPT-6.1 Terra (Pro and up, added 2026-10-26), GPT-6.1 Sol (Pro+ and up, added 2026-09-29), Claude Sonnet 5.5 (Pro and up, 2026-09-28), Claude Opus 5.5 (Pro+ and up, 2026-09-22), GPT-6 Sol (Pro+ and up, 2026-09-22), GPT-6 Luna (Pro and up, 2026-09-22), Grok 4.7 (all paid plans, 2026-09-21), GPT-6 Astra, Claude Fable 5.1 and earlier models per the model policy. Copilot Fusion (GA 2026-10-28) routes and combines them. GPT Image 2.5 Flare makes images. Scheduled to leave on 2026-12-14: Claude Fable 5, Claude Haiku 4.5, Gemini 3.8 Flash, Gemini 4 Argon, Grok 4.6 and Kimi K3. Leaving on 2026-12-18: MAI-Code-1.1-Flash (cloud). Claude Opus 5, Claude Opus 4.8 (except annual individual plans) and GPT-5.6 Terra were removed on 2026-11-16",
+  metaTitle: "GitHub Copilot Review 2026: GPT-6.3 Astra, Plan Prices",
+  metaDescription: "GitHub Copilot review. GPT-6.3 Astra and image generation arrived in December 2026. Seven models leave this month. Plans, AI credits and prices checked.",
 };

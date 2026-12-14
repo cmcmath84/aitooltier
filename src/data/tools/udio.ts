@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const udio: ToolReview = {
   slug: "udio",
   name: "Udio",
-  tagline: "AI music generation that leans harder into audio fidelity and sonic detail than the competition -- but under its transition terms since 2025-10-29 it is personal, non-commercial use only, with songs kept on-platform and downloads disabled",
+  tagline: "AI music generator known for detailed, realistic sound. Since 2025-10-29 you cannot download your songs or use them commercially, so it only suits making and sharing music on udio.com. The new licensed version planned for summer 2026 had still not appeared on 2026-12-14.",
   category: "ai-music-generators",
   url: "https://udio.com",
 
@@ -65,26 +65,39 @@ export const udio: ToolReview = {
     "The interface is less intuitive than Suno -- more options but also more confusing for beginners",
     "Generation times are slower, especially during peak hours when the queue backs up",
     "Still no real mixing controls -- you can't adjust individual instrument levels or pan",
-    "The licensed next-generation platform promised alongside the label deals had not appeared on udio.com as of 2026-11-02 -- the service still runs the v1, v1.5, and v1.5 Allegro models under transition terms",
+    "The licensed next-generation platform promised alongside the label deals had not appeared on udio.com as of 2026-12-14. The service still runs the older v1, v1.5, and v1.5 Allegro models",
+    "Sony Music is still suing Udio, so not every major label is on board",
   ],
   knownIssues: [
     {
       description:
-        "TRANSITION TERMS: NO DOWNLOADS, NO COMMERCIAL USE (since 2025-10-29). Udio's UMG help article: 'On October 29, 2025, Udio entered into a partnership with Universal Music Group... Note that downloading of audio, video, and stems has been disabled.' The Terms of Service (Last Revised on November 12, 2025) say 'you may use Output solely for your personal and non-commercial purposes, provided that you may not download any copies of your Output from the App for any purpose.' Earlier versions of this page listed 'Commercial use' on Standard and Pro -- that is no longer true. The WMG help article confirms 'Udio is still governed by our transition ToS that was put into place on 29 October' On 2026-11-02 this page's value score was lowered from 7 to 5 (overall 7.3 to 6.8): it had assumed paid plans included downloads and commercial use.",
+        "Sony Music is still suing Udio over copyright in a New York federal court. Universal and Warner dropped their parts of the case in November 2025, after they signed deals with Udio. Sony Music Entertainment, Arista Music and Arista Records did not. On 2026-12-01 the judge ordered Udio to hand over a sample of its prompt and output logs by December 18 2026. Those logs are records of what users typed and what Udio made. The order does not say anything about changes for users.",
+      source: "CourtListener: UMG Recordings, Inc. v. Uncharted Labs, Inc. (S.D.N.Y. 1:24-cv-04777), docket entry 193",
+      date: "2026-12-01",
+    },
+    {
+      description:
+        "Udio made a licensing deal with the National Music Publishers' Association (NMPA), the US trade group for music publishers. Its head announced the deal on 2026-06-10 and called it one of the first industry-wide AI licences for publishers. The NMPA made a similar deal with another AI music firm, KLAY. This helps Udio get permission from songwriters as well as record labels. It did not bring back downloads or commercial use.",
+      source: "NMPA: NMPA Inks Deals With Udio and KLAY",
+      date: "2026-06-10",
+    },
+    {
+      description:
+        "You cannot download your songs or use them commercially. Udio turned off downloads of audio, video and stems on 2025-10-29, when it signed its deal with Universal Music Group. Its terms say 'you may use Output solely for your personal and non-commercial purposes'. This applies to the paid plans too. You can still share songs through udio.com links. We checked the terms again on 2026-12-14, and the latest version is still dated November 12 2025. On 2026-11-02 we lowered this page's value score from 7 to 5, because it had assumed that paid plans included downloads and commercial use.",
       source: "Udio Help Center: Changes associated with the UMG partnership (modified 2026-02-17); Udio Terms of Service (last revised 2025-11-12); Udio Help Center: Udio-WMG partnership",
       date: "2025-10-29",
     },
     {
       description:
-        "Credit limits raised at the UMG switch-over: 'The Standard subscription monthly credit limit has been increased from 1200 to 2400. The Pro subscription monthly credit limit has been increased from 4800 to 6000.' All subscribers also got 'a one-time grant of 1000 extra, non-expiring credits'. Current pricing page: Standard $10/mo ($8/mo billed annually, $96/yr) with 2,400 credits; Pro $30/mo ($24/mo billed annually, $288/yr) with 6,000 credits; Free 10 credits/day and 100/month; add-on credits 100 for $3.00 or 1,000 for $25.00",
+        "Udio raised its paid credit limits when it signed the Universal deal in October 2025. Standard went from 1,200 to 2,400 credits a month. Pro went from 4,800 to 6,000. Prices stayed at $10 and $30 a month, or $96 and $288 a year. The free plan gives 10 credits a day, up to 100 a month. Unused monthly credits do not roll over. When we last saw add-on prices on 2026-11-02, extra credits cost $3 for 100 or $25 for 1,000. We checked the plan prices again on 2026-12-14 and they had not changed.",
       source: "Udio Help Center: Changes associated with the UMG partnership; udio.com/pricing",
-      date: "2026-11-02",
+      date: "2025-10-29",
     },
     {
       description:
-        "Udio signed a Kobalt licensing deal on 2026-04-10 -- now has licensing agreements with UMG, WMG, Merlin, and Kobalt. Next-gen platform announced with stem separation, no raw downloads, and a royalty-pool model for licensed-song training, with a Summer 2026 public release planned. As of 2026-11-02 no launch is visible on udio.com: the blog's newest post is 2025-11-19 and the help center still describes the transition-era v1, v1.5, and v1.5 Allegro models",
-      source: "Music Ally, CBC News (Kobalt deal); udio.com/blog and Udio Help Center (status check 2026-11-02)",
-      date: "2026-04",
+        "Udio signed a licensing deal with the publisher Kobalt on 2026-04-10, after deals with Universal, Warner and Merlin. At the time, a new platform built on licensed music was planned for summer 2026, with stem separation but no raw downloads. That has not happened in public yet. On 2026-12-14, the newest post on Udio's blog was still from 2025-11-19. Udio's help center still describes the older v1, v1.5 and v1.5 Allegro models.",
+      source: "Music Ally, CBC News (Kobalt deal); udio.com/blog and Udio Help Center (status check 2026-12-14)",
+      date: "2026-04-10",
     },
     {
       description:
@@ -104,16 +117,18 @@ export const udio: ToolReview = {
   notFor:
     "Creators who need downloadable audio, stems, or commercial rights (YouTube background music, client work, releases) -- Udio's transition terms allow personal, non-commercial use only with downloads disabled. Also not for casual users who just want the simplest path to a finished song without tweaking settings.",
   verdict:
-    "Udio still trades ease of use for better output quality, and the inpainting feature is a genuine differentiator. But since 2025-10-29 it has been a personal, non-commercial, on-platform service: downloads of audio, video, and stems are disabled and the terms bar commercial use, while the licensed next-gen platform tied to its UMG and WMG deals has not shown up on udio.com as of November 2026. The paid plans now include more credits (2,400 on Standard, 6,000 on Pro) at the same $10 and $30 prices, but if you need files you can actually use outside Udio, look elsewhere.",
+    "Udio still trades ease of use for better output quality, and the inpainting feature is a genuine differentiator. But since 2025-10-29 it has been a personal, non-commercial, on-platform service: downloads of audio, video, and stems are disabled and the terms bar commercial use, while the licensed next-gen platform tied to its UMG and WMG deals has not shown up on udio.com as of December 2026. Sony Music is also still suing. The paid plans now include more credits (2,400 on Standard, 6,000 on Pro) at the same $10 and $30 prices, but if you need files you can actually use outside Udio, look elsewhere.",
 
-  lastReviewedDate: "2026-11-02",
+  lastReviewedDate: "2026-12-14",
   dataSources: [
-    { name: "Udio pricing page", url: "https://www.udio.com/pricing", dateAccessed: "2026-11-02" },
-    { name: "Udio Help Center: Changes associated with the UMG partnership", url: "https://help.udio.com/en/articles/12683565-changes-associated-with-the-universal-music-group-umg-partnership", dateAccessed: "2026-11-02" },
-    { name: "Udio Help Center: Udio-WMG partnership", url: "https://help.udio.com/en/articles/12874375-udio-warner-music-group-wmg-partnership", dateAccessed: "2026-11-02" },
-    { name: "Udio Terms of Service (last revised 2025-11-12)", url: "https://www.udio.com/terms-of-service", dateAccessed: "2026-11-02" },
-    { name: "Udio Help Center: Credits and credit limits", url: "https://help.udio.com/en/articles/10739134-credits-and-credit-limits", dateAccessed: "2026-11-02" },
-    { name: "Udio blog", url: "https://www.udio.com/blog", dateAccessed: "2026-11-02" },
+    { name: "Udio pricing page", url: "https://www.udio.com/pricing", dateAccessed: "2026-12-14" },
+    { name: "CourtListener: UMG Recordings, Inc. v. Uncharted Labs, Inc. docket", url: "https://www.courtlistener.com/docket/68878697/umg-recordings-inc-v-uncharted-labs-inc/", dateAccessed: "2026-12-14" },
+    { name: "NMPA: NMPA Inks Deals With Udio and KLAY (2026-06-10)", url: "https://www.nmpa.org/nmpa-inks-deals-with-udio-klay-marking-first-industry-wide-licensing-pacts-with-major-ai-music-firms/", dateAccessed: "2026-12-14" },
+    { name: "Udio Help Center: Changes associated with the UMG partnership", url: "https://help.udio.com/en/articles/12683565-changes-associated-with-the-universal-music-group-umg-partnership", dateAccessed: "2026-12-14" },
+    { name: "Udio Help Center: Udio-WMG partnership", url: "https://help.udio.com/en/articles/12874375-udio-warner-music-group-wmg-partnership", dateAccessed: "2026-12-14" },
+    { name: "Udio Terms of Service (last revised 2025-11-12)", url: "https://www.udio.com/terms-of-service", dateAccessed: "2026-12-14" },
+    { name: "Udio Help Center: Credits and credit limits", url: "https://help.udio.com/en/articles/10739134-credits-and-credit-limits", dateAccessed: "2026-12-14" },
+    { name: "Udio blog", url: "https://www.udio.com/blog", dateAccessed: "2026-12-14" },
     { name: "Music Ally: Udio Kobalt deal 2026-04-10", url: "https://musically.com/2026/04/10/udio-signs-its-latest-ai-music-licensing-deal-with-kobalt/", dateAccessed: "2026-04-18" },
     { name: "CBC: Warner/Udio AI music", url: "https://www.cbc.ca/news/entertainment/warner-udio-ai-music-9.6986740", dateAccessed: "2026-04-18" },
     { name: "Reddit r/udio", dateAccessed: "2026-04-18" },
@@ -122,5 +137,5 @@ export const udio: ToolReview = {
   status: "active",
   metaTitle: "Udio Review 2026: Higher-Fidelity AI Music, No Downloads",
   metaDescription:
-    "Udio review. Better audio quality than Suno and inpainting for section editing, but personal non-commercial use only with downloads disabled since Oct 2025. Standard $10 (2,400 credits), Pro $30 (6,000 credits).",
+    "Udio review: rich sound and section editing, but no downloads and no commercial use since Oct 2025. Free plan, Standard $10 and Pro $30 a month.",
 };

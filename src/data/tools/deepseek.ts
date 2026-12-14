@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const deepseek: ToolReview = {
   slug: "deepseek",
   name: "DeepSeek",
-  tagline: "**Since 2026-11-18, DeepSeek no longer charges a fee for web searches its models run inside an API call.** You pay only for the result text as normal tokens. On 2026-11-13 it also opened the app features to developers, including search, file reading, URL reading, text to speech and speech to text.",
+  tagline: "A Chinese AI lab with open models, a free chatbot and some of the lowest API prices around. **On December 14, 2026, DeepSeek upgraded its main model to V4.1-Flash-1214, which is better at coding, science and using a computer. The price did not change: $0.15 / $0.60 per 1M tokens outside peak hours.** The web, app and API all use it now, and you do not need to change any code.",
   category: "ai-local-models",
   url: "https://www.deepseek.com",
 
@@ -20,13 +20,13 @@ export const deepseek: ToolReview = {
     {
       plan: "Free",
       price: "$0",
-      features: ["Web chat access at chat.deepseek.com", "V4-Flash was the default from the 2026-04-24 launch; V4-Flash retired 2026-09-10 in favour of V4.1-Flash", "Basic usage limits"],
+      features: ["Web chat access at chat.deepseek.com", "Runs V4.1-Flash-1214 since 2026-12-14", "Basic usage limits"],
     },
     {
       plan: "API -- V4.1-Flash (model name `deepseek-flash`, since 2026-09-10)",
       price: "$0.15/$0.60 off-peak, $0.30/$1.20 peak",
       period: "per 1M tokens input/output (peak/off-peak; new rates effective 04:00 UTC 2026-09-10)",
-      features: ["552B total MoE, Causal Encoder-Decoder: 8B active for input, 16B active for output", "1M context, 384K max output, native vision input (no separate Vision model any more)", "PRICE CUT vs the retired V4-Flash: input down ~32% ($0.22 -> $0.15 off-peak), output down ~9% ($0.66 -> $0.60), cache-hit input down ~57% ($0.007 -> $0.003)", "Still above the pre-August flat V4-Flash rate on output ($0.28 -> $0.60 off-peak) -- the 8/16 rise is only partly unwound", "Peak hours 01:00-04:00 and 06:00-10:00 UTC Mon-Fri, excluding Chinese public holidays; all other hours off-peak", "Cache-hit input $0.003 off-peak / $0.006 peak", "Legacy names deepseek-v4-flash and deepseek-v4-flash-vision-exp still accepted, served by V4.1-Flash at Flash prices", "Concurrency limit 2500", "Pay-as-you-go, no minimum"],
+      features: ["Now serves V4.1-Flash-1214 (since 2026-12-14); same model name, same price", "552B total MoE, Causal Encoder-Decoder: 8B active for input, 16B active for output", "1M context, 384K max output, native vision input (no separate Vision model any more)", "PRICE CUT vs the retired V4-Flash: input down ~32% ($0.22 -> $0.15 off-peak), output down ~9% ($0.66 -> $0.60), cache-hit input down ~57% ($0.007 -> $0.003)", "Still above the pre-August flat V4-Flash rate on output ($0.28 -> $0.60 off-peak) -- the 8/16 rise is only partly unwound", "Peak hours 01:00-04:00 and 06:00-10:00 UTC Mon-Fri, excluding Chinese public holidays; all other hours off-peak", "Cache-hit input $0.003 off-peak / $0.006 peak", "Legacy names deepseek-v4-flash and deepseek-v4-flash-vision-exp still accepted, served by V4.1-Flash at Flash prices", "Concurrency limit 2500", "Pay-as-you-go, no minimum"],
     },
     {
       plan: "API -- V4-Pro",
@@ -65,6 +65,11 @@ export const deepseek: ToolReview = {
     "Service reliability has been spotty during high-demand periods -- the free tier especially suffers from rate limiting",
   ],
   knownIssues: [
+    {
+      description: "DeepSeek-V4.1-Flash-1214 replaced the October version on December 14, 2026. It is live on the web, in the app and in the API. The model name in your code and the price stay the same. DeepSeek says the training focused on real jobs, so it is stronger at coding, computer use and science. It also calls several tools at once more often, which shortens long agent tasks. DeepSeek reports 61.1 on Terminal Bench 4.1 and 83.3 on OSWorld V2.1, a computer-use test, using an offline set of 82 tasks. These are DeepSeek's own numbers. It also says the model still trails the leading closed models. The weights are free to download under the MIT license.",
+      source: "DeepSeek (api-docs.deepseek.com/news/news261214 and api-docs.deepseek.com/updates, 2026-12-14); Hugging Face model card deepseek-ai/DeepSeek-V4.1-Flash-1214 (license: mit) -- fetched 2026-12-14",
+      date: "2026-12-14",
+    },
     {
       description: "Searches inside a model call no longer cost extra (2026-11-18). From 12:00 Beijing time on November 18, DeepSeek stopped charging per search for web searches and page fetches that the server runs while you call a model. The results are added to the model context and billed as tokens. The standalone Search and Fetch APIs still cost $0.75 per 1,000 successful requests each. This replaces the per-call fee that began on November 1. Model token prices did not change.",
       source: "DeepSeek API docs (api-docs.deepseek.com/quick_start/pricing) -- fetched 2026-12-03",
@@ -165,8 +170,11 @@ export const deepseek: ToolReview = {
   notFor: "Anyone working on content that touches geopolitical topics, or teams that need guaranteed uptime and enterprise SLAs. Also not ideal if your primary use case is creative English writing.",
   verdict: "DeepSeek is the real deal when it comes to bang-for-your-buck AI. The reasoning capabilities are legitimately impressive, and the open-source angle gives it a flexibility that closed models can't match. The censorship limitations are a dealbreaker for some use cases, and the writing quality trails behind Claude and ChatGPT. But for coding, math, and analytical tasks? It's hard to argue with near-frontier performance at a fraction of the cost.",
 
-  lastReviewedDate: "2026-12-03",
+  lastReviewedDate: "2026-12-14",
   dataSources: [
+    { name: "DeepSeek News: DeepSeek-V4.1-Flash-1214 (2026-12-14)", url: "https://api-docs.deepseek.com/news/news261214/", dateAccessed: "2026-12-14" },
+    { name: "DeepSeek API Change Log (2026-12-14 entry)", url: "https://api-docs.deepseek.com/updates", dateAccessed: "2026-12-14" },
+    { name: "Hugging Face: DeepSeek-V4.1-Flash-1214 model card (MIT)", url: "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214", dateAccessed: "2026-12-14" },
     { name: "DeepSeek API Docs: Models & Pricing (tool-call fee removed 2026-11-18; OCR, TTS and ASR prices)", url: "https://api-docs.deepseek.com/quick_start/pricing", dateAccessed: "2026-12-03" },
     { name: "DeepSeek API Change Log (2026-11-13 entry)", url: "https://api-docs.deepseek.com/updates", dateAccessed: "2026-12-03" },
     { name: "DeepSeek News: application APIs (2026-11-13)", url: "https://api-docs.deepseek.com/news/news261113", dateAccessed: "2026-12-03" },
@@ -197,7 +205,7 @@ export const deepseek: ToolReview = {
   affiliateUrl: "https://www.deepseek.com",
   status: "active",
   benchmarks: {
-    modelName: "DeepSeek V4-Pro (SWE-bench + Arena Elo third-party verified post-launch; knowledge rows are V3.x baseline pending V4 figures). V4.1-Flash (2026-09-10) vendor-only so far: GPQA Diamond 90.9, DeepSWE 74.2, Terminal-Bench 2.1 90.6 -- third-party verification pending",
+    modelName: "DeepSeek V4-Pro (SWE-bench + Arena Elo third-party verified post-launch; knowledge rows are V3.x baseline pending V4 figures). V4.1-Flash (2026-09-10) vendor-only so far: GPQA Diamond 90.9, DeepSWE 74.2, Terminal-Bench 2.1 90.6; V4.1-Flash-1214 (2026-12-14): Terminal Bench 4.1 61.1, OSWorld V2.1 83.3 (82-task offline set) -- third-party verification pending",
     scores: [
       { name: "MMLU", score: 90.8, maxScore: 100, unit: "%" },
       { name: "MMLU-Pro", score: 85.0, maxScore: 100, unit: "%" },
@@ -213,7 +221,7 @@ export const deepseek: ToolReview = {
       variant: "DeepSeek V4.1-Flash (552B total MoE, 8B active input / 16B active output) -- current Flash, 2026-09-10",
       min: "Multi-GPU workstation: ~4x RTX 4090/5090 with aggressive quantization (552B of weights must be resident even at 8-16B active) -- experimental, community recipes pending",
       max: "4x H100/H200 FP8 (production); the compressed KV cache (1/4 HBM vs V4-Flash per DeepSeek) is the main win for long-context serving",
-      notes: "MIT license, open weights on HuggingFace (deepseek-ai/DeepSeek-V4.1-Flash). Total parameter count nearly doubled vs V4-Flash, so it is LESS accessible on consumer hardware even though it is cheaper on the API. Hardware figures are estimates pending vendor/community deployment guides",
+      notes: "MIT license, open weights on HuggingFace (newest: deepseek-ai/DeepSeek-V4.1-Flash-1214, 2026-12-14). Total parameter count nearly doubled vs V4-Flash, so it is LESS accessible on consumer hardware even though it is cheaper on the API. Hardware figures are estimates pending vendor/community deployment guides",
     },
     {
       variant: "DeepSeek V4-Flash (284B total, 13B active MoE) -- retired from the API 2026-09-10, weights still downloadable",
@@ -240,6 +248,6 @@ export const deepseek: ToolReview = {
     tone: "Direct and technical. DeepSeek's chat models give compact, math- and code-first answers and are noticeably less chatty than Claude or ChatGPT. When asked to reason, they expose a lot of visible thinking.",
     quirks: "Refusal patterns differ from Western models -- more permissive on many technical and gray-area prompts, more cautious on China-specific political questions. Community-tuned variants exist with different system prompts and guardrails.",
   },
-  metaTitle: "DeepSeek Review 2026: Prices, App APIs and Open Weights",
-  metaDescription: "DeepSeek review: V4.1-Flash costs $0.15/$0.60 per 1M off-peak. Web search inside model calls has no separate fee since Nov 18, 2026. New file and voice APIs.",
+  metaTitle: "DeepSeek Review 2026: V4.1-Flash-1214, API Prices, Apps",
+  metaDescription: "DeepSeek review: V4.1-Flash-1214 (Dec 14, 2026) improves coding and computer use at the same $0.15/$0.60 per 1M off-peak. Open weights under MIT.",
 };

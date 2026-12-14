@@ -37,6 +37,16 @@ export const perplexity: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Model changes for developers, read on December 14, 2026. Perplexity's API changelog now lists GPT-6.3 Astra on the Agent API and the Orchestrator API. It costs the same as GPT-6.2 Astra: $8 per 1M input tokens, $0.40 cached and $40 output, up to 272,000 input tokens. GPT-5 is gone from the model lists because OpenAI set December 11 as its last day, so apps that still call it must switch. Claude Opus 4.5 and Claude Sonnet 4.5 leave on January 22, 2027. This is about the API only. We found no Perplexity page that says GPT-6.3 Astra is in the main app, and the app changelog still ends on November 24.",
+      source: "Perplexity API docs changelog (docs.perplexity.ai/docs/resources/changelog, 'December 2026' entries, no day given); Perplexity changelog (perplexity.ai/changelog, newest entry 11/24/26, read via Firecrawl) -- fetched 2026-12-14",
+      date: "2026-12-14",
+    },
+    {
+      description: "Agents built on Perplexity's API can now use a web browser (2026-12-10). The browser tool opens pages, clicks, fills in forms and downloads files. It reads a page as text first and takes a screenshot only when it needs one. There is no separate browser fee. You pay for the sandbox, at $0.03 per 20 minutes, plus the model's tokens. Perplexity tested it on 200 live website tasks called BU Bench V2.1. With GPT-6.2 Sol it scored 75.1%, against 66.5% for OpenAI's own computer-use tool. It also beat the tools from Anthropic and Google, but it cost more per task every time. These are Perplexity's own tests. Nothing changes for Pro or Max subscribers.",
+      source: "Perplexity (perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api, dated Dec 10, 2026, read via Firecrawl); Perplexity API docs: browser tool (docs.perplexity.ai/docs/agent-api/tools/browser) and pricing (docs.perplexity.ai/docs/getting-started/pricing, sandbox rate) -- fetched 2026-12-14",
+      date: "2026-12-10",
+    },
+    {
       description: "Teammates go multiplayer in shared Projects (2026-12-09). Teammates are Perplexity's long-running agents inside Computer. Now you can invite colleagues into a shared Project, or add a Teammate to a Slack channel. People and Teammates then edit the same files, such as campaign plans and account briefs. One Project can hold several Teammates, each with its own instructions and tool permissions. Only invited people can give a Teammate instructions. When a Teammate needs sign-off, only the Project owner is asked. Multiplayer is available on the web for Max subscribers. Enterprise admins can turn on Teammates for their organization in admin settings. Perplexity says broader access rolls out in the coming weeks. No prices changed.",
       source: "Perplexity (perplexity.ai/hub/blog/multiplayer-teammates, dated Dec 9, 2026 on the post; read via Firecrawl) -- fetched 2026-12-10",
       date: "2026-12-09",
@@ -171,8 +181,13 @@ export const perplexity: ToolReview = {
   notFor: "Creative writing, brainstorming, or tasks where you need a conversational AI partner. Use Claude or ChatGPT for that.",
   verdict: "Perplexity is the best AI tool for research, period. The citation system means you can actually trust and verify answers instead of blindly hoping the AI didn't hallucinate. It's not trying to be ChatGPT -- it's trying to replace Google for research queries, and it's succeeding. If you do any kind of research work, the Pro plan is worth it.",
 
-  lastReviewedDate: "2026-12-10",
+  lastReviewedDate: "2026-12-14",
   dataSources: [
+    { name: "Perplexity: Introducing the browser in the Agent API (2026-12-10)", url: "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api", dateAccessed: "2026-12-14" },
+    { name: "Perplexity API docs: Changelog (GPT-6.3 Astra, GPT-5 removal, Claude 4.5 models leave 2027-01-22)", url: "https://docs.perplexity.ai/docs/resources/changelog", dateAccessed: "2026-12-14" },
+    { name: "Perplexity API docs: Browser tool", url: "https://docs.perplexity.ai/docs/agent-api/tools/browser", dateAccessed: "2026-12-14" },
+    { name: "Perplexity API docs: Pricing (sandbox $0.03 per 20-minute block)", url: "https://docs.perplexity.ai/docs/getting-started/pricing", dateAccessed: "2026-12-14" },
+    { name: "Perplexity changelog (newest entry still 11/24/26)", url: "https://www.perplexity.ai/changelog", dateAccessed: "2026-12-14" },
     { name: "Perplexity: Teammates now work together, and with your whole team (2026-12-09)", url: "https://www.perplexity.ai/hub/blog/multiplayer-teammates", dateAccessed: "2026-12-10" },
     { name: "Perplexity: Always-on defense with Perplexity Teammates (2026-12-08)", url: "https://www.perplexity.ai/hub/blog/always-on-defense-with-perplexity-teammates", dateAccessed: "2026-12-09" },
     { name: "Perplexity: Pre-built teammates get work started faster (2026-12-07)", url: "https://www.perplexity.ai/hub/blog/pre-built-teammates-get-work-started-faster", dateAccessed: "2026-12-09" },

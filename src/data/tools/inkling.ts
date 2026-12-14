@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const inkling: ToolReview = {
   slug: "inkling",
   name: "Inkling (Thinking Machines Lab)",
-  tagline: "**Since 2026-12-09, Thinking Machines can run Inkling 2 Small and Inkling 2 Mini for you in production through Tinker Serving, a public beta with no waitlist.** Both models are also free Apache 2.0 downloads, and Inkling 2 Mini runs on a Mac with 32GB of memory. Thinking Machines Lab builds open models for teams to customize on its Tinker service.",
+  tagline: "**On December 11, Thinking Machines released Inkling 2 Mini Base, a free raw model for people who want to do their own training.** Inkling 2 Mini, the ready-to-use version, runs on a Mac with 32GB of memory. Since December 9, the lab can also run Inkling 2 models for you in production through Tinker Serving, a public beta with no waitlist.",
   category: "ai-local-models",
   url: "https://thinkingmachines.ai/inkling/",
 
@@ -22,11 +22,12 @@ export const inkling: ToolReview = {
       price: "$0",
       features: [
         "Full weights on Hugging Face -- original checkpoint plus an NVFP4 checkpoint for efficient inference on NVIDIA Blackwell",
-        "Inkling, Inkling 2 Small and Inkling 2 Mini are all Apache 2.0 on their Hugging Face model cards",
+        "Inkling, Inkling 2 Small, Inkling 2 Mini and Inkling 2 Mini Base are all Apache 2.0 on their Hugging Face model cards",
         "Inkling 2 Mini (2026-11-20): one checkpoint of about 20GB, 1M context, runs on Apple silicon with 32GB or more memory",
+        "Inkling 2 Mini Base (2026-12-11): the same size before any chat training, about 20GB, up to 512K context. It is for research and fine-tuning, not for chatting",
         "Inkling 2 Small (weights 2026-11-12): needs a GPU cluster with at least 500GB of combined VRAM",
         "Inkling-Small (276B total / 12B active) released as open weights on 2026-07-30 -- same native audio and image reasoning, variable thinking effort and 1M context as Inkling",
-        "Tinker sampling prices listed on 2026-12-10: Inkling $1.87 input / $4.68 output per 1M tokens, Inkling-Small $0.58 / $1.44",
+        "Tinker sampling prices listed on 2026-12-14: Inkling $1.87 input / $4.68 output per 1M tokens (due to leave Tinker that day), Inkling-Small $0.58 / $1.44",
       ],
     },
     {
@@ -37,6 +38,7 @@ export const inkling: ToolReview = {
         "Free tier: training and sampling at 64K context, with rate limits",
         "Paid training: $0.75 per 1M tokens at 64K context, $1.50 at 256K",
         "Same $0.15 / $0.50 price on Tinker Serving, the production API in public beta since 2026-12-09",
+        "Inkling 2 Mini Base costs the same on Tinker (added 2026-12-11), but it is not in the Tinker Serving price table",
       ],
     },
     {
@@ -55,7 +57,7 @@ export const inkling: ToolReview = {
       price: "From $0.75",
       period: "per 1M training tokens (Inkling 2 Mini, 64K context)",
       features: [
-        "The original Inkling retires from Tinker on 2026-12-14, at both 64K and 256K context",
+        "The original Inkling was due to leave Tinker on 2026-12-14, at both 64K and 256K context. Inkling-Small, which also takes audio, has no removal date",
         "Fine-tuning with cookbook support, incl. three recipes for Inkling's audio capabilities",
         "This is the business model: Inkling is the starting point, Tinker is how Thinking Machines makes money",
       ],
@@ -63,7 +65,7 @@ export const inkling: ToolReview = {
     {
       plan: "Hosted APIs (partners)",
       price: "varies",
-      features: ["Served by TogetherAI, Fireworks, Modal, Databricks (day-zero partner), and Baseten", "Thinking Machines now has its own production API too: Tinker Serving, a public beta since 2026-12-09"],
+      features: ["Served by Fireworks, Modal, Databricks (day-zero partner), and Baseten. Together AI dropped the original Inkling from its pay-per-token API on 2026-12-09 and sells it only on dedicated endpoints", "Thinking Machines now has its own production API too: Tinker Serving, a public beta since 2026-12-09"],
     },
   ],
 
@@ -84,6 +86,16 @@ export const inkling: ToolReview = {
     "Tinker Serving is still a beta. It has default concurrency limits and targets 99.9% uptime, so many teams will still use hosts such as Together, Fireworks, Modal or Baseten",
   ],
   knownIssues: [
+    {
+      description: "The original Inkling is due to leave Tinker on December 14, 2026. Tinker's model list still showed it that morning, with December 14 as its retirement date at both 64K and 256K context. If you train or run the original Inkling on Tinker, move to another model now. Inkling 2 Small is the closest newer model, but Tinker lists it for text and images only. Inkling-Small still takes audio and has no retirement date. This only affects Tinker. The free Inkling weights are still on Hugging Face. Nemotron 3 Ultra, two Qwen3.5 base models, Qwen3-8B and GPT-OSS-20B have the same retirement date.",
+      source: "Tinker docs: models.json (tinker-docs.thinkingmachines.ai/tinker/models.json, retirement_date 2026-12-14 on both Inkling rows); Hugging Face thinkingmachines model list -- fetched 2026-12-14",
+      date: "2026-12-14",
+    },
+    {
+      description: "Inkling 2 Mini Base: a raw model for your own training (2026-12-11). Thinking Machines released the version of Inkling 2 Mini from before it learned to act like an assistant. It continues text instead of answering questions, so it is not for chatting. The lab made it for people who study how training shapes a model's personality, or who want to build their own. It is an Apache 2.0 download of about 20GB, and the model card suggests a GPU with 32GB or more of memory. On Tinker it costs $0.15 input and $0.50 output per 1M tokens, the same as Inkling 2 Mini. It has had no safety training, so it will not refuse harmful prompts.",
+      source: "Thinking Machines Lab (thinkingmachines.ai/news/inkling-2-mini-base/, datePublished 2026-12-11); Hugging Face model card thinkingmachines/Inkling-2-Mini-Base ('Date of release: December 11, 2026'); Tinker docs models.json -- fetched 2026-12-14",
+      date: "2026-12-11",
+    },
     {
       description: "Tinker Serving opens as a public beta (2026-12-09). Tinker users can now put a custom model into production without exporting weights or managing servers. There is no waitlist, and your existing API key works. The beta covers Inkling 2 Small, Inkling 2 Mini and five models from other labs, including Qwen4-35B-A3B, which joined Tinker on 12/08. Prices match regular Tinker sampling: $0.30 / $1.00 per 1M tokens for Inkling 2 Small and $0.15 / $0.50 for Inkling 2 Mini. It works with OpenAI-compatible and Anthropic-compatible APIs. The lab targets at least 99.9% uptime and sets default concurrency limits. The original Inkling is not on Tinker Serving. Tinker now lists it as retiring on December 14 at both 64K and 256K context.",
       source: "Thinking Machines Lab (thinkingmachines.ai/news/tinker-serving/, news index date Dec 9, 2026); Tinker docs: Models and Pricing, with models.json and serverless.json (retirement_date 2026-12-14 for both Inkling entries) -- fetched 2026-12-10",
@@ -122,10 +134,16 @@ export const inkling: ToolReview = {
   ],
   bestFor: "Teams that want to fine-tune a serious multimodal open-weights model into a domain specialist -- Tinker plus the cookbook ecosystem makes Inkling the most customization-oriented large release of 2026. Also researchers who want audio-native reasoning in an open model.",
   notFor: "Anyone who just wants the smartest chat model out of the box (use Claude, GPT-6.2, or Kimi K3.1 Pro). Solo self-hosters without a GPU cluster should use Inkling 2 Mini and skip the larger models.",
-  verdict: "Inkling has grown from one huge model into a family you can actually run. Inkling 2 Mini fits on a 32GB Mac. Inkling 2 Small and the original Inkling are for GPU clusters or hosted APIs. All three are Apache 2.0. Tinker lets you fine-tune the two Inkling 2 models and, since December 9, serve them in production in a public beta. The original Inkling leaves Tinker on December 14. Pick Inkling if you want to build your own model from open weights. If you only want a ready-made assistant, a closed model such as Claude or GPT is still the easier choice.",
+  verdict: "Inkling has grown from one huge model into a family you can actually run. Inkling 2 Mini fits on a 32GB Mac. Inkling 2 Small and the original Inkling are for GPU clusters or hosted APIs. All three are Apache 2.0. Tinker lets you fine-tune the two Inkling 2 models and, since December 9, serve them in production in a public beta. The original Inkling was due to leave Tinker on December 14, 2026. Researchers can also start from Inkling 2 Mini Base, the raw version released on December 11. Pick Inkling if you want to build your own model from open weights. If you only want a ready-made assistant, a closed model such as Claude or GPT is still the easier choice.",
 
-  lastReviewedDate: "2026-12-10",
+  lastReviewedDate: "2026-12-14",
   dataSources: [
+    { name: "Together AI docs: Deprecations (Inkling removed from serverless 2026-12-09)", url: "https://docs.together.ai/docs/deprecations", dateAccessed: "2026-12-14" },
+    { name: "Thinking Machines Lab: Inkling 2 Mini Base (2026-12-11)", url: "https://thinkingmachines.ai/news/inkling-2-mini-base/", dateAccessed: "2026-12-14" },
+    { name: "Hugging Face: thinkingmachines/Inkling-2-Mini-Base model card (Apache 2.0)", url: "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base", dateAccessed: "2026-12-14" },
+    { name: "Tinker docs: models.json (Inkling 2 Mini Base prices; original Inkling still listed, retirement date 2026-12-14)", url: "https://tinker-docs.thinkingmachines.ai/tinker/models.json", dateAccessed: "2026-12-14" },
+    { name: "Tinker docs: serverless.json (Tinker Serving prices unchanged)", url: "https://tinker-docs.thinkingmachines.ai/tinker/serverless.json", dateAccessed: "2026-12-14" },
+    { name: "Thinking Machines Lab: News index (Inkling 2 Mini Base dated Dec 11, 2026)", url: "https://thinkingmachines.ai/news/", dateAccessed: "2026-12-14" },
     { name: "Thinking Machines Lab: Tinker Serving public beta (2026-12-09)", url: "https://thinkingmachines.ai/news/tinker-serving/", dateAccessed: "2026-12-10" },
     { name: "Thinking Machines Lab: News index (no other post after 2026-11-24)", url: "https://thinkingmachines.ai/news/", dateAccessed: "2026-12-10" },
     { name: "Tinker docs: Models and Pricing (Tinker Serving table; Inkling retiring 2026-12-14 at 64K and 256K)", url: "https://tinker-docs.thinkingmachines.ai/tinker/models/models_and_pricing/", dateAccessed: "2026-12-10" },

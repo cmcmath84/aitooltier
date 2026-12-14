@@ -148,6 +148,11 @@ export const mistral: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Mistral is retiring its Codestral API on December 31, 2026. Codestral is the small model that many code editors use for autocomplete. Mistral's docs mark Codestral 25.08 (codestral-2508 and codestral-latest) as deprecated since November 30 and list no replacement. Apps that call it after the end date should expect errors. Mistral still advertises Codestral for private company setups. See /tools/codestral for what to do next.",
+      source: "Mistral docs: Models page, deprecated and retired models table (docs.mistral.ai/models) -- fetched 2026-12-14",
+      date: "2026-11-30",
+    },
+    {
       description: "Crashtral, a physics model for car crash tests (2026-12-03). Mistral announced Mistral Crash Dynamics, also called Crashtral. It is the first physics foundation model from Mistral and part of its Forged family, next to Timestral and Clipstral. It predicts in seconds how a car body bends in a frontal crash. Classic simulations take hours for each run. The largest version has 1.5B parameters and was trained on 40,000 crash simulations across eight vehicles. It is an early preview that customers and partners are testing, with no public price. Mistral says the open weights will come to Hugging Face in January 2027. It is a tool for car engineers, not a chat model.",
       source: "Mistral (mistral.ai/news/mistral-crash-dynamics/, RSS pubDate Thu 03 Dec 2026) -- fetched 2026-12-07",
       date: "2026-12-03",
@@ -277,8 +282,9 @@ export const mistral: ToolReview = {
   notFor: "Non-technical users looking for a polished chat experience. ChatGPT and Claude are much better as consumer products.",
   verdict: "Mistral gives developers strong models at low prices. Mistral Large 4 has open weights and costs $0.70 / $2.10 per 1M tokens. Its licence allows commercial use, but companies that resell the model as a service need a separate licence. The consumer app, Vibe, is less polished than ChatGPT or Claude. If you are building AI applications on a budget, or need a European provider, Mistral should be on your shortlist.",
 
-  lastReviewedDate: "2026-12-07",
+  lastReviewedDate: "2026-12-14",
   dataSources: [
+    { name: "Mistral docs: Models overview (Codestral 25.08 retires 2026-12-31)", url: "https://docs.mistral.ai/models", dateAccessed: "2026-12-14" },
     { name: "Mistral: Introducing Mistral Crash Dynamics (Crashtral), a physics foundation model (2026-12-03)", url: "https://mistral.ai/news/mistral-crash-dynamics/", dateAccessed: "2026-12-07" },
     { name: "Mistral: content authenticity -- output marking and detection (2026-12-02)", url: "https://mistral.ai/news/content-authenticity/", dateAccessed: "2026-12-03" },
     { name: "Mistral: GLM-5.4 on Mistral Cloud (2026-12-02)", url: "https://mistral.ai/news/glm-5-4/", dateAccessed: "2026-12-03" },
