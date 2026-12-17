@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const museImage: ToolReview = {
   slug: "muse-image",
   name: "Meta Muse (Image + Video)",
-  tagline: "**Muse Image makes and edits pictures for free in Meta's apps, and costs developers a flat $0.01 per image.** Muse Video still has no listed API price. Meta One Core ($7.99 a month) and Premium ($19.99 a month) give you more image and video making inside Meta's apps.",
+  tagline: "**Meta launched Muse Image 2 and Muse Video 2 on December 16, 2026.** Muse Image 2 costs developers $0.01 per image, the same as the first model. Muse Video 2 is the first Muse video model with an API price: $0.08 per second for clips of 4 to 30 seconds with sound. Both also run in the Muse app and Meta AI.",
   category: "ai-image-generators",
   url: "https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/",
 
@@ -21,8 +21,8 @@ export const museImage: ToolReview = {
       plan: "Free (in Meta apps)",
       price: "$0",
       features: [
-        "Muse Image available in the Meta AI app + meta.ai, Instagram Stories (US), WhatsApp (limited countries); Facebook coming soon",
-        "Muse Video in preview -- coming soon to creators and Meta AI",
+        "Muse Image 2 (2026-12-16) powers image making and editing in the Muse app and in Meta AI chats on WhatsApp, Messenger and Instagram Direct",
+        "Muse Video 2 (2026-12-16) makes clips up to 30 seconds with synced sound in the Muse app, and powers new video effects in Instagram Stories and Edits",
         "Developer API available since 2026-08-25 (see Meta Model API row)",
         "Meta AI app usage limits apply",
       ],
@@ -31,7 +31,13 @@ export const museImage: ToolReview = {
       plan: "Meta Model API",
       price: "$0.01",
       period: "image",
-      features: ["Flat per generated image regardless of prompt length, reasoning_strength or tools used", "Built-in web and image search included in the price", "n images returned = n billed; failed or safety-filtered images not counted", "Anchored composition across a series of generations (launched 2026-08-25)"],
+      features: ["Muse Image 2 (muse-image-2.0, from 2026-12-16) is billed per image returned, at the same rate as Muse Image 1", "Muse Image 2 takes text plus up to 10 input images, returns 1 to 10 images per request, any aspect ratio from 1:4 to 4:1, up to about 4.6 million pixels", "Muse Image 1 (muse-image-1.0): flat per generated image regardless of prompt length, reasoning_strength or tools used; built-in web and image search included", "n images returned = n billed; failed or safety-filtered images not counted"],
+    },
+    {
+      plan: "Meta Model API: Muse Video 2 (from 2026-12-16)",
+      price: "$0.08",
+      period: "second of video",
+      features: ["muse-video-2.0: one clip per request, 4 to 30 seconds, with sound; 720p only, MP4 at 24 fps", "Input video is also billed at $0.08 per second when you edit or continue a clip; the audio track and reference images are included", "Up to 20 reference images, 5 reference videos and 5 audio clips per request", "A render usually takes one to four minutes; finished videos are kept for 30 days"],
     },
     {
       plan: "Meta One Core / Premium",
@@ -48,12 +54,17 @@ export const museImage: ToolReview = {
     "Provenance built in: images carry a hidden Content Seal watermark (a step ahead of most consumer image tools on AI-content transparency)",
   ],
   cons: [
-    "Muse Video is preview-only at launch ('coming soon to creators and Meta AI') -- you cannot rely on it for production video yet",
-    "Muse Video still has no public API price -- only Muse Image is on the Meta Model API ($0.01/image)",
-    "Arena #2 (image) / #3 (video) means it trails the current leaders -- it's excellent, not the outright best in either category on launch day",
+    "Muse Video 2 on the API outputs 720p only, and each clip tops out at 30 seconds. Longer videos mean chaining clips together",
+    "Meta's own docs say character identity and voices can drift between Muse Video 2 clips, and music may not carry over cleanly when you continue a clip",
+    "Meta published no benchmark or Arena numbers for Muse Image 2 or Muse Video 2 at launch. The first Muse Image ranked #2 on Arena as of 2026-07-05, behind the leader",
     "Rollout is uneven and region-gated (Instagram Stories US-only, WhatsApp 'limited countries,' Facebook 'coming soon') -- availability depends heavily on where you are",
   ],
   knownIssues: [
+    {
+      description: "Meta launched Muse Image 2 and Muse Video 2 on December 16, 2026. Muse Video 2 makes clips of 4 to 30 seconds with sound that matches the picture. It can continue a clip from its last frame, edit a clip, and use reference images, videos and audio. On the API it costs $0.08 per second of video made, and input video is billed at the same rate. Output is 720p only. Muse Image 2 costs $0.01 per image, the same as Muse Image 1. It accepts up to 10 input images and draws clean lettering. Both models are in the Muse app, Meta AI, Muse Code and the Meta Model API. Meta gave no benchmark scores.",
+      source: "Meta AI Research 'Introducing Muse Video 2 and Muse Image 2' (research.meta.ai/blog/muse-video2-and-image2); Meta newsroom 'Tell Your Story With New Muse Image and Video Features' (about.fb.com, December 16, 2026); Meta Model API docs (dev.meta.ai/docs/pricing-rate-limits, /docs/muse-image, /docs/muse-video) -- fetched 2026-12-17",
+      date: "2026-12-16",
+    },
     {
       description: "API + SUBSCRIPTIONS (2026-08-25 and 2026-09-15): **Muse Image is on the Meta Model API at $0.01 per image** (2026-08-25) -- a reasoning model that plans layout before drawing, with anchored composition (a small set of reference images keeps character, style and setting consistent across a series) and multi-part reasoning edits; its built-in web and image search is part of the per-image price, and images that fail or are removed by safety filtering are not billed. On 2026-09-15 Meta launched **Meta One** subscriptions: Core ($7.99/mo) and Premium ($19.99/mo) bundles include more image and video generation with Meta AI powered by Muse models; Meta AI stays free for everyday use.",
       source: "dev.meta.ai/resources/blog/build-with-muse-Image, dev.meta.ai/docs/pricing-rate-limits, about.fb.com/news/2026/09/introducing-meta-one-subscription-service-more-features-ai/",
@@ -70,12 +81,17 @@ export const museImage: ToolReview = {
       date: "2026-07-07",
     },
   ],
-  bestFor: "Anyone already in Meta's apps (Instagram, WhatsApp, Meta AI) who wants free, high-quality image generation and editing with strong instruction-following -- especially for social content where the tool lives right where you post.",
-  notFor: "Developers who need a video API (only Muse Image is on the Meta Model API), teams that need production video today (Muse Video is preview-only), or anyone outside the launch regions. For a public API or top-of-Arena fidelity, use Nano Banana 2 or a dedicated provider.",
-  verdict: "Meta Muse is a serious debut: a frontier lab's first image model landing at #2 on Arena across text-to-image and both editing tracks, free, and embedded directly in the apps where billions of people already share photos. The instruction-following and multi-reference composition are the features that make it useful beyond novelty, and shipping Content Seal provenance from day one is the right call. The caveats are real -- Muse Video is preview-only and has no API price (Muse Image is on the Meta Model API at a flat cent per image), and the rollout is region-gated -- so treat this as an excellent in-app consumer tool today rather than a production or developer platform. If you live in Instagram/WhatsApp, it's an easy default; if you need an API or the outright quality ceiling, look at Nano Banana 2.",
+  bestFor: "Anyone already in Meta's apps (Instagram, WhatsApp, Meta AI, Muse) who wants free, high-quality image generation and editing with strong instruction-following. Developers who want a flat-priced image API ($0.01 per image) or a video API with sound ($0.08 per second) also fit.",
+  notFor: "Teams that need video above 720p or single clips longer than 30 seconds, and anyone who needs published benchmark numbers before choosing a model. For top-of-Arena image fidelity, compare Nano Banana 2 or a dedicated provider.",
+  verdict: "Meta Muse started as a strong in-app image tool and is now a full media stack. Muse Image 2 and Muse Video 2 arrived on December 16, 2026, in the Muse app, Meta AI and the Meta Model API. The pricing is simple: $0.01 per image and $0.08 per second of video with sound. Video clips can be continued shot by shot and keep characters from reference images, which suits short films and ads. The limits are real. API video is 720p only, clips stop at 30 seconds, and Meta's docs admit that faces and voices can drift between clips. Meta also published no benchmark numbers for the new models. If you live in Instagram or WhatsApp, it is an easy default. If you need the highest resolution or proven rankings, compare other tools first.",
 
-  lastReviewedDate: "2026-12-03",
+  lastReviewedDate: "2026-12-17",
   dataSources: [
+    { name: "Meta AI Research: Introducing Muse Video 2 and Muse Image 2 (2026-12-16)", url: "https://research.meta.ai/blog/muse-video2-and-image2", dateAccessed: "2026-12-17" },
+    { name: "Meta newsroom: Tell Your Story With New Muse Image and Video Features (2026-12-16)", url: "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/", dateAccessed: "2026-12-17" },
+    { name: "Meta Model API: Pricing and rate limits (Muse Image 2 $0.01 per image; Muse Video 2 $0.08 per second)", url: "https://dev.meta.ai/docs/pricing-rate-limits", dateAccessed: "2026-12-17" },
+    { name: "Meta Model API docs: Image generation with Muse Image", url: "https://dev.meta.ai/docs/muse-image", dateAccessed: "2026-12-17" },
+    { name: "Meta Model API docs: Video generation with Muse Video 2", url: "https://dev.meta.ai/docs/muse-video", dateAccessed: "2026-12-17" },
     { name: "Meta Model API: Pricing and rate limits (Muse Image $0.01 per image confirmed unchanged; no Muse Video price)", url: "https://dev.meta.ai/docs/pricing-rate-limits", dateAccessed: "2026-12-03" },
     { name: "Meta AI Developers: Build with Muse Image on Meta Model API (2026-08-25)", url: "https://dev.meta.ai/resources/blog/build-with-muse-Image", dateAccessed: "2026-10-17" },
     { name: "Meta Model API: Pricing and rate limits", url: "https://dev.meta.ai/docs/pricing-rate-limits", dateAccessed: "2026-10-17" },
@@ -88,6 +104,6 @@ export const museImage: ToolReview = {
   ],
   affiliateUrl: "https://ai.meta.com/",
   status: "active",
-  metaTitle: "Meta Muse Review (2026): Muse Image + Muse Video, Tested",
-  metaDescription: "Meta Muse review: Muse Image is free in Meta's apps and costs developers $0.01 per image. Muse Video has no API price. Strengths, limits and plans.",
+  metaTitle: "Meta Muse Review (2026): Muse Image 2 + Muse Video 2",
+  metaDescription: "Meta Muse review: Muse Image 2 costs $0.01 per image and Muse Video 2 costs $0.08 per second on the API. Both launched December 16, 2026.",
 };

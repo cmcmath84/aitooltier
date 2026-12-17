@@ -39,7 +39,7 @@ export const claudeDuet: ToolReview = {
       plan: "Claude Team",
       price: "$20",
       period: "per Standard seat per month billed yearly ($25 monthly); Premium seats $100 ($125 monthly)",
-      features: ["Turns on by itself on 2026-12-17 unless an owner turns it on sooner or keeps it off", "Owners choose whether it can work with members' chats, projects, Claude Code sessions and Cowork tasks", "Model choice on most Premium seats only"],
+      features: ["Due to turn on by itself on 2026-12-17 unless an owner turned it on sooner or chose to keep it off (not confirmed as done on the help page as of 2026-12-17)", "Owners choose whether it can work with members' chats, projects, Claude Code sessions and Cowork tasks", "Model choice on most Premium seats only"],
     },
     {
       plan: "Claude Enterprise",
@@ -64,7 +64,12 @@ export const claudeDuet: ToolReview = {
   ],
   knownIssues: [
     {
-      description: "Claude Duet left research preview on December 10, 2026. The waitlist is gone, and it now works in 153 countries on Pro, Max, Ultra and Team plans. Anthropic says the new version finishes more of the work by itself. It also asks for approval about a third less often on email, calendar and document tasks. New features include a Tasks tab, a view of its browser that you can take over at any time, and sign-in through 1Password in some countries. On Team plans it switches on by itself on December 17, so owners who do not want it should turn it off before then.",
+      description: "Two dated changes came due this week, and neither is confirmed yet. Claude Duet was due to turn on for Team plans in supported countries on December 17, 2026. Anthropic's help article, updated December 16, still describes this in the future tense, so we cannot confirm it happened as of December 17. Organizations whose owner chose 'Keep disabled' stay off. Some others, such as those with trusted devices turned on, are not switched on automatically. Owners can change the setting at any time under Organization settings, Products, Claude Duet. Separately, limit resets that Anthropic added during the preview were due to expire on December 15. The same article still lists that date without saying they are gone.",
+      source: "Claude Help Center: Get started with Claude Duet (support.claude.com/en/articles/17631495, dateModified 2026-12-16) -- fetched 2026-12-17",
+      date: "2026-12-17",
+    },
+    {
+      description: "Claude Duet left research preview on December 10, 2026. The waitlist is gone, and it now works in 153 countries on Pro, Max, Ultra and Team plans. Anthropic says the new version finishes more of the work by itself. It also asks for approval about a third less often on email, calendar and document tasks. New features include a Tasks tab, a view of its browser that you can take over at any time, and sign-in through 1Password in some countries. On Team plans it was due to switch on by itself on December 17, unless an owner chose to keep it off.",
       source: "Claude blog: 'Work has a new rhythm with Claude Duet' (claude.com/resources/articles/claude-duet-waitlist-lifted); Claude changelog 'Claude Duet is out of research preview' (Dec 10, 2026); Claude Help Center article 17631495 -- fetched 2026-12-14",
       date: "2026-12-10",
     },
@@ -79,7 +84,7 @@ export const claudeDuet: ToolReview = {
       date: "2026-12-10",
     },
     {
-      description: "Claude Duet first opened on October 21, 2026 as a research preview with a waitlist. By early December the waitlist covered Pro, Max and Ultra users in the US, India, Indonesia, Brazil and Japan. If Anthropic added limit resets to your account during the preview, they expire on December 15, 2026.",
+      description: "Claude Duet first opened on October 21, 2026 as a research preview with a waitlist. By early December the waitlist covered Pro, Max and Ultra users in the US, India, Indonesia, Brazil and Japan. If Anthropic added limit resets to your account during the preview, they were due to expire on December 15, 2026.",
       source: "Claude blog: Introducing Claude Duet (claude.com/resources/articles/claude-duet, 2026-10-21); Claude Help Center article 17631495 -- fetched 2026-12-14",
       date: "2026-10-21",
     },
@@ -88,8 +93,9 @@ export const claudeDuet: ToolReview = {
   notFor: "Anyone in the UK, Switzerland or the EEA, since it is not offered there. Also skip it if you use Claude Free, if you often hit your Claude limits already, or if you are not comfortable giving an AI access to your inbox.",
   verdict: "Claude Duet is Anthropic's answer to the always-on assistant, and leaving the waitlist behind makes it easy to try. If you already pay for Claude, it costs nothing extra, so connect your email and calendar and see if the morning brief earns its place. The main catch is the shared usage limit: a helper that works all day also spends your limit all day. ChatGPT Work offers something close with its dots, and Google's new Gemini agent is free but only in four countries for now. Pick Claude Duet if your work already runs through Claude. This review is based on Anthropic's own documentation, not on long-term hands-on use, so treat the scores as a starting point.",
 
-  lastReviewedDate: "2026-12-14",
+  lastReviewedDate: "2026-12-17",
   dataSources: [
+    { name: "Claude Help Center: Get started with Claude Duet (modified 2026-12-16; Team default-on date still in future tense)", url: "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet", dateAccessed: "2026-12-17" },
     { name: "Claude: Work has a new rhythm with Claude Duet (2026-12-10)", url: "https://claude.com/resources/articles/claude-duet-waitlist-lifted", dateAccessed: "2026-12-14" },
     { name: "Claude changelog: Claude Duet is out of research preview (2026-12-10)", url: "https://claude.com/changelog/claude-duet-out-of-research-preview", dateAccessed: "2026-12-14" },
     { name: "Claude Help Center: Get started with Claude Duet (countries, limits, controls)", url: "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet", dateAccessed: "2026-12-14" },

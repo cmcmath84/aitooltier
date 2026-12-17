@@ -72,6 +72,11 @@ export const perplexityComputer: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "CrowdStrike Falcon can now watch Computer sandboxes (2026-12-16). Every Computer task runs in an isolated sandbox. Enterprise admins can now run a CrowdStrike Falcon sensor inside those sandboxes. Each session then shows up in the company's own Falcon console, next to its other machines, so the security team can review what the agent did with tools it already uses. An admin turns it on in account settings with the company's CrowdStrike customer ID. It is opt-in. The sensor can only reach an approved list of CrowdStrike connections. What a team sees depends on the Falcon modules it already has. Perplexity says it is available now on all Enterprise subscriptions. You need your own CrowdStrike account, and the post names no extra Perplexity fee.",
+      source: "Perplexity (perplexity.ai/hub/blog/crowdstrike-falcon-adds-sandbox-visibility, dated Dec 16, 2026, read via Firecrawl) -- fetched 2026-12-17",
+      date: "2026-12-16",
+    },
+    {
       description: "Several people can now work with the same Teammates (2026-12-09). You invite colleagues into a shared Project, or add a Teammate to a Slack channel. Everyone can then edit the same files, and one Project can hold several Teammates with different jobs and permissions. Only invited people can give instructions. When a Teammate needs sign-off, only the Project owner is asked, so pick that person with care. It is on the web for Max subscribers, and Enterprise admins can turn on Teammates for their organization. Perplexity says wider access comes in the weeks after launch. As of December 14, its app changelog does not mention GPT-6.3 Astra, so we still list GPT-6.2 models for the Light and High settings.",
       source: "Perplexity (perplexity.ai/hub/blog/multiplayer-teammates, dated Dec 9, 2026); Perplexity changelog (perplexity.ai/changelog, newest entry 11/24/26) -- both read via Firecrawl, fetched 2026-12-14",
       date: "2026-12-09",
@@ -141,8 +146,9 @@ export const perplexityComputer: ToolReview = {
   notFor: "People who need heavy agent use at a low price, because higher settings need credits. It is also a poor fit if your data must stay on your own systems, unless you run it locally or through Valarian. It works in the browser, in apps, by email and in Slack, but not in chat apps such as Telegram.",
   verdict: "Perplexity Computer is one of the most capable hosted personal agents in 2026. It got easier to try in November, when paid Pro plans started to include some use each week. Heavy users still need credits or the $200 Max plan. The main worries are cost, and the risk that a web page tricks the agent with hidden instructions. Try it on Pro first. Choose OpenClaw or Hermes with your own API key if you want lower cost or more control.",
 
-  lastReviewedDate: "2026-12-14",
+  lastReviewedDate: "2026-12-17",
   dataSources: [
+    { name: "Perplexity: Perplexity integrates with CrowdStrike Falcon for added sandbox visibility (2026-12-16)", url: "https://www.perplexity.ai/hub/blog/crowdstrike-falcon-adds-sandbox-visibility", dateAccessed: "2026-12-17" },
     { name: "Perplexity: Teammates now work together, and with your whole team (2026-12-09)", url: "https://www.perplexity.ai/hub/blog/multiplayer-teammates", dateAccessed: "2026-12-14" },
     { name: "Perplexity changelog (newest entry still 11/24/26)", url: "https://www.perplexity.ai/changelog", dateAccessed: "2026-12-14" },
     { name: "Perplexity: Always-on defense with Perplexity Teammates (2026-12-08)", url: "https://www.perplexity.ai/hub/blog/always-on-defense-with-perplexity-teammates", dateAccessed: "2026-12-09" },

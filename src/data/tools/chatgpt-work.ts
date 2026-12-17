@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const chatgptWork: ToolReview = {
   slug: "chatgpt-work",
   name: "ChatGPT Work",
-  tagline: "OpenAI's long-running work agent. It gathers information from your connected apps, works for hours, and returns finished documents, sheets, slides and web apps. **GPT-6.3 Astra started rolling out in Work on December 11, 2026, and it can watch videos and listen to recordings you attach.** Dots, OpenAI's always-on assistants, are included from Plus up.",
+  tagline: "OpenAI's long-running work agent. It gathers information from your connected apps, works for hours, and returns finished documents, sheets, slides and web apps. **On December 14, 2026 OpenAI folded Work into the main ChatGPT conversation on Plus, Pro and Business and began removing the separate Work tab, so you now reach its tools by choosing medium reasoning or higher.** Its usage now comes from one allowance shared with the rest of ChatGPT and Codex.",
   category: "ai-personal-agents",
   url: "https://openai.com/index/chatgpt-for-your-most-ambitious-work/",
 
@@ -21,11 +21,14 @@ export const chatgptWork: ToolReview = {
       plan: "Included in ChatGPT plans (no separate price)",
       price: "$0 extra",
       features: [
+        "Since 2026-12-14 the Work tools live in the main ChatGPT conversation on Plus, Pro and Business, with Enterprise in an opt-in beta: choose medium reasoning or higher to make slides, build sites, edit cloud files or use the built-in browser",
+        "One allowance shared with ChatGPT and Codex since 2026-12-14: five-hour and weekly limits on Plus and Business Standard, a weekly limit only on Pro and Business Premium; text chats on Instant do not count",
+        "Skydive, the Mac control tool for Pro and Business Premium (since 2026-12-14), draws on the same allowance",
         "Web + mobile: rolling out 2026-07-09 to Pro, Enterprise, and Edu first; Plus + Business 'over the next few days'",
         "Desktop app (Mac + Windows): Chat, Work, and Codex available on EVERY plan including Free, globally, day one",
         "Usage is metered like Codex -- complex tasks draw more of your plan's included usage (same structure as Codex per OpenAI's help docs)",
         "GPT-6.3 Astra in Work from 2026-12-11 on Plus, Pro, Business, Enterprise and Edu, rolling out in stages; in managed workspaces access depends on model settings",
-        "New Work chats can start on GPT-6.3 Astra on Plus (Light) and Pro (Medium); Business and Enterprise start on GPT-6.2 Sol at Medium",
+        "In the merged chat you start on Instant; with Default selected the slider spans GPT-6.2 Sol and GPT-6.3 Astra, and the earlier Work version of Sol is listed as GPT-6.2 Sol Work under Older models",
         "Estimated local messages per 5 hours on Plus and Business Standard: GPT-6.3 Astra 18-150, GPT-6.2 Astra 6-50, GPT-6.2 Sol 17-180",
         "dots (always-on assistants): Plus, Pro, Business Standard and Business Premium worldwide from 2026-12-02; on by default in Enterprise",
         "Business Premium seats: $125 a month, or $100 billed annually, with 5x the Standard usage and no five-hour limit (available since 2026-08-25)",
@@ -46,13 +49,29 @@ export const chatgptWork: ToolReview = {
     "Aggressively distributed: the desktop app with Work + Codex is free on every plan from day one",
   ],
   cons: [
-    "The newest models do not reach every surface at once. GPT-6.3 Astra is in Work and Codex but not in the regular Chat tab",
-    "Usage-metered like Codex, so a long multi-hour run can eat a meaningful chunk of a $20 Plus plan's included usage -- and tasks your dot starts in Work or Codex count too",
+    "Work is no longer a separate place on Plus, Pro and Business (since 2026-12-14). Its tools appear only at medium reasoning or higher, and shared projects or projects with project-only memory can limit them",
+    "Fast and Ultrafast speeds do not work on the default GPT-6.2 Sol in the merged chat. You have to open Older models and choose GPT-6.2 Sol Work",
+    "Usage-metered like Codex, and since 2026-12-14 the same allowance also pays for higher reasoning, Voice, images and deep research in ChatGPT. A long multi-hour run can eat a meaningful chunk of a $20 Plus plan's included usage -- and tasks your dot starts in ChatGPT or Codex count too",
     "An agent that reads your CRM, email, and files and then acts on them is a large trust surface -- OpenAI's own mitigation (auto-review of important actions) blocked 100% of red-team exfiltration attempts, but prompt-injection risk on connected-tool agents is structural, not solved",
     "Ships with a casualty: OpenAI replaced the standalone Atlas browser with the ChatGPT desktop app's built-in browser and a Chrome-sidebar extension",
     "Enterprise admins have a lot to watch: access to new models depends on workspace settings, dots are on by default, and dots billing starts on January 14, 2027",
   ],
   knownIssues: [
+    {
+      description: "Email for dots started rolling out on Plus on December 15, 2026. Pro and Business got it on December 8. You claim an address for your dot, then forward it a thread or CC it and say how to help. On Plus, Pro and Business you can also ask your dot to email other people for you. It sends from its own address, reads the replies and keeps you in CC unless you say otherwise. Anyone it emails can reply, but only you can give it instructions. Once you approve what to send and to whom, it can send without asking again. On Enterprise a dot still takes email only from you, and the feature is off by default.",
+      source: "ChatGPT release notes 'December 15, 2026: Email your dot on ChatGPT Plus' (help.openai.com/en/articles/6825453-chatgpt-release-notes) -- fetched 2026-12-17",
+      date: "2026-12-15",
+    },
+    {
+      description: "OpenAI merged Work into the main ChatGPT conversation on December 14, 2026, and is removing the separate Chat and Work tabs. You no longer open Work first. You start on Instant, and ChatGPT can switch to higher reasoning by itself or offer to. With medium reasoning or higher, any model can make slides, build sites, edit files in the cloud and use the built-in browser. You can turn the automatic switch off under Settings, General, Higher Intelligence. That does not bring the Work tab back. Old Work chats and files stay in Recents and in their projects. The version of Sol that Work used is now called GPT-6.2 Sol Work and sits under Older models. It is the only Sol that supports Fast and Ultrafast speeds in ChatGPT. The merge is rolling out on Plus, Pro and Business. Enterprise owners can opt in to a beta and choose which roles get it. ChatGPT and Codex now share one usage allowance, and text chats on Instant do not count toward it.",
+      source: "ChatGPT release notes 'December 14, 2026: Chat and Work are now in one place' (help.openai.com/en/articles/6825453-chatgpt-release-notes); OpenAI Help Center articles 20001733 and 20001625; learn.chatgpt.com/docs/agent-configuration/speed and /docs/pricing -- fetched 2026-12-17",
+      date: "2026-12-14",
+    },
+    {
+      description: "Skydive, launched on December 14, 2026, is a faster way for ChatGPT to operate a computer. The desktop app already had Computer Use, which works from screenshots. Skydive watches a live video of your Mac screen and takes spoken or typed instructions while it works. OpenAI says it responds 17 times faster at Default speed than the older computer use, and finishes OSWorld 2.1 tasks in about 2 minutes against 11. It is only for Pro plans and Business Premium seats, on macOS 26 or later. Pro users in the EEA, the UK and Switzerland do not have it yet. Skydive shares your allowance with ChatGPT and Codex. If you use that allowance up in one, you have reached your limit in all three.",
+      source: "OpenAI: Meet Skydive (openai.com/index/meet-skydive/, December 14, 2026); OpenAI Help Center: Using Skydive on your Mac (help.openai.com/en/articles/20001745) -- fetched 2026-12-17",
+      date: "2026-12-14",
+    },
     {
       description: "GPT-6.3 Astra came to Work on December 11, 2026 for Plus, Pro, Business, Enterprise and Edu, in stages. You can attach a video or an audio file and ask about it, for example what changed on screen just before an alert sounded. Videos can be MP4 or WebM and up to 512 MB. OpenAI warns that timestamps, speaker names and small text can be wrong, so check important details against the recording. On Plus and Pro, new Work chats can now start on GPT-6.3 Astra if you have not saved another model. Plus, Pro and Business get three times the usage of GPT-6.2 Astra. OpenAI says the model is stronger at financial modeling and at connecting facts across documents, images, video and apps such as Slack. In OpenAI's own table it scores 71.7% on the Vals Index of professional work, against 70.4% for Claude Fable 5.2.",
       source: "OpenAI: Introducing GPT-6.3 Astra (openai.com/index/introducing-gpt-6-3-astra/, Dec 11, 2026); ChatGPT release notes 'December 11, 2026'; OpenAI Help Center articles 20001708, 20001743 and 20001354; learn.chatgpt.com/docs/pricing -- fetched 2026-12-14",
@@ -196,10 +215,17 @@ export const chatgptWork: ToolReview = {
   ],
   bestFor: "Knowledge workers with recurring, multi-source deliverables -- month-end close, launch checklists, account plans, competitive research -- who already live in ChatGPT and want the agent to assemble the finished artifact rather than a draft answer. Desktop users get the most complete version.",
   notFor: "Anyone who needs automation that behaves the same way every time, teams on non-OpenAI stacks, or privacy-sensitive orgs not ready to hand an agent connected-app access. For pure coding, Codex/Claude Code/Cursor remain the sharper tools.",
-  verdict: "ChatGPT Work takes the approach of OpenAI's coding agent and applies it to everyday office work. It connects to your apps through one plugin directory, runs for hours, asks before important steps, and publishes finished files and Sites. GPT-6.3 Astra, added on December 11, 2026, is the model for the hardest projects and can take in video and audio. GPT-6.2 Sol is the cheaper default for everyday work. Dots add a second way to work, and since 2026-12-02 they come with Plus. There are two main cautions. Heavy runs use up a Plus plan quickly. And any agent that reads your email and files can be tricked by hidden instructions, a risk OpenAI has reduced but not removed. Plus, Pro and Business users should try it. Enterprise admins should decide on model and dots settings before January 14, 2027, when dots billing starts.",
+  verdict: "ChatGPT Work takes the approach of OpenAI's coding agent and applies it to everyday office work. Since December 14, 2026 it is no longer a separate tab on Plus, Pro and Business. The same tools now appear in any ChatGPT conversation at medium reasoning or higher, and ChatGPT can switch up by itself. It connects to your apps through one plugin directory, runs for hours, asks before important steps, and publishes finished files and Sites. GPT-6.3 Astra, added on December 11, 2026, is the model for the hardest projects and can take in video and audio. GPT-6.2 Sol is the cheaper default for everyday work. Dots add a second way to work, and since 2026-12-02 they come with Plus. There are two main cautions. Heavy runs use up a Plus plan quickly, and that allowance is now shared with Codex and the rest of ChatGPT. And any agent that reads your email and files can be tricked by hidden instructions, a risk OpenAI has reduced but not removed. Plus, Pro and Business users should try it. Enterprise admins should decide on model and dots settings before January 14, 2027, when dots billing starts.",
 
-  lastReviewedDate: "2026-12-14",
+  lastReviewedDate: "2026-12-17",
   dataSources: [
+    { name: "ChatGPT release notes (December 14 and 15, 2026: Chat and Work merged, dot email on Plus)", url: "https://help.openai.com/en/articles/6825453-chatgpt-release-notes", dateAccessed: "2026-12-17" },
+    { name: "OpenAI Help Center: Bringing Chat and Work together in ChatGPT", url: "https://help.openai.com/en/articles/20001733", dateAccessed: "2026-12-17" },
+    { name: "OpenAI Help Center: Understanding ChatGPT and Codex shared usage limits", url: "https://help.openai.com/en/articles/20001625", dateAccessed: "2026-12-17" },
+    { name: "OpenAI Help Center: Using Skydive on your Mac", url: "https://help.openai.com/en/articles/20001745", dateAccessed: "2026-12-17" },
+    { name: "OpenAI: Meet Skydive (December 14, 2026)", url: "https://openai.com/index/meet-skydive/", dateAccessed: "2026-12-17" },
+    { name: "learn.chatgpt.com pricing (shared ChatGPT and Codex allowance wording)", url: "https://learn.chatgpt.com/docs/pricing.md", dateAccessed: "2026-12-17" },
+    { name: "learn.chatgpt.com: Fast and Ultrafast modes (GPT-6.2 Sol Work under Older models)", url: "https://learn.chatgpt.com/docs/agent-configuration/speed.md", dateAccessed: "2026-12-17" },
     { name: "OpenAI: Introducing GPT-6.3 Astra (December 11, 2026)", url: "https://openai.com/index/introducing-gpt-6-3-astra/", dateAccessed: "2026-12-14" },
     { name: "ChatGPT release notes (December 11, 2026)", url: "https://help.openai.com/en/articles/6825453-chatgpt-release-notes", dateAccessed: "2026-12-14" },
     { name: "OpenAI Help Center: Analyze uploaded videos with Video Understanding (512 MB limit)", url: "https://help.openai.com/articles/20001708", dateAccessed: "2026-12-14" },
@@ -253,6 +279,6 @@ export const chatgptWork: ToolReview = {
   affiliateUrl: "https://chatgpt.com/download/",
   status: "active",
   poweredBy: "GPT-6.3 Astra (since 2026-12-11) and GPT-6.2 Sol, with GPT-6.2 Astra, GPT-6 Astra, GPT-6.1 Sol, GPT-6.1 Terra, GPT-6 Sol and GPT-6 Luna (Free and Go get Luna on desktop); dots use GPT-6 Astra and GPT-6.1 Terra",
-  metaTitle: "ChatGPT Work Review (2026): GPT-6.3 Astra, Dots, Limits",
-  metaDescription: "ChatGPT Work review: GPT-6.3 Astra arrived Dec 11, 2026 with video and audio understanding and 3x the usage. Plans, dots, limits and Enterprise notes.",
+  metaTitle: "ChatGPT Work Review (2026): Now Merged Into ChatGPT",
+  metaDescription: "ChatGPT Work review: on Dec 14, 2026 OpenAI merged Work into the main ChatGPT chat, with one usage allowance shared with Codex. Models, dots and limits.",
 };

@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const notionAi: ToolReview = {
   slug: "notion-ai",
   name: "Notion AI",
-  tagline: "AI inside Notion: an agent, Custom Agents, meeting notes and search. **On Dec 1, 2026, Notion launched Notion Notetaker, its renamed meeting notes tool for Business and Enterprise plans. It does not use credits for now.** Business is $20 a seat per month billed yearly, with 1,500 Standard and 500 Select credits per seat.",
+  tagline: "AI inside Notion: an agent, Custom Agents, meeting notes and search. **On Dec 16, 2026, Notion put Custom Blocks into beta on Business and Enterprise plans. Notion AI or a coding agent can build a live dashboard or tool inside a page.** Business is $20 a seat per month billed yearly, with 1,500 Standard and 500 Select credits per seat.",
   category: "ai-business-productivity",
   url: "https://notion.so",
 
@@ -39,6 +39,11 @@ export const notionAi: ToolReview = {
     "Q&A sometimes confidently returns wrong answers based on outdated or irrelevant pages in your workspace",
   ],
   knownIssues: [
+    {
+      description: "Custom Blocks are in beta (2026-12-16, vendor-primary). A custom block is a small tool built with code that sits in a Notion page and reads your live Notion data. You can also make a custom database view or a full-screen custom page. You can ask Notion AI to build one, use a coding agent such as Claude Code or Codex, or write the code yourself. It needs a Business or Enterprise plan with Workers turned on. Building or editing a block with Notion AI uses Notion credits. Viewing a block does not. Workers are free during the beta. Notion warns that blocks run code with access to private workspace data, so only add blocks from developers you trust. Notion Notetaker, launched on Dec 1, is recorded in the next entry.",
+      source: "Notion releases (notion.com/releases/2026-12-16, page title 'December 16, 2026 - Now in beta: Custom Blocks') + Notion help (notion.com/help/custom-blocks), both via Firecrawl -- fetched 2026-12-17",
+      date: "2026-12-16",
+    },
     {
       description: "Notion Notetaker launched, and the planned meeting-notes charge did not start (2026-12-01, vendor-primary). Notion Notetaker records a call or in-person talk, writes a summary and lists action items. It works with every video-call tool, syncs with your calendar, and adds speaker names on Zoom and Google Meet. It replaces the name AI Meeting Notes and needs a Business or Enterprise plan. Notion had said meeting notes would use Standard credits from Dec 1. Its help page now says 'Database Autofill and Notion Notetaker do not currently reduce credit balance, but may in the future as functionality evolves.' Rechecked on December 7 with no change. The help page wording is the same, and Notion has posted no release since this one.",
       source: "Notion releases (notion.com/releases/2026-12-01) + Notion help (notion.com/help/standard-select-and-notion-credits-eligible-features and /help/ai-meeting-notes) -- fetched 2026-12-03; releases index and help page rechecked 2026-12-07 (no release pages for Dec 2 to Dec 7)",
@@ -115,8 +120,10 @@ export const notionAi: ToolReview = {
   verdict:
     "Notion AI is convenient, not exceptional. If Notion is already your team's brain, the AI features add genuine value for summarization and workspace search. But the writing output is mediocre, the per-member pricing adds up fast, and you can get better AI writing from dedicated tools. It's a nice-to-have, not a must-have.",
 
-  lastReviewedDate: "2026-12-07",
+  lastReviewedDate: "2026-12-17",
   dataSources: [
+    { name: "Notion help: Create custom blocks in Notion (beta)", url: "https://www.notion.com/help/custom-blocks", dateAccessed: "2026-12-17" },
+    { name: "Notion release 2026-12-16: Now in beta: Custom Blocks", url: "https://www.notion.com/releases/2026-12-16", dateAccessed: "2026-12-17" },
     { name: "Notion releases index (newest: Notion Notetaker, 2026-12-01)", url: "https://www.notion.com/releases", dateAccessed: "2026-12-07" },
     { name: "Notion help: which features use Standard, Select and Notion credits -- Notetaker still uses no credits", url: "https://www.notion.com/help/standard-select-and-notion-credits-eligible-features", dateAccessed: "2026-12-07" },
     { name: "Notion releases: Notion Notetaker (2026-12-01)", url: "https://www.notion.com/releases/2026-12-01", dateAccessed: "2026-12-03" },

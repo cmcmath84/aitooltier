@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const openclaw: ToolReview = {
   slug: "openclaw",
   name: "OpenClaw",
-  tagline: "**OpenClaw put out four stable releases from December 10 to 14, and the newest, v2026.12.11, tightens who can control your agent.** OpenClaw is a free, open-source personal AI agent from the non-profit OpenClaw Foundation that you message through WhatsApp, Telegram, Discord, Slack, Signal or iMessage. It holds your real passwords and keys, so stay on the current release.",
+  tagline: "**OpenClaw v2026.12.12 summarizes long chats in the background by default, which can cost money, and v2026.12.14 followed on December 17 with security fixes.** OpenClaw is a free, open-source personal AI agent from the non-profit OpenClaw Foundation that you message through WhatsApp, Telegram, Discord, Slack, Signal or iMessage. It holds your real passwords and keys, so stay on the current release.",
   category: "ai-personal-agents",
   url: "https://openclaw.ai/",
 
@@ -54,6 +54,11 @@ export const openclaw: ToolReview = {
     "LLM API costs are entirely on you, and an agent that runs on heartbeats can burn through tokens fast if you don't set explicit budgets",
   ],
   knownIssues: [
+    {
+      description: "OpenClaw now summarizes long chats while you are away, and that can cost money (2026-12-15). v2026.12.12 turns this on by default for chats whose last request held at least 150,000 tokens. Search Settings for 'Idle compaction' to change it. The same release makes helper agents better at waiting for each other, and fixes replies that went missing or arrived twice. It holds 1,278 pull requests. v2026.12.13 followed on December 16 with update fixes. v2026.12.14 came out on December 17. It stops sandboxed agents from running host commands through Git workspace settings, and keeps model API keys out of setup error messages. If you use a private Yarn registry, move its settings out of the workspace `.env` file before you upgrade.",
+      source: "OpenClaw changelogs 2026.12.12, 2026.12.13 and 2026.12.14 (github.com/openclaw/openclaw/raw/refs/heads/main/CHANGELOG/); GitHub releases (v2026.12.12 published 2026-12-15T13:08Z, v2026.12.13 2026-12-16T09:43Z, v2026.12.14 2026-12-17T07:45Z); openclaw.ai/security (still 'Updated Dec 14, 2026', 723 fixed and published) -- fetched 2026-12-17",
+      date: "2026-12-15",
+    },
     {
       description: "OpenClaw v2026.12.11 tightens who can control your agent (2026-12-14). It is the fourth stable release since December 10. Approving a new contact with `openclaw pairing approve` now gives chat access only. Add `--owner` if that person should also be the first command owner. Removing a paired device now cancels its unused setup codes. Agents can no longer reuse an admin's old approval to turn off a restricted chat's sandbox. OpenShell sandbox policies must now sit outside the agent's workspace, so some setups need a change. It also fixes Windows updates that left OpenClaw stopped. On the same day, v2026.11.33 brought critical security updates to the slower extended-stable channel. OpenClaw's security page listed no active bulletins on December 14.",
       source: "OpenClaw changelog 2026.12.11 (raw.githubusercontent.com/openclaw/openclaw/main/CHANGELOG/2026.12.11.md); GitHub releases (v2026.12.11 published 2026-12-14T10:47Z, v2026.11.33 published 2026-12-14T04:02Z); openclaw.ai/security (updated Dec 14, 2026) -- fetched 2026-12-14",
@@ -144,8 +149,13 @@ export const openclaw: ToolReview = {
   notFor: "Non-technical users, anyone running untested versions, anyone exposing instances to the public internet. Hermes Agent remains a reasonable alternative if you want a smaller security surface. Pair OpenClaw with Paperclip if you need multi-agent orchestration.",
   verdict: "OpenClaw was the viral entry that defined the messaging-first personal agent category, and its UX ideas are broadly correct. But the spring 2026 wave of vulnerability disclosures and reports of exposed public instances revealed that the project's rapid growth outran its security engineering. Developer migration to Hermes Agent has been visible on r/LocalLLaMA and Hacker News throughout March and April. UPDATE November 2026: the project did respond. It now sits under an independent non-profit foundation with a paid core team, publishes its own advisory numbers (723 fixed and published since January as of December 14, with 14 confirmed critical, all fixed), completed an outside security audit in September, and ships desktop apps and near-daily releases. That is a materially better posture than the one this verdict was written against, though the sheer advisory count is its own warning: run current releases, keep it off the public internet, and give it only the credentials it needs.",
 
-  lastReviewedDate: "2026-12-14",
+  lastReviewedDate: "2026-12-17",
   dataSources: [
+    { name: "OpenClaw security page (723 fixed and published, still updated Dec 14, 2026)", url: "https://openclaw.ai/security", dateAccessed: "2026-12-17" },
+    { name: "GitHub API: openclaw/openclaw releases (v2026.12.12 to v2026.12.14)", url: "https://api.github.com/repos/openclaw/openclaw/releases?per_page=30", dateAccessed: "2026-12-17" },
+    { name: "OpenClaw changelog 2026.12.12 (idle compaction on by default, agent collaboration fixes)", url: "https://github.com/openclaw/openclaw/raw/refs/heads/main/CHANGELOG/2026.12.12.md", dateAccessed: "2026-12-17" },
+    { name: "OpenClaw changelog 2026.12.13 (update reliability fixes)", url: "https://github.com/openclaw/openclaw/raw/refs/heads/main/CHANGELOG/2026.12.13.md", dateAccessed: "2026-12-17" },
+    { name: "OpenClaw changelog 2026.12.14 (Git sandbox, approvals and Yarn registry changes)", url: "https://github.com/openclaw/openclaw/raw/refs/heads/main/CHANGELOG/2026.12.14.md", dateAccessed: "2026-12-17" },
     { name: "OpenClaw changelog 2026.12.11 (pairing, sandbox and Windows update changes)", url: "https://raw.githubusercontent.com/openclaw/openclaw/main/CHANGELOG/2026.12.11.md", dateAccessed: "2026-12-14" },
     { name: "OpenClaw changelog 2026.12.10 (GPT-6.3 Astra fixes)", url: "https://raw.githubusercontent.com/openclaw/openclaw/main/CHANGELOG/2026.12.10.md", dateAccessed: "2026-12-14" },
     { name: "OpenClaw changelog 2026.12.9 (compaction migration, local app pages, security fixes)", url: "https://raw.githubusercontent.com/openclaw/openclaw/main/CHANGELOG/2026.12.9.md", dateAccessed: "2026-12-14" },

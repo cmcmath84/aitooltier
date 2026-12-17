@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const topazAi: ToolReview = {
   slug: "topaz-ai",
   name: "Topaz Labs",
-  tagline: "**Now an Adobe company: Adobe completed its acquisition of Topaz Labs on Sept 23, 2026. Topaz keeps its brand and standalone apps, and its enhancement models are available in Adobe Firefly and Photoshop.** Desktop AI suite for photo and video enhancement -- upscaling, denoising, and sharpening that actually works",
+  tagline: "**Topaz shipped Starlight 2.7 video upscaling and put its video models on iPhone and Android on Dec 15, 2026.** AI suite for photo and video enhancement on desktop, web and mobile. Owned by Adobe since Sept 23, 2026 and still sold as standalone apps.",
   category: "ai-photo-editing",
   url: "https://www.topazlabs.com",
 
@@ -21,37 +21,42 @@ export const topazAi: ToolReview = {
       plan: "Topaz Photo",
       price: "$199",
       period: "year",
-      features: ["$39/mo month-to-month, or $25/mo with annual commitment", "Sharpen, denoise, upscale photos", "Unlimited local rendering and unlimited cloud image rendering", "Limited commercial use (orgs under $1M USD annual revenue)", "Sale: $169 for the first year"],
+      features: ["$39/mo month-to-month, or $25/mo with annual commitment", "Sharpen, denoise, upscale photos", "Unlimited local rendering and unlimited cloud image rendering", "Limited commercial use (orgs under $1M USD annual revenue)"],
     },
     {
       plan: "Topaz Video",
       price: "$299",
       period: "year",
-      features: ["$59/mo month-to-month, or $39/mo with annual commitment", "Video upscaling, frame interpolation, stabilization, SDR to HDR", "Unlimited local rendering", "25 monthly video cloud credits", "Sale: $254 for the first year"],
+      features: ["$59/mo month-to-month, or $39/mo with annual commitment", "Video upscaling, frame interpolation, stabilization, SDR to HDR", "Unlimited local rendering", "25 monthly video cloud credits"],
     },
     {
       plan: "Topaz Gigapixel",
       price: "$149",
       period: "year",
-      features: ["$29/mo month-to-month, or $19/mo with annual commitment", "Single-purpose upscaler", "Local GPU processing", "Sale: $127 for the first year"],
+      features: ["$29/mo month-to-month, or $19/mo with annual commitment", "Single-purpose upscaler", "Local GPU processing"],
     },
     {
       plan: "Topaz Studio (all apps)",
       price: "$499",
       period: "year",
-      features: ["Topaz Video, Topaz Photo, Topaz Gigapixel, Topaz for Mobile, Topaz for Web", "Unlimited local rendering and unlimited cloud image rendering", "300 monthly cloud video credits (expire monthly)", "32MP cloud export limit on Web products", "Black Friday sale: $299 for the first year, $499/yr after that"],
+      features: ["$69/mo month-to-month, or $49/mo with annual commitment", "Topaz Video, Topaz Photo, Topaz Gigapixel, Topaz for Mobile, Topaz for Web", "Unlimited local rendering and unlimited cloud image rendering", "300 monthly cloud video credits (expire monthly)", "32MP cloud export limit on Web products"],
     },
     {
       plan: "Topaz Studio Pro",
       price: "$799",
       period: "year",
-      features: ["All the apps with Pro licenses and pro-exclusive models", "600 monthly cloud video credits", "256MP cloud export limit", "Full commercial use, seat management", "Sale: $499 for the first year"],
+      features: ["All the apps with Pro licenses and pro-exclusive models", "600 monthly cloud video credits", "256MP cloud export limit", "Full commercial use, seat management", "$79/mo with annual commitment", "Single-app Pro licences: Gigapixel Pro $499/yr, Photo Pro $599/yr, Video Pro $699/yr"],
     },
     {
       plan: "Topaz for Web",
       price: "$19",
       period: "month",
-      features: ["Browser-based: Image $19/mo, Video $29/mo (200 monthly cloud video credits), Pro $59/mo (400 credits, full commercial use)", "Includes Topaz for Mobile - Image"],
+      features: ["Browser-based: Image $19/mo, Video $29/mo (200 monthly cloud video credits), Pro $59/mo (400 credits, full commercial use)", "Annual billing: Image $199/yr, Video $299/yr, Pro $599/yr", "Includes Topaz for Mobile"],
+    },
+    {
+      plan: "Enterprise",
+      price: "Custom",
+      features: ["All the apps with Enterprise licences", "1000 monthly video cloud credits", "Enterprise-wide SSO, offline and air-gapped use", "Custom legal and procurement terms, dedicated priority support"],
     },
   ],
 
@@ -68,6 +73,11 @@ export const topazAi: ToolReview = {
     "Personal plans carry a commercial-use cap (organisations under $1M USD annual revenue) and cloud video credits expire monthly; larger shops are pushed to the Pro tiers",
   ],
   knownIssues: [
+    {
+      description: "December 2026 video update and end of sale pricing (2026-12-15). Topaz released Starlight 2.7, a cloud-only video upscaler for 4K output with an adjustable sharpness slider, in Topaz Video and Topaz for Web. Hyperion 3 HDR converts SDR video to HDR, and Hyperion 3 Bit Depth turns 8-bit footage into 10-bit and 16-bit formats. Topaz video models now run on iPhone and Android through cloud rendering; Starlight 2.7 and the Hyperion 3 models come to mobile later. A November 2026 update added Wonder 4, a one-click upscale, sharpen and denoise model, plus Image HDR, in Topaz for Web and Topaz for Mobile. The pricing page no longer shows the first-year Black Friday discounts. List prices are unchanged, and an Enterprise tier with custom pricing is now listed",
+      source: "Topaz Labs: December 2026 Product Updates (topazlabs.com/updates/dec2026, dated December 15, 2026 on topazlabs.com/news), November 2026 Product Updates (topazlabs.com/updates/nov2026), pricing page (topazlabs.com/pricing), fetched 2026-12-17",
+      date: "2026-12-15",
+    },
     {
       description: "ADOBE ACQUISITION COMPLETED (2026-09-23): Adobe announced it has completed its acquisition of Topaz Labs. Per Adobe: 'Topaz Labs will continue as a standalone brand', its apps and models 'will continue to be available as standalone products', and Topaz technology is available in Adobe Firefly and Photoshop for upscaling and enhancement. CEO Eric Yang joins Adobe's Digital Video and Audio team. Supersedes the June entry below, which described the deal as pending and predicted consolidation -- Adobe's stated plan is to keep the standalone apps, though pricing after the deal is Adobe's to set",
       source: "Adobe blog (blog.adobe.com/en/publish/2026/09/23/adobe-completes-acquisition-of-topaz-labs)",
@@ -103,9 +113,12 @@ export const topazAi: ToolReview = {
   notFor: "Hobbyists who can't justify $150-200+/year for photo enhancement, or anyone without a dedicated GPU. Free alternatives like Upscayl handle basic upscaling fine.",
   verdict: "Topaz still produces the best AI-enhanced images and video on the market -- that hasn't changed. What has changed is the pricing model. The shift from a one-time $299 purchase to a $149-499/year subscription alienated a huge chunk of their user base, and the persistent bug issues don't help. Since September 23, 2026 Topaz is owned by Adobe, which says the standalone apps will continue. If you're a working professional who bills clients, the cost is easy to justify. Everyone else should think hard about whether the quality bump over free alternatives is worth the annual fee.",
 
-  lastReviewedDate: "2026-11-11",
+  lastReviewedDate: "2026-12-17",
   dataSources: [
-    { name: "Topaz Labs pricing page", url: "https://www.topazlabs.com/pricing", dateAccessed: "2026-11-11" },
+    { name: "Topaz Labs: December 2026 Product Updates (Starlight 2.7, Hyperion 3, video on mobile)", url: "https://www.topazlabs.com/updates/dec2026", dateAccessed: "2026-12-17" },
+    { name: "Topaz Labs: November 2026 Product Updates (Wonder 4, Image HDR)", url: "https://www.topazlabs.com/updates/nov2026", dateAccessed: "2026-12-17" },
+    { name: "Topaz Labs news index (dates the December video update to 2026-12-15)", url: "https://www.topazlabs.com/news", dateAccessed: "2026-12-17" },
+    { name: "Topaz Labs pricing page", url: "https://www.topazlabs.com/pricing", dateAccessed: "2026-12-17" },
     { name: "Adobe blog: Adobe completes acquisition of Topaz Labs (2026-09-23)", url: "https://blog.adobe.com/en/publish/2026/09/23/adobe-completes-acquisition-of-topaz-labs", dateAccessed: "2026-11-11" },
     { name: "TechCrunch: Adobe acquires Topaz Labs (2026-06-25)", url: "https://techcrunch.com/2026/06/25/adobe-acquires-image-and-video-enhancement-tool-maker-topaz-labs/", dateAccessed: "2026-07-04" },
     { name: "Topaz Labs official site", dateAccessed: "2026-04-02" },
@@ -116,5 +129,5 @@ export const topazAi: ToolReview = {
   affiliateUrl: "https://www.topazlabs.com",
   status: "active",
   metaTitle: "Topaz Labs Review 2026: AI Enhancement, Now Owned by Adobe",
-  metaDescription: "Honest Topaz Labs review. Best-in-class AI upscaling and denoising, now an Adobe company (deal closed Sept 23, 2026). Photo $199/yr, Video $299/yr, Studio $499/yr.",
+  metaDescription: "Topaz Labs review. Best-in-class AI upscaling and denoising, now an Adobe company (closed Sept 23, 2026). Photo $199/yr, Video $299/yr, Studio $499/yr.",
 };

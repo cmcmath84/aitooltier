@@ -86,6 +86,11 @@ export const grok: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Grok Bot can now build and publish web apps from a chat (version 1.11.3, 2026-12-14). A Publish card and an Apps section in the Library manage them, and a protected public app gets a generated password. Routines can start the moment new mail reaches a connected Outlook account. You can connect OneNote. The notes also say people on the X Premium plan now get a Bot computer and routines with a weekly allowance. Version 1.11.2, the same day, lets you approve a single open approval card by saying yes in chat, the same as tapping Yes or Pay. On December 16, Grok Build added Windows cloud agents in beta and custom roles. New docs also describe a single tenant deployment for Grok Bot and Grok Build, sold through sales.",
+      source: "Grok Bot changelog (grok.com/product/bot/changelog, '1.11.3' and '1.11.2', both Dec 14, 2026); SpaceXSI 'Grok Build enterprise updates' (grok.com/news/grok-build-enterprise-updates, 2026-12-16); SpaceXSI Docs: Single tenant deployment (docs.grok.com/grok-bot/single-tenant) -- fetched 2026-12-17",
+      date: "2026-12-16",
+    },
+    {
       description: "Grok Bot can now be told to buy things without stopping at a Pay button. In version 1.11.1 (Dec 11) you can turn purchase auto-approve on or off in chat, or say 'pay now, auto approve' to approve an order on the spot, even one with several items. Since 1.10.0 (Dec 9), purchases you set to approve automatically can also pay for a one-item order you asked for even if you never saw its product card. They must stay within your order limits. An order that does not match still waits for you to press Pay. If you do not want one chat message to be enough to spend money, keep auto-approve off or set low limits. Version 1.11.1 also adds Point and Chat on Mac, which lets you point a Bot at anything on your screen.",
       source: "Grok Bot changelog (grok.com/product/bot/changelog, '1.11.1' Dec 11, which includes 1.11.0, and '1.10.0' Dec 9, 2026) -- fetched 2026-12-14",
       date: "2026-12-11",
@@ -300,8 +305,12 @@ export const grok: ToolReview = {
   notFor: "Enterprise users who need reliable, consistent outputs. Also not the best pick if you don't use X -- the real-time data advantage disappears and you're left with a solid-but-not-best-in-class LLM.",
   verdict: "Grok has come a long way from being dismissed as Elon's pet project. With Grok 4.7 (2026-09-21) SpaceXSI (formerly xAI) has a frontier-class coding and knowledge-work model at $2/$6 per 1M. It is in Grok Build and GitHub Copilot as well as the API, and cheap tokens are the strongest part of the story. The consumer side is less clear-cut: Premium at $30/mo is a bundle that also includes Grok Build (the former Cursor) and X benefits. A Grok-only user still pays more than for Claude Pro or ChatGPT Plus, and SpaceXSI still publishes its benchmark comparisons as charts rather than tables, so independent verification lags every launch. If real-time X data or cheap frontier tokens matter to you, Grok is a serious pick. If not, Claude or ChatGPT still give you more polish for the money.",
 
-  lastReviewedDate: "2026-12-14",
+  lastReviewedDate: "2026-12-17",
   dataSources: [
+    { name: "SpaceXSI Docs: API pricing and models (confirmed unchanged from 2026-12-14)", url: "https://docs.x.ai/docs/pricing", dateAccessed: "2026-12-17" },
+    { name: "Grok Bot changelog (1.11.2 and 1.11.3, Dec 14, 2026)", url: "https://grok.com/product/bot/changelog", dateAccessed: "2026-12-17" },
+    { name: "SpaceXSI: Grok Build enterprise updates: Windows VMs, custom RBAC, and more (2026-12-16)", url: "https://grok.com/news/grok-build-enterprise-updates", dateAccessed: "2026-12-17" },
+    { name: "SpaceXSI Docs: Single tenant deployment for Grok Bot and Grok Build", url: "https://docs.grok.com/grok-bot/single-tenant", dateAccessed: "2026-12-17" },
     { name: "Grok Bot changelog (1.10.0, Dec 9, to 1.11.1, Dec 11, 2026)", url: "https://grok.com/product/bot/changelog", dateAccessed: "2026-12-14" },
     { name: "Grok release notes (Grok Bot 1.11.1 newest, Dec 11, 2026)", url: "https://grok.com/product/changelog", dateAccessed: "2026-12-14" },
     { name: "SpaceXSI Docs: API pricing (Grok 4.7, 4.5 and 4.3 checked, unchanged)", url: "https://docs.grok.com/developers/pricing", dateAccessed: "2026-12-14" },

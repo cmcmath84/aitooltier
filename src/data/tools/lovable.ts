@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const lovable: ToolReview = {
   slug: "lovable",
   name: "Lovable",
-  tagline: "Lovable builds apps from plain words, and **since Dec 11, 2026 it can also browse websites for you while signed in to your own accounts.** On Dec 15, older free Google Maps connections pause unless the owner accepts paid terms. Pro is $25 a month and Business is $50, each with 100 credits.",
+  tagline: "Lovable builds apps from plain words, and **since Dec 15, 2026 it asks you to approve the cost before it makes images, video or audio that would use 5 build credits or more.** The pause of older free Google Maps connections was due on Dec 15 and is not confirmed on Lovable's pages as of 2026-12-17. Pro is $25 a month and Business is $50, each with 100 credits.",
   category: "ai-code-assistants",
   url: "https://lovable.dev",
 
@@ -60,6 +60,11 @@ export const lovable: ToolReview = {
     "The credit system means you are still watching a meter while building -- Default Mode charges by task complexity, and the free daily grant is five build credits. Chat mode (Sept 2026) is the first lane that is free to sit in",
   ],
   knownIssues: [
+    {
+      description: "Lovable now asks before costly media work, and its iPhone app was rebuilt (2026-12-13 to 2026-12-15, vendor changelog). Since Dec 15, Lovable stops and shows an estimate when a request for images, video or audio would use 5 build credits or more. If the estimate is more than your balance, it suggests a smaller version, such as a shorter clip. Enterprise plans got App levels in beta, which sort apps by how much protection they need. On Dec 14, Gemini Omni 1.2 Flash became the default video model for app features, with clips of up to 15 seconds. The iPhone app was redesigned and opens faster. On Dec 13, the Lovable MCP server began working with Perplexity. The Google Maps pause was due on Dec 15. Lovable's docs still describe it in the future tense, so it is not confirmed as of 2026-12-17.",
+      source: "Lovable changelog (lovable.dev/changelog, entries dated 'Dec 15, 2026', 'Dec 14, 2026' and 'Dec 13, 2026'); Lovable docs (docs.lovable.dev/features/app-levels and docs.lovable.dev/integrations/google-maps: 'keep working without charges until December 15, 2026, 00:00 UTC') -- fetched 2026-12-17",
+      date: "2026-12-15",
+    },
     {
       description: "Lovable can now browse websites for you (2026-12-11). It works in a cloud browser that Lovable runs, or in your own Chrome-based browser through an extension. It can sign in with logins you save, and it says it never reads your passwords. It stops to ask before a big step you did not request, such as deleting or sending something. But if you tell it to buy something, it can pay with a payment method the site has saved. It opens public sites without asking unless you turn that setting off. Lovable admits no check fully rules out a website tricking it. It is on all plans, though Enterprise admins must switch it on. Browser work uses your daily chat allowance first, then credits.",
       source: "Lovable changelog (lovable.dev/changelog, 'Dec 11, 2026'); Lovable docs (docs.lovable.dev/features/agent-browser) -- fetched 2026-12-14",
@@ -200,8 +205,11 @@ export const lovable: ToolReview = {
   notFor: "Experienced developers building production applications with complex business logic. If you need custom backends, specific architectures, or clean maintainable code, you'll outgrow Lovable quickly.",
   verdict: "Lovable is genuinely magical for its target audience. Watching an app materialize from a text description is still impressive, and the 8M user base proves there's massive demand for this. But there's a ceiling, and you'll hit it faster than the marketing suggests. Simple CRUD apps and landing pages? Fantastic. Anything with complex state, custom business logic, or specific architectural needs? The generated code becomes a liability. Use it for prototypes and MVPs, but plan to rewrite if the project takes off.",
 
-  lastReviewedDate: "2026-12-14",
+  lastReviewedDate: "2026-12-17",
   dataSources: [
+    { name: "Lovable docs: Google Maps Platform connector (Dec 15 pause still worded as upcoming)", url: "https://docs.lovable.dev/integrations/google-maps.md", dateAccessed: "2026-12-17" },
+    { name: "Lovable docs: App levels (Enterprise, beta)", url: "https://docs.lovable.dev/features/app-levels.md", dateAccessed: "2026-12-17" },
+    { name: "Lovable changelog (entries Dec 13, Dec 14 and Dec 15, 2026)", url: "https://lovable.dev/changelog", dateAccessed: "2026-12-17" },
     { name: "Lovable changelog: Dec 7 to Dec 11, 2026 (agent browser, GPT-6.3 Astra, Seedream 5.5, scheduled app emails, Nano Banana 3, CAPTCHA)", url: "https://lovable.dev/changelog", dateAccessed: "2026-12-14" },
     { name: "Lovable docs: Let Lovable browse websites for you", url: "https://docs.lovable.dev/features/agent-browser", dateAccessed: "2026-12-14" },
     { name: "Lovable docs: Replace deprecated AI models in your app (GPT-5 family retired December 11, 2026)", url: "https://docs.lovable.dev/features/ai-deprecated-models", dateAccessed: "2026-12-14" },

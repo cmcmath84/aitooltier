@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const robloxAssistant: ToolReview = {
   slug: "roblox-assistant",
   name: "Roblox Assistant",
-  tagline: "**Nov 2026: Scene Generation (beta, 2026-10-30) builds editable scenes from a prompt or image, Prompt-to-Avatar entered Studio Beta on 2026-10-29, and creator-authored Skills (2026-07-09) also work in Claude Code and Cursor via Studio MCP.** Roblox Studio's agentic AI that plans, builds, and playtests games -- Planning Mode (2026-04-16), Mesh Generation and Procedural Models, free inside Studio",
+  tagline: "**Dec 2026: Assistant can now generate R15 animations from a text prompt (Studio Beta, 2026-11-05), and outside agents on Studio MCP can record playtest video and save places.** Roblox Studio's agentic AI that plans, builds, and playtests games. Planning Mode, Skills, and scene, mesh and procedural model generation are all free inside Studio",
   category: "ai-code-assistants",
   url: "https://create.roblox.com/docs/assistant/guide",
 
@@ -23,6 +23,7 @@ export const robloxAssistant: ToolReview = {
       features: [
         "Assistant with Planning Mode, multiple chats and Skills",
         "Mesh, procedural model and scene generation (procedural models: 50 per rolling 24 hours)",
+        "Prompt to Animation and Prompt-to-Avatar (both Studio Beta)",
         "Requires a Roblox account + Studio install",
         "Works on published + unpublished experiences",
         "Third-party AI clients can connect through the Studio MCP server",
@@ -44,6 +45,16 @@ export const robloxAssistant: ToolReview = {
     "Deep Roblox platform lock-in -- any workflow you build assumes staying in the Roblox ecosystem. Roblox takes a large revenue cut on published experiences",
   ],
   knownIssues: [
+    {
+      description: "Studio MCP updates, 2026-11-20 to 2026-12-16. Outside agents connected to Studio can now record playtest video and save places. On 2026-11-20 Roblox added video recording to screen_capture, plus save_place and submit_feedback. On 2026-12-03 agents got more of Open Cloud, including legacy APIs such as badges, and a Skill that finds and fixes avatar item validation errors. On 2026-12-16 Roblox said MCP agents 'can edit during playtests, request permissions, build and test plugins in one session, and open and save places'. Agents can also publish after you confirm, and plugin building was due later that week. The same day, the Luau asset creation APIs left beta for plugins, Assistant and MCP. Assistant itself is still free in Studio.",
+      source: "Roblox DevForum announcements 4998177, 5014640, 5035671, 5035325 (vendor-primary)",
+      date: "2026-12-16",
+    },
+    {
+      description: "Prompt to Animation entered Studio Beta on 2026-11-05. Roblox says 'Studio Assistant and Studio MCP can generate R15 animations from a text prompt.' You turn on Animation Generation in Assistant under File > Beta Features, then type /generate_animation. A single action takes about 20 to 30 seconds, and a clip made through MCP can be up to 10 seconds long. Motion Rebuilder, in the same beta, converts R6 clips to R15. Roblox notes that some complex swimming and sport moves are still hard for the model. We found no full-release post for Scene Generation or Prompt-to-Avatar as of 2026-12-17, so both are still betas.",
+      source: "Roblox DevForum announcement 4977709; DevForum announcements list checked 2026-12-17 (vendor-primary)",
+      date: "2026-11-05",
+    },
     {
       description: "CORRECTION (2026-11-05): from April this page said Assistant 'brings 3D-native creation to 70M+ daily creators' and that Planning Mode launched 'at RDC 2026'. No Roblox source we found supports the 70M figure; Roblox's own adoption figure (Newsroom, 2026-04-15) is that '44% of the top 1,000 creators on Roblox use' Roblox Assistant or third-party AI tools via MCP. Planning Mode was announced on the DevForum on 2026-04-16 and in the Newsroom on 2026-04-15, not at RDC. Also removed: the speculative 'Premium (assumed future tier)' pricing row, which had no Roblox source.",
       source: "Roblox Newsroom: Roblox Studio is Going Agentic (about.roblox.com), DevForum: Announcing Planning Mode for Roblox Assistant (vendor-primary)",
@@ -90,9 +101,15 @@ export const robloxAssistant: ToolReview = {
   verdict:
     "Roblox Assistant's Planning Mode is the most interesting agentic-coding release outside of pure dev tooling in April 2026. The agent loop is real -- it plans, implements, runs, captures screenshots, reads logs, and iterates -- and it's sitting inside the default tool every Roblox creator already uses. For Roblox creators this is a free productivity cliff; for everyone else it's a preview of what game-engine-integrated AI agents will look like across Unity, Unreal, and Godot over the next 12-24 months.",
 
-  lastReviewedDate: "2026-11-05",
+  lastReviewedDate: "2026-12-17",
   dataSources: [
-    { name: "Roblox Creator Hub: Assistant for Studio", url: "https://create.roblox.com/docs/assistant/guide", dateAccessed: "2026-11-05" },
+    { name: "Roblox DevForum: Announcements category listing", url: "https://devforum.roblox.com/c/updates/announcements/36.json", dateAccessed: "2026-12-17" },
+    { name: "Roblox DevForum: Studio Updates: Better Studio Performance and New MCP Capabilities (2026-12-16)", url: "https://devforum.roblox.com/t/studio-updates-better-studio-performance-and-new-mcp-capabilities/5035671", dateAccessed: "2026-12-17" },
+    { name: "Roblox DevForum: [Full Release] Luau Asset Creation APIs for Plugins, MCP, Open-Cloud (2026-12-16)", url: "https://devforum.roblox.com/t/full-release-luau-asset-creation-apis-for-plugins-mcp-open-cloud/5035325", dateAccessed: "2026-12-17" },
+    { name: "Roblox DevForum: Studio MCP Server Updates: More Open Cloud Access and Avatar Item Validation (2026-12-03)", url: "https://devforum.roblox.com/t/studio-mcp-server-updates-more-open-cloud-access-and-avatar-item-validation/5014640", dateAccessed: "2026-12-17" },
+    { name: "Roblox DevForum: Studio MCP Server Updates: Video Capture, save_place, submit_feedback (2026-11-20)", url: "https://devforum.roblox.com/t/studio-mcp-server-updates-video-capture-saveplace-and-submitfeedback/4998177", dateAccessed: "2026-12-17" },
+    { name: "Roblox DevForum: [Studio Beta] Generate R15 Animations From a Prompt (2026-11-05)", url: "https://devforum.roblox.com/t/studio-beta-generate-r15-animations-from-a-prompt-plus-optional-r6-motion-rebuilder/4977709", dateAccessed: "2026-12-17" },
+    { name: "Roblox Creator Hub: Assistant for Studio", url: "https://create.roblox.com/docs/assistant/guide", dateAccessed: "2026-12-17" },
     { name: "Roblox DevForum: Introducing Scene Generation (2026-10-30)", url: "https://devforum.roblox.com/t/introducing-scene-generation-prototype-scenes-faster/4966611", dateAccessed: "2026-11-05" },
     { name: "Roblox DevForum: [Studio Beta] Prompt-to-Avatar (2026-10-29)", url: "https://devforum.roblox.com/t/studio-beta-generate-game-characters-with-prompt-to-avatar/4964945", dateAccessed: "2026-11-05" },
     { name: "Roblox DevForum: Studio MCP Server Updates, Open Cloud access (2026-11-04)", url: "https://devforum.roblox.com/t/studio-mcp-server-updates-open-cloud-access-in-your-mcp-client-and-asset-import-workflows/4975849", dateAccessed: "2026-11-05" },
@@ -111,7 +128,7 @@ export const robloxAssistant: ToolReview = {
   ],
   affiliateUrl: "https://create.roblox.com/docs/assistant/guide",
   status: "active",
-  metaTitle: "Roblox Assistant Review 2026: Planning Mode, Scene Generation, Skills",
+  metaTitle: "Roblox Assistant Review 2026: Planning Mode, Scenes, Skills",
   metaDescription:
-    "Roblox Assistant review. Planning Mode (2026-04-16), Mesh Generation, Procedural Models, Scene Generation beta and creator Skills. Agentic AI inside Roblox Studio that plans, builds, playtests. Free with Studio.",
+    "Roblox Assistant review. Agentic AI in Roblox Studio that plans, builds and playtests. Scene, mesh and animation generation, Skills, Studio MCP. Free.",
 };

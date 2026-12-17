@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const kimi: ToolReview = {
   slug: "kimi",
   name: "Kimi K3.1 Pro / K3 (Moonshot)",
-  tagline: "**Kimi K3.1 Pro is the current flagship from Moonshot, with open weights and an API price of $2 / $10 per 1M tokens.** The older K2 models are due to retire by the end of December 2026. The Kimi app has a free plan and four paid plans from $19 to $199 a month.",
+  tagline: "**Kimi K3.1 Pro is the current flagship from Moonshot, with open weights and an API price of $2 / $10 per 1M tokens. On December 15, 2026 it became available in GitHub Copilot.** The older K2 models are due to retire by the end of December 2026. The Kimi app has a free plan and four paid plans from $19 to $199 a month.",
   category: "ai-local-models",
   url: "https://www.moonshot.cn",
 
@@ -77,6 +77,11 @@ export const kimi: ToolReview = {
     "Documentation is heavily Chinese-first -- English docs trail releases",
   ],
   knownIssues: [
+    {
+      description: "Kimi K3.1 Pro is now in GitHub Copilot (2026-12-15). GitHub made it generally available for Copilot Pro, Pro+, Max, Business and Enterprise plans on usage-based billing. GitHub hosts the model on Fireworks AI and bills it at Moonshot AI's per-token list rates. It is off by default for Business and Enterprise, so an admin must enable it. Annual plans that still use premium requests do not include it. The older Kimi K3 is set to leave Copilot on December 18, 2026. Separately, kimi.ai now has a page for a 3D game creator in Kimi Build. It says you can describe a game, play it in the browser and share a link. That page has no date.",
+      source: "GitHub Changelog: 2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot and 2026-12-15-github-copilot-models-deprecated-on-december-14-2026; Kimi (kimi.ai/capabilities/3d-game-creator, no date on page) -- fetched 2026-12-17",
+      date: "2026-12-15",
+    },
     {
       description: "Kimi for Office, an add-in for Word, Excel and PowerPoint (listed on kimi.ai as of 2026-12-07, vendor-primary, no launch date published). Kimi now lists an add-in that puts Kimi inside Microsoft Office and WPS Office. It can clean data and write formulas in Excel, update slides in PowerPoint, and draft, rewrite or summarize in Word. The Microsoft version comes from Microsoft Marketplace. The WPS version runs on Windows 10 and 11, and on Macs with Apple silicon. You need a paid Kimi membership to use the AI features. The Marketplace listing says there is no separate add-in fee. Kimi says the add-in does not collect your file data, but the listing says it sends the content needed for each task to Kimi services. Moonshot has published no blog post or launch date.",
       source: "Kimi (kimi.ai/products/kimi-for-office, no date on page); Microsoft Marketplace listing WA200013331 (vendor-supplied text, via Firecrawl) -- fetched 2026-12-07",
@@ -157,8 +162,12 @@ export const kimi: ToolReview = {
   notFor: "Solo developers or hobbyists who want to run models locally -- the K3 weights are public now, but 2.8T parameters is datacenter territory, far beyond consumer hardware. Use Qwen3-Coder-Next or DeepSeek for self-hosting today.",
   verdict: "Kimi K3.1 Pro is the Kimi model to test. It costs $2 / $10 per 1M tokens, which is a third less than K3. Moonshot reports a Terminal-Bench 4.0 score within a point of Claude Opus 5.5, but outside tests are still pending. The weights are public under the Kimi K3.1 Pro License, so read the terms before commercial use. At 2.8T parameters the model needs a data center, so most people should use the API or the Kimi app. Western teams can also use K3 inside GitHub Copilot or Perplexity. If you still use a K2 model, move before the end of December 2026.",
 
-  lastReviewedDate: "2026-12-07",
+  lastReviewedDate: "2026-12-17",
   dataSources: [
+    { name: "GitHub Changelog: Kimi K3.1 Pro is now available in GitHub Copilot (2026-12-15)", url: "https://github.blog/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/", dateAccessed: "2026-12-17" },
+    { name: "GitHub Changelog: GitHub Copilot models deprecated on December 14, 2026 -- Kimi K3 moves to December 18 (2026-12-15)", url: "https://github.blog/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/", dateAccessed: "2026-12-17" },
+    { name: "Kimi Research and Tech Blog index (newest post is still Kimi K3.1 Pro, 2026-10-24)", url: "https://www.kimi.ai/blog/", dateAccessed: "2026-12-17" },
+    { name: "Kimi: AI 3D Game Creator page for Kimi Build (no date on page)", url: "https://www.kimi.ai/capabilities/3d-game-creator", dateAccessed: "2026-12-17" },
     { name: "Kimi for Office product page (Word, Excel, PowerPoint and WPS add-in; no date on page)", url: "https://www.kimi.ai/products/kimi-for-office", dateAccessed: "2026-12-07" },
     { name: "Microsoft Marketplace: Kimi for Office listing (paid Kimi membership required, no separate add-in fee)", url: "https://marketplace.microsoft.com/en-us/product/WA200013331", dateAccessed: "2026-12-07" },
     { name: "Kimi API Platform: platform changelog (latest section November 2026, no Office entry)", url: "https://platform.kimi.ai/docs/platform-changelog.md", dateAccessed: "2026-12-07" },

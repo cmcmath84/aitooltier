@@ -63,6 +63,11 @@ export const copyAi: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Copy.ai's owner Fullcast raised $34 million (2026-12-15, vendor-primary). Fullcast said the money will pay for product work and more acquisitions. The release announces nothing new for the Copy.ai product, its plans or its prices. It does say Fullcast has used the Copy.ai engineering team to build its wider revenue platform. That platform covers sales forecasting, territory and quota planning, commissions and price quotes. Fullcast also bought the pricing software company Zilliant. It says customers of acquired companies can stay on their existing software or move to the Fullcast platform when it suits them. If you only want a copywriting tool, note that the owner's stated focus is software for sales leaders.",
+      source: "Fullcast press release (fullcast.ai/content/fullcast-raises-34m-to-accelerate-ai-native-revenue-platform-strategy-and-strategic-acquisitions/, dateline 'Dec 15, 2026', JSON-LD datePublished 2026-12-15) -- fetched 2026-12-17",
+      date: "2026-12-15",
+    },
+    {
       description: "Fullcast owns Copy.ai, and the price list has not moved (vendor-primary): Fullcast bought Copy.ai in October 2025. Its press release, dated October 15, 2025, calls Copy.ai the 'AI execution layer' of a suite that also includes Ebsta, Atrium and Commissionly. The Copy.ai help center now lives on support.fullcast.com. The copy.ai site still uses the Copy.ai name and says it has '17 million users'. The old pricing address now redirects to copy.ai/prices. On 2026-12-07 that page showed the same ladder as in October: Chat at $29 a month or $24 billed yearly for 5 seats, then Growth $1,000, Expansion $2,000 and Scale $3,000 a month billed annually, plus custom Enterprise. The public changelog's newest entry is still from June 2025.",
       source: "Fullcast press release (fullcast.ai/content/fullcast-announces-the-acquisition-of-copy-ai/, dateline and JSON-LD 2025-10-15); Fullcast newsroom; support.fullcast.com/copy-ai; copy.ai/prices and copy.ai/changelog -- fetched 2026-12-07",
       date: "2025-10-15",
@@ -82,8 +87,9 @@ export const copyAi: ToolReview = {
   notFor: "Solo writers looking for a free or cheap copywriting tool (there is no free plan now and workflows start at $12,000/year), and long-form writers, who should use Claude or ChatGPT.",
   verdict: "Copy.ai, owned by revenue-operations company Fullcast since October 2025, has repriced itself out of the hobbyist market. The $29/month Chat plan is a reasonable multi-model chat workspace for a small team, but the Workflows that made it distinctive now begin at $1,000/month billed annually. If you are a GTM team that will actually run thousands of workflow credits a month, the ladder makes sense; if you came for quick marketing copy, a general-purpose chatbot does the same job for a fifth of the price.",
 
-  lastReviewedDate: "2026-12-07",
+  lastReviewedDate: "2026-12-17",
   dataSources: [
+    { name: "Fullcast: Fullcast Raises $34M to Accelerate AI-Native Revenue Platform Strategy and Strategic Acquisitions (2026-12-15)", url: "https://www.fullcast.ai/content/fullcast-raises-34m-to-accelerate-ai-native-revenue-platform-strategy-and-strategic-acquisitions/", dateAccessed: "2026-12-17" },
     { name: "Fullcast: Fullcast Announces the Acquisition of Copy.ai (2025-10-15)", url: "https://www.fullcast.ai/content/fullcast-announces-the-acquisition-of-copy-ai/", dateAccessed: "2026-12-07" },
     { name: "Fullcast newsroom (lists the Copy.ai acquisition)", url: "https://www.fullcast.com/content-type/newsroom/", dateAccessed: "2026-12-07" },
     { name: "Copy.ai knowledge base, hosted by Fullcast", url: "https://support.fullcast.com/copy-ai", dateAccessed: "2026-12-07" },

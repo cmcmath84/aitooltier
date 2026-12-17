@@ -37,6 +37,16 @@ export const perplexity: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Guardian 1 Decider: a cheap security-checking model for developers (2026-12-16). Perplexity released a model that reads logs, agent sessions or emails and answers a yes-or-no security question with a probability. It writes no text, so it is fast and cheap. It costs $0.02 per 1M input tokens, the same as Decider v1.3, and output is free. It reads up to 262,144 tokens. It is on the Decisions API, OpenRouter and the Batch API, which now accepts files of up to 50,000 Decisions requests and aims to finish within 24 hours. On Perplexity's own SecDetect benchmark it scored 0.9229 AUPRC against 0.8736 for Decider v1.3. On 48 outside benchmarks it averaged 0.8136, about level with Claude Haiku 5.5 at 0.8120. The older pplx-decider-flash-v1.2 model retires on December 28, 2026. This is an API product, not a feature of the Perplexity app. Also on Dec 16, Enterprise admins gained a CrowdStrike Falcon option for Computer sandboxes; see our Perplexity Computer page.",
+      source: "Perplexity (perplexity.ai/hub/blog/perplexity-guardian-1-decider-for-cybersecurity and perplexity.ai/hub/blog/crowdstrike-falcon-adds-sandbox-visibility, both dated Dec 16, 2026, read via Firecrawl); Perplexity API docs changelog (docs.perplexity.ai/docs/resources/changelog, which dates the Decisions API support 'As of December 15, 2026') -- fetched 2026-12-17",
+      date: "2026-12-16",
+    },
+    {
+      description: "Hydra 1 Flash: Perplexity's open research model (2026-12-16). Perplexity released Hydra 1 Flash, a model trained to research the live web in teams of agents that split up work and check each other. It was trained from GLM-5.3-Flash, an open model published by zai-org on Hugging Face. The weights are on Hugging Face under the MIT license, and the harness and command-line tool are open source. On the Agent API and Orchestrator API it costs $0.15 per 1M input tokens, $0.03 cached and $0.50 output, with a context window of 1,048,576 tokens. Perplexity says Vals AI ranked a single Hydra agent first among open-weight models on Legal Research Bench v2. The post does not say Hydra runs in the Perplexity app. Also on Dec 16, the free rates for DeepSeek V4.1 Flash and GLM 5.3 Flash on the Orchestrator API ended. They now cost $0.30 / $1.20 and $0.15 / $0.50 per 1M input / output tokens.",
+      source: "Perplexity (perplexity.ai/hub/blog/hydra-multi-agent-rl-for-research, dated Dec 16, 2026, read via Firecrawl); Perplexity API docs changelog (docs.perplexity.ai/docs/resources/changelog, entries 'As of December 16, 2026'); Hugging Face API (perplexity-ai/hydra-1-flash, license mit) -- fetched 2026-12-17",
+      date: "2026-12-16",
+    },
+    {
       description: "Model changes for developers, read on December 14, 2026. Perplexity's API changelog now lists GPT-6.3 Astra on the Agent API and the Orchestrator API. It costs the same as GPT-6.2 Astra: $8 per 1M input tokens, $0.40 cached and $40 output, up to 272,000 input tokens. GPT-5 is gone from the model lists because OpenAI set December 11 as its last day, so apps that still call it must switch. Claude Opus 4.5 and Claude Sonnet 4.5 leave on January 22, 2027. This is about the API only. We found no Perplexity page that says GPT-6.3 Astra is in the main app, and the app changelog still ends on November 24.",
       source: "Perplexity API docs changelog (docs.perplexity.ai/docs/resources/changelog, 'December 2026' entries, no day given); Perplexity changelog (perplexity.ai/changelog, newest entry 11/24/26, read via Firecrawl) -- fetched 2026-12-14",
       date: "2026-12-14",
@@ -181,8 +191,14 @@ export const perplexity: ToolReview = {
   notFor: "Creative writing, brainstorming, or tasks where you need a conversational AI partner. Use Claude or ChatGPT for that.",
   verdict: "Perplexity is the best AI tool for research, period. The citation system means you can actually trust and verify answers instead of blindly hoping the AI didn't hallucinate. It's not trying to be ChatGPT -- it's trying to replace Google for research queries, and it's succeeding. If you do any kind of research work, the Pro plan is worth it.",
 
-  lastReviewedDate: "2026-12-14",
+  lastReviewedDate: "2026-12-17",
   dataSources: [
+    { name: "Perplexity: Perplexity Guardian 1 Decider for cybersecurity (2026-12-16)", url: "https://www.perplexity.ai/hub/blog/perplexity-guardian-1-decider-for-cybersecurity", dateAccessed: "2026-12-17" },
+    { name: "Perplexity: Hydra -- scaling multi-agent reinforcement learning for research (2026-12-16)", url: "https://www.perplexity.ai/hub/blog/hydra-multi-agent-rl-for-research", dateAccessed: "2026-12-17" },
+    { name: "Perplexity: Perplexity integrates with CrowdStrike Falcon for added sandbox visibility (2026-12-16)", url: "https://www.perplexity.ai/hub/blog/crowdstrike-falcon-adds-sandbox-visibility", dateAccessed: "2026-12-17" },
+    { name: "Perplexity API docs: Changelog (Guardian 1 Decider, Decisions in Batch, Hydra 1 Flash, Orchestrator list prices, decider-flash-v1.2 retiring 2026-12-28)", url: "https://docs.perplexity.ai/docs/resources/changelog", dateAccessed: "2026-12-17" },
+    { name: "Perplexity API docs: Agent API models (perplexity/hydra-1-flash $0.15 / $0.50, cached $0.03)", url: "https://docs.perplexity.ai/docs/agent-api/models.md", dateAccessed: "2026-12-17" },
+    { name: "Hugging Face API: perplexity-ai/hydra-1-flash (license mit, base model zai-org/GLM-5.3-Flash)", url: "https://huggingface.co/api/models/perplexity-ai/hydra-1-flash", dateAccessed: "2026-12-17" },
     { name: "Perplexity: Introducing the browser in the Agent API (2026-12-10)", url: "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api", dateAccessed: "2026-12-14" },
     { name: "Perplexity API docs: Changelog (GPT-6.3 Astra, GPT-5 removal, Claude 4.5 models leave 2027-01-22)", url: "https://docs.perplexity.ai/docs/resources/changelog", dateAccessed: "2026-12-14" },
     { name: "Perplexity API docs: Browser tool", url: "https://docs.perplexity.ai/docs/agent-api/tools/browser", dateAccessed: "2026-12-14" },

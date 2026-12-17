@@ -2,8 +2,8 @@ import { ToolReview } from "@/lib/types";
 
 export const lyria: ToolReview = {
   slug: "lyria",
-  name: "Lyria 3.5 (Google)",
-  tagline: "Google's AI music maker, which turns a text prompt or a picture into a song of up to 3 minutes. **Lyria 3.5 is free to try in the Gemini app and costs $0.08 per song in the Gemini API.** Every track carries a hidden SynthID watermark. Lyria RealTime, the live streaming API, ends on December 15, 2026.",
+  name: "Lyria 4 (Google)",
+  tagline: "Google's AI music maker, which turns a text prompt, a picture or an audio clip into a song. **Lyria 4 launched on December 15, 2026 with songs up to 5 minutes and editing of single sections and instruments, at $0.10 per song in the Gemini API.** Free Gemini app users still get Lyria 3.5. Lyria RealTime, the live streaming API, was removed on December 15.",
   category: "ai-music-generators",
   url: "https://deepmind.google/models/lyria/",
 
@@ -20,25 +20,37 @@ export const lyria: ToolReview = {
     { plan: "Free (Gemini app)", price: "$0", features: ["Music generation is included without a paid plan", "Standard usage limits, which refresh every 5 hours up to a weekly limit", "Google gives no daily song count"] },
     { plan: "Google AI Plus", price: "$4.99", period: "month", features: ["2x the usage limits of Free", "Music uses up your shared Gemini limit"] },
     { plan: "Google AI Pro", price: "$19.99", period: "month", features: ["4x the usage limits of Free", "AI credits can be bought when you run out"] },
-    { plan: "Google AI Ultra", price: "From $99.99", period: "month ($99.99 for 5x AI Pro limits, $199.99 for 20x)", features: ["Highest usage limits", "AI credits can be bought when you run out"] },
-    { plan: "Gemini API", price: "$0.08", period: "per song (Lyria 3.5 or Lyria 3 Pro Preview)", features: ["Lyria 3 Clip Preview (30 seconds) costs $0.04 per song", "Model id lyria-3.5, open to all developers since 2026-09-03; paid tier only", "Text or image input, 44.1 kHz stereo MP3 output"] },
+    { plan: "Google AI Ultra", price: "From $99.99", period: "month ($99.99 for 5x AI Pro limits, $199.99 for 20x)", features: ["Highest usage limits", "Lyria 4 early preview in the Gemini app for eligible subscribers (rolling out from 2026-12-15)", "AI credits can be bought when you run out"] },
+    { plan: "Gemini API", price: "$0.10", period: "per song (Lyria 4); $0.08 for Lyria 3.5", features: ["Lyria 4 (model id lyria-4, 2026-12-15): $0.10 per request, including each edit turn; paid tier only", "Lyria 4 songs run from about 45 seconds to 5 minutes in 48 kHz stereo, as MP3 or WAV", "Lyria 4 audio uploads must be instrumental; vocal uploads are not allowed in the API", "Lyria 3.5 and Lyria 3 Pro Preview cost $0.08 per song; Lyria 3 Clip Preview (30 seconds) costs $0.04", "Lyria 3.5 (model id lyria-3.5): text or image input, 44.1 kHz stereo MP3 output; paid tier only"] },
   ],
 
   pros: [
-    "Generates full 3-minute songs with real structural awareness -- intro, verse, chorus, bridge, outro all positioned correctly",
+    "Lyria 4 makes songs up to 5 minutes and plans the structure first: intro, verse, chorus, bridge and outro",
+    "Lyria 4 can change one section or one instrument without redoing the whole song",
     "Lets you specify individual song elements (e.g., 'add a guitar solo at the bridge') unlike Suno's all-or-nothing approach",
-    "API pricing at $0.08 per song is dramatically cheaper than Suno's credit system for high-volume use",
+    "API pricing of $0.08 to $0.10 per song is far cheaper than Suno's credit system for high-volume use",
     "Tightly integrated with Google Vids, Google Workspace, and Gemini app for video soundtrack workflows",
     "Backed by Google DeepMind research -- audio quality is on par with Suno and Udio for most genres",
   ],
   cons: [
     "There is no free API tier for Lyria",
     "Google does not say how many songs each plan includes, because music shares one usage limit with the rest of Gemini",
-    "Songs stop at about 3 minutes",
+    "Lyria 3.5 songs stop at about 3 minutes. Only Lyria 4 reaches 5 minutes, and in the Gemini app it is limited to Ultra subscribers for now",
+    "Lyria RealTime, the live streaming API, was removed on December 15, 2026 and has no real-time replacement",
     "Vocal quality is decent but not as expressive as Suno v4 or Udio for pop and rock genres",
     "Locked into the Google ecosystem -- you need a Google account and probably a Workspace/Gemini subscription to use it productively",
   ],
   knownIssues: [
+    {
+      description: "Google released Lyria 4 on December 15, 2026. It is a new music model built for editing as well as making songs. It plans the song first and then makes tracks from 45 seconds to 5 minutes in 48 kHz audio. You can start from your own recording, rewrite one section, swap one instrument, change the genre, or translate the lyrics while keeping the melody. It is available in Google Flow Music and on the paid Gemini API at $0.10 per request, including each edit turn. The API takes instrumental uploads only. In the Gemini app it is an early preview for eligible Google AI Ultra subscribers. It is also rolling out in YouTube Shorts through Dream Track. Every track carries a SynthID watermark. Lyria 3.5 stays available. Google's posts give no Flow Music price.",
+      source: "Google DeepMind: 'Lyria 4: Evolving music generation into co-production' and Google Labs: 'Introducing Lyria 4 in Google Flow Music' (blog.google, JSON-LD datePublished 2026-12-15); Gemini API release notes 'December 15, 2026' and pricing page (aistudio.google.com/docs) -- fetched 2026-12-17",
+      date: "2026-12-15",
+    },
+    {
+      description: "Lyria RealTime was removed from the Gemini API on December 15, 2026, as Google announced on December 8. The model lyria-realtime-exp and the Live Music API no longer work. Google's changelog says sessions fail with errors and requests are not sent to another model. There is no real-time replacement. For normal song generation Google points to lyria-4, lyria-3.5 or lyria-3-clip-preview.",
+      source: "Gemini API release notes 'December 15, 2026' (aistudio.google.com/docs/changelog) and deprecations page (aistudio.google.com/docs/deprecations) -- fetched 2026-12-17",
+      date: "2026-12-15",
+    },
     {
       description: "Lyria RealTime leaves the Gemini API on December 15, 2026. On December 8 Google marked `lyria-realtime-exp` as deprecated. It is the only model on the Live Music API, and that API and the SDK's `live.music.connect` methods end on the same date. Calls will not be rerouted. Live Music sessions will close with errors and REST calls will return 4xx errors. Google says there is no drop-in real-time replacement. For songs that do not need to stream live, it points to `lyria-3.5` or `lyria-3-clip-preview`. Separately, Google DeepMind released Magenta RealTime 3 the same week. It is an open-weights live accompaniment model with 2.3B parameters that runs on your own device and plays along with live audio. Its weights are under CC BY 4.0 and its code under Apache 2.0.",
       source: "Gemini API changelog 'December 8, 2026' and deprecations page (aistudio.google.com/docs); Magenta blog 'Magenta RealTime 3' (dated Dec 8, 2026) and Hugging Face model card google/magenta-realtime-3 (created 2026-12-07) -- fetched 2026-12-09",
@@ -75,12 +87,17 @@ export const lyria: ToolReview = {
       date: "2026-04",
     },
   ],
-  bestFor: "Content creators who already pay for a Gemini or Google AI subscription and want longer, more structured AI music. Also great for developers building music features into their own apps via the $0.08/song API.",
+  bestFor: "Content creators who already pay for a Gemini or Google AI subscription and want longer, more structured AI music. Also great for developers building music features into their own apps via the API at $0.08 to $0.10 per song.",
   notFor: "Standalone music creators who don't use Google's ecosystem -- Suno or Udio give you a simpler workflow without subscription bundling.",
-  verdict: "Lyria 3.5 is Google's serious entry into AI music. It makes songs of up to 3 minutes, and you can direct the parts of the song. The $0.08 per song API price is the best part for developers. Free Gemini users can try it too. But Google does not say how many songs each plan includes, and you need a Google account. It is worth using if you already pay for a Google AI plan. Otherwise, Suno is still the easier path.",
+  verdict: "Lyria is Google's serious entry into AI music. Lyria 4, released on December 15, 2026, makes songs of up to 5 minutes and lets you edit single sections and instruments. It costs $0.10 per song in the API, and Lyria 3.5 costs $0.08. Free Gemini users still get Lyria 3.5, with songs up to 3 minutes. But Google does not say how many songs each plan includes, and Lyria 4 in the Gemini app is limited to Ultra subscribers for now. It is worth using if you already pay for a Google AI plan. Otherwise, Suno is still the easier path.",
 
-  lastReviewedDate: "2026-12-09",
+  lastReviewedDate: "2026-12-17",
   dataSources: [
+    { name: "Google DeepMind: Lyria 4: Evolving music generation into co-production (2026-12-15)", url: "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/", dateAccessed: "2026-12-17" },
+    { name: "Google Labs: Introducing Lyria 4 in Google Flow Music (2026-12-15)", url: "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/", dateAccessed: "2026-12-17" },
+    { name: "Gemini API release notes: December 15, 2026 (Lyria 4 GA, Lyria RealTime removed)", url: "https://aistudio.google.com/docs/changelog", dateAccessed: "2026-12-17" },
+    { name: "Gemini API pricing (read 2026-12-17): Lyria 4 $0.10 per song, Lyria 3.5 $0.08", url: "https://aistudio.google.com/docs/pricing", dateAccessed: "2026-12-17" },
+    { name: "Gemini API deprecations (read 2026-12-17): lyria-realtime-exp was shut down on 2026-12-15", url: "https://aistudio.google.com/docs/deprecations", dateAccessed: "2026-12-17" },
     { name: "Gemini API deprecations: lyria-realtime-exp shuts down 2026-12-15", url: "https://aistudio.google.com/docs/deprecations", dateAccessed: "2026-12-09" },
     { name: "Gemini API changelog: December 8, 2026", url: "https://aistudio.google.com/docs/changelog", dateAccessed: "2026-12-09" },
     { name: "Magenta blog: Magenta RealTime 3 (2026-12-08)", url: "https://magenta.withgoogle.com/magenta-realtime-3", dateAccessed: "2026-12-09" },
@@ -101,6 +118,6 @@ export const lyria: ToolReview = {
   ],
   affiliateUrl: "https://deepmind.google/models/lyria/",
   status: "active",
-  metaTitle: "Lyria 3.5 Review 2026: Google's AI Music Generator vs Suno",
-  metaDescription: "Lyria 3.5 review. Google's AI music model is free to try in the Gemini app and costs $0.08 per song in the API. Plans, limits and how it compares to Suno.",
+  metaTitle: "Lyria 4 Review 2026: Google's AI Music Generator vs Suno",
+  metaDescription: "Lyria review. Lyria 4 (Dec 15) makes 5-minute songs for $0.10 each in the API. Lyria 3.5 is free to try in the Gemini app. Plans, limits and Suno compared.",
 };

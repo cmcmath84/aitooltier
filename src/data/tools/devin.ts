@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const devin: ToolReview = {
   slug: "devin",
   name: "Devin",
-  tagline: "Devin is Cognition's AI software engineer: it works on its own cloud machine and sends you pull requests. **GPT-6.3 Astra joined Devin Desktop and the CLI on 2026-12-11, and Cognition says it codes as well as GPT-6.2 Astra for about three-quarters of the cost.** Devin Red Teaming, launched on 2026-12-07, attacks your own live systems before real attackers do. Teams is a flat $80 a month for up to 100 people, and the SWE-2.1 model is free in Desktop and the CLI on Pro, Max and Teams.",
+  tagline: "Devin is Cognition's AI software engineer: it works on its own cloud machine and sends you pull requests. **On December 16, 2026, Cognition said it is acquiring the security research firm Zellic and its autonomous security system V12, which will power Devin Security. Since December 14, a Devin Bot can own a measurable goal with a spending budget.** Teams is a flat $80 a month for up to 100 people, and the SWE-2.1 model is free in Desktop and the CLI on Pro, Max and Teams.",
   category: "ai-code-assistants",
   url: "https://devin.ai",
 
@@ -30,7 +30,7 @@ export const devin: ToolReview = {
     "Devin Review (Devin 2.2) automatically analyzes pull requests and reportedly catches ~30% more issues than human review alone -- used internally at Cognition before public release, now available as a standalone mode",
     "Built into Devin Desktop (the former Windsurf editor), so you can write code yourself and hand bigger jobs to Devin's cloud agents in the same app",
     "Teams pricing is simple since 2026-11-12: a flat $80 a month covers up to 100 people, with no per-seat fee and a free SWE model for everyone",
-    "Devin Bots (2026-11-17) keep their own memory, own a long-running goal and lead several Devins at once. Cognition says one built Devin's Android app over 44 days",
+    "Devin Bots (2026-11-17) keep their own memory, own a long-running goal and lead several Devins at once. Since 2026-12-14 a Bot can own a measurable Outcome with a budget it must stay within",
     "Devin Red Teaming (2026-12-07) attacks your own live systems, proves each finding with a video and opens a pull request to fix it. One full test is free for every organization through January 2027",
   ],
   cons: [
@@ -41,7 +41,17 @@ export const devin: ToolReview = {
   ],
   knownIssues: [
     {
-      description: "The old Teams quota seats were due to retire around December 12, 2026. Cognition wrote on November 12 that it was 'retiring quota seats on the Teams plan in 30 days'. We found no later post or release note that confirms it happened. Devin's plan docs no longer describe quota seats on Teams. They say Teams has no per-member allowance, and all use draws from the shared credits that the $80 a month pays for. If your team was on quota seats, check your plan page and your credit balance now. When credits run out, Automations stop and Devin Review goes back to a plain diff viewer.",
+      description: "Cognition is acquiring Zellic and V12 (2026-12-16). Zellic is a security research firm that grew out of the competitive hacking team perfect blue. V12 is its autonomous system for finding software flaws. Cognition says V12 won a $2.5M bug bounty for a critical bug it found on its own. Cognition says these skills will power Devin Security, including Devin Red Teaming. The post gives no price and no closing date, and names no change to Devin plans. Release notes for December 14 and 15 already added to Red Teaming: scans now test LLM agents and webhook endpoints, warn when a firewall blocks them, and can start from any git repository.",
+      source: "Cognition blog 'Cognition is acquiring Zellic and V12' (cognition.ai/blog/zellic-joining-cognition, JSON-LD datePublished 2026-12-16); Devin release notes (docs.devin.ai/release-notes/2026, headings 'December 14, 2026' and 'December 15, 2026') -- fetched 2026-12-17",
+      date: "2026-12-16",
+    },
+    {
+      description: "Devin Bots can now own an Outcome with a budget (2026-12-14). You give a Bot a measurable goal, such as getting median CI time under five minutes, plus a budget. The Bot proposes a budget, your team approves it, and the Bot and every session it starts draw from that shared amount. It measures each merged change against its metric and asks for more funds if it runs out. Bots with Outcomes appear on a team org chart with their spend and trend. Cognition says one of its own Bots found about $8 million in possible yearly Datadog savings on a 450 ACU budget. Release notes for the same day say organization usage limits are deprecated and move to budgets automatically.",
+      source: "Devin blog 'Outcomes and Budgets' (devin.ai/blog/outcomes-and-budgets, JSON-LD datePublished 2026-12-14); Devin release notes (docs.devin.ai/release-notes/2026, heading 'December 14, 2026') -- fetched 2026-12-17",
+      date: "2026-12-14",
+    },
+    {
+      description: "The old Teams quota seats were due to retire around December 12, 2026. Cognition wrote on November 12 that it was 'retiring quota seats on the Teams plan in 30 days'. We found no later post or release note that confirms it happened, and that was still true on December 17. Devin's plan docs no longer describe quota seats on Teams. They say Teams has no per-member allowance, and all use draws from the shared credits that the $80 a month pays for. If your team was on quota seats, check your plan page and your credit balance now. When credits run out, Automations stop and Devin Review goes back to a plain diff viewer.",
       source: "Devin blog (devin.ai/blog/devin-teams-plan, JSON-LD datePublished 2026-11-12, unedited); Devin docs: self-serve plans (docs.devin.ai/admin/billing/self-serve); devin.ai/pricing -- fetched 2026-12-14",
       date: "2026-12-12",
     },
@@ -270,8 +280,12 @@ export const devin: ToolReview = {
   notFor: "Developers who want fast inline suggestions while coding -- Grok Build (the former Cursor) or Copilot are better for that. Also not ready for unsupervised work on critical production systems.",
   verdict: "Devin is the most ambitious AI coding tool available, and at $20/mo it's finally priced for experimentation. When it works, it's like having a junior developer who never sleeps. When it doesn't, it's like watching that junior dev spend three hours on something you could've done in twenty minutes. The key is task selection -- give it clear, bounded work and it impresses. Give it vague requirements and you'll burn credits watching it spin. It's a glimpse of the future, but today it's a supplemental tool, not a replacement for an IDE-integrated copilot.",
 
-  lastReviewedDate: "2026-12-14",
+  lastReviewedDate: "2026-12-17",
   dataSources: [
+    { name: "Cognition blog: Cognition is acquiring Zellic and V12 (2026-12-16)", url: "https://cognition.ai/blog/zellic-joining-cognition", dateAccessed: "2026-12-17" },
+    { name: "Devin blog: Outcomes and Budgets (2026-12-14)", url: "https://devin.ai/blog/outcomes-and-budgets", dateAccessed: "2026-12-17" },
+    { name: "Devin docs: self-serve plans (Teams has no per-member allowance; quota seats not mentioned)", url: "https://docs.devin.ai/admin/billing/self-serve", dateAccessed: "2026-12-17" },
+    { name: "Devin release notes 2026 (entries for December 14 and 15, 2026)", url: "https://docs.devin.ai/release-notes/2026", dateAccessed: "2026-12-17" },
     { name: "Devin blog: GPT-6.3 Astra is now available in Devin (2026-12-11)", url: "https://devin.ai/blog/gpt-6-3-astra", dateAccessed: "2026-12-14" },
     { name: "Devin release notes 2026 (December 9 and 10 entries)", url: "https://docs.devin.ai/release-notes/2026", dateAccessed: "2026-12-14" },
     { name: "Devin docs: Self-serve plans (Teams has no per-member allowance)", url: "https://docs.devin.ai/admin/billing/self-serve", dateAccessed: "2026-12-14" },
@@ -341,6 +355,6 @@ export const devin: ToolReview = {
   affiliateUrl: "https://devin.ai",
   status: "active",
   poweredBy: "Cognition proprietary orchestration over Claude / GPT / Gemini + Devin's own models (SWE-2.1 since 2026-11-24, SWE-2, SWE-2 Flash). GPT-6.3 Astra (since 2026-12-11), Claude Fable 5.2, Gemini 4 Carbon, Gemini 4 Hydrogen and Gemini 4 Neon are selectable. Devin Security scans with SWE-2.1 Cyber, and with Claude Mythos 5.2 for eligible enterprises",
-  metaTitle: "Devin Review 2026: Red Teaming, Devin Bots, Teams at $80",
-  metaDescription: "Devin review. Red Teaming tests your own live systems (Dec 7). Teams is a flat $80 for up to 100 people. SWE-2.1 stays free on paid plans. Pro $20, Max $200.",
+  metaTitle: "Devin Review 2026: Zellic Deal, Bot Budgets, Teams at $80",
+  metaDescription: "Devin review. Cognition is acquiring security firm Zellic (Dec 16). Bots now own goals with budgets. Teams is a flat $80 for up to 100. Pro $20, Max $200.",
 };

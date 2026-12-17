@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const veo: ToolReview = {
   slug: "veo",
   name: "Google Veo 3.1",
-  tagline: "Google's AI video models: Veo 3.1 for 4K clips with sound, and Gemini Omni 1.2 Flash for cheaper 15-second clips you can edit by chatting. **Omni 1.2 Flash costs about $0.07 per second of 720p video in the Gemini API, and anyone with a Google account gets three free 15-second videos a month in Google Vids.** Since December 10, API calls to Omni 1.1 Flash run on Omni 1.2 at the lower 1.2 price.",
+  tagline: "Google's AI video models: Veo 3.1 for 4K clips with sound, and Gemini Omni 1.2 Flash for cheaper 15-second clips you can edit by chatting. **Omni 1.2 Flash costs about $0.07 per second of 720p video in the Gemini API. Through January 31, 2027, anyone with a Google account can make up to 25 AI videos in Google Vids at no cost.** A new Google Flow agent that builds multi-shot videos up to 60 seconds is in early access for AI Ultra subscribers.",
   category: "ai-video-generators",
   url: "https://deepmind.google/technologies/veo",
 
@@ -22,6 +22,7 @@ export const veo: ToolReview = {
       price: "$0",
       features: [
         "From 2026-11-05 Google Vids runs on Omni 1.2 Flash: anyone with a Google account or Workspace subscription can generate up to three 15-second videos a month at no cost",
+        "Seasonal offer: up to 25 AI videos at no cost through 2027-01-31. Google's 2026-12-16 post gives the normal limit as four a month",
         "Scene extension, exact clip lengths, 1080p scenes, upscaling and templates (added 2026-09-23), with a SynthID watermark",
         "Editing happens inside Google Vids",
       ],
@@ -53,6 +54,7 @@ export const veo: ToolReview = {
       features: [
         "10,000 or 25,000 Google Flow credits, depending on the plan",
         "15-second Omni 1.2 videos in the Gemini app (rolling out from 2026-11-05)",
+        "Early access to the new Google Flow agent on desktop web (from 2026-12-15)",
         "Project Genie interactive worlds",
         "Storage starting at 20 TB and YouTube Premium Family (varies by country)",
       ],
@@ -64,7 +66,7 @@ export const veo: ToolReview = {
       features: [
         "gemini-omni-1.2-flash, GA 2026-11-05 on the paid tier: $1.50 per 1M input tokens, $9.00 text output, $12.00 video output",
         "Billed at 5,792 tokens per second of 720p: about $0.70 for a 10s clip and $1.04 for 15s; 360p $0.023/s, 1080p (upsampled) $0.104/s, 4K (upsampled) $0.209/s",
-        "Omni 1.1 Flash was $17.50 per 1M video tokens (about $0.10/s). Google lists 2026-12-03 as the day its calls move to 1.2 at 1.2 prices",
+        "Omni 1.1 Flash was $17.50 per 1M video tokens (about $0.10/s). Since 2026-12-10 its calls run on 1.2 at 1.2 prices",
         "Not available on the free tier; SynthID watermark on every output",
       ],
     },
@@ -94,6 +96,16 @@ export const veo: ToolReview = {
     "Google ecosystem lock-in remains -- your generations live inside Google Vids / Drive, and pulling them into Premiere or DaVinci workflows adds friction that Seedance + CapCut doesn't",
   ],
   knownIssues: [
+    {
+      description: "Google Flow has a new agent that builds whole videos in one chat (December 15, 2026). It can plan a shot list, make the clips, add narration and music, and edit multi-shot videos up to 60 seconds. It has Standard and Deep Thinking modes. You can upload reference images and your logo. You can fix one shot or one title without redoing the video, and export in 16:9, 9:16 and 1:1. For now it is early access for eligible Google AI Ultra subscribers on desktop web, age 18 and up. Google plans a wider rollout in early 2027. Agent planning costs nothing extra during the preview. Generated images and videos still use Flow credits. You can switch back to classic Flow in Settings.",
+      source: "Google Labs blog: 'A more helpful creative agent in Google Flow' (blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/, JSON-LD datePublished 2026-12-15) -- fetched 2026-12-17",
+      date: "2026-12-15",
+    },
+    {
+      description: "Google Vids is giving away more AI videos through January 31, 2027 (announced December 16, 2026). Anyone with a personal Google account or a Google Workspace account can generate up to 25 AI videos at no cost. Google's post says the normal limit is four a month. In November Google said three 15-second videos a month, so the regular limit seems to have gone up. The post names the video model as Omni 2.1 Flash. Google's API pages list Omni 1.2 Flash and no 2.1 model, so we cannot confirm that name. Music in Vids comes from Lyria 3.5.",
+      source: "Google Workspace blog: 'Generate more AI videos in Google Vids through January 31' (blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/, JSON-LD datePublished 2026-12-16); Gemini API pricing and models pages (aistudio.google.com/docs) -- fetched 2026-12-17",
+      date: "2026-12-16",
+    },
     {
       description: "The switch from Omni 1.1 Flash to Omni 1.2 Flash happened on December 10, not December 3. Google's API changelog for December 10 says gemini-omni-1.1-flash is deprecated and can no longer be picked in Google AI Studio. From that day, API requests to it go to gemini-omni-1.2-flash and are billed at 1.2 rates. The deprecations page now gives the same date. For most people this is a price cut, from about $0.10 to about $0.07 per second of 720p video. Code that still names 1.1 keeps working.",
       source: "Gemini API release notes 'December 10, 2026' (aistudio.google.com/docs/changelog) and deprecations page ('Effective December 10, 2026, API requests to gemini-omni-1.1-flash route to gemini-omni-1.2-flash') -- fetched 2026-12-10",
@@ -170,12 +182,15 @@ export const veo: ToolReview = {
       date: "2026-04",
     },
   ],
-  bestFor: "Creators who need the highest-quality AI video available and want free or low-cost access. Google Vids gives any Google account three free 15-second videos a month on Omni 1.2 Flash, so it is an easy place to start. Professional teams get the most Flow credits on Ultra (10,000 or 25,000).",
+  bestFor: "Creators who need the highest-quality AI video available and want free or low-cost access. Google Vids gives any Google account a few free videos a month, and up to 25 through January 31, 2027, so it is an easy place to start. Professional teams get the most Flow credits on Ultra (10,000 or 25,000).",
   notFor: "High-volume TikTok / Reels creators where CapCut + Seedance 2.0 beats Veo on workflow friction. Also not ideal for anyone wanting strong stylistic control -- Veo's cinematic default is hard to escape.",
   verdict: "Update 2026-11-05: Gemini Omni 1.2 Flash (GA on Nov 5) is now the cheaper, more editable half of this stack -- 15-second clips you can revise turn by turn at about $0.07 per second in the API -- while Veo 3.1 remains the 4K/60fps quality option. Veo 3.1 solidified Google's video lead after OpenAI shut down Sora in March 2026. Quality-wise it remains the benchmark -- 4K/60fps with synchronized audio, and the April 2026 free rollout to every Google account is a structural shift that puts best-in-class AI video in front of billions overnight. The remaining weaknesses are workflow friction (generation is slow, Google ecosystem lock-in) and stylistic narrowness. The honest read: for pure quality and accessibility, Veo 3.1 is the 2026 default. For short-form social workflows where speed matters more than peak quality, Seedance 2.0 inside CapCut is the more pragmatic choice.",
 
-  lastReviewedDate: "2026-12-10",
+  lastReviewedDate: "2026-12-17",
   dataSources: [
+    { name: "Google Labs blog: A more helpful creative agent in Google Flow (2026-12-15)", url: "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/", dateAccessed: "2026-12-17" },
+    { name: "Google Workspace blog: Generate more AI videos in Google Vids through January 31 (2026-12-16)", url: "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/", dateAccessed: "2026-12-17" },
+    { name: "Gemini API pricing (read 2026-12-17): Omni 1.2 Flash unchanged; no Omni 2.1 model listed", url: "https://aistudio.google.com/docs/pricing", dateAccessed: "2026-12-17" },
     { name: "Gemini API release notes (December 10, 2026: Omni 1.1 Flash now routes to Omni 1.2 Flash)", url: "https://aistudio.google.com/docs/changelog", dateAccessed: "2026-12-10" },
     { name: "Gemini API deprecations (Omni Flash, effective December 10, 2026)", url: "https://aistudio.google.com/docs/deprecations", dateAccessed: "2026-12-10" },
     { name: "Google Labs blog: Bringing Nano Banana 3 to Google Flow (2026-12-08)", url: "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/", dateAccessed: "2026-12-09" },

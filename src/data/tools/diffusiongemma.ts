@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const diffusiongemma: ToolReview = {
   slug: "diffusiongemma",
   name: "DiffusionGemma (Google)",
-  tagline: "Google DeepMind's experimental open-weights TEXT-DIFFUSION model (June 10, 2026) -- 26B MoE (3.8B active), Apache 2.0, generates 256-token blocks in parallel with bidirectional attention for up to 4x faster output (1,000+ tok/s on H100). Trades some quality vs Gemma 4 for raw speed. Re-checked Nov 11, 2026: still a single experimental checkpoint (diffusiongemma-26B-A4B-it) with no follow-up release, Apache 2.0 unchanged, and the model card adds image input and a 256K context window",
+  tagline: "Google DeepMind's experimental open-weights text-diffusion model, released June 10, 2026. It is a 26B mixture-of-experts model (3.8B active) under Apache 2.0 that writes 256-token blocks in parallel for up to 4x faster output. Re-checked Dec 17, 2026: still one experimental checkpoint with no successor, six months after launch.",
   category: "ai-local-models",
   url: "https://blog.google/innovation-and-ai/technology/developers-tools/diffusion-gemma-faster-text-generation/",
 
@@ -40,11 +40,16 @@ export const diffusiongemma: ToolReview = {
     "Quality trails Gemma 4 on standard benchmarks -- the model card shows GPQA Diamond 73.2% vs 82.3% and LiveCodeBench v6 69.1% vs 77.1% for Gemma 4 26B A4B; Google positions it as a speed play, not a flagship, so don't swap it into quality-sensitive pipelines",
     "Speedup is hardware-dependent: much weaker on Apple Silicon unified memory, and the parallel-decode advantage shrinks at high-QPS server batch sizes",
     "Experimental release -- diffusion text models have different failure modes (block-level incoherence) and far less community tuning lore than autoregressive Gemma",
-    "No Gemini API tier -- Google lists self-hosting, NVIDIA NIM or Model Garden, so casual users have no easy way to try it -- and five months on there has been no second checkpoint or stable (non-experimental) release",
+    "No Gemini API tier -- Google lists self-hosting, NVIDIA NIM or Model Garden, so casual users have no easy way to try it -- and six months on there has been no second checkpoint or stable (non-experimental) release",
   ],
   knownIssues: [
     {
-      description: "STATUS CHECK + CORRECTION (2026-11-11): Google's Hugging Face org still lists exactly one DiffusionGemma repository, google/diffusiongemma-26B-A4B-it (created 2026-06-09, last modified 2026-07-15); nothing newer has been published and the model is still labelled experimental. Licence re-verified as Apache 2.0 on both the model card and Google's launch post. Corrections against vendor pages: (1) the launch post names **MLX, vLLM and Hugging Face Transformers** as serving options -- llama.cpp, which this page listed, is not mentioned there; (2) the cloud option is 'Gemini Enterprise Agent Platform Model Garden'; (3) the model card lists **Text and Image** as supported modalities and a context length of up to 256K tokens, which this page omitted; (4) the model card gives 25.2B total parameters (marketed as 26B) with 3.8B active. The Hacker News points figure in the launch entry is not a vendor fact and should not be relied on",
+      description: "Status check: no new release (last repository change 2026-11-16). Google's Hugging Face org still has one DiffusionGemma repository, google/diffusiongemma-26B-A4B-it. Its only change since July was a banner fix on November 16, 2026. The model is still labelled experimental and the licence is still Apache 2.0. Google's Gemma releases page lists newer Gemma family models, including EmbeddingGemma 2 and Gemma 4 12B Unified on October 6 and CellGemma on December 1, but no second DiffusionGemma. The launch post still says official llama.cpp support is 'arriving soon', and we found no Google page confirming it has arrived. Benchmarks, speeds and hardware needs on this page are unchanged",
+      source: "Hugging Face model API, commit history and model card (huggingface.co/google/diffusiongemma-26B-A4B-it), Gemma releases page (ai.google.dev/gemma/docs/releases), Google blog launch post, all fetched 2026-12-17",
+      date: "2026-11-16",
+    },
+    {
+      description: "STATUS CHECK + CORRECTION (2026-11-11): Google's Hugging Face org still lists exactly one DiffusionGemma repository, google/diffusiongemma-26B-A4B-it (created 2026-06-09, last modified 2026-07-15); nothing newer has been published and the model is still labelled experimental. Licence re-verified as Apache 2.0 on both the model card and Google's launch post. Corrections against vendor pages: (1) the launch post names **MLX, vLLM and Hugging Face Transformers** as serving options -- llama.cpp, which this page listed, is described there only as 'arriving soon' (corrected 2026-12-17; the first version of this note wrongly said it was not mentioned); (2) the cloud option is 'Gemini Enterprise Agent Platform Model Garden'; (3) the model card lists **Text and Image** as supported modalities and a context length of up to 256K tokens, which this page omitted; (4) the model card gives 25.2B total parameters (marketed as 26B) with 3.8B active. The Hacker News points figure in the launch entry is not a vendor fact and should not be relied on",
       source: "Hugging Face model card and API (huggingface.co/google/diffusiongemma-26B-A4B-it), Google blog launch post, both fetched 2026-11-11",
       date: "2026-11-11",
     },
@@ -58,11 +63,14 @@ export const diffusiongemma: ToolReview = {
   notFor: "Quality-first workloads (use Gemma 4 or a frontier API model), Mac-only setups (the speedup mostly evaporates on Apple Silicon), or anyone wanting a hosted try-before-you-deploy API -- there isn't one yet.",
   verdict: "DiffusionGemma is the most interesting open-weights release of June 2026 not because it's the best model -- Google openly says Gemma 4 beats it on quality -- but because it's the first serious, deployable text-diffusion LLM from a frontier lab. The 4x generation-speed claim holds on the right hardware (H100/RTX-class GPUs), which makes it a genuine option for latency-sensitive local work like autocomplete and agent inner-loops. Treat it as a speed specialist and an architecture preview: if diffusion decoding keeps scaling, this is what the next generation of local models may look like. For now, pair it with a quality model rather than replacing one.",
 
-  lastReviewedDate: "2026-11-11",
+  lastReviewedDate: "2026-12-17",
   dataSources: [
-    { name: "Hugging Face model card: google/diffusiongemma-26B-A4B-it", url: "https://huggingface.co/google/diffusiongemma-26B-A4B-it", dateAccessed: "2026-11-11" },
+    { name: "Hugging Face API: google/diffusiongemma-26B-A4B-it commit history (last change 2026-11-16)", url: "https://huggingface.co/api/models/google/diffusiongemma-26B-A4B-it/commits/main", dateAccessed: "2026-12-17" },
+    { name: "Hugging Face API: google org search for diffusion models (one DiffusionGemma repository)", url: "https://huggingface.co/api/models?author=google&search=diffusion&limit=50", dateAccessed: "2026-12-17" },
+    { name: "Google AI for Developers: Gemma model releases (no new DiffusionGemma listed)", url: "https://ai.google.dev/gemma/docs/releases", dateAccessed: "2026-12-17" },
+    { name: "Hugging Face model card: google/diffusiongemma-26B-A4B-it", url: "https://huggingface.co/google/diffusiongemma-26B-A4B-it", dateAccessed: "2026-12-17" },
     { name: "Hugging Face API: google org model listing (no newer DiffusionGemma checkpoints)", url: "https://huggingface.co/api/models?author=google&sort=createdAt&direction=-1&limit=40", dateAccessed: "2026-11-11" },
-    { name: "Google blog: DiffusionGemma -- faster text generation (2026-06-10)", url: "https://blog.google/innovation-and-ai/technology/developers-tools/diffusion-gemma-faster-text-generation/", dateAccessed: "2026-11-11" },
+    { name: "Google blog: DiffusionGemma -- faster text generation (2026-06-10)", url: "https://blog.google/innovation-and-ai/technology/developers-tools/diffusion-gemma-faster-text-generation/", dateAccessed: "2026-12-17" },
     { name: "Google developers blog: DiffusionGemma developer guide", url: "https://developers.googleblog.com/en/diffusiongemma-the-developer-guide/", dateAccessed: "2026-06-10" },
     { name: "NVIDIA blog: RTX AI Garage -- local Gemma Diffusion", url: "https://blogs.nvidia.com/blog/rtx-ai-garage-local-gemma-diffusion/", dateAccessed: "2026-06-10" },
     { name: "MarkTechPost: DiffusionGemma analysis", url: "https://www.marktechpost.com/2026/06/10/google-ai-releases-diffusiongemma-a-26b-moe-open-model-using-text-diffusion-for-up-to-4x-faster-generation/", dateAccessed: "2026-06-10" },
@@ -77,6 +85,6 @@ export const diffusiongemma: ToolReview = {
       notes: "Speedup is strongest on dedicated-VRAM NVIDIA GPUs; Apple Silicon unified memory sees much smaller gains.",
     },
   ],
-  metaTitle: "DiffusionGemma Review (June 2026): Google's 4x-Faster Open Text-Diffusion Model",
-  metaDescription: "DiffusionGemma review. Google's experimental open text-diffusion model: 26B MoE, Apache 2.0, 1,000+ tok/s on H100, ~18GB VRAM. Still experimental, Nov 2026.",
+  metaTitle: "DiffusionGemma Review 2026: Google's Open Text-Diffusion Model",
+  metaDescription: "DiffusionGemma review. Google's experimental open text-diffusion model: 26B MoE, Apache 2.0, 1,000+ tok/s on H100, ~18GB VRAM. Still experimental, Dec 2026.",
 };

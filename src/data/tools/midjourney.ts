@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const midjourney: ToolReview = {
   slug: "midjourney",
   name: "Midjourney",
-  tagline: "**Midjourney released V9 on December 9 and made it the default model for everyone.** V9 follows prompts up to four times longer than V8.2, renders longer text and simple diagrams, and adds a Thinking mode and a new 4K upscaler. Midjourney is a paid AI image generator known for artistic quality, with plans from $10 to $120 a month. Niji 8, its anime model, launched on Nov 24.",
+  tagline: "**Midjourney released V9 on December 9 and made it the default model for everyone.** V9 follows longer prompts, renders longer text, and adds a Thinking mode and a 4K upscaler. A Dec 16 website update added shared folders and a live preview as you type. Plans run from $10 to $120 a month.",
   category: "ai-image-generators",
   url: "https://midjourney.com",
 
@@ -58,6 +58,11 @@ export const midjourney: ToolReview = {
     "No API access for developers on lower plans",
   ],
   knownIssues: [
+    {
+      description: "Website update: shared folders, a new prompt bar and one 4K upscale button (2026-12-16). Midjourney says everyone is now on the refreshed website that arrived with V9. A rough live preview appears as you type on V9 and V8.2, and you can turn it off in Settings. The prompt bar now has one row of buttons for Image, Attachments, Styles, Personalization and Settings. You can mix several styles with a weight slider for each. Folders can be shared with people as Collaborators, who can generate into the folder, or as Viewers. Sharing does not make images private: non-stealth images can still appear on Explore. On V8.1, V8.2 and V9, Upscale is now a single 4K button. Uploads can be up to 32MB. You can still pick 'Go back to previous UI' in your account menu. The post mentions no price change.",
+      source: "Midjourney updates: Website Changelog - 12/16/26 (midjourney.com/updates/website-changelog-12-16-26, 'December 16, 2026 4:57 PM'), read via Firecrawl -- fetched 2026-12-17",
+      date: "2026-12-16",
+    },
     {
       description: "V9 costs more GPU time for big images, and edits still run on the older model. Midjourney's docs list an HD image at 2 minutes of fast GPU time on V9, up from 1.3 minutes on V8.2, and a 4K upscale at 2.5 minutes. Fast time is what each plan rations, so heavy HD users will run out sooner. Editing a V9 image uses the V8.2 edit model, so the edited result is a V8.2 image. Midjourney says that edit model was improved with the V9 release and keeps faces and characters more consistent. V9 does not support Niji, Turbo mode or the quality parameter.",
       source: "Midjourney docs: Version page, feature compatibility chart (docs.midjourney.com/hc/en-us/articles/32199405667853-Version, read 2026-12-10)",
@@ -138,8 +143,10 @@ export const midjourney: ToolReview = {
   notFor: "Anyone who wants to try before paying, or developers who need API access on a budget.",
   verdict: "Midjourney is still the gold standard for AI image quality, and V9 (December 2026) closes its old gaps in long prompts and readable text. The output is consistently stunning. It works on the web as well as Discord, but the lack of a free tier means you cannot test it before committing. If image quality is your top priority, it is worth the price. If you want something simpler, look at DALL-E or Leonardo AI.",
 
-  lastReviewedDate: "2026-12-10",
+  lastReviewedDate: "2026-12-17",
   dataSources: [
+    { name: "Midjourney updates index (newest entry December 16, 2026; no other entry after December 9)", url: "https://www.midjourney.com/updates", dateAccessed: "2026-12-17" },
+    { name: "Midjourney updates: Website Changelog - 12/16/26 (live preview, new prompt bar, shared folders, single 4K upscale)", url: "https://www.midjourney.com/updates/website-changelog-12-16-26", dateAccessed: "2026-12-17" },
     { name: "Midjourney updates: Version 9 (2026-12-09) -- V9 default, Thinking mode, 4K upscaler, website refresh", url: "https://www.midjourney.com/updates/version-9", dateAccessed: "2026-12-10" },
     { name: "Midjourney docs: Version page (V9 default since 2026-12-09, feature and GPU-cost chart)", url: "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version", dateAccessed: "2026-12-10" },
     { name: "Midjourney updates: V9 Rating Party! (Round 0) (2026-12-04)", url: "https://www.midjourney.com/updates/v9-rating-party-round-0", dateAccessed: "2026-12-07" },

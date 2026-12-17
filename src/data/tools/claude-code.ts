@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const claudeCode: ToolReview = {
   slug: "claude-code",
   name: "Claude Code",
-  tagline: "**Nov 23: the new /ship command opens a GitHub pull request, then Claude reviews your change and works on failing checks so it is ready for you to merge.** Claude Code is Anthropic's coding agent: it reads your whole project, edits files and runs tests. The default models are Claude Opus 5.5 ($4 / $20 per 1M tokens) for Opus and Claude Fable 5.2 ($8 / $40) for Fable, and version 2.1.346 (Dec 11) fixed more than 50 bugs, including one where Claude ignored your next message after you pressed Esc.",
+  tagline: "**Dec 15: you can now talk to Claude Code out loud. Voice conversations are in beta on the web and desktop for Pro, Max, Ultra and Team plans.** **Dec 17: Claude Sonnet 4.6 leaves the Claude Code model list on Pro, Max and Ultra plans, so switch to Sonnet 5.5 with /model.** Claude Code is Anthropic's coding agent: it reads your whole project, edits files and runs tests. The default models are Claude Opus 5.5 ($4 / $20 per 1M tokens) for Opus and Claude Fable 5.2 ($8 / $40) for Fable.",
   category: "ai-code-assistants",
   url: "https://docs.anthropic.com/en/docs/claude-code",
 
@@ -56,6 +56,21 @@ export const claudeCode: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Claude Sonnet 4.6 leaves the Claude Code model list on Pro, Max and Ultra plans on December 17, 2026. Anthropic's help article, last updated December 8, gives that date and recommends Claude Sonnet 5.5 instead. Sessions you started on Sonnet 4.6 may not switch by themselves, so type `/model` and pick Sonnet 5.5. Team and Enterprise plans keep Sonnet 4.6 in Claude Code. Sonnet 4.6 already left the model selector in the Claude chat apps on December 8 for Free, Pro, Max and Ultra plans. The article was written before the date, so we could not confirm on December 17 that the removal had finished.",
+      source: "Claude Help Center: 'Claude Sonnet 4.6 is leaving the model selector and model list' (support.claude.com/en/articles/18537562, dateModified 2026-12-08) -- fetched 2026-12-17",
+      date: "2026-12-17",
+    },
+    {
+      description: "What changed in Claude Code 2.1.347 to 2.1.351 (December 14 to 16, 2026). **New:** `/eval-builder` tests `/code-review` on your past pull requests, in beta on paid plans (2.1.347). Claude Code can react to events from MCP servers, an opt-in beta on Pro, Max and Ultra (2.1.349). A built-in Claude Platform plugin searches the Claude API docs as you build (2.1.349). **Safety:** on macOS, Linux and WSL it now refuses to `rm` your home folder or the whole disk (2.1.347). **Changed:** up to 64 subagents can run at once, up from 20 (2.1.349). `MEMORY.md` is no longer treated as strict instructions, so put firm rules in `CLAUDE.md` (2.1.348). **Breaking:** when `CLAUDE_CONFIG_DIR` is set, instructions in `~/.claude` stop loading. Bash allow rules such as `Bash(rm *)` no longer cover commands run through `xargs` (2.1.347). Versions 2.1.350 and 2.1.351 list only bug fixes.",
+      source: "Claude Code CHANGELOG.md (sections 2.1.347 to 2.1.351, raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md); npm publish times (2.1.347 2026-12-14T17:01Z, 2.1.348 2026-12-15T17:10Z, 2.1.349 2026-12-16T15:17Z, 2.1.350 2026-12-16T19:16Z, 2.1.351 2026-12-16T22:48Z); Claude changelog 'MCP events are now in beta in Claude Code' (Dec 15, 2026) -- fetched 2026-12-17",
+      date: "2026-12-16",
+    },
+    {
+      description: "New Claude Code features from December 10 to 15, 2026. **Voice:** you can hold a spoken conversation with Claude Code on the web and desktop. Select 'Talk to Claude' in a session. It works in cloud and local sessions and is in beta on Pro, Max, Ultra and Team plans. **Computer use:** on Team and Enterprise plans, Claude Code can click and type in desktop apps you approve. This beta is off by default and is rolling out gradually, and an owner must turn it on. It works in the Code tab of Claude Desktop on Mac and Windows, or in the terminal on Mac. **SSH sessions** in Claude Desktop's Code tab left beta, so you can run Claude Code on a remote Linux, macOS or Windows machine on any paid plan. **/buddy** is back for Pro, Max and Ultra accounts through January 3.",
+      source: "Claude changelog: 'Voice conversations in Claude Code', 'SSH sessions in Claude Desktop are now generally available' and '/buddy is back' (Dec 15, 2026); 'Computer use in Claude Code is now in beta on Team and Enterprise' (RSS pubDate Dec 10, 2026) -- claude.com/changelog, fetched 2026-12-17",
+      date: "2026-12-15",
+    },
+    {
       description: "What changed in Claude Code 2.1.345 and 2.1.346 (December 10 and 11, 2026). **Workflows:** press `p` in `/workflows` to resume one that failed or that you stopped, without rerunning the finished agents (2.1.345). **Speed:** the prompt can appear up to 2 seconds sooner. **Safeguards:** messages flagged as cryptanalysis now switch models by themselves, from Fable 5.2 to Fable 5.1 and from Opus 5.5 to Opus 5. **Installing:** `npm install` on Node.js 18 and 20 gave people a version from June, and that is fixed. **Fixes in 2.1.346:** Claude often ignored your next message after you pressed Esc on `/compact`. Deleting a background session could delete another session's worktree along with unsaved changes. Grep missed some matches in files with Windows line endings. **Admins:** only admins can now decide which commands skip the sandbox, if you turn that setting on. Separately, since December 13 the VS Code extension lets you ask Claude about recent commands and output in your VS Code terminal.",
       source: "Claude Code CHANGELOG.md (sections 2.1.345 and 2.1.346, raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md); npm publish times (2.1.345 2026-12-10T19:01Z, 2.1.346 2026-12-11T18:45Z); Claude changelog 'Ask about your VS Code terminal' (Dec 13, 2026) -- fetched 2026-12-14",
       date: "2026-12-11",
@@ -66,7 +81,7 @@ export const claudeCode: ToolReview = {
       date: "2026-12-09",
     },
     {
-      description: "What changed in Claude Code 2.1.339 and 2.1.340 (December 7 and 8, 2026). **Admins:** a new `lockedEffortLevel` managed setting locks the effort level for the whole organization (2.1.340). Organizations on Vertex AI that are managed in the Enterprise Admin Console can now sign in with Google in `/login`. The gateway can refuse requests from people whose Claude Code has not loaded the company settings. It also warns about four settings that Claude Desktop stops accepting on December 17, 2026. **Models:** Haiku 5.5 is now in `/model` on Bedrock, Vertex and Foundry (2.1.339). **Auto mode:** Claude Code now warns that auto mode's built-in safety check is ending, for sessions that do not get the server-side check that replaces it (2.1.339). **Code Mode:** Remote Control, `/background` and `/fork` now work there (2.1.339). Both releases also fixed many bugs, including messages sometimes being sent and billed twice after a pause.",
+      description: "What changed in Claude Code 2.1.339 and 2.1.340 (December 7 and 8, 2026). **Admins:** a new `lockedEffortLevel` managed setting locks the effort level for the whole organization (2.1.340). Organizations on Vertex AI that are managed in the Enterprise Admin Console can now sign in with Google in `/login`. The gateway can refuse requests from people whose Claude Code has not loaded the company settings. It also warns about four settings that Claude Desktop stops accepting on December 17, 2026. That cut-off was due on December 17 and is not confirmed on a vendor page as of that date. **Models:** Haiku 5.5 is now in `/model` on Bedrock, Vertex and Foundry (2.1.339). **Auto mode:** Claude Code now warns that auto mode's built-in safety check is ending, for sessions that do not get the server-side check that replaces it (2.1.339). **Code Mode:** Remote Control, `/background` and `/fork` now work there (2.1.339). Both releases also fixed many bugs, including messages sometimes being sent and billed twice after a pause.",
       source: "Claude Code CHANGELOG.md (sections 2.1.339 and 2.1.340, raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md); npm publish times (2.1.339 2026-12-07T19:41Z, 2.1.340 2026-12-08T20:08Z) -- fetched 2026-12-09",
       date: "2026-12-08",
     },
@@ -230,8 +245,15 @@ export const claudeCode: ToolReview = {
   notFor: "Beginners who want a visual coding assistant, or anyone who needs predictable monthly costs. If you're looking for autocomplete-style help, Copilot or Cursor are better fits.",
   verdict: "Claude Code is the most capable agentic coding tool available right now. The ability to read entire codebases, execute code, run tests, and iterate on results puts it in a different category than autocomplete-style assistants. The output quality on complex tasks is outstanding. But it's firmly a power-user tool -- the terminal-first design, unpredictable costs, and learning curve mean it's not for everyone. If you're a developer who thinks in terms of terminal workflows and you're working on non-trivial projects, Claude Code is worth every penny. Just keep an eye on your API bill.",
 
-  lastReviewedDate: "2026-12-14",
+  lastReviewedDate: "2026-12-17",
   dataSources: [
+    { name: "Claude Code CHANGELOG.md (sections 2.1.347 to 2.1.351)", url: "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md", dateAccessed: "2026-12-17" },
+    { name: "Claude Help Center: Claude Sonnet 4.6 is leaving the model selector and model list (modified 2026-12-08)", url: "https://support.claude.com/en/articles/18537562-claude-sonnet-4-6-is-leaving-the-model-selector-and-model-list", dateAccessed: "2026-12-17" },
+    { name: "Claude changelog: Voice conversations in Claude Code (2026-12-15)", url: "https://claude.com/changelog/voice-conversations-in-claude-code", dateAccessed: "2026-12-17" },
+    { name: "Claude changelog: Computer use in Claude Code is now in beta on Team and Enterprise (2026-12-10)", url: "https://claude.com/changelog/computer-use-in-claude-code-team-enterprise", dateAccessed: "2026-12-17" },
+    { name: "Claude changelog: SSH sessions in Claude Desktop are now generally available (2026-12-15)", url: "https://claude.com/changelog/ssh-sessions-in-claude-desktop-are-generally-available", dateAccessed: "2026-12-17" },
+    { name: "Claude changelog: /buddy is back (2026-12-15)", url: "https://claude.com/changelog/buddy-is-now-available-in-claude-code", dateAccessed: "2026-12-17" },
+    { name: "Claude changelog: MCP events are now in beta in Claude Code (2026-12-15)", url: "https://claude.com/changelog/mcp-event-subscriptions-in-claude-code", dateAccessed: "2026-12-17" },
     { name: "Claude Code CHANGELOG.md (sections 2.1.345 and 2.1.346)", url: "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md", dateAccessed: "2026-12-14" },
     { name: "Claude changelog: Ask about your VS Code terminal (December 13, 2026)", url: "https://claude.com/changelog", dateAccessed: "2026-12-14" },
     { name: "Claude changelog: New Look is now available in Claude Code for VS Code (2026-12-07)", url: "https://claude.com/changelog/vs-code-new-look", dateAccessed: "2026-12-10" },
@@ -290,6 +312,6 @@ export const claudeCode: ToolReview = {
   affiliateUrl: "https://docs.anthropic.com/en/docs/claude-code",
   status: "active",
   poweredBy: "Claude Sonnet 5.5 (default Sonnet since 2.1.284, 2026-09-28) / Claude Opus 5.5 (default Opus since 2.1.280, 2026-09-22; fast mode up to 2.5x) / Claude Fable 5.2 (top model and default Fable since 2.1.321, 2026-11-09; Medium effort by default, fast mode up to 2.5x; Fable 5.1 still selectable)",
-  metaTitle: "Claude Code Review 2026: /ship, Opus 5.5 and Fable 5.2",
-  metaDescription: "Claude Code review. Anthropic's coding agent adds /ship for pull requests. Plans from $20 a month. Opus 5.5 $4/$20, Sonnet 5.5 $2/$10, Fable 5.2 $8/$40.",
+  metaTitle: "Claude Code Review 2026: Voice, Opus 5.5 and Fable 5.2",
+  metaDescription: "Claude Code review. Anthropic's coding agent adds voice conversations in beta. Plans from $20 a month. Opus 5.5 $4/$20, Sonnet 5.5 $2/$10, Fable 5.2 $8/$40.",
 };

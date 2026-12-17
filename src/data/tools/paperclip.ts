@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const paperclip: ToolReview = {
   slug: "paperclip",
   name: "Paperclip",
-  tagline: "**Nov 2026: v2026.1023.0 (2026-10-23) added private tasks and projects, bring-your-own model gateways and an exact cost ledger, and Paperclip Cloud is now on a waitlist.** Open-source orchestration layer that turns your AI agents into a company -- org charts, budgets, governance, and heartbeats for the whole team",
+  tagline: "**Dec 2026: the Paperclip Runner is now the default for new agents (v2026.1106.0), and v2026.1207.0 added a headless pc command with channels and task queues.** Open-source orchestration layer that turns your AI agents into a company -- org charts, budgets, governance, and heartbeats for the whole team. Hosted Paperclip Cloud is still on a waitlist",
   category: "ai-agent-orchestration",
   url: "https://paperclip.ing/",
 
@@ -34,7 +34,7 @@ export const paperclip: ToolReview = {
       price: "Varies",
       period: "usage",
       features: [
-        "You bring your own agents (OpenClaw, Claude Code, Codex, Cursor, Gemini CLI, OpenCode, Pi, Hermes, Grok Build, Kimi Code, HTTP webhooks)",
+        "You bring your own agents (OpenClaw, Claude Code, Codex, Cursor, Gemini CLI, OpenCode, Pi, Hermes, Grok Build, Kimi Code, GitHub Copilot, Google Antigravity, HTTP webhooks)",
         "Each agent has a per-month budget enforced by Paperclip",
         "Typical autonomous-biz setup: $100-$500/month across 5-10 agents",
       ],
@@ -44,7 +44,7 @@ export const paperclip: ToolReview = {
       price: "Waitlist",
       features: [
         "Hosted version not generally available -- the README says 'Sign up for the Paperclip Cloud waitlist'",
-        "No public price (paperclip.ing has no pricing page as of 2026-11-05)",
+        "No public price (paperclip.ing has no pricing page as of 2026-12-17)",
         "The self-hosted MIT install remains the shipping product",
       ],
     },
@@ -63,6 +63,16 @@ export const paperclip: ToolReview = {
     "Hosted Paperclip Cloud is still waitlist-only with no published price, so today you run and patch the Node.js server yourself -- company import/export lets you reuse org setups across instances, but the roadmap still lists broader company-template distribution as 'eventually'",
   ],
   knownIssues: [
+    {
+      description: "Five releases shipped since our last review, v2026.1106.0 to v2026.1214.0. The Paperclip Runner is now the default for new agents: 'new Claude, Codex, OpenCode, and Pi agents start on the native Runner on qualified macOS and Linux hosts' (2026-11-06). GitHub Copilot joined as a native harness in the same release. v2026.1117.0 made the Coordinator layout and Agent Chat standard. v2026.1202.0 lets a cut-off run continue 'in a fresh run from its last saved work'. v2026.1207.0 added a headless pc command and an SDK with channels and claimable task queues, and made Google Antigravity a regular harness. v2026.1214.0 (2026-12-14) is a speed and quality release. Hosted Paperclip Cloud is still waitlist-only with no price. The repo shows 122,563 GitHub stars as of 2026-12-17.",
+      source: "Paperclip changelog v2026.1106.0 to v2026.1214.0 (paperclip.ing/changelog/), paperclip.ing homepage, GitHub README + API (vendor-primary)",
+      date: "2026-12-14",
+    },
+    {
+      description: "Upgrade notes for self-hosters: four of the five releases since our last review are marked Breaking. In v2026.1106.0, 'The Pipelines experiment is removed.' In v2026.1117.0 the built-in Google Workspace connector is off by default while Paperclip's Google app verification is pending, and every subtask gets its own execution workspace. In v2026.1202.0, 'Assistant connections (MCP) are always on.' Paperclip adds: 'There is no instance-wide switch to turn the endpoint off'. If you had kept it off on purpose, restrict /mcp/paperclip at your reverse proxy. Run logs and skill packages also moved out of PostgreSQL into your configured storage. Read each release's breaking-change list before you upgrade.",
+      source: "Paperclip changelog: v2026.1106.0, v2026.1117.0, v2026.1202.0, v2026.1207.0 (paperclip.ing/changelog/), vendor-primary",
+      date: "2026-12-02",
+    },
     {
       description: "CORRECTION (2026-11-05): from April this page said the 'Ecosystem is three weeks old' with the 'Cliphub template marketplace' still coming soon, and the verdict cited '53k stars in three weeks'. Vendor now: portable company templates ship in the open-source app ('Export/import orgs, agents, and skills with secret scrubbing and collision handling'), the roadmap describes import/export as the foundation 'eventually for broader company-template distribution', and the repo shows 111,350 stars (GitHub API, 2026-11-05). No current Paperclip page we checked mentions Cliphub, so this page no longer describes it.",
       source: "Paperclip GitHub README + ROADMAP.md + GitHub API (github.com/paperclipai/paperclip), vendor-primary",
@@ -96,22 +106,28 @@ export const paperclip: ToolReview = {
   ],
   bestFor: "Operators running multiple agents who need real coordination -- an indie hacker running a content shop, a small team testing autonomous-biz concepts, or anyone whose 'I'll just open another Claude Code tab' workflow has hit the wall. The org-chart framing is a huge upgrade if you have 5+ agents already.",
   notFor: "Anyone who only needs one agent. Also not the right pick if you want a drag-and-drop workflow builder -- Paperclip is opinionated about the 'company' model and will feel rigid if you wanted something like Zapier for AI.",
-  verdict: "Paperclip is the most interesting open-source launch of Q1 2026, full stop. Passing 111k GitHub stars by November 2026 isn't an accident -- it's solving a problem the category has ignored, which is what happens when you have fifteen agents, ten tabs, and no audit trail. The design choices are correct: BYO agent, hard budgets, immutable tickets, governance gates. If you have one agent, skip this and come back later. If you have three, install it this weekend. If you have ten, you already needed this six months ago.",
+  verdict: "Paperclip is the most interesting open-source launch of Q1 2026, full stop. Passing 122k GitHub stars by December 2026 isn't an accident -- it's solving a problem the category has ignored, which is what happens when you have fifteen agents, ten tabs, and no audit trail. The design choices are correct: BYO agent, hard budgets, immutable tickets, governance gates. If you have one agent, skip this and come back later. If you have three, install it this weekend. If you have ten, you already needed this six months ago.",
 
-  lastReviewedDate: "2026-11-05",
+  lastReviewedDate: "2026-12-17",
   dataSources: [
+    { name: "Paperclip changelog: v2026.1214.0 (2026-12-14)", url: "https://paperclip.ing/changelog/v2026.1214.0/", dateAccessed: "2026-12-17" },
+    { name: "Paperclip changelog: v2026.1207.0 (2026-12-07)", url: "https://paperclip.ing/changelog/v2026.1207.0/", dateAccessed: "2026-12-17" },
+    { name: "Paperclip changelog: v2026.1202.0 (2026-12-02)", url: "https://paperclip.ing/changelog/v2026.1202.0/", dateAccessed: "2026-12-17" },
+    { name: "Paperclip changelog: v2026.1117.0 (2026-11-17)", url: "https://paperclip.ing/changelog/v2026.1117.0/", dateAccessed: "2026-12-17" },
+    { name: "Paperclip changelog: v2026.1106.0 (2026-11-06)", url: "https://paperclip.ing/changelog/v2026.1106.0/", dateAccessed: "2026-12-17" },
+    { name: "GitHub paperclipai/paperclip README (raw; runtimes list, Cloud waitlist link)", url: "https://raw.githubusercontent.com/paperclipai/paperclip/master/README.md", dateAccessed: "2026-12-17" },
     { name: "Paperclip changelog: v2026.1023.0 (2026-10-23)", url: "https://paperclip.ing/changelog/v2026.1023.0/", dateAccessed: "2026-11-05" },
-    { name: "Paperclip changelog index", url: "https://paperclip.ing/changelog/", dateAccessed: "2026-11-05" },
-    { name: "Paperclip ROADMAP.md", url: "https://raw.githubusercontent.com/paperclipai/paperclip/master/ROADMAP.md", dateAccessed: "2026-11-05" },
-    { name: "GitHub API: paperclipai/paperclip (stars)", url: "https://api.github.com/repos/paperclipai/paperclip", dateAccessed: "2026-11-05" },
+    { name: "Paperclip changelog index", url: "https://paperclip.ing/changelog/", dateAccessed: "2026-12-17" },
+    { name: "Paperclip ROADMAP.md", url: "https://raw.githubusercontent.com/paperclipai/paperclip/master/ROADMAP.md", dateAccessed: "2026-12-17" },
+    { name: "GitHub API: paperclipai/paperclip (stars)", url: "https://api.github.com/repos/paperclipai/paperclip", dateAccessed: "2026-12-17" },
     { name: "Paperclip v2026.513.0 release (2026-05-13)", url: "https://github.com/paperclipai/paperclip/releases", dateAccessed: "2026-05-13" },
-    { name: "Paperclip official site", url: "https://paperclip.ing/", dateAccessed: "2026-11-05" },
+    { name: "Paperclip official site", url: "https://paperclip.ing/", dateAccessed: "2026-12-17" },
     { name: "GitHub paperclipai/paperclip (README)", url: "https://github.com/paperclipai/paperclip", dateAccessed: "2026-11-05" },
     { name: "Towards AI: open-source OS for multi-agent companies", url: "https://pub.towardsai.net/paperclip-the-open-source-operating-system-for-zero-human-companies-2c16f3f22182", dateAccessed: "2026-04-13" },
     { name: "Paperclip documentation", url: "https://docs.paperclip.ing/", dateAccessed: "2026-04-13" },
   ],
   affiliateUrl: "https://paperclip.ing/",
   status: "active",
-  metaTitle: "Paperclip Review 2026: Open-Source AI Agent Orchestrator, Tested",
-  metaDescription: "Paperclip review. Open-source orchestration for teams of AI agents -- org charts, budgets, governance, ticketing, private work, BYO model gateway. BYO OpenClaw, Claude Code, Codex. Hosted Cloud on a waitlist. Updated November 2026.",
+  metaTitle: "Paperclip Review 2026: Open-Source AI Agent Orchestrator",
+  metaDescription: "Paperclip review: open-source orchestration for teams of AI agents. Org charts, budgets, governance, native Runner. Hosted Cloud on a waitlist. Dec 2026.",
 };

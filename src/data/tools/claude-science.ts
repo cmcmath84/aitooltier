@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const claudeScience: ToolReview = {
   slug: "claude-science",
   name: "Claude Science (Anthropic)",
-  tagline: "**The separate Claude Science desktop app is going away: access ends December 16, 2026 on Pro, Max, Ultra and Team plans, and January 8, 2027 on Enterprise.** Claude Science now runs inside Claude as a beta plugin, reaching Pro, Max and Ultra first, and its code can run in Anthropic's cloud, on your own computer or on a server you connect. It helps scientists run analyses, search research databases and keep a record of how each result was made.",
+  tagline: "**The separate Claude Science desktop app has ended: access stopped on December 16, 2026 on Pro, Max, Ultra and Team plans, and Enterprise keeps it until January 8, 2027.** Claude Science helps scientists run analyses, search research databases and keep the code behind each figure, and it now runs inside Claude as a beta on paid plans at no extra cost. Your old app work is not deleted, and you can still add it at claude.ai/move-claude-science.",
   category: "ai-data-analytics",
   url: "https://claude.com/product/claude-science",
 
@@ -26,7 +26,7 @@ export const claudeScience: ToolReview = {
         "Now comes as plugins inside Claude; the desktop app can no longer be downloaded",
         "Can query 60+ scientific databases",
         "Keeps the code and environment behind each result",
-        "Team and Enterprise: an owner must turn it on first",
+        "Team and Enterprise: an owner must turn it on first, and members can then share work with colleagues",
       ],
     },
     {
@@ -68,6 +68,16 @@ export const claudeScience: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Access to the Claude Science desktop app ended on December 16, 2026 for Pro, Max, Ultra and Team plans. Enterprise plans keep it until January 8, 2027. Your saved work is not deleted. It stays on the computer or server where you used the app, and you do not need the app to move it. Quit the app, open claude.ai/move-claude-science on that computer, and choose the projects to add. Do not erase that computer or delete the `.claude-science` folder first, because it may hold the only copy. On Team and Enterprise an admin may need to allow this. Organizations with HIPAA compliance turned on cannot add work after March 31, 2027.",
+      source: "Claude docs: Claude Science desktop app changelog (claude.com/docs/claude-science/changelog, notice 'Access to the standalone app ended on December 16, 2026') and Claude Science migration FAQ (claude.com/docs/claude-science/migration-faq) -- fetched 2026-12-17",
+      date: "2026-12-16",
+    },
+    {
+      description: "Anthropic described what Claude Science gains inside Claude (December 15, 2026). On Team and Enterprise plans you can now share your work, so colleagues can pick up where you left off. There is nothing to install. Once you are set up, you can check on long jobs from another computer or the Claude phone app. It stays in beta on paid plans with no change to pricing. Pro, Max and Ultra users turn it on at claude.ai/science. On Team and Enterprise an owner turns it on first. One of Anthropic's examples is a chemistry quality check, where Claude measured purity at 96.4% against the lab's own 96.33%.",
+      source: "Claude blog: 'Making Claude Science easier to use and share' (claude.com/resources/articles/claude-science-easier-to-use-and-share, JSON-LD datePublished 2026-12-15) -- fetched 2026-12-17",
+      date: "2026-12-15",
+    },
+    {
       description: "Claude Science now works inside Claude and can use your own machines (2026-12-03). On Dec 3, Anthropic edited its launch post to say Claude Science is now available in Claude. Its code runs in Anthropic's cloud by default. You can also let it run code on your own computer, which needs an Apple silicon Mac or a Windows PC with an Intel or AMD chip. That code runs in a separate virtual machine with up to 4 processor cores and 8 GB of memory. For bigger jobs, connect a Linux server, lab machine or cluster by running one command on it. You must connect it again in each new chat. On Team and Enterprise, an owner turns these options on, and remote machines are not open to every Enterprise organization yet.",
       source: "Anthropic (anthropic.com/news/claude-science-ai-workbench, changelog note 'Edit December 3, 2026'); Claude docs (claude.com/docs/claude-science-in-claude/your-own-compute.md and whats-different-in-claude.md) -- fetched 2026-12-07",
       date: "2026-12-03",
@@ -105,10 +115,13 @@ export const claudeScience: ToolReview = {
   ],
   bestFor: "Biology, chemistry and clinical research teams on a paid Claude plan, plus academic and nonprofit labs that qualify for the $0 Team seats for scientists.",
   notFor: "Anyone who needs clinical or diagnostic software, labs that depend on Modal (no plugin in Claude yet), or people without a paid Claude plan.",
-  verdict: "Claude Science is a good research helper with a strong record-keeping habit: each figure and table keeps the code that made it. It costs nothing extra on paid Claude plans, and verified academic labs can get standard Team seats for $0. The big change is where it lives. The desktop app ends on December 16, 2026 for most plans and January 8, 2027 for Enterprise, and the work moves into Claude. If you use the app, move your projects soon and check what does not carry over, such as SSH settings and Modal connections. It is still a beta, so an expert must check its results before they are used in research.",
+  verdict: "Claude Science is a good research helper with a strong record-keeping habit: each figure and table keeps the code that made it. It costs nothing extra on paid Claude plans, and verified academic labs can get standard Team seats for $0. The big change is where it lives. The desktop app ended on December 16, 2026 for most plans and ends on January 8, 2027 for Enterprise, and the work now happens in Claude. If you used the app, add your projects at claude.ai/move-claude-science and check what does not carry over, such as SSH settings and Modal connections. It is still a beta, so an expert must check its results before they are used in research.",
 
-  lastReviewedDate: "2026-12-07",
+  lastReviewedDate: "2026-12-17",
   dataSources: [
+    { name: "Claude: Making Claude Science easier to use and share (2026-12-15)", url: "https://claude.com/resources/articles/claude-science-easier-to-use-and-share", dateAccessed: "2026-12-17" },
+    { name: "Claude docs: Claude Science desktop app changelog -- notice that access ended on December 16, 2026", url: "https://claude.com/docs/claude-science/changelog", dateAccessed: "2026-12-17" },
+    { name: "Claude docs: Claude Science migration FAQ -- app access ended 2026-12-16, Enterprise 2027-01-08, HIPAA cut-off 2027-03-31", url: "https://claude.com/docs/claude-science/migration-faq.md", dateAccessed: "2026-12-17" },
     { name: "Claude docs: Your own compute in Claude Science in Claude", url: "https://claude.com/docs/claude-science-in-claude/your-own-compute", dateAccessed: "2026-12-07" },
     { name: "Claude changelog: Access to Claude Science is moving into Claude (Dec 2, 2026)", url: "https://claude.com/changelog/claude-science-moving-into-claude", dateAccessed: "2026-12-07" },
     { name: "Anthropic: Claude Science, an AI workbench for scientists (edited 2026-12-03: now available in Claude)", url: "https://www.anthropic.com/news/claude-science-ai-workbench", dateAccessed: "2026-12-07" },
@@ -131,6 +144,6 @@ export const claudeScience: ToolReview = {
   ],
   affiliateUrl: "https://claude.ai",
   status: "active",
-  metaTitle: "Claude Science Review 2026: Desktop App Ends Dec 16",
-  metaDescription: "Claude Science review. Anthropic's research tool is moving into Claude. The desktop app ends Dec 16, 2026 (Jan 8, 2027 on Enterprise). How to move your work.",
+  metaTitle: "Claude Science Review 2026: Desktop App Ended Dec 16",
+  metaDescription: "Claude Science review. Anthropic's research tool now runs inside Claude. The desktop app ended Dec 16, 2026 (Jan 8, 2027 on Enterprise). How to move your work.",
 };

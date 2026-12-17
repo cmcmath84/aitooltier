@@ -67,6 +67,11 @@ export const elevenmusic: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Song dubbing arrives in ElevenMusic (2026-12-15, vendor-primary). ElevenLabs launched Eleven Dubbing v2.5 and says it is the first dubbing model that can sing. It translates the vocals of a song into another language and keeps the rhythm and pitch, while the instruments stay unchanged. It covers more than 90 languages. ElevenLabs says it is available in ElevenCreative, ElevenAPI and ElevenMusic. The post does not say which ElevenMusic plan includes it or what it costs there. On the API it is $2.20 a minute. ElevenMusic plan prices were unchanged on 2026-12-17: Free with 25 songs a day, and Pro at $9.99 a month.",
+      source: "ElevenLabs blog (elevenlabs.io/blog/eleven-dubbing-v2-5, JSON-LD datePublished 2026-12-15); elevenlabs.io/pricing/api; elevenmusic.io/pricing -- fetched 2026-12-17",
+      date: "2026-12-15",
+    },
+    {
       description: "Free ElevenMusic for people with permanent voice loss (2026-11-12, vendor-primary). ElevenLabs says: 'People with permanent voice loss can now access ElevenMusic for free to write and release music in their own voices.' Songwriters of North America (SONA) checks who is eligible and hands out access to its members and other songwriters. More partner groups are due in the coming months. You apply through the ElevenLabs Impact Program. Nothing else changed this month: the pricing page still shows Free at 25 songs a day and Pro at $9.99 a month.",
       source: "ElevenLabs blog (elevenlabs.io/blog/impact-nyc-summit, JSON-LD datePublished 2026-11-12); elevenmusic.io/pricing -- fetched 2026-12-03",
       date: "2026-11-12",
@@ -144,8 +149,10 @@ export const elevenmusic: ToolReview = {
   verdict:
     "ElevenMusic has become a much better deal since June. The free tier went from 7 songs a day for personal use to 25 songs a day with commercial use (with a 'Made with ElevenMusic' credit), and $9.99/mo Pro now covers 1,000 songs a month, streaming release and royalties. Music v2.5 is the default, Composer and Vocals make it a real editing tool rather than a one-shot generator, and the Universal Music Group deal strengthens the licensed-music pitch that is its main moat. Android is still missing, and businesses doing commercial content production are steered to ElevenCreative instead -- but for individual creators it is now one of the strongest-value AI music apps.",
 
-  lastReviewedDate: "2026-12-03",
+  lastReviewedDate: "2026-12-17",
   dataSources: [
+    { name: "ElevenLabs: The world's first dubbing model that can sing -- Eleven Dubbing v2.5, available in ElevenMusic (2026-12-15)", url: "https://elevenlabs.io/blog/eleven-dubbing-v2-5", dateAccessed: "2026-12-17" },
+    { name: "ElevenMusic pricing: Free 25 songs a day, Pro $9.99 a month or $7.99 billed yearly (unchanged)", url: "https://elevenmusic.io/pricing", dateAccessed: "2026-12-17" },
     { name: "ElevenLabs: free voice restoration and free ElevenMusic for artists with voice loss (2026-11-12)", url: "https://elevenlabs.io/blog/impact-nyc-summit", dateAccessed: "2026-12-03" },
     { name: "ElevenLabs: ElevenMusic vs. music in ElevenCreative (2026-11-23)", url: "https://elevenlabs.io/blog/elevenmusic-vs-elevencreative", dateAccessed: "2026-12-03" },
     { name: "ElevenMusic pricing (unchanged)", url: "https://elevenmusic.io/pricing", dateAccessed: "2026-12-03" },

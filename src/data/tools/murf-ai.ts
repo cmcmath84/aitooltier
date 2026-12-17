@@ -67,6 +67,11 @@ export const murfAi: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "API updates: word timestamps in every language and formatted transcripts by default (2026-12-13 and 2026-12-16). These changes matter to developers, not Studio users. Since Dec 13, Murf's speech to text writes numbers in written form by default, so a spoken amount comes back as digits with a currency sign. Apps that expect the spoken words must set text_formatting=false. Keyterms now fix words that sound like a requested term, and streaming accepts keyterms. A new background voice model cut the word error rate on Hindi calls with bystanders from 31.6% to 25.7%, by Murf's count. On Dec 16, Falcon word timestamps began working in every locale, including Japanese, Chinese, Korean and Arabic, where timings are approximate. They also map back to the text you sent through a new original_words field. No price changed in these entries.",
+      source: "Murf API changelog (murf.ai/api/docs/changelog, entries dated 'December 16, 2026' and 'December 13, 2026') -- fetched 2026-12-17",
+      date: "2026-12-16",
+    },
+    {
       description: "Murf On-Prem is generally available (2026-12-07). Murf's API changelog says companies can now run Falcon text to speech and Finch speech to text on their own GPUs, so text and audio stay inside their network. There are three modes. Online stays connected to Murf, Auto keeps serving if that link drops, and Offline runs fully air-gapped. Access is by request in the API dashboard, and Murf must approve it. The Gen 3 voice model is hosted only, so it is not part of On-Prem. Earlier, on Nov 14 and Nov 19, Murf listed Falcon 2.1 and Finch on AWS Marketplace, where they run inside a customer's own AWS account and AWS bills the usage.",
       source: "Murf API changelog (murf.ai/api/docs/changelog, entries dated 'Dec 7, 2026', 'Nov 19, 2026' and 'Nov 14, 2026') and Murf On-Prem docs (murf.ai/api/docs/on-premise/overview) -- fetched 2026-12-07",
       date: "2026-12-07",
@@ -96,8 +101,9 @@ export const murfAi: ToolReview = {
   notFor: "Anyone who needs truly emotional or nuanced delivery -- AI voice still can't match a skilled human narrator.",
   verdict: "Murf AI delivers solid text-to-speech that's good enough for explainer videos, e-learning, and podcasts. The voices are natural-sounding and the editor is easy to use. But the pricing feels aggressive for the generation limits you get, and the free tier is too restricted to properly evaluate the product. If you're producing a lot of audio content, the per-hour cost adds up quickly compared to alternatives like ElevenLabs. Murf is also becoming a voice-agent platform. Its API now covers fast speech (Falcon 2.1), transcription (Finch) and on-premises hosting, which matters more to developers than to Studio users.",
 
-  lastReviewedDate: "2026-12-07",
+  lastReviewedDate: "2026-12-17",
   dataSources: [
+    { name: "Murf API changelog (December 13 and December 16, 2026 entries: text formatting default, keyterms, word timestamps in all locales)", url: "https://murf.ai/api/docs/changelog", dateAccessed: "2026-12-17" },
     { name: "Murf AI: Pricing -- API tab (Falcon 2.1, Gen3, Finch) and Studio tab (Creator $19, Business $66 billed annually)", url: "https://murf.ai/pricing", dateAccessed: "2026-12-07" },
     { name: "Murf API changelog (Falcon 2.1 Oct 19, Speech to Text GA Nov 23, On-Prem GA Dec 7, 2026)", url: "https://murf.ai/api/docs/changelog", dateAccessed: "2026-12-07" },
     { name: "Murf API docs: Murf On-Prem", url: "https://murf.ai/api/docs/on-premise/overview", dateAccessed: "2026-12-07" },

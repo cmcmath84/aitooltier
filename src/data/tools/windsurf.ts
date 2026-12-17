@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const windsurf: ToolReview = {
   slug: "windsurf",
   name: "Devin Desktop (formerly Windsurf)",
-  tagline: "Devin Desktop is the VS Code-based editor that was called Windsurf until June 2, 2026. **OpenAI's GPT-6.3 Astra arrived in the model list on 2026-12-11, and Cognition's own SWE-2.1 model stays free here on Pro, Max and Teams with no end date.** Teams is a flat $80 a month for up to 100 people, with no extra charge for editor seats.",
+  tagline: "Devin Desktop is the VS Code-based editor that was called Windsurf until June 2, 2026. **Version 3.17.19, released on December 14, 2026, added Devin Outcomes, so you can give a Bot a goal and a dollar budget from inside the editor.** Cognition's own SWE-2.1 model stays free here on Pro, Max and Teams with no end date. Teams is a flat $80 a month for up to 100 people, with no extra charge for editor seats.",
   category: "ai-code-assistants",
   url: "https://devin.ai/desktop",
 
@@ -79,7 +79,12 @@ export const windsurf: ToolReview = {
   ],
   knownIssues: [
     {
-      description: "The old Teams quota seats were due to retire around December 12, 2026. Cognition set that deadline in its November 12 post. We found no later post, changelog entry or release note that confirms it happened. Devin's plan docs now say Teams has no per-member allowance, and everyone draws from shared credits. If your team still had quota seats, check your plan and credit balance before you rely on them. As of December 14, the newest Devin Desktop version is still 3.17.16, released on December 9, and the plan prices have not changed.",
+      description: "Version 3.17.19 (2026-12-14) adds Devin Outcomes to Devin Desktop. The Bots page has a new Outcomes tab. You can create an Outcome in one step, set a dollar budget, and approve a budget from its chat card. An Outcome is a measurable goal that a Devin Bot owns, which Cognition announced the same day. Archived Bots now open in a read-only view so you can read old messages. Version 3.17.20 followed the same day with no notes, and 3.17.21 on December 15 fixed the organization picker under the Home composer. No price or plan changed. Separately, Cognition said on December 16 that it is acquiring the security firm Zellic.",
+      source: "Devin Desktop changelog (docs.devin.ai/desktop/changelog, entries v3.17.19 and v3.17.20 'December 14, 2026' and v3.17.21 'December 15, 2026'); Devin blog 'Outcomes and Budgets' (2026-12-14); Cognition blog 'Cognition is acquiring Zellic and V12' (2026-12-16) -- fetched 2026-12-17",
+      date: "2026-12-14",
+    },
+    {
+      description: "The old Teams quota seats were due to retire around December 12, 2026. Cognition set that deadline in its November 12 post. We found no later post, changelog entry or release note that confirms it happened, and that was still true on December 17. Devin's plan docs now say Teams has no per-member allowance, and everyone draws from shared credits. If your team still had quota seats, check your plan and credit balance before you rely on them. As of December 14, the newest Devin Desktop version is still 3.17.16, released on December 9, and the plan prices have not changed.",
       source: "Devin blog (devin.ai/blog/devin-teams-plan, 2026-11-12); Devin docs: self-serve plans (docs.devin.ai/admin/billing/self-serve); Devin Desktop changelog; devin.ai/pricing -- fetched 2026-12-14",
       date: "2026-12-12",
     },
@@ -188,8 +193,11 @@ export const windsurf: ToolReview = {
   notFor: "Developers who just want great autocomplete and inline chat -- Grok Build (the former Cursor) or Copilot is simpler, and there is no individual tier between the $20 Pro and $200 Max plans. Also not for teams with strict data-residency needs that preclude Cognition's cloud agents (unless you buy the Enterprise dedicated deployment).",
   verdict: "The Windsurf name is gone. Since June 2, 2026 this product is Devin Desktop, part of one Devin family: you supervise work in the editor, and Devin Cloud works on its own. The editor kept its VS Code base and your extensions still work. Cascade, the old built-in agent, was removed in v3.9.19 (2026-09-08). For agent-heavy work this is a first-tier choice alongside Grok Build (the former Cursor). If you only want autocomplete and chat, Grok Build or Copilot is simpler. Plans are Free, Pro $20, Max $200 and Teams at a flat $80 for up to 100 people, which is now easy to budget for. Cognition raised over $3 billion at a $78 billion valuation in December 2026, so it has the money to keep building.",
 
-  lastReviewedDate: "2026-12-14",
+  lastReviewedDate: "2026-12-17",
   dataSources: [
+    { name: "Devin Desktop changelog (v3.17.19, v3.17.20 and v3.17.21, December 14 and 15, 2026)", url: "https://docs.devin.ai/desktop/changelog", dateAccessed: "2026-12-17" },
+    { name: "Devin blog: Outcomes and Budgets (2026-12-14)", url: "https://devin.ai/blog/outcomes-and-budgets", dateAccessed: "2026-12-17" },
+    { name: "Cognition blog: Cognition is acquiring Zellic and V12 (2026-12-16)", url: "https://cognition.ai/blog/zellic-joining-cognition", dateAccessed: "2026-12-17" },
     { name: "Devin blog: GPT-6.3 Astra is now available in Devin (2026-12-11)", url: "https://devin.ai/blog/gpt-6-3-astra", dateAccessed: "2026-12-14" },
     { name: "Devin Desktop changelog (newest entry still v3.17.16, 2026-12-09)", url: "https://docs.devin.ai/desktop/changelog", dateAccessed: "2026-12-14" },
     { name: "Devin docs: Self-serve plans (Teams has no per-member allowance)", url: "https://docs.devin.ai/admin/billing/self-serve", dateAccessed: "2026-12-14" },
@@ -222,5 +230,5 @@ export const windsurf: ToolReview = {
   status: "active",
   poweredBy: "Cognition SWE-2.1 (since 2026-11-24) and SWE-2 + frontier models from OpenAI (GPT-6.3 Astra since 2026-12-11), Anthropic, Google and SpaceXSI (formerly xAI) plus open source models (user selects) + Devin Cloud agent",
   metaTitle: "Devin Desktop (Formerly Windsurf) Review: What Changed",
-  metaDescription: "Windsurf is now Devin Desktop. New: GPT-6.3 Astra and an agent-controlled browser. Free, Pro $20, Max $200, Teams a flat $80 for up to 100 people.",
+  metaDescription: "Windsurf is now Devin Desktop. New: Devin Outcomes with dollar budgets (Dec 14) and GPT-6.3 Astra. Free, Pro $20, Max $200, Teams a flat $80 for up to 100.",
 };

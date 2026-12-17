@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const deepl: ToolReview = {
   slug: "deepl",
   name: "DeepL",
-  tagline: "**Nov 11: DeepL unveiled Aure, a Voice AI model that adapts translated speech to a speaker's shifting tone, emphasis and pace in real time -- two months after voice-to-voice translation went generally available with voice preservation in 12 languages.** DeepL expanded from text-only to Voice-to-Voice on 2026-04-16 -- real-time spoken translation across 40+ languages for meetings (Zoom/Teams), conversations, and enterprise API. 96% linguist preference vs Google/Microsoft/Zoom in blind evaluation",
+  tagline: "**DeepL launched Aure v2 on Nov 26, 2026. The new speech-to-speech voice model halves translation delay versus the first Aure and covers six languages at launch.** DeepL is a translation service known for European-language quality. It now also does real-time voice translation for meetings, in-person conversations and an API.",
   category: "ai-translation",
   url: "https://www.deepl.com",
 
@@ -20,25 +20,25 @@ export const deepl: ToolReview = {
     {
       plan: "Free",
       price: "$0",
-      features: ["Limited characters", "3 document translations/mo", "Basic web translator"],
+      features: ["50,000 characters per month", "1 file translation per month, up to 5 MB", "1 glossary", "Basic web translator"],
     },
     {
       plan: "Individual",
       price: "EUR 7.49",
       period: "month, billed annually (EUR list price as served on deepl.com/en/pro; USD not shown to our fetch)",
-      features: ["300,000 characters per month", "3 file translations per month, up to 30 MB per file", "1 glossary", "30 min of DeepL Voice per month", "No data training", "30-day free trial"],
+      features: ["300,000 characters per month", "3 file translations per month, up to 30 MB per file", "1 glossary", "30 min of DeepL Voice per month", "No data training", "30-day free trial", "Write Pro add-on: EUR 6.99 per user/month, billed annually"],
     },
     {
       plan: "Team",
       price: "EUR 24.99",
       period: "user/month, billed annually",
-      features: ["1,000,000 characters per user/month", "20 file translations per month", "5 glossaries", "Team administration, analytics and reporting", "Single sign-on (SSO)"],
+      features: ["1,000,000 characters per user/month", "20 file translations per month, up to 30 MB per file", "5 glossaries", "Team administration, analytics and reporting", "Single sign-on (SSO)"],
     },
     {
       plan: "Business",
       price: "EUR 49.99",
       period: "user/month, billed annually",
-      features: ["Unlimited characters (fair usage policy)", "100 file translations per month, up to 100 MB per file", "Unlimited glossaries and translation memory", "User provisioning (SCIM)", "Translation Flow add-on available"],
+      features: ["Unlimited characters (fair usage policy)", "100 file translations per month, up to 100 MB per file", "Unlimited glossaries and translation memory", "User provisioning (SCIM)", "Write Pro included", "99.0% availability", "Translation Flow add-on available"],
     },
     {
       plan: "Enterprise",
@@ -55,11 +55,26 @@ export const deepl: ToolReview = {
   ],
   cons: [
     "Asian language accuracy (Chinese, Japanese, Korean) still lags behind its European language performance",
-    "Free tier character limits are stingy -- you'll hit them fast if you're translating anything longer than emails",
+    "The free tier is capped at 50,000 characters and one file a month -- you'll hit it fast if you're translating anything longer than emails",
     "Document translation can mangle complex formatting, especially tables and multi-column layouts",
-    "Voice is still young (launched 2026-04-16, generally available September 2026) -- voice preservation covers 12 languages so far, and every paid plan includes only 30 minutes of DeepL Voice per user per month",
+    "Voice is still young (launched 2026-04-16, generally available September 2026) -- the fastest model, Aure v2, covers only six languages at launch, and every paid plan includes only 30 minutes of DeepL Voice per user per month",
   ],
   knownIssues: [
+    {
+      description: "Aure v2 voice model (2026-11-26). DeepL launched Aure v2 at its Unmute Summit in Tokyo, two weeks after the first Aure. It translates directly from speech to speech in one step instead of three. In DeepL's internal benchmarks it had 50% lower median translation delay than Aure and 32% fewer English-Japanese errors than Google Gemini 3.5 Live Translate. Those are vendor tests on 1-minute recordings across 10 language pairs, not independent results. Aure v2 supports six languages at launch: English, German, French, Spanish, Japanese and Korean. It is on by default for those languages in DeepL Voice for meetings, in-person conversations and the Voice API. The release gives no separate price",
+      source: "DeepL press release (deepl.com/en/press-release/aure-v2, 2026-11-26)",
+      date: "2026-11-26",
+    },
+    {
+      description: "TaskUs partnership (2026-12-10). DeepL and outsourcing firm TaskUs announced a partnership that puts DeepL Voice into TaskUs customer service, so human agents can support customers in languages they do not speak. Live pilots are running in the US and Europe in on-demand delivery and hospitality, in languages including English, German and Mandarin. TaskUs estimates the approach could cut support costs by up to 50% in certain operating environments. This is a customer deal, not a product change",
+      source: "DeepL press release (deepl.com/en/press-release/taskus, 2026-12-10)",
+      date: "2026-12-10",
+    },
+    {
+      description: "API changes, November 30 to December 16, 2026. December 4: the Voice API now uses Aure v2 automatically in qualifying sessions. A session qualifies when source and target are each English, French, German, Japanese, Korean or Spanish, the voice is set to match the speaker, and no glossary is applied. Other sessions get standard translated speech. November 30: a new Example Documents API lets you upload a finished document so translations copy its style and terms, and API Workspaces entered private beta for grouping keys by team. December 1 and 7: text translation can report translation memory matches and use several translation memories at once. December 16: Voice API output now names the model family, such as aure_v2",
+      source: "DeepL API changelog (developers.deepl.com/docs/resources/roadmap-and-release-notes)",
+      date: "2026-12-16",
+    },
     {
       description: "AURE VOICE MODEL (2026-11-11): DeepL unveiled **Aure**, which it calls its most dynamic and lifelike Voice AI model yet. Powering DeepL Voice, Aure analyzes incoming speech continuously -- using both the translated words and the source audio -- so the translated voice follows changes in tone, emotion, emphasis and pace instead of a fixed snapshot taken from the opening moments of a conversation. It builds on the September voice-preservation launch. The press release gives no separate price or language list for Aure",
       source: "DeepL press release (deepl.com/en/press-release/aure-voice-ai-model, 2026-11-11)",
@@ -100,10 +115,13 @@ export const deepl: ToolReview = {
   notFor: "Casual users who just need quick gist translations (Google Translate is free and good enough), or teams needing Asian language pairs as their primary use case.",
   verdict: "DeepL earned its reputation honestly -- for European language pairs, the translation quality is measurably better than the competition. It reads like a human translated it, not a machine. The gap narrows significantly for Asian languages, though, where Google has invested more heavily. The entry-level Individual plan (EUR 7.49 a month on annual billing, 300,000 characters) is reasonable, but the free tier is too limited to be useful for regular work. If you translate European languages professionally, DeepL is the obvious choice.",
 
-  lastReviewedDate: "2026-11-11",
+  lastReviewedDate: "2026-12-17",
   dataSources: [
-    { name: "DeepL Pro plans and pricing", url: "https://www.deepl.com/en/pro", dateAccessed: "2026-11-11" },
-    { name: "DeepL press release: Aure Voice AI model (2026-11-11)", url: "https://www.deepl.com/en/press-release/aure-voice-ai-model", dateAccessed: "2026-11-11" },
+    { name: "DeepL press release: Aure v2 (2026-11-26)", url: "https://www.deepl.com/en/press-release/aure-v2", dateAccessed: "2026-12-17" },
+    { name: "DeepL press release: TaskUs partnership (2026-12-10)", url: "https://www.deepl.com/en/press-release/taskus", dateAccessed: "2026-12-17" },
+    { name: "DeepL API changelog (entries Nov 30 to Dec 16, 2026)", url: "https://developers.deepl.com/docs/resources/roadmap-and-release-notes", dateAccessed: "2026-12-17" },
+    { name: "DeepL Pro plans and pricing", url: "https://www.deepl.com/en/pro", dateAccessed: "2026-12-17" },
+    { name: "DeepL press release: Aure Voice AI model (2026-11-11)", url: "https://www.deepl.com/en/press-release/aure-voice-ai-model", dateAccessed: "2026-12-17" },
     { name: "DeepL blog: DeepL Voice now preserves your voice (2026-09-15)", url: "https://www.deepl.com/en/blog/deepl-voice-preserves-your-voice-across-languages", dateAccessed: "2026-11-11" },
     { name: "DeepL blog: DeepL in Microsoft Copilot, ChatGPT and Claude via MCP (2026-09-22)", url: "https://www.deepl.com/en/blog/deepl-available-in-microsoft-copilot-chatgpt-claude-mcp", dateAccessed: "2026-11-11" },
     { name: "DeepL blog: Discover Translation Flow (2026-07-07)", url: "https://www.deepl.com/en/blog/discover-translation-flow", dateAccessed: "2026-11-11" },
@@ -117,6 +135,6 @@ export const deepl: ToolReview = {
   ],
   affiliateUrl: "https://www.deepl.com",
   status: "active",
-  metaTitle: "DeepL Review 2026: Aure Voice Model, New Plans, MCP Access",
-  metaDescription: "DeepL review. Aure Voice AI model (Nov 11 2026), voice-to-voice translation now GA, MCP access in Copilot, ChatGPT and Claude. Plans compared.",
+  metaTitle: "DeepL Review 2026: Aure v2 Voice Model, Plans, MCP Access",
+  metaDescription: "DeepL review. Aure v2 voice model (Nov 26, 2026) halves translation delay. Voice-to-voice translation, MCP access in Copilot, ChatGPT and Claude. Plans.",
 };

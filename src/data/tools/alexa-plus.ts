@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const alexaPlus: ToolReview = {
   slug: "alexa-plus",
   name: "Alexa+",
-  tagline: "**Oct 28-29: Amazon unveiled a new Echo lineup built for Alexa+ (Echo Show 16, Echo Time, Alexa Photo Frame, new Echo Dot and Echo Studio with Home Camera) plus the 3D Alexa Home Map, and Alexa+ began Early Access in Japan -- its 13th country.** Amazon's reborn consumer AI assistant -- rolls out to every Alexa device with memory, multi-turn agent tasks, and Fire TV navigation",
+  tagline: "**Echo Show 16 began shipping in the U.S. on Dec 16, 2026 at $499.99, with the latest Alexa+ built in. Alexa also arrived in the Amazon Photos app on Dec 15.** Amazon's rebuilt consumer AI assistant runs on Echo, Fire TV, the Alexa app and Alexa.com. It is free with Prime, or $19.99 a month without.",
   category: "ai-chatbots",
   url: "https://www.amazon.com/alexaplus",
 
@@ -29,7 +29,7 @@ export const alexaPlus: ToolReview = {
       plan: "Prime Included",
       price: "$0",
       features: [
-        "Full access free with a Prime membership (Prime is $14.99/month after any free trial)",
+        "Full access free with a Prime membership (Prime is $14.99/month, or $139/year paid annually)",
         "Works on compatible Echo devices, Fire TV, the Alexa app and Alexa.com",
         "Multi-turn agent tasks, memory, cross-app chaining",
       ],
@@ -42,6 +42,7 @@ export const alexaPlus: ToolReview = {
         "For non-Prime households",
         "Alexa+ on compatible Echo devices plus full access to Alexa.com and the Alexa app",
         "No Prime benefits bundled",
+        "Non-Prime customers can try Alexa+ free for 3 months with an eligible device purchase",
       ],
     },
   ],
@@ -59,6 +60,16 @@ export const alexaPlus: ToolReview = {
     "Multi-turn agent tasks still break on edge cases -- anything sophisticated that works reliably in ChatGPT often stumbles on Alexa+, especially when it spans more than two apps",
   ],
   knownIssues: [
+    {
+      description: "Echo Show 16 shipping and Alexa in Amazon Photos (2026-12-16). Echo Show 16 started shipping to U.S. customers on December 16. The standard display costs $499.99 and the glare-cutting Nanomatte display costs $569.99. A swivel-and-tilt stand is $124.99 and a fixed stand is $69.99. It ships with the latest Alexa+, which groups conversations into Cards you can reopen in the Alexa app and on Alexa.com. Amazon notes that certain features require Alexa+, which is included with Prime. On December 15 Amazon said Alexa is now in the Amazon Photos app to find photos and build albums and slideshows. That is rolling out over the coming weeks on iOS and Android for U.S. customers with Prime or an Alexa+ subscription",
+      source: "Amazon newsroom (aboutamazon.com/news/devices/echo-show-16-setup-features, /news/amazon-prime/how-to-use-amazon-photos-storage)",
+      date: "2026-12-16",
+    },
+    {
+      description: "Alexa for Shopping by text (2026-11-06). Amazon's shopping assistant, which combines Rufus and Alexa+, can now be reached by text message. Customers text a request and it finds products, builds the cart, makes the purchase and sends delivery updates. It can also text you when an item hits a target price. Amazon says Alexa for Shopping is available in full in 13 countries, and that what you tell Alexa on an Echo informs your shopping on Amazon. The post was first published November 6 and updated November 13",
+      source: "Amazon newsroom (aboutamazon.com/news/retail/alexa-for-shopping-text-to-shop, /alexa-for-shopping-ai-assistant)",
+      date: "2026-11-06",
+    },
     {
       description: "NEW ECHO LINEUP + HOME MAP + JAPAN (2026-10-28 / 10-29): Amazon announced five devices 'powered by the latest Alexa' -- **Echo Show 16** (16-inch full HD screen, Fire TV built in), **Echo Time** (a nightstand smart clock), **Alexa Photo Frame**, a next-generation **Echo Dot** (built-in smart home hub, eero Wi-Fi extender, AZ3 silicon with an AI Accelerator) and **Echo Studio with Home Camera** (visual context for Alexa). **Alexa Home Map** is a new interactive 3D map of the home showing and controlling connected devices. Internationally, Alexa+ began rolling out in Japan on October 29, 2026 under Early Access (free during Early Access, then free for Prime members or 3,000 yen per month); Amazon lists the U.S., UK, Canada, Mexico, India, Italy, Spain, Germany, Austria, Brazil, France and Australia as already live and says more than 10 additional countries follow in 2027. Canada has left Early Access at $27.99 CAD per month for non-Prime members",
       source: "Amazon newsroom (aboutamazon.com/news/devices/new-alexa-devices-2026, /alexa-home-map-3d-smart-home-view, /alexa-plus-international-launch)",
@@ -89,13 +100,17 @@ export const alexaPlus: ToolReview = {
   notFor: "Users outside the Amazon ecosystem, privacy-conscious users who don't want always-on microphones, or anyone who wants the smartest AI assistant available. ChatGPT on iOS and Gemini on Android both produce noticeably better outputs and don't require hardware investment.",
   verdict: "Alexa+ is Amazon's overdue upgrade to what voice assistants should have been three years ago -- genuine multi-turn agent capability, persistent memory, and task chaining across your home ecosystem. It's not ChatGPT-smart, but for Prime households the value math is hard to beat: every Echo device in the house just got materially more capable for zero additional cost. The honest read: if you already own Alexa hardware and pay for Prime, Alexa+ is a no-brainer starting today. If you're picking a single AI assistant in 2026 and starting from zero, Gemini on Android or ChatGPT on iOS offers better intelligence for free.",
 
-  lastReviewedDate: "2026-11-11",
+  lastReviewedDate: "2026-12-17",
   dataSources: [
-    { name: "Amazon newsroom: Amazon unveils its newest lineup of Alexa devices (2026-10-28)", url: "https://www.aboutamazon.com/news/devices/new-alexa-devices-2026", dateAccessed: "2026-11-11" },
+    { name: "Amazon newsroom: Echo Show 16 is now shipping (2026-12-16)", url: "https://www.aboutamazon.com/news/devices/echo-show-16-setup-features", dateAccessed: "2026-12-17" },
+    { name: "Amazon newsroom: Alexa is now in the Amazon Photos app (2026-12-15; also states Prime at $139 per year)", url: "https://www.aboutamazon.com/news/amazon-prime/how-to-use-amazon-photos-storage", dateAccessed: "2026-12-17" },
+    { name: "Amazon newsroom: Alexa for Shopping can now help you shop over text (2026-11-06)", url: "https://www.aboutamazon.com/news/retail/alexa-for-shopping-text-to-shop", dateAccessed: "2026-12-17" },
+    { name: "Amazon newsroom: Alexa for Shopping, the assistant that combines Rufus and Alexa+", url: "https://www.aboutamazon.com/news/retail/alexa-for-shopping-ai-assistant", dateAccessed: "2026-12-17" },
+    { name: "Amazon newsroom: Amazon unveils its newest lineup of Alexa devices (2026-10-28)", url: "https://www.aboutamazon.com/news/devices/new-alexa-devices-2026", dateAccessed: "2026-12-17" },
     { name: "Amazon newsroom: Alexa Home Map (2026-10-28)", url: "https://www.aboutamazon.com/news/devices/alexa-home-map-3d-smart-home-view", dateAccessed: "2026-11-11" },
-    { name: "Amazon newsroom: Alexa+ international launch (updated 2026-10-28)", url: "https://www.aboutamazon.com/news/devices/alexa-plus-international-launch", dateAccessed: "2026-11-11" },
+    { name: "Amazon newsroom: Alexa+ international launch (updated 2026-10-28)", url: "https://www.aboutamazon.com/news/devices/alexa-plus-international-launch", dateAccessed: "2026-12-17" },
     { name: "Amazon newsroom: Alexa Podcasts", url: "https://www.aboutamazon.com/news/devices/alexa-podcasts-ai-generated-audio-episodes", dateAccessed: "2026-07-05" },
-    { name: "Amazon Alexa+ product page", url: "https://www.amazon.com/alexaplus", dateAccessed: "2026-11-11" },
+    { name: "Amazon Alexa+ product page", url: "https://www.amazon.com/alexaplus", dateAccessed: "2026-12-17" },
     { name: "TechCrunch: Alexa+ available to everyone in the U.S.", url: "https://techcrunch.com/2026/02/04/alexa-amazons-ai-assistant-is-now-available-to-everyone-in-the-u-s/", dateAccessed: "2026-04-16" },
     { name: "CNBC: Alexa+ US release", url: "https://www.cnbc.com/2026/02/04/amazon-alexa-plus-us-releas.html", dateAccessed: "2026-04-16" },
     { name: "The Verge Alexa+ review", dateAccessed: "2026-04-16" },
@@ -109,5 +124,5 @@ export const alexaPlus: ToolReview = {
     quirks: "Defaults toward Amazon ecosystem actions when ambiguous (Prime Video over Netflix, Whole Foods over other grocery). Occasionally references things it did 'for you' in shopping assistant mode. Still has the classic Alexa habit of asking clarifying questions out loud instead of making assumptions.",
   },
   metaTitle: "Alexa+ Review 2026: Amazon's Rebuilt AI Assistant, Tested",
-  metaDescription: "Alexa+ review. Amazon's AI assistant across Echo and Fire TV: new Echo lineup and Home Map (Oct 2026), free with Prime, $19.99 Standard plan. Pros, cons.",
+  metaDescription: "Alexa+ review. Amazon's AI assistant on Echo and Fire TV: Echo Show 16 now shipping (Dec 2026), free with Prime, $19.99 Standard plan. Pros, cons.",
 };

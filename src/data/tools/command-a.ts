@@ -85,6 +85,11 @@ export const commandA: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Cohere's newest launches are not Command models (2026-12-16 and 2026-12-17). On Dec 17, Cohere introduced North Code, a coding platform for large companies. Its agents write code, review pull requests and can check each one for security problems. It works with models from any provider, and Cohere says it builds on open-source projects including OpenCode. It runs on dedicated Cohere infrastructure today, with on-premises planned for 2027. It is sold through Cohere's sales team, and no price is public. On Dec 16, Cohere released Parse 5.1, a document parsing model for 80 languages, at $1.00 per 1,000 pages, down from $1.50. Parse 5.0 is deprecated on February 15, 2027. Cohere's deprecations page lists no retirement date for any Command A model as of 2026-12-17.",
+      source: "Cohere blog (cohere.com/blog/introducing-north-code, JSON-LD datePublished 2026-12-17; cohere.com/blog/parse-5-1, 2026-12-16) + Cohere changelog (docs.cohere.com/changelog, December 16, 2026) + docs.cohere.com/docs/deprecations -- fetched 2026-12-17",
+      date: "2026-12-17",
+    },
+    {
       description: "Price correction: Cohere lists Command A+ as free, not $2.50 / $10 (checked 2026-12-10). Cohere's pricing table shows Command A+ at '$0 / Free' for an API key and '$0 / Free' for the model download. Earlier versions of this page said $2.50 input and $10 output per 1M tokens, but the live table does not show that price. The catch is usage limits. Cohere's docs allow 20 requests a minute on Command A+. They also say trial keys, and production keys on newer Command models, are limited to 1,000 API calls a month. For production use, Cohere says to contact sales. You can also self-host the Apache 2.0 weights. The original Command A no longer appears in the pricing table.",
       source: "cohere.com/pricing (Generative models tab, rendered via Firecrawl) + docs.cohere.com/docs/rate-limits + docs.cohere.com/docs/models -- fetched 2026-12-10",
       date: "2026-12-10",
@@ -119,8 +124,12 @@ export const commandA: ToolReview = {
   notFor: "Teams that require Apache-2.0 / MIT licensing should skip the original Command A and use Command A+ or other permissive models (Qwen, GLM, Granite, gpt-oss, or Arcee Trinity under OpenMDW-1.1). Also not the right pick for consumer chat or for peak-benchmark chasing; Command A optimizes for enterprise fit, not leaderboard position.",
   verdict: "Cohere Command A is the most credible enterprise-multilingual open-weight family in 2026, and Command A+ (2026-05-20) fixed its biggest weakness. The original 111B model covers 23 languages and deploys on 2x H100, but its weights are CC-BY-NC 4.0, so commercial self-hosting needs a Cohere enterprise contract. Command A+ is Apache 2.0, covers 48 languages, folds vision and reasoning into one 218B-total / 25B-active MoE that still fits on 2x H100, and is listed as free with a rate-limited API key; production API use goes through Cohere sales. For new deployments, start with Command A+; the original remains the choice only if you need its 256K context.",
 
-  lastReviewedDate: "2026-12-10",
+  lastReviewedDate: "2026-12-17",
   dataSources: [
+    { name: "Cohere: Introducing North Code (2026-12-17)", url: "https://cohere.com/blog/introducing-north-code", dateAccessed: "2026-12-17" },
+    { name: "Cohere: Parse 5.1 (2026-12-16)", url: "https://cohere.com/blog/parse-5-1", dateAccessed: "2026-12-17" },
+    { name: "Cohere changelog: Parse 5.1 (December 16, 2026); no new Command entry", url: "https://docs.cohere.com/changelog", dateAccessed: "2026-12-17" },
+    { name: "Cohere docs: Deprecations (newest entry 2026-12-16, Parse 5.0; no Command A model listed)", url: "https://docs.cohere.com/docs/deprecations.md", dateAccessed: "2026-12-17" },
     { name: "Cohere changelog: Command A+ (May 20, 2026), North models, and entries through Dec 7, 2026", url: "https://docs.cohere.com/changelog", dateAccessed: "2026-12-10" },
     { name: "Cohere pricing: Command A+ listed as $0 / Free (API key and model download)", url: "https://cohere.com/pricing", dateAccessed: "2026-12-10" },
     { name: "Cohere docs: API keys and rate limits (Command A+ 20 req/min; 1,000 calls a month on trial keys and newer models)", url: "https://docs.cohere.com/docs/rate-limits.md", dateAccessed: "2026-12-10" },

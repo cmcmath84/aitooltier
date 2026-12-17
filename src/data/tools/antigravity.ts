@@ -20,7 +20,8 @@ export const antigravity: ToolReview = {
     { plan: "Individual (Free)", price: "$0", features: ["Gemini 4 Hydrogen", "A base quota that refreshes every week", "App, CLI, editor extensions and Python SDK", "Parallel background agents, browser use and scheduled tasks"] },
     { plan: "Google AI Pro", price: "$19.99", period: "month", features: ["Gemini 4 Neon, Carbon and Hydrogen, plus Orchestrator", "Claude Sonnet 5.5 and Claude Opus 5.5 (not on trials)", "Quota refreshes every 5 hours, up to a weekly limit", "Optional AI credits when you run out", "Free trials get fewer models and less quota"] },
     { plan: "Google AI Ultra", price: "From $99.99", period: "month ($99.99 for 5x Pro limits, $199.99 for 20x)", features: ["Same models as Pro", "Highest quota, refreshed every 5 hours", "Highest weekly limits", "Full access to partner models and AI credits"] },
-    { plan: "Business (Google Cloud)", price: "From $30", period: "seat / month (Gemini Enterprise), or pay as you go with no seat fee", features: ["Adds Gemini 4 Argon and older Gemini models", "Spend caps and admin controls", "Partner models need admin approval"] },
+    { plan: "Gemini Team (Google Workspace)", price: "From $20", period: "seat / month billed yearly ($25 monthly); Team Premium $100 ($125 monthly)", features: ["For Google Workspace accounts; an admin turns it on", "Team Premium has 5x the usage of Team Standard", "Partner models are off by default and billed pay as you go when an admin enables them", "Company data is not used for AI model training by default"] },
+    { plan: "Business (Google Cloud)", price: "From $30", period: "seat / month (Gemini Enterprise), or pay as you go with no seat fee", features: ["Adds Gemini 4 Argon and older Gemini models (still listed on 2026-12-17)", "Spend caps and admin controls", "Partner models need admin approval"] },
   ],
 
   pros: [
@@ -41,6 +42,11 @@ export const antigravity: ToolReview = {
     "AI Pro trials get a lower quota and fewer models than paid AI Pro plans",
   ],
   knownIssues: [
+    {
+      description: "December app updates and Team plans (December 8 to 15, 2026). The December 8 app release added conversation forking, a redesigned sidebar and the option to use your own Gemini API key on personal accounts. With your own key, local chats are billed to your API account and do not use plan quota. Only Gemini models work that way. The December 15 release added a way to refresh your plan and quota by hand. Google's pricing page lists Gemini Team plans for Workspace accounts, from $20 per seat a month billed yearly, or $100 for Team Premium with 5x the usage. Google's plans page dropped its coming soon label for Antigravity on Team plans between December 14 and December 17. On December 15 Google also published science case studies and said more than 10,000 researchers are in its free access pilot.",
+      source: "Google Antigravity changelog (v2.39.0 'December 8, 2026', v2.40.0 'December 11, 2026', v2.41.1 'December 15, 2026'), pricing page and model docs (antigravity.google); gemini.google/subscriptions compared with our 2026-12-14 copy; Google blog 'How Gemini 4 is helping scientists accelerate their research' (JSON-LD datePublished 2026-12-15) -- fetched 2026-12-17",
+      date: "2026-12-15",
+    },
     {
       description: "Nano Banana 3 in Antigravity (December 8, 2026). Antigravity agents now make images with Nano Banana 3 through the built-in image generation subagent. Google says this suits app icons, empty-state pictures, badges and 2D game sprites on transparent backgrounds. You can also cut a subject out of an existing image. The PNG files go straight into your project folder. You can pass screenshots or brand images as references, with exact hex colors and font names, so new art matches your design system. It is rolling out to users with personal Google Accounts, with no extra setup.",
       source: "Google Antigravity blog 'Nano Banana 3 in Google Antigravity' (JSON-LD datePublished 2026-12-08) -- fetched 2026-12-09",
@@ -106,8 +112,14 @@ export const antigravity: ToolReview = {
   notFor: "Heavy users on a budget (the free plan has only Hydrogen and a weekly quota), anyone who wants exact usage limits up front, or developers who prefer lightweight tools.",
   verdict: "Google Antigravity is one of the most ambitious AI coding tools on the market. It runs many agents in parallel, tests your app in a built-in browser, supports several models and connects to outside tools through MCP. When it works, it's like having a team of junior developers. At $19.99 a month, AI Pro is now a good deal because it includes Neon, Carbon and Claude models. The weak spot is quota. Google does not publish request counts, so it is hard to know how far a plan will go. Past cuts to the free plan also hurt trust.",
 
-  lastReviewedDate: "2026-12-09",
+  lastReviewedDate: "2026-12-17",
   dataSources: [
+    { name: "Google Antigravity changelog (read 2026-12-17; app v2.39.0 to v2.41.2)", url: "https://antigravity.google/docs/changelog", dateAccessed: "2026-12-17" },
+    { name: "Google Antigravity pricing (read 2026-12-17; Team Standard $20 and Team Premium $100 per seat)", url: "https://antigravity.google/pricing", dateAccessed: "2026-12-17" },
+    { name: "Google Antigravity docs: models by plan (read 2026-12-17; Argon still listed for Enterprise; personal Gemini API keys)", url: "https://antigravity.google/docs/models", dateAccessed: "2026-12-17" },
+    { name: "Google Antigravity for business page (read 2026-12-17)", url: "https://antigravity.google/business/", dateAccessed: "2026-12-17" },
+    { name: "Google: How Gemini 4 is helping scientists accelerate their research (2026-12-15)", url: "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/", dateAccessed: "2026-12-17" },
+    { name: "Google: gemini.google/subscriptions (read 2026-12-17; Antigravity on Team plans no longer marked coming soon)", url: "https://gemini.google/subscriptions/", dateAccessed: "2026-12-17" },
     { name: "Google Antigravity blog: Nano Banana 3 in Google Antigravity (2026-12-08)", url: "https://antigravity.google/blog/nano-banana-3", dateAccessed: "2026-12-09" },
     { name: "Google Antigravity blog: Bringing MCP Apps to Antigravity (2026-11-24)", url: "https://antigravity.google/blog/mcp-apps-in-antigravity", dateAccessed: "2026-12-03" },
     { name: "Google Antigravity blog: Expanding the Antigravity plugin ecosystem (2026-11-23)", url: "https://antigravity.google/blog/plugin-ecosystem-momentum", dateAccessed: "2026-12-03" },

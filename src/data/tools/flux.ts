@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const flux: ToolReview = {
   slug: "flux",
   name: "Flux (FLUX 3.1 Image + FLUX 3 Image Klein)",
-  tagline: "**Black Forest Labs released FLUX 3.1 Video on December 9, 2026. One API call can mix up to 8 images, video clips and audio tracks, and it lists from $0.10 per second of video, at half price until December 23.** FLUX 3.1 Image (December 3) makes images from $0.015 per 1 MP. For local use, FLUX 3 Image Klein is a 5.6B open-weight model that runs in 8GB of VRAM. On December 10 BFL bought mimic robotics to start a robotics division.",
+  tagline: "**Black Forest Labs released FLUX 3.1 Video on December 9, 2026. One API call can mix up to 8 images, video clips and audio tracks, and it lists from $0.10 per second of video, at half price until December 23.** FLUX 3.1 Image (December 3) makes images from $0.015 per 1 MP, and its launch discount fell from 50% to 25% on December 17. For local use, FLUX 3 Image Klein is a 5.6B open-weight model that runs in 8GB of VRAM. On December 10 BFL bought mimic robotics to start a robotics division.",
   category: "ai-image-generators",
   url: "https://bfl.ai",
 
@@ -22,7 +22,7 @@ export const flux: ToolReview = {
       price: "$0.015 / $0.030",
       period: "per 1 MP image, fast / quality mode (list price)",
       features: [
-        "Launch discount: 50% off from December 3 to 17, 2026 ($0.0075 fast, $0.015 quality at 1 MP), then 25% off until December 31",
+        "Launch discount: 25% off from December 17 to 31, 2026 ($0.01125 fast, $0.0225 quality at 1 MP). The earlier 50% discount ran from December 3 to 17. List price applies from January 1, 2027",
         "List price at 4K (16 MP): $0.11 fast, $0.28 quality per image; billed at the nearest size tier",
         "Text-to-image and editing cost the same; reference images and prompts are included",
         "Up to 10 reference images, painted masks, bounding boxes, optional web grounding",
@@ -129,6 +129,11 @@ export const flux: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "The FLUX 3.1 Image launch discount dropped from 50% to 25% on December 17. BFL's pricing page now shows '25% off until 31 Dec' on FLUX 3.1 Image. A 1 MP image costs $0.01125 in fast mode and $0.0225 in quality mode while the discount lasts. The list prices are unchanged at $0.015 and $0.030. From January 1, 2027 you pay the list price. FLUX 3.1 Video keeps its 50% discount until December 23, then 25% off until January 6, 2027. If you run large image batches, expect the bill for the same work to be half again as high as it was last week.",
+      source: "bfl.ai/pricing (badge '25% off until 31 Dec' on FLUX 3.1 Image, '50% off until 23 Dec' on FLUX 3.1 Video; page data gives the image promo start as 2026-12-17T00:00:00Z); BFL docs release notes (docs.bfl.ai/release-notes: '50% off December 3-17, 2026; 25% off December 17-31, 2026') -- fetched 2026-12-17",
+      date: "2026-12-17",
+    },
+    {
       description: "FLUX 3.1 Video is generally available on the BFL API. One request can mix up to 8 references: images, video clips and audio tracks. That keeps characters, products, motion and voices consistent. You can also edit an existing clip, animate a start image, or generate from text alone. Output is MP4 at 24 fps with synced audio, 5 to 20 seconds long. List prices run from $0.10 per second (fast, HD) to $0.44 (quality, 4K, reference or edit). Launch discounts take 50% off until December 23 and 25% off until January 6, 2027. BFL says it ranked first on Design Arena reference-to-video leaderboards on December 9. That claim is vendor-reported. BFL also says very long videos and many references are still hard for it.",
       source: "BFL docs release notes, 'December 9, 2026' entry with the rate table (docs.bfl.ai/release-notes); docs.bfl.ai/flux_3_1/flux31_video_overview; bfl.ai/pricing ('50% off until 23 Dec'); Black Forest Labs: FLUX 3.1 Video (bfl.ai/blog/flux-3-1-video) -- all fetched 2026-12-10",
       date: "2026-12-09",
@@ -188,8 +193,10 @@ export const flux: ToolReview = {
   notFor: "Non-technical users who want a simple web interface. If you don't know what ComfyUI is and don't want to learn, Midjourney or DALL-E will get you results with far less friction.",
   verdict: "Flux earned its reputation as the photorealism benchmark in open image generation. For local use, FLUX 3 Image Klein is now the model to run: it fits in 8GB of VRAM with the INT8 build, though you still need ComfyUI or Diffusers. For developers, FLUX 3.1 Image is a fast, cheap hosted model for images, and FLUX 3.1 Video (December 2026) adds mixed image, clip and audio references at a flat per-second price. FLUX 3 Action and the new robotics division point the same models at robots. None of this is plug-and-play. Video is API-only, and the open weights carry a revenue-capped licence. If you want the best open image weights or a metered image or video API, this is a strong answer. If you just want to type a prompt and get a picture, look elsewhere.",
 
-  lastReviewedDate: "2026-12-10",
+  lastReviewedDate: "2026-12-17",
   dataSources: [
+    { name: "BFL docs release notes (discount schedule for FLUX 3.1 Image and Video)", url: "https://docs.bfl.ai/release-notes.md", dateAccessed: "2026-12-17" },
+    { name: "BFL pricing page (FLUX 3.1 Image now '25% off until 31 Dec'; FLUX 3.1 Video '50% off until 23 Dec')", url: "https://bfl.ai/pricing", dateAccessed: "2026-12-17" },
     { name: "Black Forest Labs: FLUX 3.1 Video (2026-12-09) -- Omni Reference, editing, fast and quality modes", url: "https://bfl.ai/blog/flux-3-1-video", dateAccessed: "2026-12-10" },
     { name: "BFL docs: FLUX 3.1 Video overview -- 1 to 8 references, 5 to 20 seconds, 24 fps with audio", url: "https://docs.bfl.ai/flux_3_1/flux31_video_overview", dateAccessed: "2026-12-10" },
     { name: "Black Forest Labs: Black Forest Labs acquires mimic robotics (2026-12-10)", url: "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics", dateAccessed: "2026-12-10" },

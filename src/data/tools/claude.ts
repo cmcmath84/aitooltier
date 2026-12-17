@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const claude: ToolReview = {
   slug: "claude",
   name: "Claude (Anthropic)",
-  tagline: "Anthropic's AI assistant, known for strong writing and coding. **Dec 10: Claude Duet, an agent app that checks your email and calendar and picks up tasks by itself, left research preview. It is open to Pro, Max, Ultra and Team plans in over 150 countries, with no waitlist.** **Dec 14: Claude Enterprise got Auto, which picks the model for each chat.** The top model is Claude Fable 5.2 ($8 / $40 per 1M tokens), but Anthropic suggests starting with Claude Opus 5.5 ($4 / $20) for most work.",
+  tagline: "Anthropic's AI assistant, known for strong writing and coding. **Dec 14: Claude Design is now built into Claude on every plan, and the Claude phone app can make Home Screen widgets for you (beta on Pro, Max and Ultra).** **Dec 16: Claude for Outlook is generally available on all paid plans.** The top model is Claude Fable 5.2 ($8 / $40 per 1M tokens), but Anthropic suggests starting with Claude Opus 5.5 ($4 / $20) for most work.",
   category: "ai-llms",
   url: "https://claude.ai",
 
@@ -26,13 +26,13 @@ export const claude: ToolReview = {
       plan: "Pro",
       price: "$20",
       period: "month",
-      features: ["5x more usage than Free", "Fable models are paid with usage credits (the Fable 5.2 launch-week allowance ended 2026-11-16)", "Claude Sheets and Claude Whiteboards (beta) and Claude Data on all paid plans from 2026-11-10", "Claude Duet agent app (no waitlist since 2026-12-10; not in the EEA, UK or Switzerland); shares the same usage limits","Claude Opus 5.5 (2026-09-22) -- the new leading Claude model, Fable 5.1-level on most work; Opus 5 remains", "Sonnet 5 / Sonnet 5.5 (2026-09-28) for everyday work", "Five-hour usage limits raised 2026-09-22 plus a saveable rate-limit reset", "Effort control + extended thinking", "Priority access"],
+      features: ["5x more usage than Free", "Fable models are paid with usage credits (the Fable 5.2 launch-week allowance ended 2026-11-16)", "Claude Sheets and Claude Whiteboards (beta) and Claude Data on all paid plans from 2026-11-10", "Home Screen widgets in the phone app (beta on Pro, Max and Ultra from 2026-12-14)", "Claude for Outlook add-in generally available on all paid plans (2026-12-16)", "Claude Duet agent app (no waitlist since 2026-12-10; not in the EEA, UK or Switzerland); shares the same usage limits","Claude Opus 5.5 (2026-09-22) -- the new leading Claude model, Fable 5.1-level on most work; Opus 5 remains", "Sonnet 5 / Sonnet 5.5 (2026-09-28) for everyday work", "Five-hour usage limits raised 2026-09-22 plus a saveable rate-limit reset", "Effort control + extended thinking", "Priority access"],
     },
     {
       plan: "Max",
       price: "$100",
       period: "month",
-      features: ["5x Pro usage every 5 hours and every week", "Fable included, up to half your weekly limit (new, late October 2026); Fable 5.2 since 2026-11-09, with one to three launch Fable limit resets by subscription length (expire 2027-03-08)","$100 a month in Claude Platform API credits (claim by linking a Console organization)", "Priority access at high traffic times", "Claude Duet agent app (no waitlist since 2026-12-10; not in the EEA, UK or Switzerland)", "Monthly billing only"],
+      features: ["5x Pro usage every 5 hours and every week", "Fable included, up to half your weekly limit (new, late October 2026); Fable 5.2 since 2026-11-09, with one to three launch Fable limit resets by subscription length (expire 2027-03-08)","$100 a month in Claude Platform API credits (claim by linking a Console organization)", "Priority access at high traffic times", "Claude Duet agent app (no waitlist since 2026-12-10; not in the EEA, UK or Switzerland)", "Claude profiles and usernames (beta; Max since 2026-12-15, Ultra earlier)", "Monthly billing only"],
     },
     {
       plan: "Ultra (formerly Max 20x)",
@@ -113,12 +113,22 @@ export const claude: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Claude changes for work and for developers, December 15 and 16, 2026. Claude for Outlook is now generally available on all paid plans, next to the Excel, PowerPoint and Word add-ins. Claude for Word lists its tracked changes in one place, so you can accept or reject each one. Claude for PowerPoint builds several slides at once. Salesforce in Claude is generally available on Team and Enterprise plans, with new skills for Marketing, Revenue Cloud and B2B Commerce. You can sign in to supported plugins with your Claude account, in beta on Free, Pro, Max, Ultra and Team plans. For developers, a Rust SDK for the Claude API is in public beta, and OpenTelemetry tracing on the Claude Platform left beta. MCP tunnels are generally available on Claude Enterprise.",
+      source: "Claude blog: 'Advancing Claude for Microsoft 365' (claude.com/resources/articles/claude-for-microsoft-365-enterprise, 2026-12-16), 'Bringing Salesforce into Claude' (2026-12-15), 'Let users sign up and connect to your plugin with their Claude account' (2026-12-16); Claude changelog entries dated Dec 15 and 16, 2026; Claude Platform release notes for December 16, 2026 -- fetched 2026-12-17",
+      date: "2026-12-16",
+    },
+    {
+      description: "New in the Claude apps, December 14 and 15, 2026. Claude Design is now built into Claude on every plan, and the old site at claude.ai/design closed on December 14. In the Claude app for iPhone, iPad and Android you can ask Claude to make a Home Screen widget. Widgets are in beta on Pro, Max and Ultra plans. Their requests to Claude count toward your usage limits, even when the app is closed. You can also move your own chats into your private projects, in beta on Pro, Max and Ultra, and a move cannot be undone. Most new Claude Docs shared by link now open for people without a Claude account. Claude profiles and usernames, in beta, now come with Max plans as well as Ultra. See /tools/claude-design for what to do with old design projects.",
+      source: "Claude changelog: 'Claude Design is now built into Claude', 'Ask Claude for a Home Screen widget', 'Move chats into projects', 'Claude Docs links can now open without an account' (Dec 14, 2026) and 'Claude profiles now available on Max plans' (Dec 15, 2026); Claude blog 'Make your own phone widgets with Claude' (claude.com/resources/articles/make-widgets, 2026-12-14) -- fetched 2026-12-17",
+      date: "2026-12-14",
+    },
+    {
       description: "Claude Enterprise can now choose the model for you (December 14, 2026, beta). When an admin turns on Auto, Claude reads the first message of each new chat and picks Haiku 5.5, Sonnet 5.5 or Opus 5.5 and an effort level. People can still switch by hand. There is no extra charge, and each chat is billed at the normal rate for the model it lands on. Do not expect big savings. Anthropic says Auto was roughly cost neutral in its tests, and companies that used smaller models by default tended to pay slightly more. Auto also overrides limits an admin set for those three models. It is not available yet for organizations with zero data retention, a HIPAA-ready setup or their own encryption keys.",
       source: "Claude blog: 'Introducing a model router for Claude Enterprise' (claude.com/resources/articles/auto-model-router, 2026-12-14) -- fetched 2026-12-14",
       date: "2026-12-14",
     },
     {
-      description: "Claude Duet is out of research preview (December 10, 2026). Claude Duet is a separate app that watches your connected email, calendar and chats and starts work without being asked. It is now open to every Pro, Max, Ultra and Team subscriber on iPhone, Android, Mac and the web, with no waitlist. The EEA, the UK and Switzerland are not included yet. Team plans get it switched on December 17, and owners can turn it on sooner or keep it off. Enterprise plans can ask for a private beta. It runs on Claude Opus 5.5 and uses the same limits as the rest of your plan, so big jobs can use them up faster. See /tools/claude-duet for the full review.",
+      description: "Claude Duet is out of research preview (December 10, 2026). Claude Duet is a separate app that watches your connected email, calendar and chats and starts work without being asked. It is now open to every Pro, Max, Ultra and Team subscriber on iPhone, Android, Mac and the web, with no waitlist. The EEA, the UK and Switzerland are not included yet. Team plans were due to get it switched on December 17, unless an owner kept it off. Anthropic's help page had not confirmed that as of December 17. Enterprise plans can ask for a private beta. It runs on Claude Opus 5.5 and uses the same limits as the rest of your plan, so big jobs can use them up faster. See /tools/claude-duet for the full review.",
       source: "Claude blog: 'Work has a new rhythm with Claude Duet' (claude.com/resources/articles/claude-duet-waitlist-lifted) and Claude changelog 'Claude Duet is out of research preview' (Dec 10, 2026) -- fetched 2026-12-14",
       date: "2026-12-10",
     },
@@ -131,6 +141,11 @@ export const claude: ToolReview = {
       description: "Other Claude changes from December 10 to 12, 2026. Uptime on Claude's status page is now the share of requests that succeed, shown separately for each model class, claude.ai and Claude Code. Enterprise organizations can set project tags through the Admin API, in beta, so cost reports match their own codes. You can now accept an artifact invite with your existing Claude account, even if it went to a different email address. The older QuickBooks connector is also on its way out. It leaves the marketplace on December 22 and stops working in January 2027, so move to the new QuickBooks plugin.",
       source: "Claude changelog (claude.com/changelog), entries dated Dec 7 and Dec 10 to 12, 2026 -- fetched 2026-12-14",
       date: "2026-12-11",
+    },
+    {
+      description: "Claude Sonnet 4.6 left the model selector on December 8, 2026. It is gone from chat and Claude Cowork on Free, Pro, Max and Ultra plans, including the desktop and mobile apps. Anthropic recommends Claude Sonnet 5.5 instead. Your old Sonnet 4.6 chats were not deleted. They move to Sonnet 5.5 or your default model as you continue them. Not every chat or scheduled task switches by itself, so pick Sonnet 5.5 in each one. In Claude Code, Sonnet 4.6 leaves the model list for Pro, Max and Ultra plans on December 17. Team and Enterprise plans keep it.",
+      source: "Claude Help Center: 'Claude Sonnet 4.6 is leaving the model selector and model list' (support.claude.com/en/articles/18537562, dateModified 2026-12-08) -- fetched 2026-12-17",
+      date: "2026-12-08",
     },
     {
       description: "Claude changes from December 9, 2026. Explore is a new page, in beta on web and desktop, where coworkers find artifacts others shared, such as dashboards and calculators. You can use one as is or make your own private copy. It is on by default for Team plans and off on Enterprise until an owner turns it on. A public Explore page also exists, but not in the EU or UK. Security Center is now generally available on Enterprise. It shows each chat, Cowork and Claude Code security setting with a recommended value. Unified Claude now works with customer-managed encryption keys. From December 9, Microsoft 365 write tools that were off by default turn on gradually with Always ask, for Team and Enterprise organizations that added the connector before November 9. Blocked tools stay blocked.",
@@ -178,7 +193,7 @@ export const claude: ToolReview = {
       date: "2026-12-01",
     },
     {
-      description: "The new version of Claude projects is in beta on Team and Enterprise plans (2026-11-30). A project now has one main chat, called the coordinator. You describe the work there, and Claude splits it into threads that run at the same time. New projects are private to the person who made them. Old ones stay as classic projects, and upgrading is optional. For eligible Team organizations the feature starts turning on by default on December 17, unless an owner selects Keep disabled. Anthropic's Help Center moved that date back from December 9 on Dec 3, although the launch post still says December 9. On Enterprise it stays off until an owner turns it on. Prices do not change, but a project uses plan limits faster than a single chat. Organizations with zero data retention, HIPAA setups or their own encryption keys cannot use it.",
+      description: "The new version of Claude projects is in beta on Team and Enterprise plans (2026-11-30). A project now has one main chat, called the coordinator. You describe the work there, and Claude splits it into threads that run at the same time. New projects are private to the person who made them. Old ones stay as classic projects, and upgrading is optional. For eligible Team organizations the feature was due to start turning on by default on December 17, 2026, unless an owner selected Keep disabled. The Help Center article has not been edited since December 3, so this is not confirmed as of December 17. Anthropic's Help Center moved that date back from December 9 on Dec 3, although the launch post still says December 9. On Enterprise it stays off until an owner turns it on. Prices do not change, but a project uses plan limits faster than a single chat. Organizations with zero data retention, HIPAA setups or their own encryption keys cannot use it.",
       source: "Claude blog (claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise, JSON-LD 2026-11-30); support.claude.com/en/articles/18672918 (modified 2026-11-30); release notes -- fetched 2026-12-03. Team default date: support.claude.com/en/articles/18672918 (modified 2026-12-03, now 'December 17, 2026') -- fetched 2026-12-07",
       date: "2026-11-30",
     },
@@ -537,8 +552,24 @@ export const claude: ToolReview = {
   notFor: "People who want an all-in-one platform with image generation, plugins, and browsing built in. ChatGPT's ecosystem is bigger.",
   verdict: "Claude is the LLM you pick when quality matters more than features, and the Claude 5.5 family (Opus 5.5 on 2026-09-22, Sonnet 5.5 on 2026-09-28) is the strongest version of that argument yet. Opus 5.5 does Fable 5.1-level work at $4/$20 with $0.20 cache reads -- 40% cheaper than Opus 5 on typical workloads by Anthropic's measurement -- and leads its own table on Terminal-Bench 4.0, FrontierCode, CursorBench and GDPval-AA, though Anthropic is unusually candid that the real-world gap to Fable 5.1 is narrower than the numbers. Sonnet 5.5 is the bigger practical shift for most people: the $2/$10 model now posts 70.6% on Terminal-Bench 4.0 where Sonnet 5 managed 10.3%, and it does it with fewer tokens and faster. The catch is the safeguard regime that now reaches down to Opus and, for cyber, to Sonnet: most security work is re-routed to older models unless you are verified, and thinking cannot be disabled on Opus 5.5. Fable 5.2 (2026-11-09) is now the top model at $8/$40 for the hardest long-horizon work -- 20% cheaper than Fable 5.1, up to 30% faster, with about 55% fewer safeguard blocks -- and Anthropic itself still recommends starting with Opus 5.5 for most coding and knowledge tasks and moving up to Fable only when the work needs it; for everything else the 5.5 pair is the better buy. Scores held at 8.5 pending third-party verification of the vendor table.",
 
-  lastReviewedDate: "2026-12-14",
+  lastReviewedDate: "2026-12-17",
   dataSources: [
+    { name: "Claude: Advancing Claude for Microsoft 365 -- Outlook generally available on all paid plans (2026-12-16)", url: "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise", dateAccessed: "2026-12-17" },
+    { name: "Claude changelog: Claude Design is now built into Claude (2026-12-14)", url: "https://claude.com/changelog/claude-design-built-into-claude", dateAccessed: "2026-12-17" },
+    { name: "Claude changelog: Ask Claude for a Home Screen widget (2026-12-14)", url: "https://claude.com/changelog/home-screen-widgets-from-claude", dateAccessed: "2026-12-17" },
+    { name: "Claude: Make your own phone widgets with Claude (2026-12-14)", url: "https://claude.com/resources/articles/make-widgets", dateAccessed: "2026-12-17" },
+    { name: "Claude changelog: Move chats into projects (2026-12-14)", url: "https://claude.com/changelog/move-chats-into-projects", dateAccessed: "2026-12-17" },
+    { name: "Claude changelog: Claude Docs links can now open without an account (2026-12-14)", url: "https://claude.com/changelog/claude-docs-links-open-without-an-account", dateAccessed: "2026-12-17" },
+    { name: "Claude changelog: Claude profiles now available on Max plans (2026-12-15)", url: "https://claude.com/changelog/claude-profiles-on-max-plans", dateAccessed: "2026-12-17" },
+    { name: "Claude: Bringing Salesforce into Claude (2026-12-15)", url: "https://claude.com/resources/articles/salesforce-in-claude", dateAccessed: "2026-12-17" },
+    { name: "Claude changelog: Salesforce in Claude is now generally available (2026-12-15)", url: "https://claude.com/changelog/salesforce-in-claude-is-generally-available", dateAccessed: "2026-12-17" },
+    { name: "Claude: Let users sign up and connect to your plugin with their Claude account (2026-12-16)", url: "https://claude.com/resources/articles/connect-plugins-with-claude-account", dateAccessed: "2026-12-17" },
+    { name: "Claude changelog: Sign in to plugins with your Claude account (2026-12-16)", url: "https://claude.com/changelog/sign-in-with-claude-is-now-available", dateAccessed: "2026-12-17" },
+    { name: "Claude changelog: Rust SDK for the Claude API is now available (2026-12-16)", url: "https://claude.com/changelog/rust-sdk-for-claude-api", dateAccessed: "2026-12-17" },
+    { name: "Claude changelog: MCP tunnels are now generally available on Claude Enterprise (2026-12-16)", url: "https://claude.com/changelog/mcp-tunnels-is-generally-available", dateAccessed: "2026-12-17" },
+    { name: "Claude Help Center: Claude Sonnet 4.6 is leaving the model selector and model list (modified 2026-12-08)", url: "https://support.claude.com/en/articles/18537562-claude-sonnet-4-6-is-leaving-the-model-selector-and-model-list", dateAccessed: "2026-12-17" },
+    { name: "Claude Platform release notes (December 15 and 16, 2026: Rust SDK beta, OpenTelemetry export out of beta, sign in with Claude beta)", url: "https://platform.claude.com/docs/en/release-notes/overview", dateAccessed: "2026-12-17" },
+    { name: "Claude pricing page -- plan prices unchanged against the 2026-12-14 copy", url: "https://claude.com/pricing", dateAccessed: "2026-12-17" },
     { name: "Claude: Introducing a model router for Claude Enterprise (2026-12-14)", url: "https://claude.com/resources/articles/auto-model-router", dateAccessed: "2026-12-14" },
     { name: "Claude: Work has a new rhythm with Claude Duet (2026-12-10)", url: "https://claude.com/resources/articles/claude-duet-waitlist-lifted", dateAccessed: "2026-12-14" },
     { name: "Claude changelog (December 10 to 14, 2026 entries: Duet, Dispatch retired, status page, project tags)", url: "https://claude.com/changelog", dateAccessed: "2026-12-14" },
@@ -701,6 +732,6 @@ export const claude: ToolReview = {
     tone: "Measured, careful, and slightly formal. Claude explains tradeoffs rather than handing back one-liner answers, asks clarifying questions when a request is ambiguous, and hedges openly when it is not confident.",
     quirks: "More willing than most models to refuse edgy or ambiguous requests, pushes back on premises it disagrees with, and will flag when you are probably asking the wrong question instead of just answering the one you typed.",
   },
-  metaTitle: "Claude Review 2026: Claude Duet, Fable 5.2 and Opus 5.5",
-  metaDescription: "Claude review. Claude Duet is open to paid plans since Dec 10. Fable 5.2 ($8/$40) is the top model, and Opus 5.5 ($4/$20) fits most work. Plans compared.",
+  metaTitle: "Claude Review 2026: Claude Design, Fable 5.2 and Opus 5.5",
+  metaDescription: "Claude review. Claude Design is now built into every plan and Outlook is on all paid plans. Fable 5.2 ($8/$40) leads, and Opus 5.5 ($4/$20) fits most work.",
 };

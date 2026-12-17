@@ -27,7 +27,7 @@ export const inkling: ToolReview = {
         "Inkling 2 Mini Base (2026-12-11): the same size before any chat training, about 20GB, up to 512K context. It is for research and fine-tuning, not for chatting",
         "Inkling 2 Small (weights 2026-11-12): needs a GPU cluster with at least 500GB of combined VRAM",
         "Inkling-Small (276B total / 12B active) released as open weights on 2026-07-30 -- same native audio and image reasoning, variable thinking effort and 1M context as Inkling",
-        "Tinker sampling prices listed on 2026-12-14: Inkling $1.87 input / $4.68 output per 1M tokens (due to leave Tinker that day), Inkling-Small $0.58 / $1.44",
+        "Tinker sampling price on 2026-12-17: Inkling-Small $0.58 input / $1.44 output per 1M tokens. The original Inkling is no longer on Tinker's model list",
       ],
     },
     {
@@ -57,7 +57,7 @@ export const inkling: ToolReview = {
       price: "From $0.75",
       period: "per 1M training tokens (Inkling 2 Mini, 64K context)",
       features: [
-        "The original Inkling was due to leave Tinker on 2026-12-14, at both 64K and 256K context. Inkling-Small, which also takes audio, has no removal date",
+        "The original Inkling left Tinker's model list after its 2026-12-14 retirement date, at both 64K and 256K context. Inkling-Small, which also takes audio, has no removal date",
         "Fine-tuning with cookbook support, incl. three recipes for Inkling's audio capabilities",
         "This is the business model: Inkling is the starting point, Tinker is how Thinking Machines makes money",
       ],
@@ -87,7 +87,12 @@ export const inkling: ToolReview = {
   ],
   knownIssues: [
     {
-      description: "The original Inkling is due to leave Tinker on December 14, 2026. Tinker's model list still showed it that morning, with December 14 as its retirement date at both 64K and 256K context. If you train or run the original Inkling on Tinker, move to another model now. Inkling 2 Small is the closest newer model, but Tinker lists it for text and images only. Inkling-Small still takes audio and has no retirement date. This only affects Tinker. The free Inkling weights are still on Hugging Face. Nemotron 3 Ultra, two Qwen3.5 base models, Qwen3-8B and GPT-OSS-20B have the same retirement date.",
+      description: "The original Inkling has left Tinker. Its retirement date was December 14, 2026, and on December 17 Tinker's model list no longer includes it at 64K or 256K context. Nemotron 3 Ultra, two Qwen3.5 base models, Qwen3-8B and GPT-OSS-20B left the list with it. Inkling-Small is still there and still takes audio, at $0.58 input and $1.44 output per 1M tokens. The free Inkling weights remain on Hugging Face. Also on December 14, the lab said Tinker now trains most models with zero mismatch between the trainer and the sampler, at no extra cost. That covers Inkling 2 Small and Inkling 2 Mini.",
+      source: "Tinker docs: models.json (tinker-docs.thinkingmachines.ai/tinker/models.json, compared with our 2026-12-14 copy); Thinking Machines Lab 'Zero Train-Inference Mismatch on Tinker' (thinkingmachines.ai/news/zero-train-inference-mismatch/, news index date Dec 14, 2026) -- fetched 2026-12-17",
+      date: "2026-12-14",
+    },
+    {
+      description: "[Update: it is gone from the list as of December 17. See the newer entry.] The original Inkling is due to leave Tinker on December 14, 2026. Tinker's model list still showed it that morning, with December 14 as its retirement date at both 64K and 256K context. If you train or run the original Inkling on Tinker, move to another model now. Inkling 2 Small is the closest newer model, but Tinker lists it for text and images only. Inkling-Small still takes audio and has no retirement date. This only affects Tinker. The free Inkling weights are still on Hugging Face. Nemotron 3 Ultra, two Qwen3.5 base models, Qwen3-8B and GPT-OSS-20B have the same retirement date.",
       source: "Tinker docs: models.json (tinker-docs.thinkingmachines.ai/tinker/models.json, retirement_date 2026-12-14 on both Inkling rows); Hugging Face thinkingmachines model list -- fetched 2026-12-14",
       date: "2026-12-14",
     },
@@ -134,10 +139,13 @@ export const inkling: ToolReview = {
   ],
   bestFor: "Teams that want to fine-tune a serious multimodal open-weights model into a domain specialist -- Tinker plus the cookbook ecosystem makes Inkling the most customization-oriented large release of 2026. Also researchers who want audio-native reasoning in an open model.",
   notFor: "Anyone who just wants the smartest chat model out of the box (use Claude, GPT-6.2, or Kimi K3.1 Pro). Solo self-hosters without a GPU cluster should use Inkling 2 Mini and skip the larger models.",
-  verdict: "Inkling has grown from one huge model into a family you can actually run. Inkling 2 Mini fits on a 32GB Mac. Inkling 2 Small and the original Inkling are for GPU clusters or hosted APIs. All three are Apache 2.0. Tinker lets you fine-tune the two Inkling 2 models and, since December 9, serve them in production in a public beta. The original Inkling was due to leave Tinker on December 14, 2026. Researchers can also start from Inkling 2 Mini Base, the raw version released on December 11. Pick Inkling if you want to build your own model from open weights. If you only want a ready-made assistant, a closed model such as Claude or GPT is still the easier choice.",
+  verdict: "Inkling has grown from one huge model into a family you can actually run. Inkling 2 Mini fits on a 32GB Mac. Inkling 2 Small and the original Inkling are for GPU clusters or hosted APIs. All three are Apache 2.0. Tinker lets you fine-tune the two Inkling 2 models and, since December 9, serve them in production in a public beta. The original Inkling left Tinker's model list after its December 14, 2026 retirement date, so on Tinker the audio option is now Inkling-Small. Researchers can also start from Inkling 2 Mini Base, the raw version released on December 11. Pick Inkling if you want to build your own model from open weights. If you only want a ready-made assistant, a closed model such as Claude or GPT is still the easier choice.",
 
-  lastReviewedDate: "2026-12-14",
+  lastReviewedDate: "2026-12-17",
   dataSources: [
+    { name: "Tinker docs: models.json (original Inkling no longer listed; Inkling-Small $0.58 / $1.44)", url: "https://tinker-docs.thinkingmachines.ai/tinker/models.json", dateAccessed: "2026-12-17" },
+    { name: "Thinking Machines Lab: Zero Train-Inference Mismatch on Tinker (2026-12-14)", url: "https://thinkingmachines.ai/news/zero-train-inference-mismatch/", dateAccessed: "2026-12-17" },
+    { name: "Thinking Machines Lab: News index (newest post Dec 14, 2026)", url: "https://thinkingmachines.ai/news/", dateAccessed: "2026-12-17" },
     { name: "Together AI docs: Deprecations (Inkling removed from serverless 2026-12-09)", url: "https://docs.together.ai/docs/deprecations", dateAccessed: "2026-12-14" },
     { name: "Thinking Machines Lab: Inkling 2 Mini Base (2026-12-11)", url: "https://thinkingmachines.ai/news/inkling-2-mini-base/", dateAccessed: "2026-12-14" },
     { name: "Hugging Face: thinkingmachines/Inkling-2-Mini-Base model card (Apache 2.0)", url: "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base", dateAccessed: "2026-12-14" },

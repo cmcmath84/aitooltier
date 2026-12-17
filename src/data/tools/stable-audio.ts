@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const stableAudio: ToolReview = {
   slug: "stable-audio",
   name: "Stable Audio",
-  tagline: "Stability AI's music and sound-effects maker, trained on licensed music. In November 2026 it got a new workspace with Generate and Sampler apps. Plans run from free to $199 a month, and the smaller models have open weights.",
+  tagline: "Stability AI's music and sound-effects maker, trained on licensed music. **On December 17, 2026 it added Signature Models, which train Stable Audio 3 on your own tracks.** Plans run from free to $199 a month, and the smaller models have open weights.",
   category: "ai-music-generators",
   url: "https://stableaudio.com",
 
@@ -65,6 +65,7 @@ export const stableAudio: ToolReview = {
       period: "per generation (8 credits)",
       features: [
         "Stable Audio 3.0 on the Stability AI API, with 25 free credits to start",
+        "Signature Models (beta, 2026-12-17): training costs 300 credits ($3) for up to 50 tracks, 400 for up to 100 and 600 for up to 250; each one used adds 2 credits per generation",
         "Large is offered through the API, or by enterprise license",
         "Generates full compositions up to 6 min 20 sec",
       ],
@@ -85,6 +86,7 @@ export const stableAudio: ToolReview = {
     "Open weights on the Small + Medium tiers means you can self-host and fine-tune -- rare in AI music, where Suno, Udio, and ElevenMusic are all closed",
     "Medium and Large generate full ~6:20 compositions that maintain structure and melodic tone, not just short loops",
     "Small models (433M) can run on a CPU without a graphics card, so you can make sounds offline",
+    "Signature Models (2026-12-17) let you train Stable Audio 3 on your own tracks with no model-training experience, and blend up to 14 custom models in one generation",
     "Every plan includes a commercial license, even the free one",
   ],
   cons: [
@@ -94,6 +96,11 @@ export const stableAudio: ToolReview = {
     "Companies over $1M in revenue need a paid enterprise license even for the open-weight models -- 'open' comes with commercial strings",
   ],
   knownIssues: [
+    {
+      description: "Signature Models let you train Stable Audio on your own sound (2026-12-17). You upload audio you have the rights to use, and Stability trains a custom version of Stable Audio 3 in that style. Stability suggests at least 5 to 10 files. Training takes from a few minutes to several hours, and you pick the checkpoint you like best. You can blend up to 14 Signature Models in one generation. Stability says your audio is not used to train its own models unless you give express permission. It works on StableAudio.com and through a new API endpoint, which the API pricing page marks as beta. On the API, training costs 300 credits ($3) for up to 50 tracks, 400 for up to 100 and 600 for up to 250. Each Signature Model used adds 2 credits to the 8-credit generation price. The post gives no cost for training in the web app.",
+      source: "Stability AI (stability.ai/news-updates/introducing-stable-audio-signature-models, JSON-LD datePublished 2026-12-17) + Stability AI API pricing (docs.stability.ai/pricing, Signature Models Beta table; 1 credit = $0.01) -- fetched 2026-12-17",
+      date: "2026-12-17",
+    },
     {
       description: "Stability published a guide to choosing a Stable Audio 3.0 model on November 24, 2026. Large is the best for detailed music and custom training, and the guide lists it as API only. Medium has open weights, makes both music and sound effects, and runs on consumer hardware. Small Music and Small SFX make clips up to two minutes and do not need a graphics card. Stability says Stable Audio 3 is the top independent open-weights model on Music Arena's instrumental ranking. That ranking covers instrumental music only.",
       source: "Stability AI: Stable Audio 3.0 Model Comparison Guide (2026-11-24)",
@@ -133,8 +140,10 @@ export const stableAudio: ToolReview = {
   verdict:
     "Stable Audio 3.0 is the most interesting AI music release of the moment for one reason: it's built on fully licensed data and ships open weights on three of its four models -- the opposite of the closed, litigation-shadowed approach of Suno and Udio. Medium and Large generating coherent 6-minute compositions is a real step up from loop-length generation, and on-device-capable small models open up local workflows. The catches are that the flagship Large model stays API-only and there's no vocal-song generation. Since November 2026 the web app is a proper workspace, and paid plans start at $12 a month. If copyright cleanliness, self-hosting, or fine-tuning matter to you, it's an immediate A-list option; if you want one-click vocal songs, stick with Suno.",
 
-  lastReviewedDate: "2026-12-03",
+  lastReviewedDate: "2026-12-17",
   dataSources: [
+    { name: "Stability AI: Introducing Stable Audio Signature Models (2026-12-17)", url: "https://stability.ai/news-updates/introducing-stable-audio-signature-models", dateAccessed: "2026-12-17" },
+    { name: "Stability AI API pricing: Signature Models beta (training 300 / 400 / 600 credits; plus 2 credits per model used)", url: "https://docs.stability.ai/pricing", dateAccessed: "2026-12-17" },
     { name: "Stable Audio pricing (Free, Solo, Session, Producer, Studio)", url: "https://stableaudio.com/pricing", dateAccessed: "2026-12-03" },
     { name: "Stability AI API pricing (Stable Audio 3.0 at 8 credits)", url: "https://docs.stability.ai/pricing", dateAccessed: "2026-12-03" },
     { name: "Stability AI: Stable Audio November 2026 release notes (2026-11-04)", url: "https://stability.ai/guides/whats-new-in-stable-audio-november-2026-release-notes", dateAccessed: "2026-12-03" },

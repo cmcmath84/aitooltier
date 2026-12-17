@@ -127,7 +127,7 @@ export const hubspotAi: ToolReview = {
   ],
   knownIssues: [
     {
-      description: "Inbound Agent beta with per-lead pricing: HubSpot's help article for the new Inbound Agent was published on 2026-12-01. The agent chats with visitors on your website, qualifies them against your criteria and offers a meeting link to good fits. It is an opt-in beta for Starter, Professional and Enterprise accounts. After you publish it, you get 14 days of free access. Then it uses 1,000 HubSpot Credits for each qualified lead and 100 credits for a partly qualified one. You pay only for the best outcome in each conversation. Accounts that published it during the private beta start paying on December 15.",
+      description: "Inbound Agent beta with per-lead pricing: HubSpot's help article for the new Inbound Agent was published on 2026-12-01. The agent chats with visitors on your website, qualifies them against your criteria and offers a meeting link to good fits. It is an opt-in beta for Starter, Professional and Enterprise accounts. After you publish it, you get 14 days of free access. Then it uses 1,000 HubSpot Credits for each qualified lead and 100 credits for a partly qualified one. You pay only for the best outcome in each conversation. Accounts that published it during the private beta were due to start using credits on December 15. HubSpot's help article still words that as upcoming, so it is not confirmed on the vendor page as of 2026-12-17.",
       source: "HubSpot Knowledge Base: Create and set up inbound agent (datePublished 2026-12-01); HubSpot Product and Services Catalog credits rate sheet; hubspot.com/new -- fetched 2026-12-10",
       date: "2026-12-01",
     },
@@ -137,7 +137,7 @@ export const hubspotAi: ToolReview = {
       date: "2026-12-02",
     },
     {
-      description: "Two AI features are being removed: The November roundup says the AI Clusters tab in Segments goes away on December 9. That date has passed, but we have not confirmed the removal. Saved segments keep working. AI enrichment of the ticket category property ends on January 10, 2027, and HubSpot asks Service Hub Enterprise users to move to topics. The same roundup added Breeze Research reports and brought Brand Voice and Brand Knowledge to Starter plans.",
+      description: "Two AI features are being removed: The November roundup says the AI Clusters tab in Segments goes away on December 9. The removal was due on that date and is not confirmed on the vendor page as of 2026-12-17. The roundup still lists it as upcoming, and HubSpot has not posted a December roundup yet. Saved segments keep working. AI enrichment of the ticket category property ends on January 10, 2027, and HubSpot asks Service Hub Enterprise users to move to topics. The same roundup added Breeze Research reports and brought Brand Voice and Brand Knowledge to Starter plans.",
       source: "HubSpot Community: HubSpot Product Updates for November 2026 (published 2026-12-01), fetched 2026-12-10",
       date: "2026-12-01",
     },
@@ -181,8 +181,10 @@ export const hubspotAi: ToolReview = {
   verdict:
     "HubSpot's AI features are genuinely useful if you're already paying for the Professional tier. The lead scoring and reporting AI are the real standouts. But the massive price jump to access most features, combined with mediocre content generation quality, makes this a tough sell unless HubSpot is already your marketing hub. Customer Agent and the Inbound Agent beta now work on Starter, which softens that jump, but both bill per outcome in credits. The AI is a nice addition to HubSpot -- it's not a reason to buy HubSpot.",
 
-  lastReviewedDate: "2026-12-10",
+  lastReviewedDate: "2026-12-17",
   dataSources: [
+    { name: "HubSpot Community: HubSpot Product Updates for November 2026 (re-checked; AI Clusters removal still listed as upcoming)", url: "https://community.hubspot.com/t/hubspot-product-updates-for-november-2026/166292", dateAccessed: "2026-12-17" },
+    { name: "HubSpot Knowledge Base: Create and set up inbound agent (re-checked; December 15 credit start still worded as upcoming)", url: "https://knowledge.hubspot.com/ai/create-and-set-up-inbound-agent", dateAccessed: "2026-12-17" },
     { name: "HubSpot Marketing Hub pricing (Free, Starter, Professional, Enterprise, HubSpot AEO $50/mo)", url: "https://www.hubspot.com/pricing/marketing", dateAccessed: "2026-12-10" },
     { name: "HubSpot Agent Hub (AI agents)", url: "https://www.hubspot.com/products/artificial-intelligence", dateAccessed: "2026-12-10" },
     { name: "HubSpot Customer Agent (Starter, Professional or Enterprise; $0.50 per resolution)", url: "https://www.hubspot.com/products/artificial-intelligence/ai-customer-service-agent", dateAccessed: "2026-12-10" },

@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const replit: ToolReview = {
   slug: "replit",
   name: "Replit",
-  tagline: "A cloud workspace with an AI agent that builds full apps from your prompts. New in November 2026: Missions, where a group of agents works toward a goal within your budget. The free Starter plan is now closed to new users, so paid plans start at $20 a month.",
+  tagline: "A cloud workspace with an AI agent that builds full apps from your prompts. New in December 2026: Cloud Agents can review GitHub pull requests on Enterprise, and security scans that use OpenAI's Daybreak models are in early access. The free Starter plan is closed to new users, so paid plans start at $20 a month.",
   category: "ai-code-assistants",
   url: "https://replit.com",
 
@@ -46,7 +46,7 @@ export const replit: ToolReview = {
       plan: "Enterprise",
       price: "Custom",
       period: "contact sales",
-      features: ["Custom seat limits, SSO/SAML, advanced privacy controls", "Single-tenant environments, static outbound IPs", "Admins define the approved model set that Intelligent Model Routing may choose from"],
+      features: ["Custom seat limits, SSO/SAML, advanced privacy controls", "Code Review for GitHub pull requests through the Replit GitHub App (since 2026-12-16)", "Security scans with OpenAI Daybreak models in Cloud Agents: early access by waitlist (2026-12-17)", "Single-tenant environments, static outbound IPs", "Admins define the approved model set that Intelligent Model Routing may choose from"],
     },
   ],
 
@@ -55,6 +55,7 @@ export const replit: ToolReview = {
     "Full development environment in the cloud with hosting, databases, and deployment built in",
     "Agent can scaffold real full-stack apps with auth, databases, and APIs -- not just static pages",
     "Collaboration is seamless -- share a link and others can view or edit your project instantly",
+    "Enterprise teams get more than app building. Cloud Agents can now review GitHub pull requests, and Replit reports 94% precision across 217 pull requests on ReviewBench",
   ],
   cons: [
     "Credit consumption is still hard to predict once a task escalates out of Free Mode into Power or Max Mode -- the Agent 3 era cost spikes are what the free lane was built to defuse, and it only covers everyday tasks",
@@ -66,6 +67,21 @@ export const replit: ToolReview = {
     "No option to use previous Agent versions -- you're stuck with whatever the current model is",
   ],
   knownIssues: [
+    {
+      description: "Replit opened early access to security scanning in Cloud Agents on December 17, 2026. The scans use OpenAI models through OpenAI's Daybreak Trusted Access program for defenders. An authorized user types /scan in a Cloud Agent chat and sets the scope. A group of agents then reviews the code, builds and runs the app in isolated sandboxes, and proves high-priority findings with a working test. Fixes arrive as one pull request each, and engineers approve them. Replit only scans source code your organization owns and does not test live endpoints without it. On its own benchmark the scanner found 47 of 65 known vulnerabilities, a 72.3% recall, in 59 minutes per repository on average. Access is by waitlist. Replit says Enterprise customers do not need a separate arrangement with OpenAI.",
+      source: "Replit blog: OpenAI Daybreak Trusted Access on Replit (replit.com/blog/openai-daybreak-early-access, 2026-12-17) -- fetched 2026-12-17",
+      date: "2026-12-17",
+    },
+    {
+      description: "Replit Cloud Agents can review GitHub pull requests since December 16, 2026. The feature is called Code Review. It also covers pull requests written outside Replit. An admin turns it on per repository and can add review instructions. Each review runs on a read-only copy of the code with no network access and posts findings inline on GitHub. If a Cloud Agent opened the pull request and PR Watch is on, it can fix what the reviewer flags and push a new commit. Replit reports 94% precision across 217 pull requests on ReviewBench, in under two minutes per review on average. Code Review is only on Replit Enterprise, through the Replit GitHub App.",
+      source: "Replit blog: Replit Cloud Agents can now review pull requests (replit.com/blog/cloud-agents-code-review, 2026-12-16) -- fetched 2026-12-17",
+      date: "2026-12-16",
+    },
+    {
+      description: "Replit added more model choice on December 11, 2026. GPT-6.3 Astra is now in Max Mode for Core and Pro. The model selector grew to more than 30 models across Power and Max Modes, including Fast and Ultrafast versions. Microsoft Work IQ became generally available on paid and Enterprise plans, so Replit can use your Microsoft 365 meetings, mail, chats and files within your existing permissions. You can also import a project from the app builder Anything as a zip file. Replit's changelog says Anything hosting ends on January 4, 2027, so publish on Replit before then to avoid downtime. A week earlier, on December 4, Enterprise audit logs began recording file uploads.",
+      source: "Replit changelog (docs.replit.com/updates/2026/12/11/changelog and /2026/12/04/changelog) -- fetched 2026-12-17",
+      date: "2026-12-11",
+    },
     {
       description: "Replit changed support for Core subscribers on November 27, 2026. Technical questions now go to AI troubleshooting instead of routine handoffs to a person. Only Pro and Enterprise plans get direct access to a support engineer. Billing questions on Core can still reach the support team when needed. The same update added Gemini 4 Carbon to Max Mode and Gemini 4 Neon to Power Mode. It also added Agent Browser, which lets the agent use websites for you.",
       source: "Replit changelog (docs.replit.com/updates, 2026-11-27)",
@@ -136,8 +152,12 @@ export const replit: ToolReview = {
   notFor: "Professional developers who already have a local setup. You'll find the editor slow, the AI agent unreliable for production code, and the pricing hard to justify when Cursor + your own hosting is cheaper and more controllable.",
   verdict: "Replit is the most accessible way to go from zero to a working web app without touching a terminal, and since August 2026 it is also more predictable to pay for at the entry level. Free Mode covers chat and everyday tasks inside the $20 subscription, and a router decides when a job needs a bigger model. There is no free plan for new users any more, and Core support is now AI only. The old complaint still holds once work escalates into Power or Max Mode, where credits burn as before, and the 2025 database-deletion incident plus the instruction-following misses have not gone away. Great for learning, prototyping and the growing list of non-coding tasks Replit keeps adding; still risky for production without a human in the loop.",
 
-  lastReviewedDate: "2026-12-03",
+  lastReviewedDate: "2026-12-17",
   dataSources: [
+    { name: "Replit blog: OpenAI Daybreak Trusted Access on Replit (2026-12-17)", url: "https://replit.com/blog/openai-daybreak-early-access", dateAccessed: "2026-12-17" },
+    { name: "Replit blog: Replit Cloud Agents can now review pull requests (2026-12-16)", url: "https://replit.com/blog/cloud-agents-code-review", dateAccessed: "2026-12-17" },
+    { name: "Replit changelog, 2026-12-11 (GPT-6.3 Astra in Max Mode, 30+ models, Work IQ, Anything import)", url: "https://docs.replit.com/updates/2026/12/11/changelog.md", dateAccessed: "2026-12-17" },
+    { name: "Replit changelog, 2026-12-04 (audit logs record file uploads)", url: "https://docs.replit.com/updates/2026/12/04/changelog.md", dateAccessed: "2026-12-17" },
     { name: "Replit pricing (Core, Pro and Enterprise re-checked)", url: "https://replit.com/pricing", dateAccessed: "2026-12-03" },
     { name: "Replit docs: Starter Plan (closed to new builders as of November 2026)", url: "https://docs.replit.com/billing/plans/starter-plan.md", dateAccessed: "2026-12-03" },
     { name: "Replit changelog, 2026-11-27 (Core support, Gemini 4, Agent Browser)", url: "https://docs.replit.com/updates/2026/11/27/changelog.md", dateAccessed: "2026-12-03" },
@@ -159,6 +179,6 @@ export const replit: ToolReview = {
   affiliateUrl: "https://replit.com",
   status: "active",
   poweredBy: "Intelligent model routing across OpenAI, Anthropic, Google and other models, with manual choice in Power and Max Modes",
-  metaTitle: "Replit Review 2026: Missions, Free Mode and Real Costs",
+  metaTitle: "Replit Review 2026: Code Review, Free Mode, Real Costs",
   metaDescription: "Replit review: an AI agent that builds apps in the cloud. No free plan for new users, Core is $20 a month, Pro is $100. Scores, pros and cons.",
 };

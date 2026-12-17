@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const elevenlabs: ToolReview = {
   slug: "elevenlabs",
   name: "ElevenLabs",
-  tagline: "AI voice platform for speech, transcription, voice agents, music and sound. **In December 2026 its Architect assistant learned to improve your voice agents on its own, with your team approving each change.** Developers got official SDKs for six more languages on Dec 11, and the first month of Starter is $1 until Dec 29.",
+  tagline: "AI voice platform for speech, transcription, voice agents, music and sound. **On Dec 15, 2026 it launched Eleven Dubbing v2.5, which dubs video into more than 90 languages and can translate sung vocals, at the same $2.20 a minute as v2.** Voice Design v4 followed on Dec 16, and the first month of Starter is $1 until Dec 29.",
   category: "ai-voice-audio",
   url: "https://elevenlabs.io",
 
@@ -22,6 +22,7 @@ export const elevenlabs: ToolReview = {
     { plan: "Creator", price: "$22", period: "month", features: ["121,000 credits/mo", "First month $11", "30 custom voices", "Professional Voice Cloning", "Eleven v4 expressive speech (2026-09-28) -- v3 stays available as the previous generation"] },
     { plan: "Realtime API (Eleven Realtime v1 Mini / v1 Max, 2026-10-20)", price: "$0.08", period: "minute of connected audio, plus LLM tokens", features: ["v1 Mini: $0.20 input / $6.00 output per 1M tokens", "v1 Max: $1.80 input / $9.00 output per 1M tokens", "Burst above your concurrency limit: $0.16 per minute", "OpenAI Realtime-compatible WebSocket API; also selectable in ElevenAgents"] },
     { plan: "Speech to Text API (Scribe v3 / Scribe v3 Live, 2026-11-10)", price: "$0.20", period: "hour of audio (Scribe v3); Scribe v3 Live $0.22 per hour", features: ["Same rates as Scribe v2 ($0.20) and Scribe v2 Realtime ($0.22)", "Keyterm prompting: +$0.05 per hour on batch and live models (the v3 Live keyterm library is also $0.05)", "Transcript editing: +$0.066 per hour on batch and live models", "Model IDs scribe_v3 and scribe_v3_live; on subscription plans Speech to Text draws about 330 credits per minute"] },
+    { plan: "Dubbing API (Dubbing v2.5 / v2, v2.5 from 2026-12-15)", price: "$2.20", period: "minute of source audio, per target language", features: ["Dubbing v2.5 keeps the speaker's voice and emotion in 90+ languages and can dub sung vocals", "Send a full-mix audio or video file; no stem separation needed", "Dubbing v1 automatic is $0.33 a minute with a watermark and $0.50 without", "Billing example from ElevenLabs: a 10-minute video in 3 languages is 30 minutes"] },
     { plan: "11.ai (Alpha)", price: "Included", features: ["MCP-based voice-first personal assistant", "Persistent context across tasks", "Launched June 2025 as alpha proof-of-concept; access still gated, ongoing maturation through 2026"] },
     { plan: "Enterprise (IBM watsonx)", price: "Custom", features: ["Agentic voice for enterprise via IBM partnership (March 25 2026)", "Regulated-industry voice cloning", "Volume pricing"] },
   ],
@@ -30,6 +31,7 @@ export const elevenlabs: ToolReview = {
     "Voice quality is still the best available -- Eleven v4 (2026-09-28) rebuilds the model on a new architecture, ranks #1 on Artificial Analysis' Provider Voice Arena and wins ~75% of blind head-to-heads against Cartesia, Inworld and Google's 3.8 TTS pair, with a ~100ms Turbo variant for agents",
     "11.ai (alpha launched June 2025, still gated through 2026) is the first serious MCP-based voice-first personal assistant -- persistent context across tasks, talk-not-type agent workflows",
     "Audio Effects (2026-12-07) adds phone-line filters, background noise, room sound, distance and stereo panning at generation time in Text to Speech, Agents, Flows and the API",
+    "Eleven Dubbing v2.5 (2026-12-15) dubs video into 90+ languages, including sung vocals, from one full-mix file at $2.20 a minute on the API",
     "Voice cloning from just a few minutes of audio remains shockingly accurate, now with stronger consent/verification after 2025 deepfake incidents",
     "~50% pricing cut in February 2026 (post-$500M raise at $11B valuation) makes the Starter and Creator tiers significantly more affordable than in 2025",
   ],
@@ -41,6 +43,16 @@ export const elevenlabs: ToolReview = {
     "Mistral Voxtral TTS (March 2026) now offers open-source 4B-param speech for free -- the gap has narrowed for self-hosting use cases",
   ],
   knownIssues: [
+    {
+      description: "Eleven Dubbing v2.5 can dub songs (2026-12-15, vendor-primary). ElevenLabs launched a new dubbing model that keeps the emotion of the original speaker in more than 90 languages. It can also translate sung vocals. You pass in a full video or audio file, and it returns a full mix with new vocals while the music stays the same. In ElevenLabs' own tests against Dubbing v2, word error rate fell 60%, undubbed segments fell 64% and leftover source accent fell 51%. Vimeo, monday.com and eToro are launch partners. It is available in ElevenCreative, ElevenAPI and ElevenMusic. The API pricing page lists 'Dubbing v2.5 / v2' at $2.20 a minute, the same rate v2 had before. Transcript editing and cloning-strength control are for enterprise API customers.",
+      source: "ElevenLabs blog (elevenlabs.io/blog/eleven-dubbing-v2-5, JSON-LD datePublished 2026-12-15) + elevenlabs.io/pricing/api compared with our 2026-12-14 copy -- fetched 2026-12-17",
+      date: "2026-12-15",
+    },
+    {
+      description: "Voice Design v4 makes voices from a description for Eleven v4 (2026-12-16, vendor-primary). You describe a voice, and the model creates it. ElevenLabs says the results sound more natural than Voice Design v3 and capture regional accents, such as Scouse or Yorkshire, more exactly. Traits like a whisper or a lisp stay the same from one line to the next. You can also remix a voice you already have. ElevenLabs ran its own blind test of 2,646 comparisons in seven languages against v3, Inworld and Qwen. The win rates are shown in a table, so we do not repeat them here. It is in the Voice Creation tab in ElevenCreative and in ElevenAPI. No price was given. Also on Dec 16, ElevenAPI Wrapped gave active API workspaces a recap of their 2026 usage. On Dec 17, ElevenLabs updated its Flows post to add list nodes, which run one generation across a whole group of images, voices or clips.",
+      source: "ElevenLabs blog (elevenlabs.io/blog/voice-design-v4 and elevenlabs.io/blog/elevenapi-wrapped, JSON-LD datePublished 2026-12-16; elevenlabs.io/blog/whats-new-in-flows, JSON-LD datePublished now 2026-12-17) -- fetched 2026-12-17",
+      date: "2026-12-16",
+    },
     {
       description: "Official SDKs for six more programming languages (2026-12-11, vendor-primary). ElevenLabs now has its own SDKs for Rust, Go, Java, C#, Ruby and PHP. Before this, only Python and TypeScript had one. The new SDKs cover the full REST API and the WebSocket APIs for live audio, and all six are open to everyone. If a request fails with a temporary error, the SDK retries it up to three times. The same day, ElevenLabs said connections to its API, web app and live agents now use post-quantum key exchange. That protects voice data from being recorded today and decrypted by a future quantum computer.",
       source: "ElevenLabs blog (elevenlabs.io/blog/sdks-rust-go-java-csharp-ruby-php and elevenlabs.io/blog/post-quantum, RSS pubDate Fri, 11 Dec 2026 for both) -- fetched 2026-12-14",
@@ -175,8 +187,15 @@ export const elevenlabs: ToolReview = {
   notFor: "Users who only need occasional text-to-speech (browser TTS is free), or open-source purists (Mistral Voxtral fills that niche now).",
   verdict: "ElevenLabs remained the clear voice-quality leader through 2026 and, with Eleven v4 and v4 Turbo (2026-09-28), re-founded that lead on a new architecture rather than another v3 tune: #1 on Artificial Analysis' Provider Voice Arena, ~75% blind preference over Cartesia Sonic 3.6, Inworld TTS-2 and Google's brand-new Gemini 3.8 Flash and Flash-Lite TTS, 90+ languages, and a ~100ms Turbo path co-designed with ElevenAgents. The February 2026 $500M raise at $11B, the ~50% price cut, the 8/24 CLI and the 9/10 Universal Music Group deal round out a company that now competes on catalog rights and agent latency as much as on raw voice quality. The pressure is real, though: Google's 3.8 TTS pair arrived five days earlier with voice design from a prompt, 30-second replication and a published $9-per-1M-audio-token rate card, and Mistral's Voxtral covers the open-source end. For content creators and agent builders ElevenLabs is still the default; the gap is now measured in points of preference, not generations.",
 
-  lastReviewedDate: "2026-12-14",
+  lastReviewedDate: "2026-12-17",
   dataSources: [
+    { name: "ElevenLabs: The world's first dubbing model that can sing -- Eleven Dubbing v2.5 (2026-12-15)", url: "https://elevenlabs.io/blog/eleven-dubbing-v2-5", dateAccessed: "2026-12-17" },
+    { name: "ElevenLabs: Introducing Voice Design v4 (2026-12-16)", url: "https://elevenlabs.io/blog/voice-design-v4", dateAccessed: "2026-12-17" },
+    { name: "ElevenLabs: Introducing ElevenAPI Wrapped (2026-12-16)", url: "https://elevenlabs.io/blog/elevenapi-wrapped", dateAccessed: "2026-12-17" },
+    { name: "ElevenLabs: What's new in Flows, updated with list nodes (2026-12-17)", url: "https://elevenlabs.io/blog/whats-new-in-flows", dateAccessed: "2026-12-17" },
+    { name: "ElevenLabs API pricing: Dubbing v2.5 / v2 at $2.20 per minute", url: "https://elevenlabs.io/pricing/api", dateAccessed: "2026-12-17" },
+    { name: "ElevenLabs blog RSS feed (exact pubDates)", url: "https://elevenlabs.io/blog/rss.xml", dateAccessed: "2026-12-17" },
+    { name: "ElevenLabs pricing: Starter $1 first month still ends December 29; plan prices unchanged", url: "https://elevenlabs.io/pricing", dateAccessed: "2026-12-17" },
     { name: "ElevenLabs: New in ElevenAgents Architect -- self-improving agents, reports, campaigns and routines (2026-12-14)", url: "https://elevenlabs.io/blog/new-in-elevenagents-architect", dateAccessed: "2026-12-14" },
     { name: "ElevenLabs: SDKs for Rust, Go, Java, C#, Ruby and PHP (2026-12-11)", url: "https://elevenlabs.io/blog/sdks-rust-go-java-csharp-ruby-php", dateAccessed: "2026-12-14" },
     { name: "ElevenLabs: Accelerating protection against post-quantum attacks (2026-12-11)", url: "https://elevenlabs.io/blog/post-quantum", dateAccessed: "2026-12-14" },
