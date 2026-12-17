@@ -11,8 +11,8 @@ export const museImage: ToolReview = {
     easeOfUse: 9,
     outputQuality: 8.5,
     value: 9,
-    features: 7.5,
-    overall: 8.4,
+    features: 8,
+    overall: 8.5,
   },
 
   hasFreeTier: true,

@@ -10,9 +10,9 @@ export const pika: ToolReview = {
   scores: {
     easeOfUse: 9,
     outputQuality: 7,
-    value: 8,
+    value: 7.5,
     features: 7,
-    overall: 7.8,
+    overall: 7.7,
   },
 
   hasFreeTier: true,

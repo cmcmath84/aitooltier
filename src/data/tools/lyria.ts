@@ -11,8 +11,8 @@ export const lyria: ToolReview = {
     easeOfUse: 8,
     outputQuality: 8,
     value: 7,
-    features: 8,
-    overall: 7.8,
+    features: 8.5,
+    overall: 7.9,
   },
 
   hasFreeTier: true,

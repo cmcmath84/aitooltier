@@ -2,7 +2,7 @@ import { ToolReview } from "@/lib/types";
 
 export const agentforceVibes: ToolReview = {
   slug: "agentforce-vibes",
-  name: "Agentforce Vibes 2.0",
+  name: "Agentforce Vibes",
   tagline: "**Free daily Vibes use now covers every org outside Gov Cloud, not only Developer Edition (extension v4.46.0, Dec 12, 2026). The shared allowance is 60 requests or 1.2 million tokens a day on Claude Sonnet 5.5.** Salesforce's AI development environment for building on the platform: org-aware, multi-model (Claude and GPT families), shipped as an IDE and VS Code extension. It sits under AIforce, the September 2026 rename of Headless 360.",
   category: "ai-agent-orchestration",
   url: "https://www.salesforce.com/agentforce/",
@@ -10,9 +10,9 @@ export const agentforceVibes: ToolReview = {
   scores: {
     easeOfUse: 6,
     outputQuality: 8,
-    value: 6,
+    value: 6.5,
     features: 9,
-    overall: 7.3,
+    overall: 7.4,
   },
 
   hasFreeTier: true,
@@ -63,6 +63,11 @@ export const agentforceVibes: ToolReview = {
     "Most mid-market buyers will not have the SFDC muscle to take advantage of the new MCP tools and skills -- the product is aimed at enterprises with dedicated Salesforce teams",
   ],
   knownIssues: [
+    {
+      description: "Salesforce now calls the product Agentforce Vibes. Its developer docs, pricing page and extension listing no longer use the 2.0 label from the April 2026 launch, and the extension itself is at version 4.47. This page dropped the 2.0 from its name on December 17, 2026. Older entries below still say 2.0 where they describe the launch.",
+      source: "developer.salesforce.com/docs/platform/agentforcevibes (change log and billing guide) and salesforce.com/agentforce/developers/vibe-coding/pricing/, read 2026-12-17",
+      date: "2026-12-17",
+    },
     {
       description: "Free daily use opened to every org outside Gov Cloud (2026-12-12). Extension v4.46.0 turned Free Vibes on for every org outside Gov Cloud and removed the setting that controlled it. Chats use the daily free Claude Sonnet 5.5 allowance first, then move to the org's paid tier. Salesforce's guide puts the allowance at 60 requests or 1,200,000 tokens a day, shared by everyone in the org. The same release moved the Orchestrate planning mode to Beta and added GPT-6.1 Sol and Claude Opus 5.5 as premium models on Unmetered orgs. v4.47.0 on December 16 added bring-your-own Anthropic key for orgs that enable it and retired Metadata Experts",
       source: "Agentforce Vibes change log on the VS Code Marketplace (v4.46.0, v4.47.0; version dates from the Marketplace listing); Salesforce Developers: Build Every Day for Free with Agentforce Vibes, fetched 2026-12-17",
@@ -145,7 +150,7 @@ export const agentforceVibes: ToolReview = {
   ],
   affiliateUrl: "https://www.salesforce.com/agentforce/",
   status: "active",
-  metaTitle: "Agentforce Vibes 2.0 Review 2026: Salesforce AI Dev Tool",
+  metaTitle: "Agentforce Vibes Review 2026: Salesforce AI Dev Tool",
   metaDescription:
     "Agentforce Vibes 2.0 review. Salesforce's multi-model AI dev environment plus AIforce (ex-Headless 360). Free daily allowance of 60 requests per org.",
 };
