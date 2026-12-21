@@ -98,12 +98,12 @@ export const klingAi: ToolReview = {
     "Quality varies wildly depending on the style you're going for -- photorealistic is decent but anime/cartoon outputs can look rough",
     "Generation queue times on free tier can stretch to several minutes during peak hours",
     "Text inside videos has been a weak spot. Kling says 4.0 now makes it legible in several languages, even as the camera moves, but check every frame before you rely on it",
-    "The newest model is for paying users only -- the free plan does not include Kling 4.5 Preview, and Kling has not given a date for the full release",
+    "The newest model is for paying users only -- the free plan does not include Kling 4.5 Preview, and Kling had not given a date for the full release as of 2026-12-21",
     "Pricing is promo-heavy -- list prices ($10 / $37 / $207 / $619 per month) sit well above the first-month and promo rates, so check what the plan renews at",
   ],
   knownIssues: [
     {
-      description: "Kling 4.5 Preview opened to paying subscribers on 2026-12-14. It can make clips up to 45 seconds in one pass, up from 30 seconds on Kling 4.0. Prompts can be as long as 16,000 tokens. A new Draft Mode makes a cheaper 480p draft first, so you can test an idea before paying for the final 1080p video. Kling says it adds 18 languages for dialogue, including French, Arabic, Italian and Thai. The free Basic plan does not have it yet. API access is limited to selected enterprise customers and developers. Until Dec 21 2026, subscribers get 50% off 480p drafts and 33% off 1080p videos. This is a preview, and Kling has not given a date for the full release.",
+      description: "Kling 4.5 Preview opened to paying subscribers on 2026-12-14. It can make clips up to 45 seconds in one pass, up from 30 seconds on Kling 4.0. Prompts can be as long as 16,000 tokens. A new Draft Mode makes a cheaper 480p draft before you pay for the 1080p video. Kling says it adds 18 languages for dialogue. The free Basic plan does not have it yet. API access is limited to selected enterprise customers and developers. The launch discount for subscribers, 50% off 480p drafts and 33% off 1080p videos, was set to end on Dec 21 2026. The plan page still showed it that day. Kling had not given a full release date by then.",
       source: "Kling AI blog: Kling 4.5 Preview is Now Live; Kling AI membership page",
       date: "2026-12-14",
     },
@@ -133,7 +133,7 @@ export const klingAi: ToolReview = {
       date: "2026-04-23",
     },
     {
-      description: "Kling's plans changed in late 2026. The site now lists Basic (free), Standard ($10 a month), Pro ($37), Premier ($207) and Ultra+ ($619). A promotion takes 30% off the first month, then 12% off each month, or 34% off a year. The old Standard $5.99 and Pro $29.99 prices and the Ultra plan are gone. Daily bonus credits are now only for subscribers. Free users claim monthly credits when they log in, and those last 31 days. We checked again on 2026-12-14 and every price was the same.",
+      description: "Kling's plans changed in late 2026. The site now lists Basic (free), Standard ($10 a month), Pro ($37), Premier ($207) and Ultra+ ($619). A promotion takes 30% off the first month, then 12% off each month, or 34% off a year. The old Standard $5.99 and Pro $29.99 prices and the Ultra plan are gone. Daily bonus credits are now only for subscribers. Free users claim monthly credits when they log in, and those last 31 days. We checked again on 2026-12-21 and every price was the same.",
       source: "Kling AI membership page (kling.ai/app/membership/membership-plan)",
       date: "2026-11-02",
     },
@@ -162,12 +162,12 @@ export const klingAi: ToolReview = {
   notFor: "Professional video producers who need consistent, high-end quality across different styles. If you're doing client work where every frame matters, Veo or Runway are safer bets.",
   verdict: "Kling AI has carved out a smart niche as the 'good enough for most people' AI video tool. The free tier still lets you experiment, and output quality has improved with each model version. Kling 4.0 (October 2026) makes 30-second clips with keyframe control, native audio and 4K. Kling 4.5 Preview (December 2026) goes up to 45 seconds, but only for subscribers so far. It won't win any awards for photorealism against Veo, but for the price it's hard to complain. The inconsistency across styles, the watermark on free output, and promo-heavy list pricing are the main pain points. If you're a creator on a budget who needs video content regularly, Kling is an easy recommendation.",
 
-  lastReviewedDate: "2026-12-14",
+  lastReviewedDate: "2026-12-21",
   dataSources: [
     { name: "Kling AI official site", url: "https://kling.ai", dateAccessed: "2026-12-14" },
-    { name: "Kling AI release history", url: "https://kling.ai/release-note/release-history", dateAccessed: "2026-12-14" },
-    { name: "Kling AI membership plans", url: "https://kling.ai/app/membership/membership-plan", dateAccessed: "2026-12-14" },
-    { name: "Kling AI blog: Kling 4.5 Preview is Now Live (2026-12-14)", url: "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access", dateAccessed: "2026-12-14" },
+    { name: "Kling AI release history", url: "https://kling.ai/release-note/release-history", dateAccessed: "2026-12-21" },
+    { name: "Kling AI membership plans", url: "https://kling.ai/app/membership/membership-plan", dateAccessed: "2026-12-21" },
+    { name: "Kling AI blog: Kling 4.5 Preview is Now Live (2026-12-14)", url: "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access", dateAccessed: "2026-12-21" },
     { name: "Kling AI release notes: Dolby Vision (2026-12-01)", url: "https://kling.ai/release-note/release-notes/Dolby_Vision", dateAccessed: "2026-12-14" },
     { name: "Kling AI blog: Kling Image 4.0 (2026-11-18)", url: "https://kling.ai/blog/kling-image-4-stunningly-realistic-sharp-precise", dateAccessed: "2026-12-14" },
     { name: "Kling AI API pricing", url: "https://kling.ai/dev/pricing", dateAccessed: "2026-12-14" },

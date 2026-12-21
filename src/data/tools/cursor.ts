@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const cursor: ToolReview = {
   slug: "cursor",
   name: "Grok Build (formerly Cursor)",
-  tagline: "**Cursor is now called Grok Build: its owner, SpaceXSI (formerly xAI), announced the new name on 2026-11-30 and says the core app works as before.** **On December 16, cloud agents gained Windows virtual machines in beta, and all paid plans got custom roles and safer handling of secrets.** New customers buy it through The X Subscription (Plus $8, Premium $30, Super $100, Ultra $200), where Claude, GPT and Gemini cost extra at API prices and are not offered on Plus.",
+  tagline: "**Cursor is now called Grok Build: its owner, SpaceXSI (formerly xAI), announced the new name on 2026-11-30 and says the core app works as before.** **On December 17, cloud agents gained Mac virtual machines in beta, a day after Windows ones, so they can build and test iPhone apps for you.** New customers buy it through The X Subscription (Plus $8, Premium $30, Super $100, Ultra $200), where Claude, GPT and Gemini cost extra at API prices and are not offered on Plus.",
   category: "ai-code-assistants",
   url: "https://cursor.com",
 
@@ -32,7 +32,7 @@ export const cursor: ToolReview = {
       plan: "Premium (The X Subscription)",
       price: "$30",
       period: "month, or $300 a year",
-      features: ["4x Plus usage; cloud agents and automations, Origin code hosting, Bugbot AI code reviews, Grok Bot", "Replaces Cursor Pro for new customers and also bundles SuperGrok and X Premium+", "Claude, GPT and Gemini are available but not included: billed at API list price from prepaid credit"],
+      features: ["4x Plus usage; cloud agents and automations, Origin code hosting, Bugbot AI code reviews, Grok Bot", "Cloud agents run on Linux, Windows (beta) or Mac (beta, no extra cost during the beta)", "Replaces Cursor Pro for new customers and also bundles SuperGrok and X Premium+", "Claude, GPT and Gemini are available but not included: billed at API list price from prepaid credit"],
     },
     {
       plan: "Super / Ultra (The X Subscription)",
@@ -73,7 +73,17 @@ export const cursor: ToolReview = {
   ],
   knownIssues: [
     {
-      description: "Grok Build's cloud agents can now run on Windows (2026-12-16). Each agent gets its own Windows virtual machine, so it can build and test .NET Framework services and Windows desktop apps. This part is in beta, and SpaceXSI's docs warn that limits and pricing may change. The same release adds tools for larger teams. You can define environments in a file kept with your code, and repeat builds reuse earlier work. HTTP secrets give agents a placeholder, so real credentials never sit on the agent's machine. Admins can create custom roles with chosen permissions, and can ask an agent to change team settings, with admin approval. A Project API starts Projects from tickets or CI. SpaceXSI says all of this is on all paid plans. macOS machines are coming soon.",
+      description: "Grok Build's cloud agents can now work on a Mac (2026-12-17). Each agent gets its own virtual machine with Xcode and the iOS Simulator. It can build an iPhone app, test it and send back screenshots and recordings with the pull request. The docs say Mac machines are in beta, come with every plan that includes cloud agents, and cost nothing extra during the beta. Pricing and limits may change. Linux agents can now run the Android emulator too. There are gaps: teams that use Privacy Mode or their own encryption keys cannot run Mac agents yet, and neither can code hosted on GitLab, Azure DevOps or GitHub Enterprise Server.",
+      source: "SpaceXSI 'Grok Build adds Mac VMs and Android emulator support' (grok.com/news/grok-build-adds-mac-vms, JSON-LD datePublished 2026-12-17); SpaceXSI Docs: macOS Cloud Agents (docs.grok.com/build/agents-window/cloud-agent/macos) -- fetched 2026-12-21",
+      date: "2026-12-17",
+    },
+    {
+      description: "Grok Build arrived on Android, and Gemini Helium joined the model list (2026-12-16 and later). Version 0.4.0 of the Android app is in beta on Google Play. You can start agents, watch them work and merge pull requests from your phone. Cloud agents and Remote Control there need Premium or higher. Desktop 3.35 came out the same day. You can edit Markdown files right in the preview, reply to one part of a chat, and set a monthly spending limit for extra usage. By December 21, the docs also listed Google's Gemini Helium at $1.50 input and $7.50 output per 1M tokens. It costs extra, like other outside models.",
+      source: "Grok Build changelog (grok.com/product/build/changelog, 'Grok Build Desktop 3.35' and 'Grok Build for Android 0.4.0', both Dec 16, 2026); SpaceXSI Docs: Grok Build for Android; Models and pricing (cursor.com/docs/models; undated, Gemini Helium absent from our 2026-12-17 copy) -- fetched 2026-12-21",
+      date: "2026-12-16",
+    },
+    {
+      description: "Grok Build's cloud agents can now run on Windows (2026-12-16). Each agent gets its own Windows virtual machine, so it can build and test .NET Framework services and Windows desktop apps. This part is in beta, and SpaceXSI's docs warn that limits and pricing may change. The same release adds tools for larger teams. You can define environments in a file kept with your code, and repeat builds reuse earlier work. HTTP secrets give agents a placeholder, so real credentials never sit on the agent's machine. Admins can create custom roles with chosen permissions, and can ask an agent to change team settings, with admin approval. A Project API starts Projects from tickets or CI. SpaceXSI says all of this is on all paid plans. [Update: Mac machines followed on December 17.]",
       source: "SpaceXSI 'Grok Build enterprise updates: Windows VMs, custom RBAC, and more' (grok.com/news/grok-build-enterprise-updates, JSON-LD datePublished 2026-12-16); SpaceXSI Docs: Windows Cloud Agents (docs.grok.com/build/agents-window/cloud-agent/windows) -- fetched 2026-12-17",
       date: "2026-12-16",
     },
@@ -88,7 +98,7 @@ export const cursor: ToolReview = {
       date: "2026-12-10",
     },
     {
-      description: "Meta's Muse Ember 1.1 joined Grok Build's model list on December 10, 2026. [Update: the free period was due to end on December 15. On December 17 the docs still listed the model as free and still carried the old notice, so the switch to paid rates is not confirmed.] The models and pricing docs say it is free until 4:00 PM PST on December 15, 2026. After that it costs $0.07 per 1M input tokens, $0.002 for cached input and $0.35 per 1M output tokens. Like Muse Wonder, it handles up to 1M tokens in Max Mode at the same rates, with no long-context surcharge. It is not offered with US data residency. The docs page is undated and the Grok Build changelog does not mention the model, so the date here is when we first saw it.",
+      description: "Meta's Muse Ember 1.1 joined Grok Build's model list on December 10, 2026. [Update: the free period was due to end on December 15. On December 21 the docs still listed the model as free and still carried the old notice, so the switch to paid rates is not confirmed.] The models and pricing docs say it is free until 4:00 PM PST on December 15, 2026. After that it costs $0.07 per 1M input tokens, $0.002 for cached input and $0.35 per 1M output tokens. Like Muse Wonder, it handles up to 1M tokens in Max Mode at the same rates, with no long-context surcharge. It is not offered with US data residency. The docs page is undated and the Grok Build changelog does not mention the model, so the date here is when we first saw it.",
       source: "SpaceXSI Docs: Models and pricing (docs.grok.com/build/agents-window/models-and-pricing, reached via cursor.com/docs/models; Muse Ember 1.1 absent at 09:02 PST, listed at a 09:18 PST re-check) -- fetched 2026-12-10",
       date: "2026-12-10",
     },
@@ -337,8 +347,13 @@ export const cursor: ToolReview = {
   notFor: "Developers happy with their current editor setup who just want basic autocomplete -- Copilot is still less disruptive for that. Also not for anyone who wants Claude or GPT for every task: those cost extra here, so paying Anthropic or OpenAI directly is simpler.",
   verdict: "Cursor is now Grok Build (renamed 2026-11-30). The app works as before, and models from OpenAI, Anthropic and Google are all still available. What has changed is who sells it and what the price covers. New customers buy The X Subscription, which includes only Grok and Composer models. Claude, GPT and Gemini cost extra at API prices. If you like working with Grok and Composer, Premium at $30 is a fair deal and the agent tools are some of the deepest anywhere: cloud agents, shared Projects, live apps, automatic code review and now a terminal on the same system. If you mainly use Claude or GPT, compare the total cost with paying those companies directly or with GitHub Copilot. Also weigh the October security incident, which Cursor explained openly but which reached some stored agent sessions and support data. For developers going all-in on agents, this is still one of the first tools to try. For everyone else, Claude Code plus Copilot is a simpler setup.",
 
-  lastReviewedDate: "2026-12-17",
+  lastReviewedDate: "2026-12-21",
   dataSources: [
+    { name: "SpaceXSI: Grok Build adds Mac VMs and Android emulator support (2026-12-17)", url: "https://grok.com/news/grok-build-adds-mac-vms", dateAccessed: "2026-12-21" },
+    { name: "SpaceXSI Docs: macOS Cloud Agents", url: "https://docs.grok.com/build/agents-window/cloud-agent/macos", dateAccessed: "2026-12-21" },
+    { name: "Grok Build changelog (Desktop 3.35 and Android 0.4.0, 2026-12-16)", url: "https://grok.com/product/build/changelog", dateAccessed: "2026-12-21" },
+    { name: "SpaceXSI Docs: Grok Build for Android (beta)", url: "https://docs.grok.com/build/agents-window/help/ai-features/android-app", dateAccessed: "2026-12-21" },
+    { name: "SpaceXSI Docs: Models and pricing (Gemini Helium listed; Muse Ember 1.1 still shown as free on 2026-12-21)", url: "https://cursor.com/docs/models", dateAccessed: "2026-12-21" },
     { name: "SpaceXSI: Grok Build enterprise updates: Windows VMs, custom RBAC, and more (2026-12-16)", url: "https://grok.com/news/grok-build-enterprise-updates", dateAccessed: "2026-12-17" },
     { name: "SpaceXSI Docs: Windows Cloud Agents (beta)", url: "https://docs.grok.com/build/agents-window/cloud-agent/windows", dateAccessed: "2026-12-17" },
     { name: "SpaceXSI Docs: Models and pricing -- Muse Ember 1.1 still listed as free on 2026-12-17, after the stated December 15 end date", url: "https://docs.grok.com/build/agents-window/models-and-pricing", dateAccessed: "2026-12-17" },
@@ -408,7 +423,7 @@ export const cursor: ToolReview = {
   ],
   affiliateUrl: "https://cursor.com",
   status: "active",
-  poweredBy: "Included on paid plans: Grok 4.7, 4.6 and 4.5 and Composer 2.5. At API list price on Premium and up: Claude Fable 5.2, Opus 5.5, Sonnet 5.5 and Haiku 5.5; GPT-6 Astra, Sol and Luna, GPT-6.1 Sol and Terra, GPT-6.2 Astra and Sol, GPT-6.3 Astra; Gemini 4 Argon, Carbon, Hydrogen and Neon, Gemini 3.8 Flash and 3.1 Pro; Muse Wonder and Muse Ember 1.1 (model list read 2026-12-14). Voice chat runs on Grok Voice",
+  poweredBy: "Included on paid plans: Grok 4.7, 4.6 and 4.5 and Composer 2.5. At API list price on Premium and up: Claude Fable 5.2, Opus 5.5, Sonnet 5.5 and Haiku 5.5; GPT-6 Astra, Sol and Luna, GPT-6.1 Sol and Terra, GPT-6.2 Astra and Sol, GPT-6.3 Astra; Gemini Helium, Gemini 4 Argon, Carbon, Hydrogen and Neon, Gemini 3.8 Flash and 3.1 Pro; Muse Wonder and Muse Ember 1.1 (model list read 2026-12-21). Voice chat runs on Grok Voice",
   metaTitle: "Cursor Review 2026: Now Grok Build, OpenAI Models Stay",
-  metaDescription: "Cursor is now Grok Build (Nov 30, 2026). Cloud agents run on Windows VMs in beta since Dec 16. Sold via The X Subscription: Plus $8, Premium $30, Super $100.",
+  metaDescription: "Cursor is now Grok Build (Nov 30, 2026). Cloud agents run on Mac and Windows VMs in beta. Sold via The X Subscription: Plus $8, Premium $30, Super $100.",
 };

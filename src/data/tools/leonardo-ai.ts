@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const leonardoAi: ToolReview = {
   slug: "leonardo-ai",
   name: "Leonardo AI",
-  tagline: "A Canva-owned AI image and video studio with more than 80 models and a free daily allowance. In November 2026 it added GPT Image 2.6, Recraft V4.1 and MAI Image 2.7. The remove.bg API is also moving to Leonardo.",
+  tagline: "A Canva-owned AI image and video studio with more than 80 models and a free daily allowance. In December 2026 it added Gemini Nano Banana 3, which can edit one part of a picture and make cut-outs. The remove.bg API is also moving to Leonardo.",
   category: "ai-image-generators",
   url: "https://leonardo.ai",
 
@@ -20,7 +20,7 @@ export const leonardoAi: ToolReview = {
     {
       plan: "Free",
       price: "$0",
-      features: ["150 fast tokens per day", "Auto model choice only", "Your images are public"],
+      features: ["150 fast tokens per day", "Auto model choice only", "Images are public by default, but you can switch on Private Mode"],
     },
     {
       plan: "Essential",
@@ -62,11 +62,17 @@ export const leonardoAi: ToolReview = {
   ],
   cons: [
     "Token system is confusing -- different features burn tokens at different rates",
+    "Leonardo owns the images you make with only free tokens. You get a permanent licence to use them, including for commercial work, but check the terms before client projects",
     "Quality doesn't quite reach Midjourney for artistic compositions",
     "Some fine-tuned community models produce inconsistent results",
     "The UI can feel overwhelming with all the options",
   ],
   knownIssues: [
+    {
+      description: "Gemini Nano Banana 3 arrived on Leonardo on December 9, 2026. It can change one part of an image and leave the rest alone. It can also make images with a transparent background. You can give it up to 14 reference images and get results up to 4K. It can look things up in Google Search while it works, which costs extra tokens. It is in the web app and the API. We checked every plan price again on December 21, 2026, and none had changed.",
+      source: "Leonardo.Ai news (2026-12-09), Leonardo.Ai pricing page (checked 2026-12-21)",
+      date: "2026-12-09",
+    },
     {
       description: "Leonardo added several outside models this autumn. MAI Image 2.7 from Microsoft arrived on November 18, 2026, and it can make cut-outs with no background. Recraft V4.1 came on November 12 and GPT Image 2.6 on November 9. Nano Banana 2.1 and FLUX 3 Image came in October, and GPT Image 2.5 in September. Third-party models need a paid plan. They always cost tokens, because unlimited relaxed generation covers only a short list of models.",
       source: "Leonardo.Ai news (2026-09-09 to 2026-11-18), Leonardo.Ai pricing page",
@@ -79,7 +85,7 @@ export const leonardoAi: ToolReview = {
     },
     {
       description: "Leonardo renamed its plans, and the old Apprentice and Artisan names are gone. Today's plans are Free, Essential $12, Premium $30 and Ultimate $60 a month before tax. Paying yearly saves up to 20%. They include 8,500, 25,000 and 60,000 fast tokens a month. Unused tokens roll over up to 25,500, 75,000 and 180,000. Premium and Ultimate add unlimited relaxed images on select models. Ultimate and team plans add unlimited relaxed video. In August the page said Essential came with Canva Business, but that line is gone today. Check with Canva before you count on it.",
-      source: "Leonardo AI pricing page (leonardo.ai/pricing), first checked 2026-08-03, re-checked 2026-12-03",
+      source: "Leonardo AI pricing page (leonardo.ai/pricing), first checked 2026-08-03, re-checked 2026-12-21",
       date: "2026-08-03",
     },
     {
@@ -92,11 +98,12 @@ export const leonardoAi: ToolReview = {
   notFor: "If you only care about the absolute best image quality and don't mind paying, Midjourney still edges it out.",
   verdict: "Leonardo AI hits a sweet spot that most competitors miss. The free tier is genuinely useful, the web interface is polished, and the fine-tuned models give you more control than DALL-E. It's not quite Midjourney quality, but it's close -- and you can actually try it before paying.",
 
-  lastReviewedDate: "2026-12-03",
+  lastReviewedDate: "2026-12-21",
   dataSources: [
-    { name: "Leonardo.Ai pricing (solo, team and API plans re-checked)", url: "https://leonardo.ai/pricing", dateAccessed: "2026-12-03" },
+    { name: "Leonardo.Ai news: Gemini Nano Banana 3 (2026-12-09)", url: "https://leonardo.ai/news/gemini-nano-banana-3-now-on-leonardo", dateAccessed: "2026-12-21" },
+    { name: "Leonardo.Ai pricing (solo, team and API plans re-checked)", url: "https://leonardo.ai/pricing", dateAccessed: "2026-12-21" },
     { name: "Leonardo.Ai news: MAI Image 2.7 (2026-11-18)", url: "https://leonardo.ai/news/mai-image-2-7-now-on-leonardo", dateAccessed: "2026-12-03" },
-    { name: "Leonardo.Ai news index", url: "https://leonardo.ai/news", dateAccessed: "2026-12-03" },
+    { name: "Leonardo.Ai news index", url: "https://leonardo.ai/news", dateAccessed: "2026-12-21" },
     { name: "Leonardo.Ai news: remove.bg API moving to Leonardo (2026-08-28)", url: "https://leonardo.ai/news/removebg-api-leonardo", dateAccessed: "2026-12-03" },
     { name: "Leonardo AI official site", dateAccessed: "2026-03-26" },
     { name: "G2 Reviews", dateAccessed: "2026-03-26" },

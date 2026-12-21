@@ -129,6 +129,11 @@ export const flux: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "FLUX inside Claude, ChatGPT and other AI apps now runs on Studio credits (2026-12-17). FLUX MCP is the connector that lets those apps make images and video with FLUX. The address is still https://mcp.bfl.ai. The next time you connect, you sign in on flux.bfl.ai and pick an organization. What you make then uses that organization's Studio credits and lands in its Studio Library. You need no API key. If your workflow calls FLUX tools by name, the names have changed, for example studio_runs_create to make an image or video. If you see a message about the old server, remove the FLUX connector and add it again. API prices have not changed since December 17. FLUX 3.1 Video is still half price until December 23.",
+      source: "BFL docs release notes, 'December 17, 2026' entry (docs.bfl.ai/release-notes); BFL docs: MCP integration (docs.bfl.ai/api_integration/mcp_integration); bfl.ai/pricing -- fetched 2026-12-21",
+      date: "2026-12-17",
+    },
+    {
       description: "The FLUX 3.1 Image launch discount dropped from 50% to 25% on December 17. BFL's pricing page now shows '25% off until 31 Dec' on FLUX 3.1 Image. A 1 MP image costs $0.01125 in fast mode and $0.0225 in quality mode while the discount lasts. The list prices are unchanged at $0.015 and $0.030. From January 1, 2027 you pay the list price. FLUX 3.1 Video keeps its 50% discount until December 23, then 25% off until January 6, 2027. If you run large image batches, expect the bill for the same work to be half again as high as it was last week.",
       source: "bfl.ai/pricing (badge '25% off until 31 Dec' on FLUX 3.1 Image, '50% off until 23 Dec' on FLUX 3.1 Video; page data gives the image promo start as 2026-12-17T00:00:00Z); BFL docs release notes (docs.bfl.ai/release-notes: '50% off December 3-17, 2026; 25% off December 17-31, 2026') -- fetched 2026-12-17",
       date: "2026-12-17",
@@ -193,8 +198,11 @@ export const flux: ToolReview = {
   notFor: "Non-technical users who want a simple web interface. If you don't know what ComfyUI is and don't want to learn, Midjourney or DALL-E will get you results with far less friction.",
   verdict: "Flux earned its reputation as the photorealism benchmark in open image generation. For local use, FLUX 3 Image Klein is now the model to run: it fits in 8GB of VRAM with the INT8 build, though you still need ComfyUI or Diffusers. For developers, FLUX 3.1 Image is a fast, cheap hosted model for images, and FLUX 3.1 Video (December 2026) adds mixed image, clip and audio references at a flat per-second price. FLUX 3 Action and the new robotics division point the same models at robots. None of this is plug-and-play. Video is API-only, and the open weights carry a revenue-capped licence. If you want the best open image weights or a metered image or video API, this is a strong answer. If you just want to type a prompt and get a picture, look elsewhere.",
 
-  lastReviewedDate: "2026-12-17",
+  lastReviewedDate: "2026-12-21",
   dataSources: [
+    { name: "BFL docs release notes (December 17, 2026: FLUX MCP and Studio)", url: "https://docs.bfl.ai/release-notes.md", dateAccessed: "2026-12-21" },
+    { name: "BFL docs: MCP integration (Studio credits, tool names, reconnect steps)", url: "https://docs.bfl.ai/api_integration/mcp_integration.md", dateAccessed: "2026-12-21" },
+    { name: "BFL pricing page (unchanged; Video 50% off until 23 Dec, Image 25% off until 31 Dec)", url: "https://bfl.ai/pricing", dateAccessed: "2026-12-21" },
     { name: "BFL docs release notes (discount schedule for FLUX 3.1 Image and Video)", url: "https://docs.bfl.ai/release-notes.md", dateAccessed: "2026-12-17" },
     { name: "BFL pricing page (FLUX 3.1 Image now '25% off until 31 Dec'; FLUX 3.1 Video '50% off until 23 Dec')", url: "https://bfl.ai/pricing", dateAccessed: "2026-12-17" },
     { name: "Black Forest Labs: FLUX 3.1 Video (2026-12-09) -- Omni Reference, editing, fast and quality modes", url: "https://bfl.ai/blog/flux-3-1-video", dateAccessed: "2026-12-10" },

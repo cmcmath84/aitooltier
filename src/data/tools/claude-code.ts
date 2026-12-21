@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const claudeCode: ToolReview = {
   slug: "claude-code",
   name: "Claude Code",
-  tagline: "**Dec 15: you can now talk to Claude Code out loud. Voice conversations are in beta on the web and desktop for Pro, Max, Ultra and Team plans.** **Dec 17: Claude Sonnet 4.6 leaves the Claude Code model list on Pro, Max and Ultra plans, so switch to Sonnet 5.5 with /model.** Claude Code is Anthropic's coding agent: it reads your whole project, edits files and runs tests. The default models are Claude Opus 5.5 ($4 / $20 per 1M tokens) for Opus and Claude Fable 5.2 ($8 / $40) for Fable.",
+  tagline: "Claude Code is Anthropic's coding agent: it reads your whole project, edits files and runs tests. **If you use auto mode, update to version 2.1.345 or later before February 16, 2027, or it may stop working. You can also talk to Claude Code out loud, in beta on the web and desktop for Pro, Max, Ultra and Team plans.** The default models are Claude Opus 5.5 ($4 / $20 per 1M tokens) for Opus and Claude Fable 5.2 ($8 / $40) for Fable.",
   category: "ai-code-assistants",
   url: "https://docs.anthropic.com/en/docs/claude-code",
 
@@ -56,8 +56,23 @@ export const claudeCode: ToolReview = {
   ],
   knownIssues: [
     {
-      description: "Claude Sonnet 4.6 leaves the Claude Code model list on Pro, Max and Ultra plans on December 17, 2026. Anthropic's help article, last updated December 8, gives that date and recommends Claude Sonnet 5.5 instead. Sessions you started on Sonnet 4.6 may not switch by themselves, so type `/model` and pick Sonnet 5.5. Team and Enterprise plans keep Sonnet 4.6 in Claude Code. Sonnet 4.6 already left the model selector in the Claude chat apps on December 8 for Free, Pro, Max and Ultra plans. The article was written before the date, so we could not confirm on December 17 that the removal had finished.",
-      source: "Claude Help Center: 'Claude Sonnet 4.6 is leaving the model selector and model list' (support.claude.com/en/articles/18537562, dateModified 2026-12-08) -- fetched 2026-12-17",
+      description: "Auto mode needs an update before February 16, 2027 (announced December 18, 2026). Auto mode lets Claude act without asking you each time, with a safety check on its actions. From that date the check must run on the server, and the older check on your own computer stops working. Update to Claude Code 2.1.345 or later and Claude Desktop 19.9903.1 or later. Update every machine that runs `claude -p`, and check your Agent SDK and GitHub Actions versions too. If your company sends Claude traffic through a gateway, it must pass requests through unchanged. Anthropic warns that you may otherwise lose auto mode, and that some scripts could fail without a clear error.",
+      source: "Claude changelog: 'Auto mode changes on February 16, 2027' (claude.com/changelog/auto-mode-changes-february-16, Dec 18, 2026) -- fetched 2026-12-21",
+      date: "2026-12-18",
+    },
+    {
+      description: "What changed in Claude Code 2.1.352 and 2.1.353 (December 17 and 18, 2026). **New:** `/code-review --stack` reviews a branch and the branches it is built on in one run (2.1.352). `/diff` has a tab for each repository in your session (2.1.352). Fast mode now works on Claude Models on Google Cloud for Opus 5.5 and the newest Fable (2.1.352). **Lost-file fixes:** in some resumed sessions, `/rewind` could overwrite or delete files from an earlier conversation. Claude could also overwrite edits you had just saved to a small file. Both are fixed in 2.1.353. **Changed:** after you finish an MCP sign-in from a link Claude gave you, Claude Code asks you to confirm it (2.1.353). **Models:** Claude Opus 4.1 retires on Amazon Bedrock on January 8, 2027, and Claude Code now warns people who still use it.",
+      source: "Claude Code CHANGELOG.md (sections 2.1.352 and 2.1.353, raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md); npm publish times (2.1.352 2026-12-17T15:32Z, 2.1.353 2026-12-18T17:37Z) -- fetched 2026-12-21",
+      date: "2026-12-18",
+    },
+    {
+      description: "New for teams that run Claude Code on their own servers (December 18, 2026). The self-hosted Agent Proxy is in beta for eligible Team and Enterprise organizations. It lets Claude Code use your internal tools without being given their passwords or keys. The proxy is a Linux program that runs in your network. Some session data still reaches Anthropic, and that can include cookies or API keys. It also needs Claude Tag set up. Separately, skills that come with MCP servers left beta. They are already on for Pro, Max and Ultra plans. They turn on by default for eligible Team and Enterprise members on January 21, 2027, unless an admin keeps them off.",
+      source: "Claude changelog: 'The self-hosted Agent Proxy for Claude Code is now available in beta' (claude.com/changelog/proxy-for-self-hosted-claude-code) and 'Skills from MCP servers are now generally available' (claude.com/changelog/skills-from-mcp-servers-are-generally-available), both Dec 18, 2026 -- fetched 2026-12-21",
+      date: "2026-12-18",
+    },
+    {
+      description: "Claude Sonnet 4.6 left the Claude Code model list on Pro, Max and Ultra plans on December 17, 2026. Anthropic updated its help article that day to say the change is done. It recommends Claude Sonnet 5.5 instead. Sessions you started on Sonnet 4.6 may not have switched by themselves, so type `/model` and pick Sonnet 5.5. Team and Enterprise plans keep Sonnet 4.6 in Claude Code, and so does the Claude API. Sonnet 4.6 already left the model selector in the Claude chat apps on December 8 for Free, Pro, Max and Ultra plans.",
+      source: "Claude Help Center: 'Claude Sonnet 4.6 was removed from the model selector and model list' (support.claude.com/en/articles/18537562, dateModified 2026-12-17) -- fetched 2026-12-21",
       date: "2026-12-17",
     },
     {
@@ -81,7 +96,7 @@ export const claudeCode: ToolReview = {
       date: "2026-12-09",
     },
     {
-      description: "What changed in Claude Code 2.1.339 and 2.1.340 (December 7 and 8, 2026). **Admins:** a new `lockedEffortLevel` managed setting locks the effort level for the whole organization (2.1.340). Organizations on Vertex AI that are managed in the Enterprise Admin Console can now sign in with Google in `/login`. The gateway can refuse requests from people whose Claude Code has not loaded the company settings. It also warns about four settings that Claude Desktop stops accepting on December 17, 2026. That cut-off was due on December 17 and is not confirmed on a vendor page as of that date. **Models:** Haiku 5.5 is now in `/model` on Bedrock, Vertex and Foundry (2.1.339). **Auto mode:** Claude Code now warns that auto mode's built-in safety check is ending, for sessions that do not get the server-side check that replaces it (2.1.339). **Code Mode:** Remote Control, `/background` and `/fork` now work there (2.1.339). Both releases also fixed many bugs, including messages sometimes being sent and billed twice after a pause.",
+      description: "What changed in Claude Code 2.1.339 and 2.1.340 (December 7 and 8, 2026). **Admins:** a new `lockedEffortLevel` managed setting locks the effort level for the whole organization (2.1.340). Organizations on Vertex AI that are managed in the Enterprise Admin Console can now sign in with Google in `/login`. The gateway can refuse requests from people whose Claude Code has not loaded the company settings. It also warns about four settings that Claude Desktop stops accepting on December 17, 2026. That cut-off was due on December 17 and is not confirmed on the vendor pages we checked as of December 21. **Models:** Haiku 5.5 is now in `/model` on Bedrock, Vertex and Foundry (2.1.339). **Auto mode:** Claude Code now warns that auto mode's built-in safety check is ending, for sessions that do not get the server-side check that replaces it (2.1.339). **Code Mode:** Remote Control, `/background` and `/fork` now work there (2.1.339). Both releases also fixed many bugs, including messages sometimes being sent and billed twice after a pause.",
       source: "Claude Code CHANGELOG.md (sections 2.1.339 and 2.1.340, raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md); npm publish times (2.1.339 2026-12-07T19:41Z, 2.1.340 2026-12-08T20:08Z) -- fetched 2026-12-09",
       date: "2026-12-08",
     },
@@ -245,8 +260,14 @@ export const claudeCode: ToolReview = {
   notFor: "Beginners who want a visual coding assistant, or anyone who needs predictable monthly costs. If you're looking for autocomplete-style help, Copilot or Cursor are better fits.",
   verdict: "Claude Code is the most capable agentic coding tool available right now. The ability to read entire codebases, execute code, run tests, and iterate on results puts it in a different category than autocomplete-style assistants. The output quality on complex tasks is outstanding. But it's firmly a power-user tool -- the terminal-first design, unpredictable costs, and learning curve mean it's not for everyone. If you're a developer who thinks in terms of terminal workflows and you're working on non-trivial projects, Claude Code is worth every penny. Just keep an eye on your API bill.",
 
-  lastReviewedDate: "2026-12-17",
+  lastReviewedDate: "2026-12-21",
   dataSources: [
+    { name: "Claude changelog: Auto mode changes on February 16, 2027 (2026-12-18)", url: "https://claude.com/changelog/auto-mode-changes-february-16", dateAccessed: "2026-12-21" },
+    { name: "Claude Code CHANGELOG.md (sections 2.1.352 and 2.1.353)", url: "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md", dateAccessed: "2026-12-21" },
+    { name: "Claude changelog: The self-hosted Agent Proxy for Claude Code is now available in beta (2026-12-18)", url: "https://claude.com/changelog/proxy-for-self-hosted-claude-code", dateAccessed: "2026-12-21" },
+    { name: "Claude changelog: Skills from MCP servers are now generally available (2026-12-18)", url: "https://claude.com/changelog/skills-from-mcp-servers-are-generally-available", dateAccessed: "2026-12-21" },
+    { name: "Claude changelog: Also shipped this week, December 14-18 (2026-12-19)", url: "https://claude.com/changelog/also-shipped-december-14-2026", dateAccessed: "2026-12-21" },
+    { name: "Claude Help Center: Claude Sonnet 4.6 was removed from the model selector and model list (modified 2026-12-17)", url: "https://support.claude.com/en/articles/18537562", dateAccessed: "2026-12-21" },
     { name: "Claude Code CHANGELOG.md (sections 2.1.347 to 2.1.351)", url: "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md", dateAccessed: "2026-12-17" },
     { name: "Claude Help Center: Claude Sonnet 4.6 is leaving the model selector and model list (modified 2026-12-08)", url: "https://support.claude.com/en/articles/18537562-claude-sonnet-4-6-is-leaving-the-model-selector-and-model-list", dateAccessed: "2026-12-17" },
     { name: "Claude changelog: Voice conversations in Claude Code (2026-12-15)", url: "https://claude.com/changelog/voice-conversations-in-claude-code", dateAccessed: "2026-12-17" },

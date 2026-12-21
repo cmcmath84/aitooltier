@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const grok: ToolReview = {
   slug: "grok",
   name: "Grok",
-  tagline: "**Grok now covers five products under one brand: Grok chat, Grok Build, Grok Bot, the Grok API and Grok Origin. On 2026-11-30 its maker, SpaceX Super Intelligence (SpaceXSI, formerly xAI), renamed Cursor to Grok Build.** Grok 4.7 is still the top model at $2 / $6 per 1M tokens, and The X Subscription (Free, Plus $8, Premium $30, Super $100, Ultra $200) covers Grok, Grok Build and X in one plan.",
+  tagline: "Grok is the AI brand of SpaceX Super Intelligence (SpaceXSI, formerly xAI): Grok chat, Grok Build (the former Cursor), Grok Bot, the Grok API and Grok Origin. **On December 18, 2026, Grok Bot gained a Salesforce connector in beta, a day after Grok Build's cloud agents began running on Macs.** Grok 4.7 is still the top model at $2 / $6 per 1M tokens, and The X Subscription (Free, Plus $8, Premium $30, Super $100, Ultra $200) covers Grok, Grok Build and X in one plan.",
   category: "ai-llms",
   url: "https://grok.com",
 
@@ -55,7 +55,7 @@ export const grok: ToolReview = {
       plan: "API (Grok 4.7, launched 2026-09-21)",
       price: "$2 / $6",
       period: "per 1M tokens (input/output)",
-      features: ["500k context; cached input $0.50 per 1M", "Long context (prompt at or above 200k tokens): $4 / $1 cached / $12 for every token in the request", "Grok 4.7 Fast: 2x output speed at 2x price ($4 / $1 / $12; $6 / $1.50 / $18 above 200k) -- Grok Build and Cursor only, NOT on the public API, excluded from the Grok Build free tier", "US regional endpoint (us.api.x.ai) bills 1.1x -- grok-4.7 and grok-4.6 only; batch jobs get 20% off", "Knowledge cutoff May 2026; Responses API always returns encrypted reasoning", "Vendor benchmark charts only (CursorBench 4.0, DeepSWE v1.1, EEBench, AA Briefcase v1.1, Terminal-Bench 4.0, Harvey Legal, HealthBench Professional) -- no published table, numbers withheld here"],
+      features: ["500k context; cached input $0.50 per 1M", "Long context (prompt at or above 200k tokens): $4 / $1 cached / $12 for every token in the request", "Grok 4.7 Fast: 2x output speed at 2x price ($4 / $1 / $12; $6 / $1.50 / $18 above 200k) -- Grok Build and Cursor only, NOT on the public API, excluded from the Grok Build free tier", "US regional endpoint (us.api.grok.com, formerly us.api.x.ai) bills 1.1x -- grok-4.7 and grok-4.6 only; batch jobs get 20% off", "Knowledge cutoff May 2026; Responses API always returns encrypted reasoning", "Vendor benchmark charts only (CursorBench 4.0, DeepSWE v1.1, EEBench, AA Briefcase v1.1, Terminal-Bench 4.0, Harvey Legal, HealthBench Professional) -- no published table, numbers withheld here"],
     },
     {
       plan: "API (Grok 4.5, launched 2026-07-08)",
@@ -85,6 +85,16 @@ export const grok: ToolReview = {
     "Image generation is no longer the weak spot it was -- Imagine Image 2.0 (2026-08-07) added region editing, segmentation, background removal and 5-image multi-ref, and its maker said it ranked #2 on both Arena image boards at launch; the remaining gap vs ChatGPT/Gemini is analysis and document understanding, not generation",
   ],
   knownIssues: [
+    {
+      description: "Grok Bot can now work inside Salesforce (2026-12-18, beta). Bots can prepare a brief before a sales call, update deals and draft follow-ups for a person to approve in Slack. An admin turns the connector on, and each person signs in with their own Salesforce account, so a Bot stays within that person's permissions. A shared login is possible if an admin allows it. Enterprise admins can require approval before risky actions and log every Salesforce step. SpaceXSI gave no separate price. Release notes the same day let a Bot read replies aloud and start cloud agents on Windows or Mac. A Bot in Microsoft Teams can also hear every post in a channel, once a team owner or admin approves it.",
+      source: "SpaceXSI 'Putting Team Bots to work in Salesforce' (grok.com/news/salesforce-in-grok-bot, JSON-LD datePublished 2026-12-18); Grok Bot changelog (grok.com/product/bot/changelog, 'Dec 18' entry) -- fetched 2026-12-21",
+      date: "2026-12-18",
+    },
+    {
+      description: "The Grok API has a new web address in SpaceXSI's docs. The docs now tell developers to use api.grok.com, where our December 17 copy said api.x.ai. The pricing page says it was last updated on December 17, 2026. The US-only address is now us.api.grok.com. It still serves only Grok 4.7 and Grok 4.6, costs 10% more and has no image or video generation. The old api.x.ai address still answered when we tried it on December 21, and we found no end date for it. Use the new address in new projects. Prices did not change. A December 14 note adds that a sudden jump in traffic can now return a slow_down error.",
+      source: "SpaceXSI Docs: Pricing ('Last updated December 17, 2026'), Regional endpoints, Quickstart and Release notes ('December 14, Ramp limits') -- fetched 2026-12-21, compared with our 2026-12-17 copies",
+      date: "2026-12-17",
+    },
     {
       description: "Grok Bot can now build and publish web apps from a chat (version 1.11.3, 2026-12-14). A Publish card and an Apps section in the Library manage them, and a protected public app gets a generated password. Routines can start the moment new mail reaches a connected Outlook account. You can connect OneNote. The notes also say people on the X Premium plan now get a Bot computer and routines with a weekly allowance. Version 1.11.2, the same day, lets you approve a single open approval card by saying yes in chat, the same as tapping Yes or Pay. On December 16, Grok Build added Windows cloud agents in beta and custom roles. New docs also describe a single tenant deployment for Grok Bot and Grok Build, sold through sales.",
       source: "Grok Bot changelog (grok.com/product/bot/changelog, '1.11.3' and '1.11.2', both Dec 14, 2026); SpaceXSI 'Grok Build enterprise updates' (grok.com/news/grok-build-enterprise-updates, 2026-12-16); SpaceXSI Docs: Single tenant deployment (docs.grok.com/grok-bot/single-tenant) -- fetched 2026-12-17",
@@ -136,7 +146,7 @@ export const grok: ToolReview = {
       date: "2026-10-29",
     },
     {
-      description: "The company name is now SpaceX Super Intelligence, or SpaceXSI (first vendor post with the full name: 2026-10-22). The maker of Grok was xAI, then SpaceXAI. Saved copies of its news page said SpaceXAI on 2026-10-06 and SpaceXSI by 2026-10-12. The Partner Network post dated 2026-10-22 uses the full name. By 2026-12-03 x.ai and x.ai/news redirect to spacexsi.com, x.ai/pricing and cursor.com/pricing redirect to grok.com/pricing, and docs.x.ai redirects to docs.grok.com. Nothing breaks for developers: the API address is still api.x.ai and the install scripts still live on x.ai. Older entries on this page keep the name used at the time.",
+      description: "The company name is now SpaceX Super Intelligence, or SpaceXSI (first vendor post with the full name: 2026-10-22). The maker of Grok was xAI, then SpaceXAI. Saved copies of its news page said SpaceXAI on 2026-10-06 and SpaceXSI by 2026-10-12. The Partner Network post dated 2026-10-22 uses the full name. By 2026-12-03 x.ai and x.ai/news redirect to spacexsi.com, x.ai/pricing and cursor.com/pricing redirect to grok.com/pricing, and docs.x.ai redirects to docs.grok.com. On that date the API address was still api.x.ai and the install scripts still lived on x.ai. [Update: the docs switched to api.grok.com in mid-December. See the December 17 entry.] Older entries on this page keep the name used at the time.",
       source: "SpaceXSI (spacexsi.com/news and spacexsi.com/news/partnernetworkannouncement, listed 'Oct 22, 2026'), redirects checked 2026-12-03; docs.grok.com/developers/pricing (api.x.ai base URL); docs.grok.com Grok Build terminal page (x.ai install scripts)",
       date: "2026-10-22",
     },
@@ -305,8 +315,14 @@ export const grok: ToolReview = {
   notFor: "Enterprise users who need reliable, consistent outputs. Also not the best pick if you don't use X -- the real-time data advantage disappears and you're left with a solid-but-not-best-in-class LLM.",
   verdict: "Grok has come a long way from being dismissed as Elon's pet project. With Grok 4.7 (2026-09-21) SpaceXSI (formerly xAI) has a frontier-class coding and knowledge-work model at $2/$6 per 1M. It is in Grok Build and GitHub Copilot as well as the API, and cheap tokens are the strongest part of the story. The consumer side is less clear-cut: Premium at $30/mo is a bundle that also includes Grok Build (the former Cursor) and X benefits. A Grok-only user still pays more than for Claude Pro or ChatGPT Plus, and SpaceXSI still publishes its benchmark comparisons as charts rather than tables, so independent verification lags every launch. If real-time X data or cheap frontier tokens matter to you, Grok is a serious pick. If not, Claude or ChatGPT still give you more polish for the money.",
 
-  lastReviewedDate: "2026-12-17",
+  lastReviewedDate: "2026-12-21",
   dataSources: [
+    { name: "SpaceXSI: Putting Team Bots to work in Salesforce (2026-12-18)", url: "https://grok.com/news/salesforce-in-grok-bot", dateAccessed: "2026-12-21" },
+    { name: "SpaceXSI: Grok Build adds Mac VMs and Android emulator support (2026-12-17)", url: "https://grok.com/news/grok-build-adds-mac-vms", dateAccessed: "2026-12-21" },
+    { name: "Grok Bot changelog (December 18 and 20, 2026)", url: "https://grok.com/product/bot/changelog", dateAccessed: "2026-12-21" },
+    { name: "SpaceXSI Docs: Pricing (last updated December 17, 2026; api.grok.com; token prices unchanged)", url: "https://docs.grok.com/developers/pricing", dateAccessed: "2026-12-21" },
+    { name: "SpaceXSI Docs: Regional endpoints (us.api.grok.com)", url: "https://docs.grok.com/developers/advanced-api-usage/regions", dateAccessed: "2026-12-21" },
+    { name: "SpaceXSI Docs: Release notes (December 14 ramp limits; newest model still Grok 4.7)", url: "https://docs.grok.com/developers/release-notes", dateAccessed: "2026-12-21" },
     { name: "SpaceXSI Docs: API pricing and models (confirmed unchanged from 2026-12-14)", url: "https://docs.x.ai/docs/pricing", dateAccessed: "2026-12-17" },
     { name: "Grok Bot changelog (1.11.2 and 1.11.3, Dec 14, 2026)", url: "https://grok.com/product/bot/changelog", dateAccessed: "2026-12-17" },
     { name: "SpaceXSI: Grok Build enterprise updates: Windows VMs, custom RBAC, and more (2026-12-16)", url: "https://grok.com/news/grok-build-enterprise-updates", dateAccessed: "2026-12-17" },

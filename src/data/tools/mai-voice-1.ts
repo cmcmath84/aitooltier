@@ -36,7 +36,7 @@ export const maiVoice1: ToolReview = {
         "23 languages and 26 locales; a single voice speaks every language with a native accent (English, then Mandarin, then German, same speaker)",
         "Voice cloning across all supported languages from a few seconds of reference audio, with built-in consent guardrails",
         "Microsoft's strongest multilingual TTS to date per the launch post",
-        "Available through OpenRouter; price confirmed on Microsoft's model page on 2026-12-03",
+        "Available through OpenRouter; price confirmed on Microsoft's model page on 2026-12-21",
       ],
     },
     {
@@ -45,7 +45,7 @@ export const maiVoice1: ToolReview = {
       period: "per 1M characters",
       features: [
         "Same languages and cross-language speakers as 2.1, tuned for high-volume, latency-sensitive workloads",
-        "Generates 45 seconds of audio with 150 ms end-to-end latency",
+        "Generates 45 seconds of audio with 150 ms end-to-end latency; the model page lists about 45 ms for the model alone, against about 550 ms for 2.1",
         "Microsoft claims 55% faster inference and about 60% cheaper than comparable models",
         "Positioned as the speech half of a voice agent next to MAI-Transcribe-2-Streaming ($0.54/hr)",
       ],
@@ -53,7 +53,7 @@ export const maiVoice1: ToolReview = {
     {
       plan: "MAI-Voice-2 (Azure, launched 2026-06-02)",
       price: "$22",
-      period: "per 1M characters (Azure Speech lists one 'MAI-Voice' rate, checked 2026-12-03)",
+      period: "per 1M characters (Azure Speech lists one 'MAI-Voice' rate, checked 2026-12-21)",
       features: [
         "15 languages with code-switching (Hindi-English, Spanish-English)",
         "Granular emotion control via tags (sad, whispered, excited, etc.)",
@@ -102,13 +102,18 @@ export const maiVoice1: ToolReview = {
   cons: [
     "Not available as a consumer subscription. API-only pay-as-you-go on Foundry means you need an Azure account and engineering work to use it -- no claude.ai-style website for casual use",
     "The free MAI Labs site is for personal, non-commercial use only, so you cannot use its audio for school or work",
-    "MAI Realtime 1 is not open to everyone yet. You have to register for a limited-access preview, and Microsoft published no exact scores behind its claim to beat GPT Realtime 2.1",
+    "MAI Realtime 1 is not open to everyone yet. You have to register for a limited-access preview, and the score behind its claim to beat GPT Realtime 2.1 comes from Microsoft's own test",
     "MAI-Voice-2 narrowed the expressiveness gap with emotion tags and 15-language support, but ElevenLabs v3 still has the deeper preset library, finer style controls, and a polished consumer UI",
     "Voice cloning raises the same policy concerns as ElevenLabs -- Microsoft has enterprise guardrails but you should still be careful about consent and deepfake risk",
   ],
   knownIssues: [
     {
-      description: "Microsoft announced MAI Realtime 1, a live voice model. Announced at Ignite on November 17, 2026, it listens and talks back directly, so developers can build voice agents. It starts at $0.01 per audio minute. Reasoning costs extra: $1 per 1M input tokens and $5 per 1M output tokens. It handles interruptions and works with the OpenAI Realtime API format. Developers must register for a limited-access preview on Microsoft Foundry, which is free until public preview begins. Anyone can try it in MAI Labs. It is coming to Dynamics 365 Contact Center and Dragon Copilot. Microsoft says it beats GPT Realtime 2.1 but gave no exact scores.",
+      description: "Nothing new in Microsoft's voice line in December, and we are fixing one mistake (checked 2026-12-21). MAI-Voice-2.1 is still $22 per 1M characters and Flash is still $15. MAI Realtime 1 is still a limited preview, and preview customers are not billed yet. **Correction:** this page said Microsoft gave no exact scores for MAI Realtime 1. Its launch post does. It lists 98.9% on Big Bench Audio at $1.35 per hour of input audio, against 95.8% and $10.75 for GPT-Realtime-2.1 High. Microsoft ran its own model's test, so treat it as a vendor claim. For transcription, Microsoft released MAI Transcribe 2.5 on December 3 at $0.10 per hour in 65 languages.",
+      source: "Microsoft AI: MAI Voice 2 model page, MAI Realtime 1 post (2026-11-17), MAI Transcribe 2.5 post (2026-12-03) and blog index (newest post 2026-12-14); Azure Speech pricing -- fetched 2026-12-21",
+      date: "2026-12-21",
+    },
+    {
+      description: "Microsoft announced MAI Realtime 1, a live voice model. Announced at Ignite on November 17, 2026, it listens and talks back directly, so developers can build voice agents. It starts at $0.01 per audio minute. Reasoning costs extra: $1 per 1M input tokens and $5 per 1M output tokens. It handles interruptions and works with the OpenAI Realtime API format. Developers must register for a limited-access preview on Microsoft Foundry, which is free until public preview begins. Anyone can try it in MAI Labs. It is coming to Dynamics 365 Contact Center and Dragon Copilot. Microsoft says it beats GPT Realtime 2.1. [Corrected 2026-12-21: the post does give scores. See the top entry.]",
       source: "Microsoft AI: MAI Realtime 1 (microsoft.ai/news/introducing-mai-realtime-1/) and Microsoft Ignite 2026, both 2026-11-17 (fetched 2026-12-03)",
       date: "2026-11-17",
     },
@@ -140,10 +145,15 @@ export const maiVoice1: ToolReview = {
   ],
   bestFor: "Microsoft shops already on Azure who want a TTS option without an OpenAI dependency. Also good for any high-volume TTS workflow (audiobook batch generation, voicemail systems, IVR, bulk narration) where the 60x-faster-than-realtime speed beats ElevenLabs v3's slightly more expressive output.",
   notFor: "Consumer creators who want a polished web UI with presets and style controls -- use ElevenLabs. Also not ideal if top-quartile emotional expressiveness (laughter, sighs, dramatic reading) is your requirement -- v3 still wins there.",
-  verdict: "MAI-Voice-2.1 is a good text-to-speech choice for teams already on Microsoft Azure. One voice covers 23 languages, it can copy a voice from a few seconds of audio, and the price is clear: $22 per 1M characters, or $15 for the faster Flash version. Microsoft's new MAI Realtime 1 adds live voice conversations from $0.01 per audio minute, but it is a limited preview and the claim that it beats GPT Realtime 2.1 comes without exact scores. ElevenLabs still has more ready-made voices and a better app for everyday creators. Pick MAI-Voice if you are a developer on Azure. Pick ElevenLabs if you want to make audio in a browser for work.",
+  verdict: "MAI-Voice-2.1 is a good text-to-speech choice for teams already on Microsoft Azure. One voice covers 23 languages, it can copy a voice from a few seconds of audio, and the price is clear: $22 per 1M characters, or $15 for the faster Flash version. Microsoft's new MAI Realtime 1 adds live voice conversations from $0.01 per audio minute, but it is a limited preview, and its claim to beat GPT Realtime 2.1 rests on Microsoft's own test. ElevenLabs still has more ready-made voices and a better app for everyday creators. Pick MAI-Voice if you are a developer on Azure. Pick ElevenLabs if you want to make audio in a browser for work.",
 
-  lastReviewedDate: "2026-12-03",
+  lastReviewedDate: "2026-12-21",
   dataSources: [
+    { name: "Microsoft AI: MAI Voice 2 model page (2.1 at $22, Flash at $15; re-checked)", url: "https://microsoft.ai/models/mai-voice-2/", dateAccessed: "2026-12-21" },
+    { name: "Microsoft AI: MAI Realtime 1 (benchmark table and preview terms re-read)", url: "https://microsoft.ai/news/introducing-mai-realtime-1/", dateAccessed: "2026-12-21" },
+    { name: "Microsoft Azure: Azure Speech pricing (MAI-Voice still $22 per 1M characters)", url: "https://azure.microsoft.com/en-us/pricing/details/speech/", dateAccessed: "2026-12-21" },
+    { name: "Microsoft AI: Blog index (no new voice post since 2026-11-17)", url: "https://microsoft.ai/blog/", dateAccessed: "2026-12-21" },
+    { name: "Microsoft AI: MAI Transcribe 2.5 (2026-12-03)", url: "https://microsoft.ai/news/mai-transcribe-2-5/", dateAccessed: "2026-12-21" },
     { name: "Microsoft AI: MAI Realtime 1 (2026-11-17)", url: "https://microsoft.ai/news/introducing-mai-realtime-1/", dateAccessed: "2026-12-03" },
     { name: "Microsoft AI: MAI Voice 2 model page (2.1 and 2.1 Flash prices)", url: "https://microsoft.ai/models/mai-voice-2/", dateAccessed: "2026-12-03" },
     { name: "Microsoft Azure: Azure Speech pricing (MAI-Voice)", url: "https://azure.microsoft.com/en-us/pricing/details/speech/", dateAccessed: "2026-12-03" },

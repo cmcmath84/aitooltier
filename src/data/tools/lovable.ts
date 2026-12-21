@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const lovable: ToolReview = {
   slug: "lovable",
   name: "Lovable",
-  tagline: "Lovable builds apps from plain words, and **since Dec 15, 2026 it asks you to approve the cost before it makes images, video or audio that would use 5 build credits or more.** The pause of older free Google Maps connections was due on Dec 15 and is not confirmed on Lovable's pages as of 2026-12-17. Pro is $25 a month and Business is $50, each with 100 credits.",
+  tagline: "Lovable builds apps from plain words. **Since Dec 17, 2026 it can also build native iPhone and Android apps and help you publish them, in beta.** Up to 20 free credits cover the first message that adds a mobile app, until Dec 31. Pro is $25 a month and Business is $50, each with 100 credits.",
   category: "ai-code-assistants",
   url: "https://lovable.dev",
 
@@ -32,7 +32,7 @@ export const lovable: ToolReview = {
       plan: "Business",
       price: "$50",
       period: "month",
-      features: ["100 monthly credits with the same extra grants as Pro", "SSO, role-based access, security center", "Workspace-only publishing"],
+      features: ["100 monthly credits with the same extra grants as Pro", "Role-based access, security center and a security map (beta)", "SSO works on every plan since Dec 16, 2026, including Free", "Workspace-only publishing"],
     },
     {
       plan: "Enterprise",
@@ -43,6 +43,7 @@ export const lovable: ToolReview = {
 
   pros: [
     "Growth tools (2026-10-14) carry a Lovable app past launch: a goal-driven plan, SEO and listing prep, generated ad creative and Google/Meta ad campaigns launched from the chat, with no Lovable fee on top of normal chat credits and ad spend billed by Google or Meta",
+    "It now builds native iPhone and Android apps from the same project as your website (Dec 17, 2026, beta). You can test them in cloud simulators without an Apple or Google account",
     "Automations (since Nov 11, 2026) run recurring jobs on a schedule on every plan, with a monthly credit cap you can set",
     "Lovable can now do errands on websites for you (Dec 11, 2026), such as checking an order on a supplier's portal. It is on every plan and the browser itself has no extra fee",
     "The Google Workspace add-on (Dec 3, 2026) turns the Sheets, Docs or Slides file you are working in into a new Lovable app",
@@ -61,7 +62,17 @@ export const lovable: ToolReview = {
   ],
   knownIssues: [
     {
-      description: "Lovable now asks before costly media work, and its iPhone app was rebuilt (2026-12-13 to 2026-12-15, vendor changelog). Since Dec 15, Lovable stops and shows an estimate when a request for images, video or audio would use 5 build credits or more. If the estimate is more than your balance, it suggests a smaller version, such as a shorter clip. Enterprise plans got App levels in beta, which sort apps by how much protection they need. On Dec 14, Gemini Omni 1.2 Flash became the default video model for app features, with clips of up to 15 seconds. The iPhone app was redesigned and opens faster. On Dec 13, the Lovable MCP server began working with Perplexity. The Google Maps pause was due on Dec 15. Lovable's docs still describe it in the future tense, so it is not confirmed as of 2026-12-17.",
+      description: "Lovable can now build native iPhone and Android apps (2026-12-17, beta). You describe the app, test it in a cloud simulator or on your phone, and publish it to the App Store and Google Play. If it needs saved data or sign-in, it shares them with a website in the same project. Building uses your normal credits, and so does time in the simulator. Apple charges $99 a year and Google charges $25 once for the developer accounts you need to publish. Until December 31, one message that adds a mobile app gets up to 20 free credits, once per account. Enterprise plans are left out. Each project can have one mobile app, and Lovable cannot remove it later, so use a new project if you are only trying it.",
+      source: "Lovable changelog (lovable.dev/changelog, 'Dec 17, 2026'); Lovable docs: Build iPhone and Android apps (docs.lovable.dev/features/mobile-apps) and the offer terms (docs.lovable.dev/promotions/mobile-app-promo-december: December 17, 2026, 15:00 CET to December 31, 2026, 23:59 CET) -- fetched 2026-12-21",
+      date: "2026-12-17",
+    },
+    {
+      description: "Sign-in, security and connector changes (2026-12-16 to 2026-12-20, vendor changelog). Every plan, including Free and Pro, can now use single sign-on. A security map in beta shows which projects use each connection and who can open each app. The whole-workspace view needs Business or Enterprise. ByteDance models such as Seedance 2.5 and Seedream 5.5 are now on by default on Free and Pro, and admins can turn them off. Enterprise workspaces that had not chosen now allow models whose makers keep prompts and outputs for up to 30 days. Admins can switch that off under Privacy and security. New links cover Azure DevOps, Instagram and Holded, an invoicing tool. Admins can also require advanced security checks before anyone publishes.",
+      source: "Lovable changelog (lovable.dev/changelog, entries dated Dec 16, Dec 17, Dec 18, Dec 19 and Dec 20, 2026) -- fetched 2026-12-21",
+      date: "2026-12-20",
+    },
+    {
+      description: "Lovable now asks before costly media work, and its iPhone app was rebuilt (2026-12-13 to 2026-12-15, vendor changelog). Since Dec 15, Lovable stops and shows an estimate when a request for images, video or audio would use 5 build credits or more. If the estimate is more than your balance, it suggests a smaller version, such as a shorter clip. Enterprise plans got App levels in beta, which sort apps by how much protection they need. On Dec 14, Gemini Omni 1.2 Flash became the default video model for app features, with clips of up to 15 seconds. The iPhone app was redesigned and opens faster. On Dec 13, the Lovable MCP server began working with Perplexity. The Google Maps pause was due on Dec 15. Lovable's docs still describe it in the future tense, so it is not confirmed as of 2026-12-21.",
       source: "Lovable changelog (lovable.dev/changelog, entries dated 'Dec 15, 2026', 'Dec 14, 2026' and 'Dec 13, 2026'); Lovable docs (docs.lovable.dev/features/app-levels and docs.lovable.dev/integrations/google-maps: 'keep working without charges until December 15, 2026, 00:00 UTC') -- fetched 2026-12-17",
       date: "2026-12-15",
     },
@@ -203,10 +214,15 @@ export const lovable: ToolReview = {
   ],
   bestFor: "Non-technical founders who need an MVP fast, or designers who want to turn mockups into working apps without learning to code. Also great for rapid prototyping even if you do know how to code.",
   notFor: "Experienced developers building production applications with complex business logic. If you need custom backends, specific architectures, or clean maintainable code, you'll outgrow Lovable quickly.",
-  verdict: "Lovable is genuinely magical for its target audience. Watching an app materialize from a text description is still impressive, and the 8M user base proves there's massive demand for this. But there's a ceiling, and you'll hit it faster than the marketing suggests. Simple CRUD apps and landing pages? Fantastic. Anything with complex state, custom business logic, or specific architectural needs? The generated code becomes a liability. Use it for prototypes and MVPs, but plan to rewrite if the project takes off.",
+  verdict: "Lovable is genuinely magical for its target audience. Watching an app materialize from a text description is still impressive, and the 8M user base proves there's massive demand for this. But there's a ceiling, and you'll hit it faster than the marketing suggests. Simple CRUD apps and landing pages? Fantastic. Anything with complex state, custom business logic, or specific architectural needs? The generated code becomes a liability. Use it for prototypes and MVPs, but plan to rewrite if the project takes off. Native iPhone and Android apps arrived in December 2026. They are still in beta, so test well before you publish one.",
 
-  lastReviewedDate: "2026-12-17",
+  lastReviewedDate: "2026-12-21",
   dataSources: [
+    { name: "Lovable docs: Test your mobile app on phones (simulator time uses credits)", url: "https://docs.lovable.dev/features/mobile-apps-test.md", dateAccessed: "2026-12-21" },
+    { name: "Lovable changelog (entries Dec 16 to Dec 20, 2026)", url: "https://lovable.dev/changelog", dateAccessed: "2026-12-21" },
+    { name: "Lovable docs: Build iPhone and Android apps with Lovable (beta)", url: "https://docs.lovable.dev/features/mobile-apps.md", dateAccessed: "2026-12-21" },
+    { name: "Lovable docs: Up to 20 free credits to build a mobile app, offer terms (Dec 17 to Dec 31, 2026)", url: "https://docs.lovable.dev/promotions/mobile-app-promo-december", dateAccessed: "2026-12-21" },
+    { name: "Lovable docs: Google Maps Platform connector (Dec 15 pause still worded as upcoming)", url: "https://docs.lovable.dev/integrations/google-maps.md", dateAccessed: "2026-12-21" },
     { name: "Lovable docs: Google Maps Platform connector (Dec 15 pause still worded as upcoming)", url: "https://docs.lovable.dev/integrations/google-maps.md", dateAccessed: "2026-12-17" },
     { name: "Lovable docs: App levels (Enterprise, beta)", url: "https://docs.lovable.dev/features/app-levels.md", dateAccessed: "2026-12-17" },
     { name: "Lovable changelog (entries Dec 13, Dec 14 and Dec 15, 2026)", url: "https://lovable.dev/changelog", dateAccessed: "2026-12-17" },
@@ -241,6 +257,6 @@ export const lovable: ToolReview = {
   affiliateUrl: "https://lovable.dev",
   status: "active",
   poweredBy: "Claude (Anthropic) for the builder agent; AI features inside generated apps default to Gemini 3.8 Flash (since 2026-09-08) with Claude Opus 5.5, Sonnet 5.5 and Haiku 5.5, GPT-6.3 Astra (since 2026-12-11), GPT-6.2 and Gemini 4 options, and GPT Transcribe as the default speech-to-text model since 2026-10-16",
-  metaTitle: "Lovable Review 2026: Pro $25, Automations, Web Browsing",
-  metaDescription: "Lovable review, December 2026. Build apps from plain words, and let Lovable browse websites for you. Pro is $25 a month, Business $50.",
+  metaTitle: "Lovable Review 2026: Pro $25, Now Builds Phone Apps",
+  metaDescription: "Lovable review, December 2026. Build web apps and native iPhone and Android apps (beta) from plain words. Pro is $25 a month, Business $50.",
 };

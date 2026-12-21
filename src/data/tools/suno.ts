@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const suno: ToolReview = {
   slug: "suno",
   name: "Suno",
-  tagline: "Type a sentence and get a full song with vocals and instruments. **On December 14, 2026, Suno released v6.1 and v6.1-wild for paying subscribers. Suno says vocals are clearer and long songs no longer lose quality toward the end.** Paid plans run from $10 to $120 a month, and downloads stay limited: 20 songs a month on Pro, 60 on Premier and 120 on Platinum. Short videos for your songs need separate credits.",
+  tagline: "Type a sentence and get a full song with vocals and instruments. **On December 17, 2026, Suno launched Spin, a phone feature that keeps making new songs while you change the mood, instruments or lyrics. Every plan includes some Spin time, even Free.** Paid plans run from $10 to $120 a month, and downloads stay limited: 20 songs a month on Pro, 60 on Premier and 120 on Platinum.",
   category: "ai-music-generators",
   url: "https://suno.com",
 
@@ -24,6 +24,7 @@ export const suno: ToolReview = {
         "50 credits renew daily (10 songs) -- v6-mini is the free model since 2026-09-09 (pricing page: 'Best free model (v6-mini)'; v6, v6.1 and the wild versions are for paying plans only)",
         "**No monthly song downloads** -- 7 lifetime trial downloads only, personal use (since 2026-09-03)",
         "Non-commercial use only",
+        "Spin in the phone app: about 30 minutes a month (since 2026-12-17)",
         "4 concurrent generations (shared queue)",
         "No stem separation, no add-on credit purchases",
       ],
@@ -38,6 +39,7 @@ export const suno: ToolReview = {
         "**20 song downloads per month** (since 2026-09-03)",
         "Commercial use rights for new songs made",
         "2 stem separation types; upload up to 30 min of audio; custom models",
+        "Spin in the phone app: about 2 to 4 hours a month (since 2026-12-17)",
         "10 concurrent generations, priority queue",
       ],
     },
@@ -49,7 +51,8 @@ export const suno: ToolReview = {
         "**$24/mo billed annually (save 20%)** -- the pricing page renders the annual view by default",
         "10,000 credits/mo (up to 2,000 songs) -- v6.1 and v6.1-wild (rolling out since 2026-12-14), plus v6 and v6-wild; v5.5 and earlier are being retired",
         "**60 song downloads per month** -- unlimited when downloading via Suno Studio (since 2026-09-03)",
-        "Access to Suno Studio 2.0 (MIDI, effects, automation, custom plugins)",
+        "Access to Suno Studio 2.1 (MIDI, effects, automation, custom plugins, plus Vocal Tune, Actions and Video Tracks since 2026-12-21)",
+        "Spin in the phone app: about 5 to 9 hours a month (since 2026-12-17)",
         "Commercial use rights for new songs made",
         "3 stem separation types; upload up to 30 min of audio; custom models",
         "Suno Bridge (beta) for Ableton Live 12 on a Mac (since 2026-11-13)",
@@ -64,7 +67,8 @@ export const suno: ToolReview = {
         "$100/mo billed annually ($1,200 a year)",
         "15,000 song credits and 20,000 visual credits a month",
         "120 song downloads per month",
-        "Suno Studio, v6.1 and v6.1-wild, v6 and v6-wild, 3 stem separation types, upload up to 30 min of audio",
+        "Suno Studio 2.1, v6.1 and v6.1-wild, v6 and v6-wild, 3 stem separation types, upload up to 30 min of audio",
+        "Includes a Spin allowance, but the help page does not give a number for Platinum",
       ],
     },
     {
@@ -79,6 +83,7 @@ export const suno: ToolReview = {
   ],
 
   pros: [
+    "Spin (Dec 17, 2026) lets you steer a stream of new songs from your phone without writing a prompt, and it does not use your song credits",
     "Visuals (Nov 17, 2026) makes lyric videos, album art and lip-synced clips of up to 15 seconds from your own songs",
     "Absurdly easy to use -- type a prompt or paste lyrics and you get a full song in under a minute",
     "Vocal quality is surprisingly good for AI, especially on pop, folk, and hip-hop styles",
@@ -93,6 +98,21 @@ export const suno: ToolReview = {
     "Audio quality tops out around demo-level -- don't expect anything you'd put on a commercial release without heavy post-production",
   ],
   knownIssues: [
+    {
+      description: "Spin lets you change the music while you listen (2026-12-17, vendor-primary). You start with a mood, a genre, or your own song or playlist. Spin then plays new songs one after another. You can add instruments, change the tempo, swap the singer or edit the lyrics, and your changes shape the next song, not the one playing now. It works only in the Suno phone app, on iOS and Android. Each plan gets a monthly Spin allowance that is separate from song credits. Suno's help page gives rough amounts: about 30 minutes on Free, 2 to 4 hours on Pro and 5 to 9 hours on Premier. Skipping songs uses it up faster.",
+      source: "Suno (suno.com/blog/start-a-spin-a-new-way-to-create-on-suno, article:published_time 2026-12-17); Suno help center (help.suno.com/en/articles/15345601) -- fetched 2026-12-21",
+      date: "2026-12-17",
+    },
+    {
+      description: "Studio 2.1 adds pitch correction, one-click tasks and video (2026-12-21, vendor-primary). Suno Studio is the music editor inside Suno. Vocal Tune corrects or stylizes recorded singing, live while you sing or in higher quality afterwards. Actions are one-click tasks, such as splitting a song into stems, turning a clip into MIDI, or turning a hummed tune into a trumpet part. Video Tracks lets you import a video and write music in time with it. Studio 2.1 is out now for Premier and Platinum users. Free and Pro users do not get it.",
+      source: "Suno (suno.com/blog/studio-2-1, article:published_time 2026-12-21) -- fetched 2026-12-21",
+      date: "2026-12-21",
+    },
+    {
+      description: "Suno shared results from Spark, its program for new artists (2026-12-18, vendor-primary). Spark gives artists grants, one-to-one mentoring, early tools and marketing. Suno says more than 12,000 artists applied and 79 were picked, from 11 countries. After five months, they had put out 270 songs on Suno and 78 on streaming services. Suno says they gained 3.7 million monthly listeners on Spotify between them. These are Suno's own numbers. The post does not open a new round of applications, but artists can leave their details at suno.com/interest.",
+      source: "Suno (suno.com/blog/a-look-back-at-the-spark-program, article:published_time 2026-12-18) -- fetched 2026-12-21",
+      date: "2026-12-18",
+    },
     {
       description: "Suno released v6.1 and v6.1-wild (December 14, 2026). They are rolling out to paying subscribers. Suno says they fix two common complaints about v6: muffled sound and songs that got worse toward the end. Words should be clearer across languages. Separate tracks, called stems, should have less sound leaking between them. v6.1 also follows long prompts and MIDI files more closely. You can put a direction in brackets to make something happen at one moment in a song, and duets hand off between singers more reliably. v6.1-wild is for exploring. It gives more varied melodies but is less predictable. These are Suno's own claims, and it published no test scores. Free users stay on v6-mini.",
       source: "Suno (suno.com/blog/v6-1-and-v6-1-wild-crisper-vocals-more-control-and-bigger-exploration, JSON-LD datePublished 2026-12-14; suno.com/pricing) -- fetched 2026-12-14",
@@ -224,10 +244,15 @@ export const suno: ToolReview = {
   notFor:
     "Serious musicians who want fine-grained control over arrangement, mixing, and mastering.",
   verdict:
-    "Update 2026-12-14: v6.1 goes after the two loudest complaints about v6, muffled vocals and songs that fall apart near the end. Try it on a long song before you decide if a paid plan is worth it. Update 2026-12-03: Suno is growing past songs. Visuals makes short videos for your music, and Bridge puts Suno inside Ableton Live. Both cost extra: Visuals needs its own credits and Bridge needs the $30 Premier plan. Update 2026-09-14: v6 (Sept 9) is the industry-partnered generation Suno promised, and the first time the free tier gets a current-generation model (v6-mini); the editing, mashup and sampling prompts address the control complaint below head-on, but they are vendor claims until independently tested, and the v4-v5.5 retirement is now in motion. Original verdict: Suno is the fastest way to go from an idea to a full song, and for casual use it's genuinely fun. But the lack of editing control and the inconsistent vocal quality mean it's better suited for content creators and hobbyists than anyone trying to produce polished tracks. The free tier is worth trying -- just don't expect studio quality.",
+    "Update 2026-12-21: Spin is a fun, free way to try Suno on your phone, and Studio 2.1 is a real upgrade for people who edit their songs, but Studio still needs the $30 Premier plan. Update 2026-12-14: v6.1 goes after the two loudest complaints about v6, muffled vocals and songs that fall apart near the end. Try it on a long song before you decide if a paid plan is worth it. Update 2026-12-03: Suno is growing past songs. Visuals makes short videos for your music, and Bridge puts Suno inside Ableton Live. Both cost extra: Visuals needs its own credits and Bridge needs the $30 Premier plan. Update 2026-09-14: v6 (Sept 9) is the industry-partnered generation Suno promised, and the first time the free tier gets a current-generation model (v6-mini); the editing, mashup and sampling prompts address the control complaint below head-on, but they are vendor claims until independently tested, and the v4-v5.5 retirement is now in motion. Original verdict: Suno is the fastest way to go from an idea to a full song, and for casual use it's genuinely fun. But the lack of editing control and the inconsistent vocal quality mean it's better suited for content creators and hobbyists than anyone trying to produce polished tracks. The free tier is worth trying -- just don't expect studio quality.",
 
-  lastReviewedDate: "2026-12-14",
+  lastReviewedDate: "2026-12-21",
   dataSources: [
+    { name: "Suno: Start a Spin (2026-12-17)", url: "https://suno.com/blog/start-a-spin-a-new-way-to-create-on-suno", dateAccessed: "2026-12-21" },
+    { name: "Suno help center: What is Spin and how do I use it? (allowance per plan)", url: "https://help.suno.com/en/articles/15345601", dateAccessed: "2026-12-21" },
+    { name: "Suno: Studio 2.1 -- Vocal Tune, Actions and Video Tracks (2026-12-21)", url: "https://suno.com/blog/studio-2-1", dateAccessed: "2026-12-21" },
+    { name: "Suno: A look back at the Spark program (2026-12-18)", url: "https://suno.com/blog/a-look-back-at-the-spark-program", dateAccessed: "2026-12-21" },
+    { name: "Suno pricing: plan prices and download limits unchanged, re-checked", url: "https://suno.com/pricing", dateAccessed: "2026-12-21" },
     { name: "Suno: v6.1 and v6.1-wild -- crisper vocals and more control (2026-12-14)", url: "https://suno.com/blog/v6-1-and-v6-1-wild-crisper-vocals-more-control-and-bigger-exploration", dateAccessed: "2026-12-14" },
     { name: "Suno pricing (v6, v6.1, v6-wild and v6.1-wild listed for paying plans; v6-mini free)", url: "https://suno.com/pricing", dateAccessed: "2026-12-14" },
     { name: "Suno: Promoting Human Artistry and a Healthy Music Ecosystem (2026-12-07)", url: "https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem", dateAccessed: "2026-12-09" },
@@ -264,6 +289,6 @@ export const suno: ToolReview = {
   ],
   affiliateUrl: "https://suno.com",
   status: "active",
-  metaTitle: "Suno Review 2026: v6.1 Songs, Visuals and Plan Prices",
-  metaDescription: "Suno review, December 2026. v6.1 brings clearer vocals to paid plans ($10 to $120 a month). Visuals videos, monthly download limits and the free plan.",
+  metaTitle: "Suno Review 2026: Spin, Studio 2.1, v6.1 and Prices",
+  metaDescription: "Suno review, December 2026. Spin streams new songs you steer from your phone, on every plan. Studio 2.1, v6.1 vocals, plan prices and download limits.",
 };

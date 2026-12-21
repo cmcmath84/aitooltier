@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const mistral: ToolReview = {
   slug: "mistral",
   name: "Mistral AI",
-  tagline: "**Mistral Large 4 is the main Mistral model, with open weights and an API price of $0.70 / $2.10 per 1M tokens.** In December 2026 Mistral added GLM-5.4 to its cloud and began marking AI output made in its Vibe assistant. Mistral Large 3 and Medium 3.5 are being phased out and retire on 2027-04-30.",
+  tagline: "**On December 17, 2026, Mistral previewed two new open-weight models. Mistral 5 Nano costs $0.105 / $0.30 per 1M tokens, and Mistral 5 Flash costs $0.21 / $0.60.** Most people can use the weights for free, but model hosts and very large companies need a paid licence. Mistral Large 4 is still sold at $0.70 / $2.10.",
   category: "ai-local-models",
   url: "https://mistral.ai",
 
@@ -45,6 +45,28 @@ export const mistral: ToolReview = {
         "Higher limits than Pro and up to 30GB of storage per user",
         "Domain name verification and data export",
         "Enterprise plan: contact sales",
+      ],
+    },
+    {
+      plan: "API (Mistral 5 Nano, preview since 2026-12-17)",
+      price: "$0.105 / $0.30",
+      period: "per 1M tokens (input/output); cached input $0.0125",
+      features: [
+        "95.2B total parameters, 6.7B active. Reads text and images, up to 1M tokens of context and 256K of output",
+        "Open weights that run on one H100 or H200 GPU",
+        "Mistral 5 Ecosystem Open-Weight License: a modified MIT licence. Model hosts, and groups with more than $1 billion in revenue over 12 months, need a paid licence",
+        "Three reasoning efforts: low, high (default) and max",
+      ],
+    },
+    {
+      plan: "API (Mistral 5 Flash, preview since 2026-12-17)",
+      price: "$0.21 / $0.60",
+      period: "per 1M tokens (input/output); cached input $0.025",
+      features: [
+        "422.1B total parameters, 24.1B active. Reads text and images, up to 1M tokens of context and 256K of output",
+        "Open weights that need a multi-GPU server: 8x H100, 4x H200, 2x B200 or 2x B300",
+        "Same licence as Mistral 5 Nano",
+        "Also open to paid Vibe users and on OpenRouter",
       ],
     },
     {
@@ -104,8 +126,19 @@ export const mistral: ToolReview = {
     {
       plan: "API (GLM-5.4 on Mistral Cloud, 2026-12-02)",
       price: "$1.40 / $4.40",
-      period: "per 1M tokens (input/output); cached input $0.14",
+      period: "per 1M tokens (input/output); cached input $0.18 (docs pricing page, 2026-12-21; the launch post said $0.14)",
       features: ["A model from Z.ai that Mistral hosts in Europe", "Up to 1M tokens of context, with zero data retention offered"],
+    },
+    {
+      plan: "API (Voxtral 3.1, preview since 2026-12-21)",
+      price: "$0.0035 / min",
+      period: "Voxtral Mini Transcribe 3.1; Voxtral Mini TTS 3.1 at $13 per 1M characters",
+      features: [
+        "Voxtral Small Transcribe 3.1, the most accurate one: $0.004 a minute, 54 languages",
+        "Voxtral Mini Transcribe Realtime 3.1: $0.008 a minute, 46 languages and dialects",
+        "Voxtral Mini TTS 3.1: 39 languages, 43 preset voices and voice cloning",
+        "Same prices as the Voxtral 3 models",
+      ],
     },
     {
       plan: "API (Voxtral 3, 2026-10-20)",
@@ -131,15 +164,17 @@ export const mistral: ToolReview = {
   ],
 
   pros: [
-    "Mistral Large 4 is now a downloadable 1T-parameter model (2026-10-29) under a modified MIT licence, and the API price fell to $0.70 / $2.10 per 1M, so the biggest open-weight model from a Western lab is also one of the cheapest frontier-class APIs",
+    "Mistral 5 Nano (preview, December 17, 2026) is an open-weight model that runs on a single H100 or H200 GPU and still takes up to 1M tokens. On the API it costs $0.105 / $0.30 per 1M tokens",
+    "Mistral Large 4 is now a downloadable 1T-parameter model (2026-10-29) under a modified MIT licence, and the API price fell to $0.70 / $2.10 per 1M, so one of the biggest open-weight models from a Western lab is also one of the cheapest frontier-class APIs",
     "Mistral Large 4 (public preview 2026-10-06) is the first Mistral flagship in the 1-trillion-parameter class and the first with a 1M context window; Mistral's own numbers put it ahead of DeepSeek V4 Pro 0813 and Qwen3.8 Max on its Coding Agent Index (49.8%) and claim the top score on the Artificial Analysis Cyber Index reproduce-and-patch test (82%) -- vendor-published preview-era figures from 2026-10-06; the 10/29 open-weight release quotes different measures (see the 2026-10-29 knownIssues entry), third-party verification pending",
     "Mistral Multimodal Embed (November 30, 2026) is a small Apache 2.0 model that searches images, video and text together. Mistral says it has the best open-weight image and video retrieval among models up to 4B parameters",
     "Vibe Remote Agents (also 4/29) lets you launch cloud-based coding sessions that run asynchronously and in parallel via CLI or Le Chat -- file diffs, tool calls, and the ability to teleport a local session to the cloud while preserving history and approval state. Unique in the category as of today",
     "Le Chat Work Mode (4/29) is the first agentic mode shipped at the consumer-chat tier -- multi-step task completion, cross-tool workflows, research synthesis, inbox triage, with explicit approval gates for sensitive operations",
     "Mistral Small 4 (March 2026) unifies the previously-split Small/Magistral/Pixtral/Devstral lines into one 119B MoE Apache-2.0 model. Voxtral TTS (March 2026) fills the speech gap with a competent open-source 4B-param model that runs on consumer hardware",
-    "Low API prices: Small 4 costs $0.15 / $0.60 and Large 4 costs $0.70 / $2.10 per 1M tokens",
+    "Low API prices: Mistral 5 Nano costs $0.105 / $0.30, Mistral 5 Flash costs $0.21 / $0.60 and Large 4 costs $0.70 / $2.10 per 1M tokens",
   ],
   cons: [
+    "The Mistral 5 licence is stricter than the Large 4 one. Companies whose group earns more than $1 billion in 12 months must buy a licence, except for short internal tests",
     "The Large 4 licence is not plain MIT: running a Model-as-a-Service business on it needs a separate commercial licence from Mistral, and self-hosting needs a full 8-GPU node",
     "The Vibe app (formerly Le Chat) is bare-bones compared to ChatGPT or Claude",
     "Smaller ecosystem -- fewer integrations and community resources",
@@ -147,6 +182,21 @@ export const mistral: ToolReview = {
     "Documentation could be better, especially for newer models",
   ],
   knownIssues: [
+    {
+      description: "Mistral 5 Nano and Mistral 5 Flash are out as previews (2026-12-17). Mistral nicknames them the NemoChonks and trained them with NVIDIA. Nano has 95B parameters and runs on one H100 or H200 GPU. Flash has 422B and needs a server with several GPUs. Both read text and images. The weights are free on Hugging Face for most people. You need a paid licence if you host the model for others, or if your company group earns more than $1 billion in 12 months. On the Artificial Analysis Intelligence Index, Mistral's model cards show 40.4 for Flash and 35.6 for Nano. DeepSeek V4.1 Flash 1214 is just ahead of Flash there at 40.6. It also leads Flash 49.0 to 43.1 on the Coding Agent Index.",
+      source: "Mistral (mistral.ai/news/mistral-5/, JSON-LD datePublished 2026-12-17); Hugging Face model cards and LICENSE.md for mistralai/NemoChonk-Nano-95B-A7B-Preview and mistralai/NemoChonk-Flash-422B-A24B-Preview; docs.mistral.ai/inference/pricing -- fetched 2026-12-21",
+      date: "2026-12-17",
+    },
+    {
+      description: "Voxtral 3.1 updates Mistral's speech models at the same prices (2026-12-21). Four models are in public preview on the Mistral API. Voxtral Mini Transcribe 3.1 costs $0.0035 a minute. Voxtral Small Transcribe 3.1 costs $0.004 a minute and is the more accurate one. Both cover 54 languages. The realtime version costs $0.008 a minute. Voxtral Mini TTS 3.1 turns text into speech in 39 languages for $13 per 1M characters, with 43 preset voices and voice cloning. These run on Mistral's servers, and we found no open weights for them. Older Voxtral API versions from February and March 2026 retire on April 30, 2027.",
+      source: "Mistral release notes: Voxtral 3.1 audio model family in Public Preview (docs.mistral.ai/resources/release-notes, dated December 21, 2026); docs.mistral.ai/inference/pricing; docs.mistral.ai/models (retired models table); Hugging Face mistralai model list -- fetched 2026-12-21",
+      date: "2026-12-21",
+    },
+    {
+      description: "Mistral Workflows left preview (2026-12-17). Workflows is part of Mistral Studio. It lets technical teams automate jobs that have many steps and strict rules. A workflow can pause until a person approves, and it picks up where it left off if a step fails. Mistral says the full release brings stable APIs, audit logs and full support. It will not stay free: Mistral says it will start charging for self-serve use from February 2027, and the cost will come out of your Vibe budget.",
+      source: "Mistral release notes: Workflows General Availability (docs.mistral.ai/resources/release-notes, dated December 17, 2026) -- fetched 2026-12-21",
+      date: "2026-12-17",
+    },
     {
       description: "Mistral is retiring its Codestral API on December 31, 2026. Codestral is the small model that many code editors use for autocomplete. Mistral's docs mark Codestral 25.08 (codestral-2508 and codestral-latest) as deprecated since November 30 and list no replacement. Apps that call it after the end date should expect errors. Mistral still advertises Codestral for private company setups. See /tools/codestral for what to do next.",
       source: "Mistral docs: Models page, deprecated and retired models table (docs.mistral.ai/models) -- fetched 2026-12-14",
@@ -280,10 +330,20 @@ export const mistral: ToolReview = {
   ],
   bestFor: "Developers who want cheap, high-quality API access. Also strong for multilingual applications and European companies that prefer an EU-based AI provider for data residency.",
   notFor: "Non-technical users looking for a polished chat experience. ChatGPT and Claude are much better as consumer products.",
-  verdict: "Mistral gives developers strong models at low prices. Mistral Large 4 has open weights and costs $0.70 / $2.10 per 1M tokens. Its licence allows commercial use, but companies that resell the model as a service need a separate licence. The consumer app, Vibe, is less polished than ChatGPT or Claude. If you are building AI applications on a budget, or need a European provider, Mistral should be on your shortlist.",
+  verdict: "Mistral gives developers strong models at low prices. The new Mistral 5 Nano and Flash are the ones to try first for new projects, but they are still previews. Mistral Large 4 has open weights and costs $0.70 / $2.10 per 1M tokens. Read the licences before you build on the weights: companies that host the models for others need a paid licence, and for Mistral 5 so do groups earning over $1 billion a year. The consumer app, Vibe, is less polished than ChatGPT or Claude. If you are building AI applications on a budget, or need a European provider, Mistral should be on your shortlist.",
 
-  lastReviewedDate: "2026-12-14",
+  lastReviewedDate: "2026-12-21",
   dataSources: [
+    { name: "Mistral: Mistral 5. Nano and Flash (2026-12-17)", url: "https://mistral.ai/news/mistral-5/", dateAccessed: "2026-12-21" },
+    { name: "Hugging Face model card: mistralai/NemoChonk-Nano-95B-A7B-Preview", url: "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview/raw/main/README.md", dateAccessed: "2026-12-21" },
+    { name: "Hugging Face model card: mistralai/NemoChonk-Flash-422B-A24B-Preview", url: "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview/raw/main/README.md", dateAccessed: "2026-12-21" },
+    { name: "Hugging Face: Mistral 5 Ecosystem Open-Weight License text", url: "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview/raw/main/LICENSE.md", dateAccessed: "2026-12-21" },
+    { name: "Mistral docs: Mistral 5 Nano model page", url: "https://docs.mistral.ai/models/mistral-5-nano", dateAccessed: "2026-12-21" },
+    { name: "Mistral docs: Mistral 5 Flash model page", url: "https://docs.mistral.ai/models/mistral-5-flash", dateAccessed: "2026-12-21" },
+    { name: "Mistral docs: API pricing (Mistral 5, Voxtral 3.1, GLM-5.4 cached input $0.18)", url: "https://docs.mistral.ai/inference/pricing", dateAccessed: "2026-12-21" },
+    { name: "Mistral docs: release notes (Voxtral 3.1, Mistral 5 previews, Workflows GA)", url: "https://docs.mistral.ai/resources/release-notes", dateAccessed: "2026-12-21" },
+    { name: "Mistral docs: Models overview (Codestral still retires 2026-12-31, no alternative)", url: "https://docs.mistral.ai/models", dateAccessed: "2026-12-21" },
+    { name: "Hugging Face mistralai model list (newest repos)", url: "https://huggingface.co/api/models?author=mistralai&sort=createdAt&direction=-1", dateAccessed: "2026-12-21" },
     { name: "Mistral docs: Models overview (Codestral 25.08 retires 2026-12-31)", url: "https://docs.mistral.ai/models", dateAccessed: "2026-12-14" },
     { name: "Mistral: Introducing Mistral Crash Dynamics (Crashtral), a physics foundation model (2026-12-03)", url: "https://mistral.ai/news/mistral-crash-dynamics/", dateAccessed: "2026-12-07" },
     { name: "Mistral: content authenticity -- output marking and detection (2026-12-02)", url: "https://mistral.ai/news/content-authenticity/", dateAccessed: "2026-12-03" },
@@ -356,6 +416,18 @@ export const mistral: ToolReview = {
       max: "2× A100 80 GB FP16",
     },
     {
+      variant: "Mistral 5 Nano preview (95.2B total / 6.7B active, MXFP4 weights)",
+      min: "1x H100 or 1x H200",
+      max: "1x H100 or 1x H200",
+      notes: "The hardware listed on Mistral's Hugging Face model card",
+    },
+    {
+      variant: "Mistral 5 Flash preview (422.1B total / 24.1B active)",
+      min: "2x B200, 2x B300 or 4x H200",
+      max: "8x H100",
+      notes: "The model card lists these four setups as alternatives",
+    },
+    {
       variant: "Mistral Large 4 (about 1T total / 49B active; open weights 2026-10-29, Mistral Ecosystem Open-Weight License)",
       min: "One 8-GPU data-center node: Mistral's vLLM and SGLang examples run tensor parallel 8, and the NVFP4 checkpoint cuts memory on Blackwell GPUs; not a single-card model",
       max: "Full checkpoint across an 8-GPU Blackwell-class node; Mistral publishes no minimum GPU spec, so the API at $0.70 / $2.10 is the practical route for most teams",
@@ -372,6 +444,6 @@ export const mistral: ToolReview = {
     tone: "Efficient, terse, and slightly blunt. Mistral answers in fewer words than Claude or ChatGPT, especially on factual questions, and rarely hedges or softens its take.",
     quirks: "Trained with less Anglocentric data than Llama, so it handles French, German, and Spanish notably better than US-origin models. Refusal rates are lower than ChatGPT or Gemini on most gray-area prompts.",
   },
-  metaTitle: "Mistral AI Review 2026: Large 4, Vibe Plans and Prices",
-  metaDescription: "Mistral review: Large 4 has open weights and costs $0.70/$2.10 per 1M. Vibe Pro is $14.99 a month. GLM-5.4 joined Mistral Cloud on Dec 2, 2026.",
+  metaTitle: "Mistral AI Review 2026: Mistral 5 Nano, Flash and Large 4",
+  metaDescription: "Mistral review: Mistral 5 Nano ($0.105/$0.30) and Flash ($0.21/$0.60) arrived as open-weight previews on Dec 17, 2026. Large 4 and Vibe prices too.",
 };

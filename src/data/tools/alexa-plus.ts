@@ -61,6 +61,11 @@ export const alexaPlus: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Amazon began sharing its shopping assistant with a rival assistant on December 21, 2026. Instinct, a personal AI assistant that works over iMessage and RCS, can now ask Alexa for Shopping for product ideas and show them in the chat. You do not need to link an Amazon account. To buy, you follow a link to the Amazon app or website and check out there. It is open to all Instinct customers in the U.S. The link between the two uses Amazon's Shopping MCP. This is about Alexa for Shopping, so nothing changes on Echo devices or in the price of Alexa+.",
+      source: "About Amazon: Amazon and Instinct partner to make AI shopping easier (aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping, 2026-12-21) -- fetched 2026-12-21",
+      date: "2026-12-21",
+    },
+    {
       description: "Echo Show 16 shipping and Alexa in Amazon Photos (2026-12-16). Echo Show 16 started shipping to U.S. customers on December 16. The standard display costs $499.99 and the glare-cutting Nanomatte display costs $569.99. A swivel-and-tilt stand is $124.99 and a fixed stand is $69.99. It ships with the latest Alexa+, which groups conversations into Cards you can reopen in the Alexa app and on Alexa.com. Amazon notes that certain features require Alexa+, which is included with Prime. On December 15 Amazon said Alexa is now in the Amazon Photos app to find photos and build albums and slideshows. That is rolling out over the coming weeks on iOS and Android for U.S. customers with Prime or an Alexa+ subscription",
       source: "Amazon newsroom (aboutamazon.com/news/devices/echo-show-16-setup-features, /news/amazon-prime/how-to-use-amazon-photos-storage)",
       date: "2026-12-16",
@@ -100,8 +105,9 @@ export const alexaPlus: ToolReview = {
   notFor: "Users outside the Amazon ecosystem, privacy-conscious users who don't want always-on microphones, or anyone who wants the smartest AI assistant available. ChatGPT on iOS and Gemini on Android both produce noticeably better outputs and don't require hardware investment.",
   verdict: "Alexa+ is Amazon's overdue upgrade to what voice assistants should have been three years ago -- genuine multi-turn agent capability, persistent memory, and task chaining across your home ecosystem. It's not ChatGPT-smart, but for Prime households the value math is hard to beat: every Echo device in the house just got materially more capable for zero additional cost. The honest read: if you already own Alexa hardware and pay for Prime, Alexa+ is a no-brainer starting today. If you're picking a single AI assistant in 2026 and starting from zero, Gemini on Android or ChatGPT on iOS offers better intelligence for free.",
 
-  lastReviewedDate: "2026-12-17",
+  lastReviewedDate: "2026-12-21",
   dataSources: [
+    { name: "About Amazon: Amazon and Instinct partner to make AI shopping easier (2026-12-21)", url: "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping", dateAccessed: "2026-12-21" },
     { name: "Amazon newsroom: Echo Show 16 is now shipping (2026-12-16)", url: "https://www.aboutamazon.com/news/devices/echo-show-16-setup-features", dateAccessed: "2026-12-17" },
     { name: "Amazon newsroom: Alexa is now in the Amazon Photos app (2026-12-15; also states Prime at $139 per year)", url: "https://www.aboutamazon.com/news/amazon-prime/how-to-use-amazon-photos-storage", dateAccessed: "2026-12-17" },
     { name: "Amazon newsroom: Alexa for Shopping can now help you shop over text (2026-11-06)", url: "https://www.aboutamazon.com/news/retail/alexa-for-shopping-text-to-shop", dateAccessed: "2026-12-17" },

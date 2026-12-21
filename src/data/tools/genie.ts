@@ -70,7 +70,7 @@ export const genie: ToolReview = {
       date: "2026-11-19",
     },
     {
-      description: "PROJECT GENIE ROLLOUT (2026-11-18): Google began giving Genie 4 to eligible Google AI Ultra subscribers on the Project Genie website, along with a chat-based world-building agent and a community gallery. Genie 3 stays available for longer runs. Google still calls both models research, and says it is working on camera delay, complex physical contact, sound accuracy and keeping scenes stable over time. Its subscriptions page still describes Project Genie as using Genie 3 (checked 2026-12-03)",
+      description: "PROJECT GENIE ROLLOUT (2026-11-18): Google began giving Genie 4 to eligible Google AI Ultra subscribers on the Project Genie website, along with a chat-based world-building agent and a community gallery. Genie 3 stays available for longer runs. Google still calls both models research, and says it is working on camera delay, complex physical contact, sound accuracy and keeping scenes stable over time. Google's subscriptions page used to say Project Genie ran on Genie 3. The redesigned page no longer names a Genie version (checked 2026-12-21)",
       source: "Google (blog.google, Project Genie post; gemini.google/subscriptions)",
       date: "2026-11-18",
     },
@@ -89,8 +89,12 @@ export const genie: ToolReview = {
   notFor: "Anyone who needs a finished game or a long, stable video. Worlds end after two minutes and forget things you stop looking at. For normal clips, Google itself points to Gemini Omni 1.2 Flash, which is cheaper and can be edited.",
   verdict: "Genie 4 is the first model of its kind from Google that anyone with a paid API key can use: you describe a place and then walk around in it while it is drawn live. That is new and fun, and the published price is easy to understand. But it is closer to a two-minute dream than a game engine. The world does not remember what is behind you, text warps, and you pay about $6 a minute with no free tier to practice on. Use it to sketch ideas, not to ship a product. We have not tested it ourselves: this page and its scores are based on Google's own posts and documentation, and will be adjusted when independent testing is available.",
 
-  lastReviewedDate: "2026-12-03",
+  lastReviewedDate: "2026-12-21",
   dataSources: [
+    { name: "Gemini API pricing: Genie 4 (read 2026-12-21, unchanged)", url: "https://aistudio.google.com/docs/pricing", dateAccessed: "2026-12-21" },
+    { name: "Gemini API docs: Genie 4 guide and limits (read 2026-12-21, limits unchanged)", url: "https://aistudio.google.com/docs/genie", dateAccessed: "2026-12-21" },
+    { name: "Google AI subscriptions (read 2026-12-21; Project Genie still on AI Ultra only, $99.99 and $199.99)", url: "https://gemini.google/subscriptions/", dateAccessed: "2026-12-21" },
+    { name: "Google DeepMind: Genie 4 (read 2026-12-21)", url: "https://deepmind.google/models/genie/", dateAccessed: "2026-12-21" },
     { name: "Google: Genie 4 now available through the Gemini API (2026-11-19)", url: "https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api/", dateAccessed: "2026-12-03" },
     { name: "Google: A new Project Genie experience with Genie 4 (2026-11-18)", url: "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/", dateAccessed: "2026-12-03" },
     { name: "Google: We are announcing Genie 4 (2026-10-27)", url: "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/introducing-genie-4/", dateAccessed: "2026-12-03" },

@@ -86,11 +86,16 @@ export const kreaAi: ToolReview = {
   ],
   cons: [
     "Real-time mode sacrifices quality for speed -- results need refinement for professional use",
-    "Older models disappear often. Flux.1 Krea, Flux Realtime, Ray 2, Reve and Veo 3 were all removed between August and November 2026",
+    "Older models disappear often. Flux.1 Krea, Flux Realtime, Ray 2, Reve and Veo 3 were all removed between August and November 2026, and Wan 2.1 and the ChatGPT 1.5 image model followed in December",
     "Costs are hard to predict because every model uses compute units at its own rate, and extra unit packs now expire after 90 days",
     "Less community and prompt-sharing ecosystem than established competitors",
   ],
   knownIssues: [
+    {
+      description: "Krea's Christmas Sale ends on December 22, 2026 at midnight Pacific time. It cuts yearly billing on Max to $28 a month, from the $42 in our table, and on Business to $24, from $40. Basic and Pro show the same yearly prices as our table. Several other things changed in early December. Outputs now carry a watermark and a signed C2PA label that shows they are AI-made. You can cancel your plan inside Krea, but you now have to email Krea to ask for a refund. The Meshy 7 API endpoint stops on January 31, 2027. New models include FLUX 3.1 Image, Ideogram 4.6 and Gemini 4 Neon.",
+      source: "Krea pricing file (krea.ai/pricing.md, updated 2026-12-21); Krea release notes (2026-12-04 to 2026-12-11)",
+      date: "2026-12-11",
+    },
     {
       description: "Krea launched Krea Bots on December 2, 2026, with no waitlist. A bot is a lasting AI teammate with a name, a role and a memory. It can make images, video, audio and 3D, do research and use your connected apps. Bots need a Max, Business or Enterprise plan. They spend your normal compute units, and each bot can use up to 20,000 units a day by default. Set a lower limit if you want to control costs. There is also a Bots API.",
       source: "Krea release notes (2026-12-02)",
@@ -146,10 +151,11 @@ export const kreaAi: ToolReview = {
   notFor: "Users who want maximum image quality and don't mind a slower workflow. Midjourney still produces better results for patient users.",
   verdict: "Krea AI stands out with its real-time generation canvas, which makes the creative process feel more hands-on than typing prompts into a box. The free tier is useful, the upscaler is excellent, and Krea 3 makes it a strong image editor too. Paid plans cost more than they used to, with Pro now at $35 a month. It won't match Midjourney on raw output quality, but it's faster, more accessible, and more fun to use. A strong pick if you want something between 'type a prompt and wait' and full manual editing.",
 
-  lastReviewedDate: "2026-12-03",
+  lastReviewedDate: "2026-12-21",
   dataSources: [
-    { name: "Krea pricing page (all plans re-checked)", url: "https://www.krea.ai/pricing", dateAccessed: "2026-12-03" },
-    { name: "Krea release notes (through 2026-12-02)", url: "https://www.krea.ai/release-notes", dateAccessed: "2026-12-03" },
+    { name: "Krea pricing file (Christmas Sale prices and end date)", url: "https://www.krea.ai/pricing.md", dateAccessed: "2026-12-21" },
+    { name: "Krea pricing page (all plans re-checked)", url: "https://www.krea.ai/pricing", dateAccessed: "2026-12-21" },
+    { name: "Krea release notes (through 2026-12-11)", url: "https://www.krea.ai/release-notes", dateAccessed: "2026-12-21" },
     { name: "Krea 3 product page", url: "https://www.krea.ai/krea-3", dateAccessed: "2026-12-03" },
     { name: "Krea AI official site", dateAccessed: "2026-04-02" },
     { name: "Reddit r/StableDiffusion", dateAccessed: "2026-04-02" },

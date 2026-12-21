@@ -35,7 +35,7 @@ export const bonsai27b: ToolReview = {
         "Ternary Bonsai 2 27B: 5.9GB, based on Qwen3.8 27B, Apache 2.0 -- vendor says it retains 98.2% of the full-precision model (83.9 vs 85.4 across a 20-benchmark suite)",
         "Ternary Bonsai 2 9B / 4B / 2B (2026-10-15, based on Qwen3.5): 2.00GB / 0.95GB / 0.43GB, Apache 2.0",
         "GGUF packings for llama.cpp (CUDA, Metal, CPU) plus MLX builds; a Q2_0 packing (7.63GB for the 27B) runs on stock llama.cpp from release b11556",
-        "Ternary only -- no 1-bit Bonsai 2 build is listed on the prism-ml Hugging Face org as of 2026-12-03",
+        "Ternary only -- no 1-bit Bonsai 2 build is listed on the prism-ml Hugging Face org as of 2026-12-21",
       ],
     },
     {
@@ -71,8 +71,8 @@ export const bonsai27b: ToolReview = {
   ],
   knownIssues: [
     {
-      description: "BONSAI 2.5 27B (2026-11-24): PrismML released **Ternary Bonsai 2.5 27B**, an upgrade to Bonsai 2 27B aimed at coding agents and long tool-driven tasks. Same size (5.93GB, 1.76 bits per weight), same Qwen3.8 27B base, Apache 2.0, free to download. Vendor numbers: agentic coding average 54.2 versus 37.9 for Bonsai 2 (SWE-bench Verified 60.8 to 75.6, Terminal-Bench 2.1 52.8 to 60.1, DeepSWE 0 to 27.0), tool calling on AppWorld and tau-3 Bench 82.2 versus 60.2, and 82.1 versus 84.3 for the full-precision model on general ability. It runs on NVIDIA and Intel GPUs through llama.cpp and on Mac, iPhone and iPad through MLX. The docs list the MLX build as text only. PrismML's docs now name Bonsai 2.5 as the 27B flagship, alongside Bonsai 2 at 2B, 4B and 9B. All scores are the vendor's own",
-      source: "PrismML (prismml.com/news/prismml-launches-ternary-bonsai-2-5-27b, docs.prismml.com), HuggingFace (prism-ml/Ternary-Bonsai-2.5-27B-GGUF)",
+      description: "BONSAI 2.5 27B (2026-11-24): PrismML released **Ternary Bonsai 2.5 27B**, an upgrade to Bonsai 2 27B aimed at coding agents and long tool-driven tasks. Same size (5.93GB, 1.76 bits per weight), same Qwen3.8 27B base, Apache 2.0, free to download. Vendor numbers: agentic coding average 54.2 versus 37.9 for Bonsai 2 (SWE-bench Verified 60.8 to 75.6, Terminal-Bench 2.1 52.8 to 60.1, DeepSWE 0 to 27.0), tool calling on AppWorld and tau-3 Bench 82.2 versus 60.2, and 82.1 versus 84.3 for the full-precision model on general ability. It runs on NVIDIA and Intel GPUs through llama.cpp and on Mac, iPhone and iPad through MLX. The docs list the MLX build as text only. PrismML's docs now name Bonsai 2.5 as the 27B flagship, alongside Bonsai 2 at 2B, 4B and 9B. All scores are the vendor's own. The docs also describe a faster file with a draft head, a small add-on that guesses the next few words. PrismML says it lifts an RTX 5090 from 174 to 305 tokens a second. The linked download was not public when we checked on December 21, 2026",
+      source: "PrismML (prismml.com/news/prismml-launches-ternary-bonsai-2-5-27b, docs.prismml.com, model page re-read 2026-12-21), HuggingFace (prism-ml/Ternary-Bonsai-2.5-27B-GGUF)",
       date: "2026-11-24",
     },
     {
@@ -100,19 +100,20 @@ export const bonsai27b: ToolReview = {
   notFor: "Anyone with a desktop GPU (run the full-precision Qwen3.6-27B or a bigger open model instead) or production workloads that can't tolerate the quantization quality tax and an unproven vendor.",
   verdict: "Bonsai 27B is the most interesting local-AI release of the summer: it moves the 'runs on a phone' frontier from 3-8B toys to a genuine 27B-class model with vision, tool calls, and 262K context, and it publishes its own quality losses instead of hiding them. The honest framing matters -- you're getting ~90-95% of Qwen3.6-27B, which was already the open-weights coding champion in its size class, in 3.9-5.9GB. If you build on-device AI experiences or just want capable private inference in your pocket, this is the new reference point. If you have real hardware, the full-precision base model remains the better tool. Update, November 2026: PrismML has since shipped Bonsai 2 27B (2026-09-17), which keeps the 5.9GB ternary footprint but moves to a newer base model and retains 98.2% of full-precision quality by the vendor's measure, and its docs describe this first generation as superseded. On 2026-11-24 Bonsai 2.5 27B replaced it as the flagship, with much higher vendor scores on coding agents and tool use at the same size. For laptop and GPU use, start with Bonsai 2.5; reach for this page's 1-bit build only when the 3.9GB phone budget is the constraint.",
 
-  lastReviewedDate: "2026-12-03",
+  lastReviewedDate: "2026-12-21",
   dataSources: [
+    { name: "PrismML docs: Ternary Bonsai 2.5 27B (benchmarks, file sizes, draft head)", url: "https://docs.prismml.com/models/bonsai-2-5-27b", dateAccessed: "2026-12-21" },
     { name: "PrismML: PrismML Launches Ternary Bonsai 2.5 27B (2026-11-24)", url: "https://prismml.com/news/prismml-launches-ternary-bonsai-2-5-27b", dateAccessed: "2026-12-03" },
-    { name: "HuggingFace: prism-ml/Ternary-Bonsai-2.5-27B-GGUF (model card)", url: "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF", dateAccessed: "2026-12-03" },
+    { name: "HuggingFace: prism-ml/Ternary-Bonsai-2.5-27B-GGUF (model card)", url: "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF", dateAccessed: "2026-12-21" },
     { name: "PrismML: PrismML Launches Bonsai 2 27B (2026-09-17)", url: "https://prismml.com/news/prismml-launches-bonsai-2-27b", dateAccessed: "2026-11-12" },
     { name: "PrismML: Bonsai 2 family expands with 2B, 4B and 9B (2026-10-15)", url: "https://prismml.com/news/prismml-expands-bonsai-2-family-with-2b-4b-and-9b-models-for-on-device-ai", dateAccessed: "2026-11-12" },
     { name: "PrismML: 1-bit Bonsai on Snapdragon smart glasses (2026-09-23)", url: "https://prismml.com/news/prismml-brings-1-bit-bonsai-models-to-ai-smart-glasses-powered-by-snapdragon", dateAccessed: "2026-11-12" },
-    { name: "PrismML docs: Introduction (Bonsai 2 supersedes the first generation)", url: "https://docs.prismml.com/", dateAccessed: "2026-12-03" },
+    { name: "PrismML docs: Introduction (Bonsai 2 supersedes the first generation)", url: "https://docs.prismml.com/", dateAccessed: "2026-12-21" },
     { name: "HuggingFace: prism-ml/Ternary-Bonsai-2-27B-gguf (model card)", url: "https://huggingface.co/prism-ml/Ternary-Bonsai-2-27B-gguf", dateAccessed: "2026-11-12" },
     { name: "PrismML: press release, 1-bit Bonsai 27B (2026-07-14)", url: "https://prismml.com/news/prismml-releases-bonsai-27b", dateAccessed: "2026-11-12" },
-    { name: "PrismML news index", url: "https://prismml.com/news", dateAccessed: "2026-11-12" },
+    { name: "PrismML news index (nothing newer than 2026-11-24)", url: "https://prismml.com/news", dateAccessed: "2026-12-21" },
     { name: "PrismML: Bonsai 27B announcement (2026-07-14)", url: "https://prismml.com/news/bonsai-27b", dateAccessed: "2026-11-12" },
-    { name: "HuggingFace: prism-ml/Bonsai-27B-mlx-1bit", url: "https://huggingface.co/prism-ml/Bonsai-27B-mlx-1bit", dateAccessed: "2026-11-12" },
+    { name: "HuggingFace: prism-ml/Bonsai-27B-mlx-1bit", url: "https://huggingface.co/prism-ml/Bonsai-27B-mlx-1bit", dateAccessed: "2026-12-21" },
     { name: "Hacker News discussion", url: "https://news.ycombinator.com/item?id=48910545", dateAccessed: "2026-07-18" },
   ],
   affiliateUrl: "https://prismml.com/news/bonsai-27b",

@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const gptRosalind: ToolReview = {
   slug: "gpt-rosalind",
   name: "GPT-Rosalind (OpenAI)",
-  tagline: "OpenAI's family of models for life sciences research, open to approved organizations only. **GPT-6 Rosalind joined the family on 2026-10-30 at $10 input / $50 output per 1M tokens, for organizations approved for the Research tier.** US university labs can apply for up to 30 free seats through the Rosalind Academic Plan.",
+  tagline: "OpenAI's family of models for life sciences research, open to approved organizations only. **GPT-6 Rosalind joined the family on 2026-10-30 at $10 input / $50 output per 1M tokens, for organizations approved for the Research tier.** Some US university labs can apply for up to 30 free seats through the Rosalind Academic Plan.",
   category: "ai-llms",
   url: "https://openai.com/index/introducing-gpt-rosalind/",
 
@@ -21,7 +21,7 @@ export const gptRosalind: ToolReview = {
       plan: "Rosalind Academic Plan (from 2026-10-15)",
       price: "$0",
       period: "per seat per month, up to 30 seats for up to 12 months",
-      features: ["US university labs only; the PI or lab lead applies and OpenAI vets the institution, the lead and the intended use", "GPT-Rosalind access subject to trusted-access approval, plus all commercially available frontier OpenAI models within plan limits", "Rosalind Workbench tool orchestration (medicinal chemistry, genomics, wet-lab assistance)", "No API access; research data not used for training by default; universities with an OpenAI Enterprise agreement apply through it"],
+      features: ["US university labs only; the PI or lab lead applies and OpenAI vets the institution, the lead and the intended use", "GPT-Rosalind access subject to trusted-access approval, plus all commercially available frontier OpenAI models within plan limits", "Rosalind Workbench tool orchestration (medicinal chemistry, genomics, wet-lab assistance)", "No API access; research data not used for training by default; a payment card is required during setup", "Labs at universities with ChatGPT Edu cannot use this offer; they apply inside their Edu workspace and keep its billing terms"],
     },
     {
       plan: "GPT-6 Rosalind API (Research tier, trusted access)",
@@ -47,11 +47,11 @@ export const gptRosalind: ToolReview = {
     },
     {
       plan: "Life Sciences Codex Plugin",
-      price: "Included with ChatGPT Pro / Business",
+      price: "Free plugin",
       features: [
         "50+ scientific tool integrations (PubMed, BioRxiv, UniProt, etc.)",
         "Works with Codex cloud agent for multi-step research workflows",
-        "Available in ChatGPT Pro ($100/mo) and Business tiers",
+        "Anyone can use the plugin with OpenAI's general models; using it with GPT-Rosalind still needs approval",
       ],
     },
     {
@@ -73,15 +73,25 @@ export const gptRosalind: ToolReview = {
   ],
   cons: [
     "You cannot simply sign up. An Enterprise or Business organization, or a US university lab, has to apply, pass a review and have an owner accept the terms",
-    "Domain-specific model, so for general-purpose work Claude Opus 5.5, GPT-6 or Gemini 4 Argon remain the right answer -- GPT-Rosalind will be narrower in scope even once broadly available",
+    "Domain-specific model, so for general-purpose work Claude Opus 5.5, GPT-6.3 Astra or Gemini 4 Argon remain the right answer -- GPT-Rosalind will be narrower in scope even once broadly available",
     "The strongest model, GPT-6 Rosalind, needs a separate Research approval. Approval for the Discovery tier does not include it",
     "The published scores are OpenAI's own. The June 2026 update beat GPT-5.5 by small margins on two of OpenAI's three tests, and one test uses private data that outsiders cannot check",
   ],
   knownIssues: [
     {
+      description: "The way university labs apply has changed. OpenAI's help page, updated around December 19, 2026, now says labs at schools with a ChatGPT Edu agreement must apply inside that Edu workspace. The lead researcher applies for the whole lab, and each group can hold up to 30 people. Those labs pay under the university's normal terms. The Rosalind Academic Plan, with its free seats, is only for US university labs without an OpenAI Enterprise agreement. It needs a new workspace and a payment card at setup. Prices for GPT-6 Rosalind and the older models have not changed since our last check on December 3.",
+      source: "OpenAI Help Center: GPT-Rosalind for life sciences research (20001193) and Rosalind Academic Plan (20001602), both marked 'Updated: 2 days ago'; OpenAI API pricing -- fetched 2026-12-21",
+      date: "2026-12-19",
+    },
+    {
       description: "Context, not a Rosalind release: on 2026-11-24 OpenAI published research showing that its general GPT-6 models can design proteins using only reasoning and code. In lab tests with Onava, proteins based on GPT-6.2 designs showed binding for at least one protein on each of five targets. Of 322 small proteins tested, 35 bound (10.9%). Specialized models still supplied the sequences and picked the candidates, and OpenAI calls predicting a whole protein structure a clear weakness. It matters here because general models are moving into Rosalind's territory. The post announces no change to Rosalind access or prices.",
       source: "OpenAI (openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/, November 24, 2026), fetched 2026-12-03",
       date: "2026-11-24",
+    },
+    {
+      description: "OpenAI published a full version of MedChemBench, its drug chemistry test, on November 20, 2026. It has 99 problems taken from published research. GPT-6.2 Astra, a general model, earned 84.5% of the available credit. GPT-6 Astra earned 83.3%. The post gives no score for any Rosalind model, so you cannot tell from it whether the specialist model is better. Do not compare these numbers with the MedChemBench scores from June 2026 further down this page. OpenAI does not say the two tests are the same.",
+      source: "OpenAI: Can AI help scientists identify promising drug candidates? (openai.com/index/introducing-medchembench/, November 20, 2026) -- fetched 2026-12-21",
+      date: "2026-11-20",
     },
     {
       description: "GPT-6 Rosalind was released on 2026-10-30 as gpt-6-rosalind. It is limited to organizations approved for the Research tier. It works in ChatGPT Work and Codex, and in the API where separately approved. It is not in the Chat tab. The price is $10 input and $50 output per 1M tokens, which OpenAI calls promotional and promises at least through December 31, 2026. In Enterprise workspaces it starts with a two-week admin preview and is off by default. This page missed the release; it was recorded on 2026-12-03.",
@@ -115,11 +125,16 @@ export const gptRosalind: ToolReview = {
     },
   ],
   bestFor: "Organizations and US university labs in biology, drug discovery, protein science or related fields that can pass OpenAI's trusted-access review. Also relevant to anyone building life-sciences AI products who needs to understand where OpenAI's vertical strategy is heading.",
-  notFor: "General-purpose use (use GPT-6.2, Claude Opus 5.5 or Gemini 4 Argon). Individual users outside an approved organization or US academic lab, because there is no self-serve access. Teams that need it on Amazon Bedrock.",
-  verdict: "GPT-Rosalind started in April 2026 as a small preview with Amgen, Moderna, the Allen Institute and Thermo Fisher. It is now a family of models with public prices and two access tiers. Discovery is for everyday research. Research is for frontier biology and adds GPT-6 Rosalind, released on 2026-10-30. Any eligible organization can apply, and US university labs can get up to 30 free seats. The gate is still real: OpenAI reviews each applicant, and a subscription alone is not enough. The published gains over GPT-5.5 are OpenAI's own numbers and are mostly small. If you cannot get approval, Rosalind Workbench and the Life Sciences plugin for Codex work without the model.",
+  notFor: "General-purpose use (use GPT-6.3 Astra, Claude Opus 5.5 or Gemini 4 Argon). Individual users outside an approved organization or US academic lab, because there is no self-serve access. Teams that need it on Amazon Bedrock.",
+  verdict: "GPT-Rosalind started in April 2026 as a small preview with Amgen, Moderna, the Allen Institute and Thermo Fisher. It is now a family of models with public prices and two access tiers. Discovery is for everyday research. Research is for frontier biology and adds GPT-6 Rosalind, released on 2026-10-30. Any eligible organization can apply, and US university labs without a ChatGPT Edu or other Enterprise agreement can get up to 30 free seats. The gate is still real: OpenAI reviews each applicant, and a subscription alone is not enough. The published gains over GPT-5.5 are OpenAI's own numbers and are mostly small. If you cannot get approval, Rosalind Workbench and the Life Sciences plugin for Codex work without the model.",
 
-  lastReviewedDate: "2026-12-03",
+  lastReviewedDate: "2026-12-21",
   dataSources: [
+    { name: "OpenAI Help Center: GPT-Rosalind for life sciences research (ChatGPT Edu application route)", url: "https://help.openai.com/en/articles/20001193-gpt-rosalind-for-life-sciences-research", dateAccessed: "2026-12-21" },
+    { name: "OpenAI Help Center: Rosalind Academic Plan (eligibility, payment card, 30 seats)", url: "https://help.openai.com/en/articles/20001602", dateAccessed: "2026-12-21" },
+    { name: "OpenAI API pricing: Rosalind models unchanged, promotional price at least through December 31, 2026", url: "https://developers.openai.com/api/docs/pricing.md", dateAccessed: "2026-12-21" },
+    { name: "OpenAI: Introducing GPT-Rosalind (Life Sciences plugin free for all users with general models)", url: "https://openai.com/index/introducing-gpt-rosalind/", dateAccessed: "2026-12-21" },
+    { name: "OpenAI: Can AI help scientists identify promising drug candidates? -- MedChemBench (November 20, 2026)", url: "https://openai.com/index/introducing-medchembench/", dateAccessed: "2026-12-21" },
     { name: "OpenAI Help Center: GPT-Rosalind for life sciences research (tiers, GPT-6 Rosalind Research, access routes)", url: "https://help.openai.com/en/articles/20001193-gpt-rosalind-for-life-sciences-research", dateAccessed: "2026-12-03" },
     { name: "OpenAI API pricing: Life Sciences trusted-access models", url: "https://developers.openai.com/api/docs/pricing.md", dateAccessed: "2026-12-03" },
     { name: "OpenAI API changelog (Oct 30 gpt-6-rosalind; Sep 8 gpt-rosalind-research general availability)", url: "https://developers.openai.com/api/docs/changelog.md", dateAccessed: "2026-12-03" },

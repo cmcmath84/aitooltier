@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const antigravity: ToolReview = {
   slug: "antigravity",
   name: "Google Antigravity",
-  tagline: "Google's coding tool where AI agents do the work, in a desktop app, a command line and extensions for your editor. **Gemini 4 Neon arrived November 18 for paid AI Pro and Ultra plans, and Gemini 4 Hydrogen arrived November 12 for everyone, including the free plan.** A new Orchestrator option uses a strong model to plan and Hydrogen to carry out the steps.",
+  tagline: "Google's coding tool where AI agents do the work, in a desktop app, a command line and extensions for your editor. **Gemini Helium arrived on December 18 for every plan and is now the default model on the free plan. Paid AI Pro and Ultra plans add Gemini Neon, Gemini Carbon and Claude models.**",
   category: "ai-code-assistants",
   url: "https://antigravity.google",
 
@@ -17,24 +17,24 @@ export const antigravity: ToolReview = {
 
   hasFreeTier: true,
   pricing: [
-    { plan: "Individual (Free)", price: "$0", features: ["Gemini 4 Hydrogen", "A base quota that refreshes every week", "App, CLI, editor extensions and Python SDK", "Parallel background agents, browser use and scheduled tasks"] },
-    { plan: "Google AI Pro", price: "$19.99", period: "month", features: ["Gemini 4 Neon, Carbon and Hydrogen, plus Orchestrator", "Claude Sonnet 5.5 and Claude Opus 5.5 (not on trials)", "Quota refreshes every 5 hours, up to a weekly limit", "Optional AI credits when you run out", "Free trials get fewer models and less quota"] },
+    { plan: "Individual (Free)", price: "$0", features: ["Gemini Helium (the default) and Gemini Hydrogen", "A base quota that refreshes every week", "App, CLI, editor extensions and Python SDK", "Parallel background agents, browser use and scheduled tasks"] },
+    { plan: "Google AI Pro", price: "$19.99", period: "month", features: ["Gemini Neon, Carbon, Helium and Hydrogen, plus Orchestrator", "Claude Sonnet 5.5 and Claude Opus 5.5 (not on trials)", "Quota refreshes every 5 hours, up to a weekly limit", "Optional AI credits when you run out", "Free trials get fewer models and less quota"] },
     { plan: "Google AI Ultra", price: "From $99.99", period: "month ($99.99 for 5x Pro limits, $199.99 for 20x)", features: ["Same models as Pro", "Highest quota, refreshed every 5 hours", "Highest weekly limits", "Full access to partner models and AI credits"] },
     { plan: "Gemini Team (Google Workspace)", price: "From $20", period: "seat / month billed yearly ($25 monthly); Team Premium $100 ($125 monthly)", features: ["For Google Workspace accounts; an admin turns it on", "Team Premium has 5x the usage of Team Standard", "Partner models are off by default and billed pay as you go when an admin enables them", "Company data is not used for AI model training by default"] },
-    { plan: "Business (Google Cloud)", price: "From $30", period: "seat / month (Gemini Enterprise), or pay as you go with no seat fee", features: ["Adds Gemini 4 Argon and older Gemini models (still listed on 2026-12-17)", "Spend caps and admin controls", "Partner models need admin approval"] },
+    { plan: "Business (Google Cloud)", price: "From $30", period: "seat / month (Gemini Enterprise), or pay as you go with no seat fee", features: ["Adds Gemini Argon and older Gemini models (still listed on 2026-12-21)", "Spend caps and admin controls", "Partner models need admin approval"] },
   ],
 
   pros: [
     "Many agents can work in parallel on different parts of your project, and /swarm (preview) starts a whole team from one prompt",
-    "Orchestrator pairs a strong planning model with the faster Hydrogen. Google says it used 24% less quota on average than Carbon alone, with near-Carbon success rates",
+    "Orchestrator uses a strong model to plan and a faster one, now Helium or Hydrogen, to do the steps. At its November launch with Hydrogen, Google said it used 24% less quota on average than Carbon alone, with near-Carbon success rates",
     "Mission Control Manager View lets you dispatch, monitor, and coordinate agents like an air traffic controller",
     "Built-in Chrome browser for testing means agents can see and interact with your running app, not just write blind code",
-    "Several models on paid plans: Gemini 4 Neon, Carbon and Hydrogen, plus Claude Sonnet 5.5 and Opus 5.5",
+    "Several models on paid plans: Gemini Neon, Carbon, Helium and Hydrogen, plus Claude Sonnet 5.5 and Opus 5.5",
     "MCP (Model Context Protocol) support connects agents to GitHub, databases, and external APIs",
     "Extensions for Visual Studio Code, Visual Studio, Zed, JetBrains and Xcode, so you can keep your editor",
   ],
   cons: [
-    "The free plan only includes Gemini 4 Hydrogen, and its quota refreshes once a week",
+    "The free plan only includes the two faster models, Gemini Helium and Hydrogen, and its quota refreshes once a week",
     "Quota is hard to plan: Google does not publish request counts, and harder tasks use more of your limit",
     "The top Ultra plan costs $199.99 a month, which is a lot for a coding tool",
     "Agent coordination adds complexity -- managing many parallel agents requires a mental model most developers aren't used to",
@@ -42,6 +42,16 @@ export const antigravity: ToolReview = {
     "AI Pro trials get a lower quota and fewer models than paid AI Pro plans",
   ],
   knownIssues: [
+    {
+      description: "Gemini Helium came to Antigravity on December 18, 2026. It is rolling out to all users in the app, the command line and the editor extensions. It is now the default model for free, AI Plus and standard AI Pro trial accounts. Hydrogen is still available on every plan. Helium has four thinking levels here, from Low to Extra High. Google says it finishes coding turns up to 2x faster than Hydrogen at Extra High in its own tests. Orchestrator can now plan with Neon or Carbon and hand the steps to Helium, which should stretch your quota. On Gemini Enterprise, Orchestrator still uses Carbon with Hydrogen. Google announced no change to plan prices.",
+      source: "Google Antigravity blog 'Gemini Helium in Google Antigravity' (JSON-LD datePublished 2026-12-18); changelog 'December 18, 2026'; models, plans and pricing pages (antigravity.google) -- read 2026-12-21",
+      date: "2026-12-18",
+    },
+    {
+      description: "Agent View is a new way to watch many agents from the terminal (announced December 17, 2026). It puts a live list of your sessions next to the current chat, with the ones waiting for you near the top. You can approve or deny a command from the preview, search old chats, and leave work running after you close the terminal. You start it with agy agentview. Google says it begins with Antigravity CLI 1.6.0. On December 21 the CLI changelog still showed 1.5.30 as the latest version, so you may not have it yet. Separately, Google's docs now say Remote Agents, which run in Google's cloud, work on every personal plan, including the free one. That page has no date, so we cannot say when free access began. Cloud automations on a schedule still need a paid plan.",
+      source: "Google Antigravity blog 'Introducing Agent View in Antigravity CLI' (JSON-LD datePublished 2026-12-17); Antigravity changelog and Remote Agents docs page (antigravity.google/docs/remote-agents, undated) -- read 2026-12-21",
+      date: "2026-12-17",
+    },
     {
       description: "December app updates and Team plans (December 8 to 15, 2026). The December 8 app release added conversation forking, a redesigned sidebar and the option to use your own Gemini API key on personal accounts. With your own key, local chats are billed to your API account and do not use plan quota. Only Gemini models work that way. The December 15 release added a way to refresh your plan and quota by hand. Google's pricing page lists Gemini Team plans for Workspace accounts, from $20 per seat a month billed yearly, or $100 for Team Premium with 5x the usage. Google's plans page dropped its coming soon label for Antigravity on Team plans between December 14 and December 17. On December 15 Google also published science case studies and said more than 10,000 researchers are in its free access pilot.",
       source: "Google Antigravity changelog (v2.39.0 'December 8, 2026', v2.40.0 'December 11, 2026', v2.41.1 'December 15, 2026'), pricing page and model docs (antigravity.google); gemini.google/subscriptions compared with our 2026-12-14 copy; Google blog 'How Gemini 4 is helping scientists accelerate their research' (JSON-LD datePublished 2026-12-15) -- fetched 2026-12-17",
@@ -109,11 +119,18 @@ export const antigravity: ToolReview = {
     },
   ],
   bestFor: "Developers working on large, multi-file projects who want to parallelize their workflow. If you regularly work on 3-5 tasks simultaneously (fix a bug, add a feature, write tests, refactor), Antigravity's multi-agent architecture is unmatched.",
-  notFor: "Heavy users on a budget (the free plan has only Hydrogen and a weekly quota), anyone who wants exact usage limits up front, or developers who prefer lightweight tools.",
-  verdict: "Google Antigravity is one of the most ambitious AI coding tools on the market. It runs many agents in parallel, tests your app in a built-in browser, supports several models and connects to outside tools through MCP. When it works, it's like having a team of junior developers. At $19.99 a month, AI Pro is now a good deal because it includes Neon, Carbon and Claude models. The weak spot is quota. Google does not publish request counts, so it is hard to know how far a plan will go. Past cuts to the free plan also hurt trust.",
+  notFor: "Heavy users on a budget (the free plan has only Helium, Hydrogen and a weekly quota), anyone who wants exact usage limits up front, or developers who prefer lightweight tools.",
+  verdict: "Google Antigravity is one of the most ambitious AI coding tools on the market. It runs many agents in parallel, tests your app in a built-in browser, supports several models and connects to outside tools through MCP. When it works, it's like having a team of junior developers. At $19.99 a month, AI Pro is now a good deal because it includes Neon, Carbon, Helium and Claude models. The weak spot is quota. Google does not publish request counts, so it is hard to know how far a plan will go. Past cuts to the free plan also hurt trust.",
 
-  lastReviewedDate: "2026-12-17",
+  lastReviewedDate: "2026-12-21",
   dataSources: [
+    { name: "Google Antigravity blog: Gemini Helium in Google Antigravity (2026-12-18)", url: "https://antigravity.google/blog/gemini-helium-in-google-antigravity/", dateAccessed: "2026-12-21" },
+    { name: "Google Antigravity blog: Introducing Agent View in Antigravity CLI (2026-12-17)", url: "https://antigravity.google/blog/agent-view-in-antigravity-cli/", dateAccessed: "2026-12-21" },
+    { name: "Google Antigravity changelog (read 2026-12-21; app v2.42.0, CLI v1.5.30)", url: "https://antigravity.google/docs/changelog", dateAccessed: "2026-12-21" },
+    { name: "Google Antigravity pricing (read 2026-12-21; plan prices unchanged)", url: "https://antigravity.google/pricing", dateAccessed: "2026-12-21" },
+    { name: "Google Antigravity docs: models by plan (read 2026-12-21; Helium default on Free; Argon Enterprise only)", url: "https://antigravity.google/docs/models", dateAccessed: "2026-12-21" },
+    { name: "Google Antigravity docs: plans and quotas (read 2026-12-21)", url: "https://antigravity.google/docs/plans", dateAccessed: "2026-12-21" },
+    { name: "Google Antigravity docs: Remote Agents (read 2026-12-21; undated; lists every personal plan, including Free)", url: "https://antigravity.google/docs/remote-agents", dateAccessed: "2026-12-21" },
     { name: "Google Antigravity changelog (read 2026-12-17; app v2.39.0 to v2.41.2)", url: "https://antigravity.google/docs/changelog", dateAccessed: "2026-12-17" },
     { name: "Google Antigravity pricing (read 2026-12-17; Team Standard $20 and Team Premium $100 per seat)", url: "https://antigravity.google/pricing", dateAccessed: "2026-12-17" },
     { name: "Google Antigravity docs: models by plan (read 2026-12-17; Argon still listed for Enterprise; personal Gemini API keys)", url: "https://antigravity.google/docs/models", dateAccessed: "2026-12-17" },
@@ -147,7 +164,7 @@ export const antigravity: ToolReview = {
   ],
   affiliateUrl: "https://antigravity.google",
   status: "active",
-  poweredBy: "Gemini 4 Hydrogen on every plan. Gemini 4 Neon, Gemini 4 Carbon, Claude Sonnet 5.5 and Claude Opus 5.5 on paid AI Pro and Ultra. Gemini 4 Argon and older Gemini models are for Enterprise only. Gemini 4 Live runs voice mode (from 2026-12-02).",
-  metaTitle: "Google Antigravity Review 2026: Neon and Orchestrator",
-  metaDescription: "Google Antigravity review. Gemini 4 Neon on AI Pro ($19.99) and Ultra (from $99.99), Hydrogen on the free plan, Orchestrator, /swarm, MCP Apps and limits.",
+  poweredBy: "Gemini Helium and Gemini Hydrogen on every plan. Gemini Neon, Gemini Carbon, Claude Sonnet 5.5 and Claude Opus 5.5 on paid AI Pro and Ultra. Gemini Argon and older Gemini models are for Enterprise only. Gemini 4 Live runs voice mode (from 2026-12-02).",
+  metaTitle: "Google Antigravity Review 2026: Helium on Every Plan",
+  metaDescription: "Google Antigravity review. Gemini Helium on every plan, including free. Neon, Carbon and Claude on AI Pro ($19.99) and Ultra (from $99.99), plus limits.",
 };

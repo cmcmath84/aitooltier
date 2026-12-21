@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const gptLive: ToolReview = {
   slug: "gpt-live",
   name: "GPT-Live (ChatGPT Voice)",
-  tagline: "OpenAI's voice models, which listen and talk at the same time and hand hard questions to a stronger model behind the scenes. **GPT-Live is now the only voice you can pick in ChatGPT, because Advanced and Standard voice retired on December 11, 2026.** Since December 14, voice on Plus, Pro and Business counts toward the usage allowance shared by ChatGPT and Codex, and in the API GPT-Live-1.1 costs $0.05 per minute.",
+  tagline: "OpenAI's voice models, which listen and talk at the same time and hand hard questions to a stronger model behind the scenes. **GPT-Live-1.2 arrived on December 18, 2026 and can also see: Plus, Pro, Business and Enterprise users can share live video or their phone screen while they talk.** In the API it costs $0.05 per minute for audio and $0.07 per minute while video is on.",
   category: "ai-voice-audio",
   url: "https://openai.com/index/introducing-gpt-live/",
 
@@ -22,20 +22,21 @@ export const gptLive: ToolReview = {
       price: "$0 extra",
       features: [
         "Since 2026-12-14 Voice on Plus, Pro and Business counts toward the allowance shared by ChatGPT and Codex; OpenAI says the percentage left does not translate to a fixed number of voice minutes",
-        "GPT-Live-1: default ChatGPT Voice model for Go, Plus, and Pro users -- GPT-Live-1.1 rolling out in ChatGPT Voice from 2026-10-15",
-        "GPT-Live-1 mini: default for Free users -- OpenAI now calls the new mini GPT-Live-1.1 Quip (rolling out from 2026-10-15; tier mapping not stated)",
-        "Reasoning-effort choice per conversation: Instant (GPT-5.5 Instant behind the scenes) or Medium/High (GPT-5.5 Thinking)",
+        "GPT-Live-1.2: default voice model for Plus, Pro, Business and Enterprise since 2026-12-18, with live video and phone screen sharing on iOS and Android",
+        "GPT-Live-1.2 Quip: default for Free and Go since 2026-12-18, audio only",
+        "OpenAI says video does not use up the allowance faster on Plus, Pro and Business; Enterprise workspaces billed in US dollars pay $0.05 per connected minute plus $0.02 while video is on, and model tokens on top",
         "Rolling out globally 2026-07-08 across iOS, Android, and chatgpt.com",
         "No API at the July launch -- resolved 2026-09-10, see the API plan below",
       ],
     },
     {
-      plan: "API -- GPT-Live-1.1 (since 2026-11-19) and GPT-Live-1",
+      plan: "API -- GPT-Live-1.2 (since 2026-12-18), GPT-Live-1.1 and GPT-Live-1",
       price: "$0.05",
       period: "per active minute for the front-end voice layer",
       features: [
-        "GPT-Live-1.1 (gpt-live-1.1): better transcription and steadier accents than GPT-Live-1, at the same price",
-        "Standby: $0.02 per minute on WebRTC sessions while inference is paused, for both models",
+        "GPT-Live-1.2 (gpt-live-1.2): adds live video input at $0.07 per minute while the caller shares video; audio alone stays at $0.05",
+        "GPT-Live-1.1 (gpt-live-1.1): audio only, better transcription and steadier accents than GPT-Live-1, at the same price",
+        "Standby: $0.02 per minute while the session is paused, for GPT-Live-1.2, 1.1 and 1",
         "GPT-Live-1 (gpt-live-1) leaves the API on 2027-06-01; the replacement is gpt-live-1.1",
         "Full-duplex voice model in the API: listens and speaks simultaneously, handles interruptions, backchannels and silence in one model",
         "Delegates reasoning and tool calls to a backend text model you choose -- GPT-6 Astra, Luna, or a third-party model -- so backend token costs are billed separately on top of the per-minute rate",
@@ -49,6 +50,7 @@ export const gptLive: ToolReview = {
 
   pros: [
     "Full-duplex architecture is a real generational change -- it processes input while generating output, so it can backchannel ('mhmm'), handle interruptions, wait while you think, and even do live translation instead of rigid turn-taking",
+    "It can see while it listens and talks (GPT-Live-1.2, since 2026-12-18). Point your phone camera at a broken appliance, a menu or a street sign and it can speak up as things change",
     "Delegation is the clever part: hard questions route to GPT-5.5 (Instant or Thinking) in the background while the voice keeps talking -- frontier-model answers without killing conversational flow",
     "The benchmark deltas over Advanced Voice Mode are enormous: GPQA 84.2% vs 45.3%, BrowseComp (agentic search) 75.2% vs 0.7% at high effort; humans preferred it over AVM in ~70-76% of matched conversations",
     "Visual answer cards (weather, stocks, sports, maps) render while you talk -- voice plus glanceable UI beats voice alone for a lot of everyday queries",
@@ -57,19 +59,29 @@ export const gptLive: ToolReview = {
   cons: [
     "The API arrived two months after the consumer launch (2026-09-10) and the $0.05/minute rate is only the voice layer -- every delegated reasoning or tool call bills the backend model on top, so real per-minute cost depends heavily on how much you route to Astra-class models",
     "Voice is no longer separate from your other limits on paid plans. Since 2026-12-14 it draws on the same allowance as higher reasoning, images and Codex on Plus, Pro and Business",
-    "Still no video or screen sharing of its own. In the ChatGPT app those two features quietly switch to the old Advanced voice, even though it left the settings on 2026-12-11",
+    "Live video and screen sharing work only in the iOS and Android apps, not on Free or Go, and can have their own limits. OpenAI warns the model can miss quick movements, misread small text or say you finished a step you skipped",
     "ChatGPT offers predefined voices only. API customers can describe a new voice in text, but ElevenLabs and Grok Voice remain the simpler choice for cloning a real voice",
     "Optimized for ChatGPT's most popular languages; OpenAI concedes non-native accents and fluency gaps in others",
     "Delegation quality depends on the background model tier you can access -- Free users on mini get the smallest slice of the experience",
   ],
   knownIssues: [
     {
+      description: "GPT-Live-1.2 became the default voice in ChatGPT on December 18, 2026, and it can see. On Plus, Pro, Business and Enterprise you can share live video from your phone camera, or your phone screen, while you talk. This works on iOS and Android. Free and Go get GPT-Live-1.2 Quip, which is audio only. The new model also powers voice in Codex and calls with your dot. ChatGPT gained 15 voices, for a total of 41 in 11 languages. OpenAI says GPT-Live-1.2 beat or tied every other model it tested on 4 of 5 video benchmarks. OpenAI ran some of the rival tests itself. Enterprise workspaces that keep their data processing in the UAE stay on GPT-Live-1.1 for audio.",
+      source: "OpenAI: Introducing GPT-Live-1.2 with full-duplex video (openai.com/index/introducing-gpt-live-1-2/, December 18, 2026); ChatGPT release notes 'December 18, 2026'; OpenAI Help Center: ChatGPT Voice (help.openai.com/en/articles/20001274) -- fetched 2026-12-21",
+      date: "2026-12-18",
+    },
+    {
+      description: "GPT-Live-1.2 is in the API since December 18, 2026 as gpt-live-1.2. Callers can turn their camera on and off during a call, and the model responds to what it sees. Audio costs $0.05 per minute, the same as before. While video is shared the price is $0.07 per minute, and standby is $0.02. Your backend model and tools are billed separately. A new setting called speech eagerness controls how quickly the model replies when someone pauses. OpenAI also added 10 voices, for a total of 40 in the API. GPT-Live-1.1 stays available for audio at the same price.",
+      source: "OpenAI API changelog (Dec 18, 2026), API pricing and GPT-Live-1.2 model page (developers.openai.com/api/docs/models/gpt-live-1.2.md) -- fetched 2026-12-21",
+      date: "2026-12-18",
+    },
+    {
       description: "Voice now counts toward a shared allowance on paid plans. On December 14, 2026 OpenAI put ChatGPT and Codex on one usage allowance for Plus, Pro and Business. Its help pages list Voice among the things that use it, next to higher reasoning and image generation. On Pro, that covers Voice on web, mobile and desktop. OpenAI says the percentage shown in Settings does not translate to a fixed number of voice minutes. The same day OpenAI launched Skydive, which lets Pro and Business Premium users control a Mac by talking. Skydive is a separate tool from ChatGPT Voice. OpenAI's post ties it to GPT-6.1 Terra and does not mention GPT-Live. A day later, on December 15, Read Aloud got improved voices. You can switch back to the Legacy voices on the web until OpenAI retires them on January 5, 2027.",
       source: "OpenAI Help Center articles 20001625 (shared usage limits), 20001733 and 9793128 (Pro tiers); OpenAI: Meet Skydive (openai.com/index/meet-skydive/, December 14, 2026); ChatGPT release notes 'December 15, 2026: Updated voices in Read Aloud' -- fetched 2026-12-17",
       date: "2026-12-14",
     },
     {
-      description: "Advanced and Standard voice retired in ChatGPT on December 11, 2026, as planned. You can no longer pick them in Settings, and ChatGPT Voice now uses GPT-Live by default. Read Aloud still works. Your old voice chats stay in your history, and you can continue them in text or voice. Live video and screen sharing are the exception. They still run on Advanced voice until GPT-Live supports them, and you do not need to switch anything. OpenAI gives no date for that. If you use an older version of the app, you may be asked to update it before you can start a voice chat.",
+      description: "Advanced and Standard voice retired in ChatGPT on December 11, 2026, as planned. You can no longer pick them in Settings, and ChatGPT Voice now uses GPT-Live by default. Read Aloud still works. Your old voice chats stay in your history, and you can continue them in text or voice. Live video and screen sharing were the exception and stayed on Advanced voice for one more week. They moved to GPT-Live-1.2 on December 18. If you use an older version of the app, you may be asked to update it before you can start a voice chat.",
       source: "OpenAI Help Center: Retiring Advanced and Standard Voice in ChatGPT (help.openai.com/en/articles/20001638) and ChatGPT release notes 'December 11, 2026' -- fetched 2026-12-14",
       date: "2026-12-11",
     },
@@ -125,11 +137,17 @@ export const gptLive: ToolReview = {
     },
   ],
   bestFor: "Anyone who talks to ChatGPT -- commute Q&A, language practice, hands-free help, kids' stories. It's the new default, free with every tier, and the conversational feel is the best shipping voice AI experience right now.",
-  notFor: "Anyone needing to clone a real person's voice without an approval process (ElevenLabs and Grok Voice fit better; OpenAI's self-serve option creates voices from text descriptions), video/screen-share workflows in ChatGPT (those still run on Advanced voice, which left the voice picker on 2026-12-11, until GPT-Live adds them), heavy non-English users in less-supported languages, or developers who need a single-model turn-based stack with predictable per-token pricing rather than per-minute voice plus a separately billed backend.",
-  verdict: "GPT-Live is the biggest step-change in consumer voice AI since Advanced Voice Mode shipped: full-duplex conversation that finally stops feeling like walkie-talkie turns, plus a delegation trick that quietly gives your voice assistant frontier-model intelligence without breaking flow. The GPQA and BrowseComp deltas over AVM are not incremental -- they're a different class. What kept it from a higher score at launch was scope: no API, no video/screen-share, no custom voices. The API gap closed on 2026-09-10 at $0.05 per minute for the voice layer, with telephony and delegation to any backend model -- which makes it a direct threat to every cascaded STT-LLM-TTS voice-agent stack, and the customer quotes (Yelp, Speak, Intercom's Fin, Cognition) are exactly that market. Still missing in ChatGPT: video/screen-share and custom voices. The API moved on quickly: GPT-Live-1.1 replaced GPT-Live-1 on 2026-11-19 at the same price, added a cheaper standby rate, and left GPT-Live-1 with a 2027-06-01 end date. The pressure is price: Gemini 3.8 Live (Sept 15) lists at $0.005/min in and $0.018/min out, so OpenAI's $0.05/min now has to earn its premium on delegation quality, not rate.",
+  notFor: "Anyone needing to clone a real person's voice without an approval process (ElevenLabs and Grok Voice fit better; OpenAI's self-serve option creates voices from text descriptions), people on Free or Go who want live video or screen sharing (those need Plus or higher), heavy non-English users in less-supported languages, or developers who need a single-model turn-based stack with predictable per-token pricing rather than per-minute voice plus a separately billed backend.",
+  verdict: "GPT-Live is the biggest step-change in consumer voice AI since Advanced Voice Mode shipped: full-duplex conversation that finally stops feeling like walkie-talkie turns, plus a delegation trick that quietly gives your voice assistant frontier-model intelligence without breaking flow. The GPQA and BrowseComp deltas over AVM are not incremental -- they're a different class. What kept it from a higher score at launch was scope: no API, no video/screen-share, no custom voices. The API gap closed on 2026-09-10 at $0.05 per minute for the voice layer, with telephony and delegation to any backend model -- which makes it a direct threat to every cascaded STT-LLM-TTS voice-agent stack, and the customer quotes (Yelp, Speak, Intercom's Fin, Cognition) are exactly that market. The video gap closed on 2026-12-18, when GPT-Live-1.2 brought live video and screen sharing to ChatGPT on Plus and up, and to the API at $0.07 per minute. Custom voices are still missing in ChatGPT. GPT-Live-1.1 is still sold in the API at the same audio price, and GPT-Live-1 leaves on 2027-06-01. The pressure is price: Gemini 3.8 Live (Sept 15) lists at $0.005/min in and $0.018/min out, so OpenAI's $0.05/min now has to earn its premium on delegation quality, not rate.",
 
-  lastReviewedDate: "2026-12-17",
+  lastReviewedDate: "2026-12-21",
   dataSources: [
+    { name: "OpenAI: Introducing GPT-Live-1.2 with full-duplex video (December 18, 2026)", url: "https://openai.com/index/introducing-gpt-live-1-2/", dateAccessed: "2026-12-21" },
+    { name: "ChatGPT release notes (December 18, 2026: Live 1.2, video and screen sharing)", url: "https://help.openai.com/en/articles/6825453-chatgpt-release-notes", dateAccessed: "2026-12-21" },
+    { name: "OpenAI Help Center: ChatGPT Voice (plans, limits, Enterprise video rate)", url: "https://help.openai.com/en/articles/20001274", dateAccessed: "2026-12-21" },
+    { name: "OpenAI API docs: GPT-Live-1.2 model page", url: "https://developers.openai.com/api/docs/models/gpt-live-1.2.md", dateAccessed: "2026-12-21" },
+    { name: "OpenAI API pricing (GPT-Live: $0.05 audio, $0.07 audio and video, $0.02 standby per minute)", url: "https://developers.openai.com/api/docs/pricing.md", dateAccessed: "2026-12-21" },
+    { name: "OpenAI API changelog (Dec 18, 2026: GPT-Live-1.2, ten new voices, speech eagerness)", url: "https://developers.openai.com/api/docs/changelog.md", dateAccessed: "2026-12-21" },
     { name: "ChatGPT release notes (December 15, 2026: updated Read Aloud voices, Legacy retires January 5, 2027)", url: "https://help.openai.com/en/articles/6825453-chatgpt-release-notes", dateAccessed: "2026-12-17" },
     { name: "OpenAI Help Center: Understanding ChatGPT and Codex shared usage limits (Voice counts)", url: "https://help.openai.com/en/articles/20001625", dateAccessed: "2026-12-17" },
     { name: "OpenAI Help Center: About ChatGPT Pro tiers (Voice counts toward the shared weekly allowance)", url: "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-plans", dateAccessed: "2026-12-17" },
@@ -156,7 +174,7 @@ export const gptLive: ToolReview = {
   ],
   affiliateUrl: "https://chatgpt.com",
   status: "active",
-  poweredBy: "GPT-Live-1.1 / GPT-Live-1.1 Quip in ChatGPT; gpt-live-1.1 in the API (delegating to a backend model you choose, OpenAI or third-party)",
-  metaTitle: "GPT-Live Review (2026): ChatGPT's Only Voice Mode Now",
-  metaDescription: "GPT-Live review: Advanced and Standard voice retired in ChatGPT on Dec 11, 2026, so GPT-Live is the default. GPT-Live-1.1 API costs $0.05 per minute.",
+  poweredBy: "GPT-Live-1.2 in ChatGPT for Plus, Pro, Business and Enterprise; GPT-Live-1.2 Quip for Free and Go; gpt-live-1.2 in the API (delegating to a backend model you choose, OpenAI or third-party)",
+  metaTitle: "GPT-Live Review 2026: GPT-Live-1.2 Adds Live Video",
+  metaDescription: "GPT-Live review: GPT-Live-1.2 sees live video and your phone screen in ChatGPT since Dec 18, 2026. API price: $0.05 per minute, or $0.07 with video.",
 };

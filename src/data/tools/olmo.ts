@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const olmo: ToolReview = {
   slug: "olmo",
   name: "Olmo 3 / 3.1 (Ai2)",
-  tagline: "**Ai2 previewed its next Olmo on December 10, 2026: a 72.6B mixture-of-experts model that it aims to release in early 2027.** For now, Olmo 3 and 3.1 (7B and 32B) remain the main release. They are fully open: the weights use Apache 2.0, and the training data, checkpoints, and code are public too.",
+  tagline: "**Researchers can now apply for early access to the next Olmo, a 72.6B mixture-of-experts model. Ai2 expects to release it to everyone around February 15, 2027.** For now, Olmo 3 and 3.1 (7B and 32B) remain the main release. They are fully open: the weights use Apache 2.0, and the training data, checkpoints, and code are public too.",
   category: "ai-local-models",
   url: "https://allenai.org/olmo",
 
@@ -53,9 +53,14 @@ export const olmo: ToolReview = {
     "Absolute quality is not frontier-competitive for its size -- Olmo 3-Think 32B is strong but DeepSeek, Qwen 3.6, GLM-5.1, and Llama 4 all outscore it at comparable sizes on mainstream benchmarks. The value is in openness + research utility, not in beating the leaderboards",
     "Research audience primarily -- AI2 is optimizing for reproducibility and science, not for consumer or production ergonomics. Fine-tuning toolkits and deployment recipes are less polished than what you get with Qwen or Llama",
     "Hosted API access is thin -- OpenRouter had no active host for Olmo 3 / 3.1 on 2026-12-14, and Ai2's linked Cirrascale endpoints require an account. Plan on self-hosting",
-    "The main models are about a year old. Olmo 3 and 3.1 date from November and December 2025, and the next Olmo is not due until early 2027",
+    "The main models are about a year old. Olmo 3 and 3.1 date from November and December 2025, and Ai2 expects to release the next Olmo around February 15, 2027",
   ],
   knownIssues: [
+    {
+      description: "Researchers can apply to test the next Olmo early (2026-12-15). Ai2 created a Hugging Face page for Olmo-Research-Preview-72B-A4B-Base on December 15. The files are locked. You fill in a form at allenai.org, and Ai2 reviews each request by hand. The terms allow only non-commercial research, such as testing and safety work. You may not share the model, its outputs or your results until the public release. Ai2 expects that release on or around February 15, 2027, but it says the date could move. This is a raw base model, not a chatbot. The preview does not use the Apache 2.0 license that Olmo 3 has.",
+      source: "Hugging Face API for allenai/Olmo-Research-Preview-72B-A4B-Base (createdAt 2026-12-15, manual gating, license olmo-research-preview, terms of access text) -- fetched 2026-12-21",
+      date: "2026-12-15",
+    },
     {
       description: "Ai2 gave a first look at the next Olmo (2026-12-10). It is a mixture-of-experts model with 72.6 billion total parameters, but only 4.1 billion work on each token. Ai2 and Google Cloud trained it on 14 trillion tokens in 17.8 days. Ai2 says early tests put it level with or ahead of Olmo 3 32B, using roughly 70% less training compute. You cannot download it yet. Training is still being finished, and Ai2 is targeting an early 2027 release. Researchers can ask for early access to checkpoints for noncommercial work.",
       source: "Ai2: Training the next Olmo with Google Cloud TPUs (allenai.org/blog/google-cloud-neurips, dated December 10, 2026)",
@@ -89,10 +94,11 @@ export const olmo: ToolReview = {
   ],
   bestFor: "AI researchers doing reproducibility work, training-data studies, instruction-tuning research, or RL Zero (RL straight from the base model) experimentation. Also valuable for academic institutions and non-profits that want to use an open-weight model whose provenance is fully auditable. Good as a teaching / learning model where inspecting checkpoints matters.",
   notFor: "Production deployments chasing absolute quality -- DeepSeek V3.2, GLM-5.1, Qwen 3.6, or Llama 4 score higher on mainstream benchmarks. Also not ideal for teams that need a rich community ecosystem, many third-party fine-tunes, or a ready hosted API.",
-  verdict: "Olmo 3 (November 2025, refreshed as Olmo 3.1 in December 2025) remains the reference fully-open release for the research community, even though it does not top the mainstream benchmarks. AI2's commitment to publishing weights + data + stage checkpoints + logs is irreproducible by for-profit labs, and the fact that a non-profit research institution can ship 32B-scale reasoning models at all is a structurally important counterweight to Big Lab concentration. Olmo Hybrid 7B adds a fully open testbed for hybrid architectures, and Olmicro does the same for small models. For research and educational use, Olmo is the default. For production use, pick based on quality tier -- Olmo is competitive but not leading at its size, and hosted access is limited. If you can wait, Ai2 is targeting early 2027 for the next Olmo.",
+  verdict: "Olmo 3 (November 2025, refreshed as Olmo 3.1 in December 2025) remains the reference fully-open release for the research community, even though it does not top the mainstream benchmarks. AI2's commitment to publishing weights + data + stage checkpoints + logs is irreproducible by for-profit labs, and the fact that a non-profit research institution can ship 32B-scale reasoning models at all is a structurally important counterweight to Big Lab concentration. Olmo Hybrid 7B adds a fully open testbed for hybrid architectures, and Olmicro does the same for small models. For research and educational use, Olmo is the default. For production use, pick based on quality tier -- Olmo is competitive but not leading at its size, and hosted access is limited. If you can wait, Ai2 expects to release the next Olmo around February 15, 2027.",
 
-  lastReviewedDate: "2026-12-14",
+  lastReviewedDate: "2026-12-21",
   dataSources: [
+    { name: "Hugging Face API: allenai/Olmo-Research-Preview-72B-A4B-Base (access terms, license, dates)", url: "https://huggingface.co/api/models/allenai/Olmo-Research-Preview-72B-A4B-Base", dateAccessed: "2026-12-21" },
     { name: "Ai2: Training the next Olmo with Google Cloud TPUs (2026-12-10)", url: "https://allenai.org/blog/google-cloud-neurips", dateAccessed: "2026-12-14" },
     { name: "Ai2: Introducing Olmicro (2026-11-30)", url: "https://allenai.org/blog/olmicro", dateAccessed: "2026-12-14" },
     { name: "Hugging Face: allenai/olmicro-2.7b-base model card", url: "https://huggingface.co/allenai/olmicro-2.7b-base/raw/main/README.md", dateAccessed: "2026-12-14" },
@@ -129,5 +135,5 @@ export const olmo: ToolReview = {
     },
   ],
   metaTitle: "Olmo 3.1 Review 2026: Ai2's Fully Open AI Models",
-  metaDescription: "Olmo review: Ai2's fully open 7B and 32B models with public data, code, and checkpoints. Plus the small Olmicro models and the next Olmo, due early 2027.",
+  metaDescription: "Olmo review: Ai2's fully open 7B and 32B models with public data, code and checkpoints. The next Olmo is due around February 15, 2027.",
 };

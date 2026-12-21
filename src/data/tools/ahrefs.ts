@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const ahrefs: ToolReview = {
   slug: "ahrefs",
   name: "Ahrefs",
-  tagline: "The SEO toolset that backlink experts swear by, with huge data and a clean interface. New in November 2026: Traffic Explorer, a $99 a month tool that estimates where any site gets its visitors. A new version of Domain Rating has been delayed.",
+  tagline: "The SEO toolset that backlink experts swear by, with huge data and a clean interface. New in November 2026: Traffic Explorer, a $99 a month tool that estimates where any site gets its visitors. A new version of Domain Rating is still delayed, with no new date as of December 21, 2026.",
   category: "ai-seo-tools",
   url: "https://ahrefs.com",
 
@@ -68,7 +68,12 @@ export const ahrefs: ToolReview = {
   ],
   knownIssues: [
     {
-      description: "Ahrefs delayed DR4, the next version of its Domain Rating score. It planned to switch on December 1, 2026. On that date it said it needs more time for final adjustments and gave no new date. For now the app still uses the current model, DR3. Under DR4 about half as many sites will have a score, and subdomains will get their own. Your number may change even if your links do not. Ahrefs says a lower DR is not a judgment on your site.",
+      description: "Ahrefs explained its AI Prompt Index in a post on December 8, 2026. The index is part of Brand Radar. You type in a brand and see how often AI answers mention it, with no setup. Ahrefs says it holds more than 600 million prompts, with answers from Google AI Overviews, Google AI Mode, Gemini, ChatGPT and Perplexity. It builds the prompts from its own keyword data and Google questions, so they are not copied from real chats. Answers are refreshed once a month. One AI index costs $199 a month. All five cost $699 a month.",
+      source: "Ahrefs blog: AI Prompt Visibility Index (2026-12-08)",
+      date: "2026-12-08",
+    },
+    {
+      description: "Ahrefs delayed DR4, the next version of its Domain Rating score. It planned to switch on December 1, 2026. On that date it said it needs more time for final adjustments. Its post still gives no new date as of December 21. For now the app still uses the current model, DR3. Under DR4 about half as many sites will have a score, and subdomains will get their own. Your number may change even if your links do not. Ahrefs says a lower DR is not a judgment on your site.",
       source: "Ahrefs blog: preview of DR4 (2026-11-05, updated 2026-12-01)",
       date: "2026-12-01",
     },
@@ -83,7 +88,7 @@ export const ahrefs: ToolReview = {
       date: "2026-09-29",
     },
     {
-      description: "Ahrefs prices, last checked December 3, 2026: Free, Starter $29, Lite $129, Standard $249 and Advanced $449 a month. Paying annually saves up to 17%. Enterprise showed $1,499 in August and now says talk to sales. Credits are capped only on Lite, at 1,000 per user. API and MCP access now start on Lite. Brand Radar starts at $199 a month. Custom prompt packages cost $50, $100 or $250 for 2,500, 7,000 or 25,000 checks. Extra checks cost $0.020, $0.015 or $0.010 each. Content Kit starts at $99, Report Builder is $99, and Project Boost is $20 or $200 per project.",
+      description: "Ahrefs prices, last checked December 21, 2026: Free, Starter $29, Lite $129, Standard $249 and Advanced $449 a month. Paying annually saves up to 17%. Enterprise showed $1,499 in August and now says talk to sales. Credits are capped only on Lite, at 1,000 per user. API and MCP access now start on Lite. Brand Radar starts at $199 a month, or $699 for every AI index. Custom prompt packages cost $50, $100 or $250 for 2,500, 7,000 or 25,000 checks. Extra checks cost $0.020, $0.015 or $0.010 each. Content Kit starts at $99, Report Builder is $99, and Project Boost is $20 or $200 per project. Ahrefs also sells Letaido, a separate AI agent workspace for marketing teams, at $99 a month.",
       source: "Ahrefs pricing page (ahrefs.com/pricing)",
       date: "2026-08-03",
     },
@@ -102,11 +107,14 @@ export const ahrefs: ToolReview = {
   notFor: "Small businesses or bloggers on a budget -- the pricing is hard to justify unless SEO is your primary growth channel.",
   verdict: "Ahrefs is the gold standard for backlink analysis and competitive research. The data quality is genuinely best-in-class, and the interface makes complex SEO data approachable. But the pricing is a real barrier. The $29 Starter plan is limited, Lite costs $129 a month with a credit cap, and unlimited credits start at $249. The newer AI features are fine but nothing special. If backlinks and competitive analysis are central to your work, Ahrefs is worth the investment. If you mostly need keyword research and on-page tools, Semrush might give you more for less.",
 
-  lastReviewedDate: "2026-12-03",
+  lastReviewedDate: "2026-12-21",
   dataSources: [
-    { name: "Ahrefs pricing page (all plans and add-ons re-checked)", url: "https://ahrefs.com/pricing", dateAccessed: "2026-12-03" },
-    { name: "Ahrefs blog: preview of DR4 (2026-11-05, rollout update 2026-12-01)", url: "https://ahrefs.com/blog/domain-rating-dr4/", dateAccessed: "2026-12-03" },
-    { name: "Ahrefs blog: Traffic Explorer (2026-11-05)", url: "https://ahrefs.com/blog/traffic-explorer/", dateAccessed: "2026-12-03" },
+    { name: "Ahrefs blog: AI Prompt Visibility Index (2026-12-08)", url: "https://ahrefs.com/blog/ai-prompt-index/", dateAccessed: "2026-12-21" },
+    { name: "Ahrefs blog: Brand Radar and its prices (2026-12-08)", url: "https://ahrefs.com/blog/brand-radar/", dateAccessed: "2026-12-21" },
+    { name: "Letaido by Ahrefs ($99 a month)", url: "https://letaido.com/", dateAccessed: "2026-12-21" },
+    { name: "Ahrefs pricing page (all plans and add-ons re-checked)", url: "https://ahrefs.com/pricing", dateAccessed: "2026-12-21" },
+    { name: "Ahrefs blog: preview of DR4 (2026-11-05, rollout update 2026-12-01)", url: "https://ahrefs.com/blog/domain-rating-dr4/", dateAccessed: "2026-12-21" },
+    { name: "Ahrefs blog: Traffic Explorer (2026-11-05)", url: "https://ahrefs.com/blog/traffic-explorer/", dateAccessed: "2026-12-21" },
     { name: "Ahrefs blog: new features in July and August 2026", url: "https://ahrefs.com/blog/new-features-july-august-2026/", dateAccessed: "2026-12-03" },
     { name: "Ahrefs official site", dateAccessed: "2026-03-27" },
     { name: "G2 Reviews", dateAccessed: "2026-03-27" },

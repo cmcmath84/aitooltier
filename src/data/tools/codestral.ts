@@ -85,6 +85,11 @@ export const codestral: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Mistral 5 is not a drop-in replacement for Codestral (2026-12-17). Mistral released two cheap new models, Mistral 5 Nano and Mistral 5 Flash, two weeks before the Codestral API ends. Both can write code, and Nano costs less than Codestral at $0.105 / $0.30 per 1M tokens. But their docs pages do not list fill-in-the-middle, the feature that lets an editor complete code in the middle of a line. We checked the retirement table again on December 21. It still gives December 31, 2026 as the last day and still names no replacement.",
+      source: "Mistral docs: Mistral 5 Nano and Mistral 5 Flash model pages (feature lists), Models page (deprecated and retired models table), API pricing; Mistral (mistral.ai/news/mistral-5/, 2026-12-17) -- fetched 2026-12-21",
+      date: "2026-12-17",
+    },
+    {
       description: "Mistral has set a retirement date for Codestral (2026-11-30). Its models page marks Codestral 25.08 as deprecated since November 30, 2026, and says it will be retired on December 31, 2026. That covers both codestral-2508 and codestral-latest. The page lists no alternative. Under Mistral's policy, calls to a retired model either go to the listed alternative or fail with an error, so plan for errors in January. The Mistral pricing page suggests Mistral Large 4 for most coding, but that is a general model without fill-in-the-middle support. Codestral Embed, the code search model, is not affected.",
       source: "Mistral docs: Models (Deprecated & retired models table), Codestral model page, Model lifecycle policy; mistral.ai/pricing -- fetched 2026-12-14",
       date: "2026-11-30",
@@ -117,10 +122,16 @@ export const codestral: ToolReview = {
   ],
   bestFor: "Teams already calling codestral-2508 that need to know how long they have: until December 31, 2026. Also companies that want to ask Mistral about a private Codestral deployment, and hobbyists who want to run one of the two older open models.",
   notFor: "New projects. The API model has an end date and no named successor, so do not build autocomplete on it now. It is also not for complex multi-file work, where coding agents such as Claude Code, Cursor, or Devin do better.",
-  verdict: "Codestral was a good, cheap autocomplete model: fast, tuned for fill-in-the-middle, and $0.30 / $0.90 per 1M tokens. But Mistral has given the API a retirement date of December 31, 2026 and lists no replacement, so we no longer suggest starting with it. If you use it today, pick a new completion model before the new year. If you need a private deployment, ask Mistral what support looks like after that date. If you want Mistral coding weights you can keep, Devstral Small 2 (24B, Apache 2.0) is newer than either open Codestral model.",
+  verdict: "Codestral was a good, cheap autocomplete model: fast, tuned for fill-in-the-middle, and $0.30 / $0.90 per 1M tokens. But Mistral has given the API a retirement date of December 31, 2026 and lists no replacement, so we no longer suggest starting with it. If you use it today, pick a new completion model before the new year. The new Mistral 5 Nano is cheaper, but its docs do not list fill-in-the-middle, so test it before you count on it for autocomplete. If you need a private deployment, ask Mistral what support looks like after that date. If you want Mistral coding weights you can keep, Devstral Small 2 (24B, Apache 2.0) is newer than either open Codestral model.",
 
-  lastReviewedDate: "2026-12-14",
+  lastReviewedDate: "2026-12-21",
   dataSources: [
+    { name: "Mistral: Mistral 5. Nano and Flash (2026-12-17)", url: "https://mistral.ai/news/mistral-5/", dateAccessed: "2026-12-21" },
+    { name: "Mistral docs: API pricing (Mistral 5 Nano $0.105 / $0.30)", url: "https://docs.mistral.ai/inference/pricing", dateAccessed: "2026-12-21" },
+    { name: "Mistral docs: Models overview, re-checked (retires Dec 31, 2026, no alternative)", url: "https://docs.mistral.ai/models", dateAccessed: "2026-12-21" },
+    { name: "Mistral docs: Codestral 25.08 model page, re-checked", url: "https://docs.mistral.ai/models/codestral-25-08", dateAccessed: "2026-12-21" },
+    { name: "Mistral docs: Mistral 5 Nano model page (no fill-in-the-middle listed)", url: "https://docs.mistral.ai/models/mistral-5-nano", dateAccessed: "2026-12-21" },
+    { name: "Mistral docs: Mistral 5 Flash model page (no fill-in-the-middle listed)", url: "https://docs.mistral.ai/models/mistral-5-flash", dateAccessed: "2026-12-21" },
     { name: "Mistral docs: Codestral 25.08 model page (deprecation notice)", url: "https://docs.mistral.ai/models/codestral-25-08", dateAccessed: "2026-12-14" },
     { name: "Mistral docs: Models overview (incl. deprecated & retired models table)", url: "https://docs.mistral.ai/models", dateAccessed: "2026-12-14" },
     { name: "Mistral docs: Model lifecycle policy", url: "https://docs.mistral.ai/inference/model-lifecycle", dateAccessed: "2026-12-14" },

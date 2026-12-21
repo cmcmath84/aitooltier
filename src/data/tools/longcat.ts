@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const longcat: ToolReview = {
   slug: "longcat",
   name: "LongCat-2.5 / LongCat-2.0 (Meituan)",
-  tagline: "**LongCat-2.5 now has an official API price: $0.30 input and $1.20 output per 1M tokens, marked as a limited-time discount.** It is a huge open model from Meituan, the Chinese delivery company, with an MIT licence and 1M tokens of context. It reads images and writes code.",
+  tagline: "**Meituan added LongCat-2.6-Flash-Preview to its API on 2026-12-18, but has not published a price or open weights for it.** LongCat-2.5 is still the main model: a huge open model with an MIT licence and 1M tokens of context that reads images and writes code. It costs $0.30 input and $1.20 output per 1M tokens, marked as a limited-time discount.",
   category: "ai-local-models",
   url: "https://huggingface.co/meituan-longcat/LongCat-2.0",
 
@@ -33,7 +33,7 @@ export const longcat: ToolReview = {
       features: [
         "Official price from the LongCat platform docs, which call it a limited-time discount",
         "1M tokens of context and up to 256K tokens of output",
-        "LongCat-2.5 is the only model the API docs list. The $0.75 / $2.95 price reported for LongCat-2.0 is no longer current",
+        "LongCat-2.5 is the only model with a listed price. LongCat-2.6-Flash-Preview is on the API without one. The $0.75 / $2.95 price reported for LongCat-2.0 is no longer current",
         "Token Packs: a one-time purchase that lasts 30 days, with free cache hits",
       ],
     },
@@ -54,6 +54,11 @@ export const longcat: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "LongCat-2.6-Flash-Preview joined the LongCat API on December 18, 2026. Meituan says it offers 'flagship-level capability with faster response and inference'. It takes up to 1M tokens of context and can write up to 256K tokens. It works with coding tools such as Claude Code, Codex and Hermes. No price is listed. The pay-as-you-go page still covers only LongCat-2.5. We found no 2.6 weights on Hugging Face on December 21. Separately, Meituan posted two LongCat-AudioDiT2 text-to-speech models on Hugging Face on December 9, under MIT. They speak Chinese and English.",
+      source: "LongCat platform docs: change log (2026-12-18), quick start and pay-as-you-go pages; Hugging Face meituan-longcat/LongCat-AudioDiT2-NAR-3.5B and LongCat-AudioDiT2-AR-2.5B -- fetched 2026-12-21",
+      date: "2026-12-18",
+    },
+    {
       description: "LongCat-2.5 has a published API price, and a new video avatar model is out (checked 2026-12-03). The LongCat platform docs now list $0.30 for uncached input, $0.006 for cached input and $1.20 for output per 1M tokens. The docs call this a limited-time discounted price and give no end date. The change log dates LongCat-2.5 to November 2, 2026, two days before the Hugging Face weights. Separately, Meituan posted LongCat-Video-Avatar-1.6 on Hugging Face on November 13 under MIT. It makes videos of a talking person from audio.",
       source: "LongCat platform docs (longcat.ai/platform/docs/pricing/longcat-2.5 and the change log); Hugging Face meituan-longcat/LongCat-Video-Avatar-1.6 -- fetched 2026-12-03",
       date: "2026-11-13",
@@ -73,13 +78,17 @@ export const longcat: ToolReview = {
   notFor: "Anyone hoping to run it locally (1.6T params is datacenter-only), or enterprises that need vendor-grade support and independently verified benchmarks before adopting.",
   verdict: "LongCat-2.5 is worth testing through its API, because $0.30 / $1.20 per 1M tokens is very cheap for a model this large. The MIT licence is as open as it gets, but at 1.6T parameters only a data center can run it. Most scores come from Meituan itself, and its own table shows rivals ahead on several tests. The discount has no end date, so check the price before you build on it. LongCat also matters because it was trained on Chinese chips, with no Nvidia hardware.",
 
-  lastReviewedDate: "2026-12-03",
+  lastReviewedDate: "2026-12-21",
   dataSources: [
-    { name: "LongCat platform docs: LongCat-2.5 pricing ($0.30 / $0.006 / $1.20)", url: "https://longcat.ai/platform/docs/pricing/longcat-2.5", dateAccessed: "2026-12-03" },
+    { name: "LongCat platform docs: change log (LongCat-2.6-Flash-Preview, 2026-12-18)", url: "https://longcat.ai/platform/docs/change-log", dateAccessed: "2026-12-21" },
+    { name: "LongCat platform docs: pay-as-you-go (LongCat-2.5 only)", url: "https://longcat.ai/platform/docs/api-pay-as-you-go", dateAccessed: "2026-12-21" },
+    { name: "Hugging Face: meituan-longcat/LongCat-AudioDiT2-NAR-3.5B model card (MIT, 2026-12-09)", url: "https://huggingface.co/meituan-longcat/LongCat-AudioDiT2-NAR-3.5B/raw/main/README.md", dateAccessed: "2026-12-21" },
+    { name: "Hugging Face: meituan-longcat/LongCat-AudioDiT2-AR-2.5B model card (MIT, 2026-12-09)", url: "https://huggingface.co/meituan-longcat/LongCat-AudioDiT2-AR-2.5B/raw/main/README.md", dateAccessed: "2026-12-21" },
+    { name: "LongCat platform docs: LongCat-2.5 pricing ($0.30 / $0.006 / $1.20)", url: "https://longcat.ai/platform/docs/pricing/longcat-2.5", dateAccessed: "2026-12-21" },
     { name: "Hugging Face: meituan-longcat/LongCat-Video-Avatar-1.6 (MIT, 2026-11-13)", url: "https://huggingface.co/meituan-longcat/LongCat-Video-Avatar-1.6", dateAccessed: "2026-12-03" },
     { name: "Hugging Face: meituan-longcat/LongCat-2.5 model card (MIT, 1.6T / 48B active, native multimodal, W4A4)", url: "https://huggingface.co/meituan-longcat/LongCat-2.5/raw/main/README.md", dateAccessed: "2026-11-11" },
     { name: "Meituan LongCat: Introducing LongCat-2.5", url: "https://longcat.ai/blog/longcat-2.5/", dateAccessed: "2026-11-11" },
-    { name: "LongCat API Platform quick start (no pricing published)", url: "https://longcat.ai/platform/docs/", dateAccessed: "2026-11-11" },
+    { name: "LongCat API Platform quick start (lists LongCat-2.6-Flash-Preview; 1M context, 256K output)", url: "https://longcat.ai/platform/docs/", dateAccessed: "2026-12-21" },
     { name: "Hugging Face: meituan-longcat/LongCat-2.0 model card", url: "https://huggingface.co/meituan-longcat/LongCat-2.0", dateAccessed: "2026-07-05" },
     { name: "VentureBeat: Meituan open-sources LongCat-2.0", url: "https://venturebeat.com/technology/meituan-open-sources-longcat-2-0-the-1-6t-near-frontier-agentic-coding-model-thats-been-leading-openrouter-trained-entirely-on-chinese-chips", dateAccessed: "2026-07-05" },
     { name: "SiliconANGLE: Meituan open-sources massive LongCat-2.0", url: "https://siliconangle.com/2026/06/30/chinas-meituan-open-sources-massive-longcat-2-0-ai-model-saying-trained-domestic-chips/", dateAccessed: "2026-07-05" },

@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const nemotron: ToolReview = {
   slug: "nemotron",
   name: "Nemotron (Nvidia)",
-  tagline: "Nvidia's family of open-weight AI models, built to run fast on Nvidia chips. **Nemotron 3.5 Decision came out on December 15, 2026. It is a small 8B model that makes quick yes/no and pick-one choices for AI agents.** Nemotron 3.5 Super VL reads text, images and video, Bolt models can run on your own PC, and Nemotron 4 is planned for early 2027.",
+  tagline: "Nvidia's family of open-weight AI models, built to run fast on Nvidia chips. **On December 18, 2026, Nvidia posted Nemotron-Labs Cascade-3, a free 30B model for coding agents that can run on one GPU.** Nemotron 3.5 Decision makes quick choices for AI agents, Super VL reads text, images and video, and Nemotron 4 is planned for early 2027.",
   category: "ai-local-models",
   url: "https://www.nvidia.com/en-us/ai-data-science/foundation-models/nemotron/",
 
@@ -38,6 +38,7 @@ export const nemotron: ToolReview = {
     "Licenses allow commercial use: OpenMDW-1.1 on Nemotron 3.5 and the Nvidia Open Model License on earlier models",
     "Wide range of sizes, from Bolt E4B in a 4GB version to Ultra at 550B",
     "Nemotron 3.5 Decision (Dec 15, 2026) is a small 8B model for fast agent choices such as picking a tool or sorting tickets, so a bigger model handles only the hard steps",
+    "Nemotron-Labs Cascade-3 (Dec 18, 2026) is a small open model tuned for coding agents. It has only about 3B parameters active at a time and works with Claude Code, OpenCode and OpenHands",
   ],
   cons: [
     "Mamba inference ecosystem is still catching up -- Ollama and llama.cpp support is partial",
@@ -47,6 +48,16 @@ export const nemotron: ToolReview = {
     "Names and sizes are confusing, with Ultra, Super VL, Lightning, Bolt and several speech and search models",
   ],
   knownIssues: [
+    {
+      description: "Nvidia posted Nemotron-Labs Cascade-3, an open model for coding agents (2026-12-18). It has 30B parameters with about 3B active at a time, and it was further trained from Nemotron 3 Nano. Nvidia says it built nearly 1M practice tasks for it, covering software fixes, terminal work, web pages, security and 3D scenes. It works with Claude Code, OpenCode, OpenHands and mini-swe-agent. Nvidia's example runs it on one GPU. The licence is OpenMDW-1.1, which allows commercial use. Nvidia calls it 'best-in-class', but it shows its scores only as an image, so we do not repeat them. A technical report is promised.",
+      source: "NVIDIA model card on Hugging Face (nvidia/Nemotron-Labs-Cascade-3-30B-A3B, repository created 2026-12-18, license openmdw-1.1); NVIDIA research page (research.nvidia.com/labs/nemotron/nemotron-cascade-3/) -- fetched 2026-12-21",
+      date: "2026-12-18",
+    },
+    {
+      description: "Mistral 5 was trained with Nvidia through the Nemotron Coalition (2026-12-17). The two companies worked on two open-weight models: Mistral 5 Nano with 95B parameters and Mistral 5 Flash with 422B. The Mistral and Nemotron teams did the first stage of training together, and Mistral did the rest. They are Mistral models, not Nemotron models, and they come with Mistral's own licence, which charges model hosts and very large companies. See the Mistral page for prices and scores.",
+      source: "Mistral (mistral.ai/news/mistral-5/, JSON-LD datePublished 2026-12-17); Hugging Face LICENSE.md in mistralai/NemoChonk-Nano-95B-A7B-Preview -- fetched 2026-12-21",
+      date: "2026-12-17",
+    },
     {
       description: "Nemotron 3.5 Decision was released on December 15, 2026, the date Nvidia promised. It is an 8.49B model that does not chat. It reads the evidence you give it and returns a choice, a yes/no probability or a score. Agents can use it to pick a tool or model, sort tickets, or decide when to hand a job to a bigger model. The full-size weights need about 17 GB of GPU memory. A smaller NVFP4 version is about 7.09 GB and is built for Nvidia Blackwell GPUs. It reads up to 128K tokens at once. The license is OpenMDW-1.1 and allows commercial use. Nvidia's model card reports a score of 66 on the Artificial Analysis Decision Index v2.1. It is also on build.nvidia.com with a free endpoint.",
       source: "NVIDIA model cards on Hugging Face (nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16 and -NVFP4: 'Release Date: Hugging Face: December 15, 2026'; 'NVIDIA API Catalog: December 15, 2026'); build.nvidia.com search listing ('Last updated on December 15, 2026'); NVIDIA blog (blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/, 2026-12-01) -- fetched 2026-12-17",
@@ -112,8 +123,11 @@ export const nemotron: ToolReview = {
   notFor: "Apple Silicon / AMD GPU users -- Mamba hybrid kernels are Nvidia-first. Also not ideal if you want maximum community support (use Llama or Qwen).",
   verdict: "Nemotron is Nvidia's bet that architecture innovation (hybrid Mamba-Transformer MoE) beats pure scale. The bet largely pays off: the 3.5 family now runs from a 4GB Bolt model on a PC to Super VL on a server with several GPUs. It is not the top scorer, and Nvidia's own tables show rivals ahead on coding. If you're deployed on Nvidia hardware and need efficient long-context inference, Nemotron is the natural pick. If you're not on Nvidia or need absolute frontier quality, Qwen3 or DeepSeek are stronger options.",
 
-  lastReviewedDate: "2026-12-17",
+  lastReviewedDate: "2026-12-21",
   dataSources: [
+    { name: "Hugging Face model card: nvidia/Nemotron-Labs-Cascade-3-30B-A3B", url: "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B/raw/main/README.md", dateAccessed: "2026-12-21" },
+    { name: "NVIDIA research: Nemotron-Labs Cascade-3", url: "https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/", dateAccessed: "2026-12-21" },
+    { name: "Mistral: Mistral 5. Nano and Flash, trained with the Nemotron team (2026-12-17)", url: "https://mistral.ai/news/mistral-5/", dateAccessed: "2026-12-21" },
     { name: "NVIDIA blog: Kari Briski at GTC Washington (Decision promised for Dec. 15), re-read", url: "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/", dateAccessed: "2026-12-17" },
     { name: "build.nvidia.com search: Nemotron 3.5 Decision (free endpoint, last updated December 15, 2026)", url: "https://build.nvidia.com/search?q=nemotron%20decision", dateAccessed: "2026-12-17" },
     { name: "Hugging Face model card: nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4 (about 7.09 GB)", url: "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4", dateAccessed: "2026-12-17" },

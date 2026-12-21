@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const claudeScience: ToolReview = {
   slug: "claude-science",
   name: "Claude Science (Anthropic)",
-  tagline: "**The separate Claude Science desktop app has ended: access stopped on December 16, 2026 on Pro, Max, Ultra and Team plans, and Enterprise keeps it until January 8, 2027.** Claude Science helps scientists run analyses, search research databases and keep the code behind each figure, and it now runs inside Claude as a beta on paid plans at no extra cost. Your old app work is not deleted, and you can still add it at claude.ai/move-claude-science.",
+  tagline: "Claude Science helps scientists run analyses, search research databases and keep the code behind each figure. It runs inside Claude as a beta on paid plans at no extra cost. **The separate desktop app ended on December 16, 2026 on Pro, Max, Ultra and Team plans, and Enterprise keeps it until January 8, 2027. You can still add your old work at claude.ai/move-claude-science.**",
   category: "ai-data-analytics",
   url: "https://claude.com/product/claude-science",
 
@@ -45,6 +45,7 @@ export const claudeScience: ToolReview = {
       price: "$0",
       features: [
         "Up to $20,000 in Claude API credits for six months, by application",
+        "Separate Claude Conjectures grants since 2026-12-17: $120,000 in cash plus $100,000 in Claude credits per accepted project",
         "Applications are reviewed on the first Monday of each month",
         "The credits do not work in the Claude web app",
         "The launch grants of up to $30,000 closed to applications on 2026-07-15",
@@ -67,6 +68,11 @@ export const claudeScience: ToolReview = {
     "It uses your Claude plan's limits, so heavy analysis uses up the same budget as everything else",
   ],
   knownIssues: [
+    {
+      description: "Anthropic is offering up to $100 million in grants to test biology ideas found by Claude (December 17, 2026). Teams of Claude agents searched public genetic data, and Anthropic chose several hundred of the best ideas for an open catalog called Claude Conjectures. Each idea has evidence behind it but has not been confirmed by experiment. Each accepted project gets $120,000 in cash plus $100,000 in Claude credits. Applicants must work at an academic or nonprofit institution. They also need Claude Team or Enterprise, and the Team plan for scientists counts. There is no fixed deadline, and reviews start in the first week of January. Anthropic also released a protein and DNA database connector for Claude and an open-source tool called VIA-align, which compares protein shapes.",
+      source: "Anthropic: 'Introducing Claude Conjectures' (anthropic.com/conjectures, publishedOn 2026-12-17, updated 2026-12-18 to clarify the grant amounts) -- fetched 2026-12-21",
+      date: "2026-12-17",
+    },
     {
       description: "Access to the Claude Science desktop app ended on December 16, 2026 for Pro, Max, Ultra and Team plans. Enterprise plans keep it until January 8, 2027. Your saved work is not deleted. It stays on the computer or server where you used the app, and you do not need the app to move it. Quit the app, open claude.ai/move-claude-science on that computer, and choose the projects to add. Do not erase that computer or delete the `.claude-science` folder first, because it may hold the only copy. On Team and Enterprise an admin may need to allow this. Organizations with HIPAA compliance turned on cannot add work after March 31, 2027.",
       source: "Claude docs: Claude Science desktop app changelog (claude.com/docs/claude-science/changelog, notice 'Access to the standalone app ended on December 16, 2026') and Claude Science migration FAQ (claude.com/docs/claude-science/migration-faq) -- fetched 2026-12-17",
@@ -117,8 +123,10 @@ export const claudeScience: ToolReview = {
   notFor: "Anyone who needs clinical or diagnostic software, labs that depend on Modal (no plugin in Claude yet), or people without a paid Claude plan.",
   verdict: "Claude Science is a good research helper with a strong record-keeping habit: each figure and table keeps the code that made it. It costs nothing extra on paid Claude plans, and verified academic labs can get standard Team seats for $0. The big change is where it lives. The desktop app ended on December 16, 2026 for most plans and ends on January 8, 2027 for Enterprise, and the work now happens in Claude. If you used the app, add your projects at claude.ai/move-claude-science and check what does not carry over, such as SSH settings and Modal connections. It is still a beta, so an expert must check its results before they are used in research.",
 
-  lastReviewedDate: "2026-12-17",
+  lastReviewedDate: "2026-12-21",
   dataSources: [
+    { name: "Anthropic: Introducing Claude Conjectures (2026-12-17, updated 2026-12-18)", url: "https://www.anthropic.com/conjectures", dateAccessed: "2026-12-21" },
+    { name: "Claude docs: Claude Science desktop app changelog (access ended 2026-12-16, Enterprise ends 2027-01-08)", url: "https://claude.com/docs/claude-science/changelog", dateAccessed: "2026-12-21" },
     { name: "Claude: Making Claude Science easier to use and share (2026-12-15)", url: "https://claude.com/resources/articles/claude-science-easier-to-use-and-share", dateAccessed: "2026-12-17" },
     { name: "Claude docs: Claude Science desktop app changelog -- notice that access ended on December 16, 2026", url: "https://claude.com/docs/claude-science/changelog", dateAccessed: "2026-12-17" },
     { name: "Claude docs: Claude Science migration FAQ -- app access ended 2026-12-16, Enterprise 2027-01-08, HIPAA cut-off 2027-03-31", url: "https://claude.com/docs/claude-science/migration-faq.md", dateAccessed: "2026-12-17" },

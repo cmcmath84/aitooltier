@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const hermesAgent: ToolReview = {
   slug: "hermes-agent",
   name: "Hermes Agent",
-  tagline: "**Hermes Mobile is now live on iPhone and Android, and Hermes Agent 1.0 had six patch releases by December 16.** Hermes Agent is a free, open-source personal agent from Nous Research that remembers past work and writes its own reusable skills. It runs on your own computer or on optional Nous Portal plans from $20/month.",
+  tagline: "**Hermes Agent v1.0.8 came out on December 20, 2026, the eighth patch since version 1.0, and there is now a phone app for iPhone and Android.** Hermes Agent is a free, open-source personal agent from Nous Research that remembers past work and writes its own reusable skills. It runs on your own computer or on optional Nous Portal plans from $20/month.",
   category: "ai-personal-agents",
   url: "https://hermesagent.com/",
 
@@ -73,13 +73,18 @@ export const hermesAgent: ToolReview = {
   cons: [
     "Smaller community than OpenClaw (about 272k vs 396k GitHub stars as of 2026-12-14) -- the gap has narrowed a lot and the plugin catalog grew from 1,051 to 2,918 entries in v1.0.0, but OpenClaw still has the larger third-party ecosystem",
     "Natural-language cron, multi-backend sandboxing, gateways, profiles and subagents all add surface area -- the v0.22.0 desktop onboarding gets you chatting in minutes, but a real server deployment with sandboxing and messaging bots is still a weekend project",
-    "Release pace is punishing -- five minor versions and roughly 25 patch tags between July and November 2026, each with upgrade notes (removed browser tools, renamed commands, Python 3.14 runtime, MSIX-only Windows desktop); v0.22.1 was built from the wrong commit and replaced a day later; v1.0.0 (December 8) added more, such as starting at login on new installs and new webhook signature rules, and four patches followed it within a week",
+    "Release pace is punishing -- five minor versions and roughly 25 patch tags between July and November 2026, each with upgrade notes (removed browser tools, renamed commands, Python 3.14 runtime, MSIX-only Windows desktop); v0.22.1 was built from the wrong commit and replaced a day later; v1.0.0 (December 8) added more, such as starting at login on new installs and new webhook signature rules, and eight patches followed it by December 20",
     "Self-improving memory is powerful but opaque -- debugging 'why did it do that?' gets harder as the skill library grows without good tooling to inspect it",
     "Best in class only if you drive it hard -- a casual user will never see the learning loop pay off and would get the same result from OpenClaw with less setup",
   ],
   knownIssues: [
     {
-      description: "Hermes has a phone app, and two more patches shipped on December 16. The Nous site now says 'Hermes Mobile is now live on iOS and Android'. The page gives no launch date. The app is free to download and can connect to a Hermes server you host yourself. Hosted plans bought inside the iPhone app cost more than on the web. The App Store lists Hermes Plus at $29.99, Super at $149.99 and Ultra at $299.99, against $20, $100 and $200 on Nous Portal. v1.0.6 fixes phone push notifications on Hermes Cloud. If phone setup stopped partway, retry it after your cloud gateway updates. v1.0.5 adds named SSH machines as agent devices and a `hermes machines` command.",
+      description: "Two more Hermes patches add project sharing and faster chats (2026-12-18 and 2026-12-20). With v1.0.8 you can share projects across agents and copy an agent to a Cloud machine next to the agents already there. Scheduled jobs can start at staggered times. Nous Research says command-line replies, session search and reopening long chats are faster. It holds 416 merged code changes. v1.0.7 lets the desktop app suggest your next prompt as gray text, which you can turn off. It also adds Inkling 2 Mini as a model you can run on a graphics card with 16 GB of memory. Nous says full notes for every patch will come with v1.1.0. To update, run `hermes update` or use the in-app updater.",
+      source: "GitHub release notes, Hermes Agent v1.0.7 and v1.0.8 (github.com/NousResearch/hermes-agent/releases; published 2026-12-18T07:05Z and 2026-12-20T08:07Z; the notes print December 17 and December 19 as the release dates) -- fetched 2026-12-21",
+      date: "2026-12-20",
+    },
+    {
+      description: "Hermes has a phone app, and two more patches shipped on December 16. The Nous site now says 'Hermes Mobile is now live on iOS and Android'. The page gives no launch date, but Apple lists December 16 as the App Store release date. The app is free to download and can connect to a Hermes server you host yourself. Hosted plans bought inside the iPhone app cost more than on the web. The App Store lists Hermes Plus at $29.99, Super at $149.99 and Ultra at $299.99, against $20, $100 and $200 on Nous Portal. v1.0.6 fixes phone push notifications on Hermes Cloud. If phone setup stopped partway, retry it after your cloud gateway updates. v1.0.5 adds named SSH machines as agent devices and a `hermes machines` command.",
       source: "GitHub release notes, Hermes Agent v1.0.5 and v1.0.6 (github.com/NousResearch/hermes-agent/releases; published 2026-12-16T13:28Z and 2026-12-16T23:03Z); hermesagent.com/mobile; App Store listing 'Hermes Agent by Nous Research' (apps.apple.com/us/app/hermes-agent-by-nous-research/id6807440627) -- fetched 2026-12-17",
       date: "2026-12-16",
     },
@@ -168,8 +173,11 @@ export const hermesAgent: ToolReview = {
   notFor: "Someone who only wants a chat window. The v0.22.0 desktop app and guided onboarding removed most of the install pain, but Hermes still rewards depth: if you won't run it daily for a month, you won't see the self-improvement differential -- just use OpenClaw or a hosted agent.",
   verdict: "Hermes is the technically superior agent in the category -- better reasoning, better sandboxing, better delegation architecture, a real learning loop. Nous Research shipped the design most of the 'agent that grows with you' marketing was promising elsewhere. The tradeoff is complexity, a relentless release cadence and a smaller community. Since July 2026 the project has also become far easier to start with -- a signed desktop app, guided onboarding on a free trial model (a single setup question since 1.0 in December), one-click local models, and optional Nous Portal plans ($20-$200/month) that include a hosted Cloud agent -- so the old 'engineers only' caveat is weaker than it was. If you're the kind of person who enjoys tuning your own systems and will use an agent as an actual daily driver, this is the best open-source option in 2026. If you want viral momentum and plug-and-play skills, OpenClaw is the easier on-ramp. The honest read: Hermes for the engineer, OpenClaw for everyone else.",
 
-  lastReviewedDate: "2026-12-17",
+  lastReviewedDate: "2026-12-21",
   dataSources: [
+    { name: "Hermes Agent releases list incl. v1.0.7 and v1.0.8 bodies (GitHub API)", url: "https://api.github.com/repos/NousResearch/hermes-agent/releases?per_page=60", dateAccessed: "2026-12-21" },
+    { name: "Hermes Mobile page (still no launch date)", url: "https://hermesagent.com/mobile", dateAccessed: "2026-12-21" },
+    { name: "Apple App Store lookup: Hermes Agent by Nous Research (release date 2026-12-16)", url: "https://itunes.apple.com/lookup?id=6807440627&country=us", dateAccessed: "2026-12-21" },
     { name: "Hermes Agent releases list incl. v1.0.5 and v1.0.6 bodies (GitHub API)", url: "https://api.github.com/repos/NousResearch/hermes-agent/releases?per_page=60", dateAccessed: "2026-12-17" },
     { name: "Nous Research: Hermes Enterprise in Microsoft Teams (2026-11-18)", url: "https://nousresearch.com/hermes-enterprise-in-microsoft-teams", dateAccessed: "2026-12-17" },
     { name: "App Store listing: Hermes Agent by Nous Research (in-app prices)", url: "https://apps.apple.com/us/app/hermes-agent-by-nous-research/id6807440627", dateAccessed: "2026-12-17" },

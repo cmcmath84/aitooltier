@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const gemma: ToolReview = {
   slug: "gemma",
   name: "Gemma 4 (Google)",
-  tagline: "Google DeepMind's free, open AI models that you can run on your own phone, laptop or server. Gemma 4 comes in five sizes and handles text and images, and three of the sizes handle audio too. **On December 3 Google released MedGemma 2, a Gemma 4 model for health apps that uses a gated health licence instead of Apache 2.0.**",
+  tagline: "Google DeepMind's free, open AI models that you can run on your own phone, laptop or server. Gemma 4 comes in five sizes and handles text and images, and three of the sizes handle audio too. **On December 17 Google released EmbeddingGemma for Biomedicine, a small search model for medical images and notes. Like MedGemma 2, it uses a gated health licence instead of Apache 2.0.**",
   category: "ai-local-models",
   url: "https://deepmind.google/models/gemma/gemma-4/",
 
@@ -37,9 +37,14 @@ export const gemma: ToolReview = {
     "Quality still trails the very best closed models (such as Claude Opus 5.5 and Gemini 4 Carbon) on the hardest reasoning tasks",
     "No native chat UI from Google -- you're either coding against an API or using a third-party frontend",
     "Smaller community than Llama -- fewer fine-tunes and tooling integrations exist",
-    "Not every Gemma spin-off is Apache 2.0. MedGemma 2 downloads are gated behind Google's Health AI Developer Foundations terms",
+    "Not every Gemma spin-off is Apache 2.0. MedGemma 2 and EmbeddingGemma for Biomedicine are gated behind Google's Health AI Developer Foundations terms",
   ],
   knownIssues: [
+    {
+      description: "EmbeddingGemma for Biomedicine (December 17, 2026) is a small open model for medical search. It does not chat. It turns medical images, clinical notes and single-cell data into numbers that a computer can compare, so an app can find similar cases or the right guideline. It is built on the Gemma 4 design. Text only needs 270M parameters, and text plus images needs 440M. Google says it can run inside a hospital network or on a phone, so patient data stays private. Google says it beat the baselines on 32 of 33 main biomedical tests (vendor-reported). The licence is not Apache 2.0. Hugging Face downloads are gated behind Google's Health AI Developer Foundations terms.",
+      source: "Google blog: 'Introducing EmbeddingGemma for Biomedicine' (blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/, JSON-LD datePublished 2026-12-17); Hugging Face API for google/embeddinggemma-biomed (gated, license_name health-ai-developer-foundations) -- read 2026-12-21",
+      date: "2026-12-17",
+    },
     {
       description: "MedGemma 2, a Gemma 4 model for health apps (2026-12-03). Google calls MedGemma 2 its most advanced open model for health AI developers. It is built on Gemma 4 and comes in two sizes. The 26B mixture-of-experts model uses only 4B parameters at a time. The E4B model is made to run offline on phones, tablets and laptops. Apps built on it can read patient records in the FHIR format, write code to work out clinical scores, and cite guidelines. The licence is not Apache 2.0. Hugging Face downloads are gated behind Google's Health AI Developer Foundations terms. Both repos were created on December 1.",
       source: "Google (blog.google MedGemma 2 post, RSS pubDate and JSON-LD 2026-12-03 17:00 UTC); Hugging Face API for google/medgemma-2-26B-A4B-it and google/medgemma-2-E4B-it (createdAt 2026-12-01, gated, license health-ai-developer-foundations) -- fetched 2026-12-07",
@@ -75,8 +80,10 @@ export const gemma: ToolReview = {
   notFor: "Non-technical users who just want to chat with an AI -- there's no consumer-facing app. Use Gemini if you want a polished chat experience.",
   verdict: "Gemma 4 is Google's answer to the open-weights race against Meta's Llama and the wave of strong Chinese open models. The Apache 2.0 license is a big deal -- it removes the legal friction that made earlier Gemma adoption awkward. The 31B Dense model is genuinely competitive with frontier closed models on benchmarks while costing $0.20 per 1M input tokens on OpenRouter. If you're building a product on open-weights LLMs and you need multimodal + multilingual + permissive licensing, Gemma 4 is now a top choice.",
 
-  lastReviewedDate: "2026-12-07",
+  lastReviewedDate: "2026-12-21",
   dataSources: [
+    { name: "Google: Introducing EmbeddingGemma for Biomedicine (2026-12-17)", url: "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/", dateAccessed: "2026-12-21" },
+    { name: "Hugging Face API: google/embeddinggemma-biomed (gated, Health AI Developer Foundations terms)", url: "https://huggingface.co/api/models/google/embeddinggemma-biomed", dateAccessed: "2026-12-21" },
     { name: "Google: Introducing MedGemma 2, our most advanced open model for healthcare (2026-12-03)", url: "https://blog.google/innovation-and-ai/technology/health/medgemma-2/", dateAccessed: "2026-12-07" },
     { name: "Hugging Face API: google/medgemma-2-26B-A4B-it (created 2026-12-01, gated, Health AI Developer Foundations terms)", url: "https://huggingface.co/api/models/google/medgemma-2-26B-A4B-it", dateAccessed: "2026-12-07" },
     { name: "Hugging Face API: google/medgemma-2-E4B-it (created 2026-12-01, gated, Health AI Developer Foundations terms)", url: "https://huggingface.co/api/models/google/medgemma-2-E4B-it", dateAccessed: "2026-12-07" },

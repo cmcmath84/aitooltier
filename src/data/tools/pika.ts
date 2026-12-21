@@ -48,7 +48,7 @@ export const pika: ToolReview = {
   ],
 
   pros: [
-    "One subscription covers many models: Pika's own (H3 Flex, Pika 2.5, Pika audio) plus Seedance 2.5, Kling 4.0, Veo 3.1, Wan 3.0, MiniMax H3 and Gemini Omni",
+    "One subscription covers many models: Pika's own (H3 Flex, Pika 2.5, Pika audio) plus Seedance 2.5 and 2.6, Kling 4.0, Veo 3.1, Wan 3.0, MiniMax H3 and Gemini Omni",
     "Still simple to use -- the relaunched Pika has 25+ focused creative apps (Video Studio, Product Shot, Camera Director and more) that pick a model for you, or you can choose one yourself",
     "Pika H3 Flex (2026-10-29) is fast and open: a post-trained MiniMax H3 that can make a 15-second 768p clip with audio 'in as little as seven seconds of transformer computation', with adapters and inference code released",
     "Free exports are no longer watermarked, and every plan includes every model",
@@ -63,12 +63,17 @@ export const pika: ToolReview = {
   ],
   knownIssues: [
     {
-      description: "Checked 2026-12-17: Pika lowered the monthly credits on its two cheapest paid plans and kept the prices. Starter now gets 600 credits a month for $10 (it was 900 on 2026-11-05). Creator gets 2,600 credits for $35 (it was 3,150). Fancy is unchanged at 8,550+ credits from $95. Pika gives no date for the change, and the page still says 'Last updated: October 28, 2026'. A 5-second 720p Seedance 2.5 clip now costs about 116 credits, so Starter covers about 5 of them a month. New team plans cost $35 or $95 per seat a month with a 2 seat minimum. The earlier free daily Pika H3 Flex offer is no longer listed.",
+      description: "Checked 2026-12-21: Seedance 2.6 is now available on Pika. It makes clips of up to 30 seconds with stereo sound, at up to 4K. It costs 24.4 credits a second at 720p, so a 5-second clip is about 122 credits. At 1080p the same clip is about 301 credits, and at 4K about 486. Two free offers have ended. The free HappyWan videos and free Kling Image 4.0, due to run until December 20, are no longer on the pricing page. Fish Audio S3 Pro is still free until December 31. Plan prices and credits have not changed since December 17. Pika gives no launch date for Seedance 2.6.",
+      source: "pika.art/model/seedance-2-6 and pika.art/pricing (fetched 2026-12-21), vendor-primary",
+      date: "2026-12-21",
+    },
+    {
+      description: "Checked 2026-12-17: Pika lowered the monthly credits on its two cheapest paid plans and kept the prices. Starter now gets 600 credits a month for $10 (it was 900 on 2026-11-05). Creator gets 2,600 credits for $35 (it was 3,150). Fancy is unchanged at 8,550+ credits from $95. Pika gives no date for the change. The page now says 'Last updated: December 17, 2026'. A 5-second 720p Seedance 2.5 clip now costs about 116 credits, so Starter covers about 5 of them a month. New team plans cost $35 or $95 per seat a month with a 2 seat minimum. The earlier free daily Pika H3 Flex offer is no longer listed.",
       source: "pika.art/pricing (fetched 2026-12-17; compared with our 2026-11-05 capture), vendor-primary",
       date: "2026-12-17",
     },
     {
-      description: "Checked 2026-12-17: Pika's model menu now marks HappyWan as new. HappyWan 'turns text, images, video clips, and audio into videos up to 45 seconds long', with sound, at up to 1080p, and it takes up to 70 references. The pricing page also lists a 4K tier, HappyWan Prime, at 51 credits per second of output. Limited-time offers on paid plans: free HappyWan videos until Dec 20 (1 on Starter, 5 on Creator, 10 a day on Fancy), Kling Image 4.0 free until Dec 20, and Fish Audio S3 Pro free until Jan 1. Nano Banana 3 and Ideogram 4.5 are marked new, and Seedance 2.6 is marked as coming soon. Pika gives no launch dates for these on the pages we read.",
+      description: "Checked 2026-12-17: Pika's model menu now marks HappyWan as new. HappyWan 'turns text, images, video clips, and audio into videos up to 45 seconds long', with sound, at up to 1080p, and it takes up to 70 references. The pricing page also lists a 4K tier, HappyWan Prime, at 51 credits per second of output. Paid plans had free HappyWan videos and free Kling Image 4.0 until Dec 20. Both offers are now over (see the 2026-12-21 entry). Nano Banana 3 and Ideogram 4.5 are marked new. Pika gives no launch dates for these on the pages we read.",
       source: "pika.art/apps/happywan, pika.art/pricing, pika.art (fetched 2026-12-17), vendor-primary",
       date: "2026-12-17",
     },
@@ -117,17 +122,18 @@ export const pika: ToolReview = {
   notFor: "Anyone who wants a free monthly allowance (Free now has no monthly credits), heavy users of premium video models on Starter (about 5 Seedance 2.5 720p clips a month), and filmmakers who want the deepest single-model control.",
   verdict: "Pika is no longer just a cheap Pika-model video generator: since the 2026-09-17 relaunch it is a multi-model creative platform that wraps Seedance, Kling, Veo, Wan and MiniMax alongside its own Pika 2.5, the open H3 Flex and new audio models, with simple apps on top. That makes it a convenient one-subscription front end from $10/mo, and Free exports lost the watermark. The catch is the free tier -- it no longer includes any monthly credits -- and premium video models eat credits quickly on the smaller plans, which also lost credits in late 2026 (Starter 900 to 600, Creator 3,150 to 2,600). Start on Starter if you want to test it seriously.",
 
-  lastReviewedDate: "2026-12-17",
+  lastReviewedDate: "2026-12-21",
   dataSources: [
-    { name: "Pika blog index", url: "https://pika.art/blog", dateAccessed: "2026-12-17" },
+    { name: "Pika: Seedance 2.6 model page (credit costs)", url: "https://pika.art/model/seedance-2-6", dateAccessed: "2026-12-21" },
+    { name: "Pika blog index", url: "https://pika.art/blog", dateAccessed: "2026-12-21" },
     { name: "Pika blog: Research Preview: Pika Enact (2026-11-18)", url: "https://pika.art/blog/pika-enact", dateAccessed: "2026-12-17" },
-    { name: "Pika: HappyWan app page", url: "https://pika.art/apps/happywan", dateAccessed: "2026-12-17" },
-    { name: "Pika official site", url: "https://pika.art", dateAccessed: "2026-12-17" },
-    { name: "Pika pricing page (footer still says last updated 2026-10-28)", url: "https://pika.art/pricing", dateAccessed: "2026-12-17" },
+    { name: "Pika: HappyWan app page", url: "https://pika.art/apps/happywan", dateAccessed: "2026-12-21" },
+    { name: "Pika official site", url: "https://pika.art", dateAccessed: "2026-12-21" },
+    { name: "Pika pricing page (footer says last updated 2026-12-17)", url: "https://pika.art/pricing", dateAccessed: "2026-12-21" },
     { name: "Pika blog: Introducing Pika H3 Flex (2026-10-29)", url: "https://pika.art/blog/pika-h3-flex", dateAccessed: "2026-11-05" },
     { name: "Pika blog: Welcome to the New Pika (2026-09-17)", url: "https://pika.art/blog/welcome-to-the-new-pika", dateAccessed: "2026-11-05" },
     { name: "Pika blog: Introducing Pika Audio (2026-08-14)", url: "https://pika.art/blog/pika-audio-models", dateAccessed: "2026-11-05" },
-    { name: "Pika sitemap", url: "https://pika.art/sitemap.xml", dateAccessed: "2026-12-17" },
+    { name: "Pika sitemap", url: "https://pika.art/sitemap.xml", dateAccessed: "2026-12-21" },
     { name: "GitHub: Pika-Labs/Pika-H3-Flex (repo metadata)", url: "https://api.github.com/repos/Pika-Labs/Pika-H3-Flex", dateAccessed: "2026-11-05" },
     { name: "Reddit r/pika", dateAccessed: "2026-05-02" },
   ],

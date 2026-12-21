@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const perplexity: ToolReview = {
   slug: "perplexity",
   name: "Perplexity AI",
-  tagline: "**Since 2026-11-25, every paid Perplexity Pro plan includes some use of Perplexity Computer each week.** Perplexity is an AI search engine that shows its sources, and Computer is its agent that does tasks for you. A browser extension released in November lets Computer work inside Chrome, Edge or Brave.",
+  tagline: "Perplexity is an AI search engine that shows its sources. **On December 17, 2026, it launched Perplexity for Engineering, a coding agent that comes with Pro and Max plans and runs in the Mac app or the command line.** Paid Pro plans also include some weekly use of Computer, its agent that does tasks for you.",
   category: "ai-chatbots",
   url: "https://perplexity.ai",
 
@@ -18,8 +18,8 @@ export const perplexity: ToolReview = {
   hasFreeTier: true,
   pricing: [
     { plan: "Free", price: "$0", features: ["Unlimited quick searches", "3 Pro searches a day and 1 research query a month (help center table, 2026-12-01)", "Basic AI model"] },
-    { plan: "Pro", price: "$20", period: "month ($200 a year, about $17 a month)", features: ["Computer use every week since 2026-11-25, on the Light setting", "Weekly limits on Pro searches and monthly limits on research queries", "GPT-6.2 Sol and Gemini 4 Neon in Search", "File uploads (PDF/DOC/DOCX/TXT/RTF)", "API access + official Python/TypeScript SDKs", "**Personal Computer included since 2026-05-07** via the Perplexity Mac app (was Max-only at April launch); Windows since 2026-07-28", "**Kimi K3 (2.8T open-weight, 1M context, US-hosted) added 2026-08-04**", "Projects (shared workspaces, replaced Spaces 2026-08-04) + Model Council (2-8 models per question)"] },
-    { plan: "Max", price: "$200", period: "month (about $167 a month billed annually)", features: ["35,000 bonus credits and 10,000 credits a month for Computer", "Multiagent and teammates, including pre-built roles since 2026-12-07 and shared multiplayer Projects on the web since 2026-12-09","Personal Computer (first access 2026-04-16)", "Highest priority queue", "All frontier models, including GPT-6.2 Astra, Gemini 4 Carbon and Claude Fable 5.2", "Always-on agent orchestrates Mail, Notes, iMessage, Safari, local files", "**Kimi K3 US-hosted added 2026-08-04**", "Projects + Model Council"] },
+    { plan: "Pro", price: "$20", period: "month ($200 a year, about $17 a month)", features: ["Computer use every week since 2026-11-25, on the Light setting", "Perplexity for Engineering, a coding agent in the Mac app and the Perplexity CLI (since 2026-12-17)", "Weekly limits on Pro searches and monthly limits on research queries", "GPT-6.2 Sol and Gemini 4 Neon in Search", "File uploads (PDF/DOC/DOCX/TXT/RTF)", "API access + official Python/TypeScript SDKs", "**Personal Computer included since 2026-05-07** via the Perplexity Mac app (was Max-only at April launch); Windows since 2026-07-28", "**Kimi K3 (2.8T open-weight, 1M context, US-hosted) added 2026-08-04**", "Projects (shared workspaces, replaced Spaces 2026-08-04) + Model Council (2-8 models per question)"] },
+    { plan: "Max", price: "$200", period: "month (about $167 a month billed annually)", features: ["35,000 bonus credits and 10,000 credits a month for Computer", "Multiagent and teammates, including pre-built roles since 2026-12-07 and shared multiplayer Projects on the web since 2026-12-09","Personal Computer (first access 2026-04-16)", "Highest priority queue", "All frontier models, including GPT-6.3 Astra (it replaced GPT-6.2 Astra in the model picker, per the 2026-12-16 changelog), Gemini 4 Carbon and Claude Fable 5.2", "Perplexity for Engineering, plus 12 ready-made engineering Teammates (since 2026-12-18)", "Always-on agent orchestrates Mail, Notes, iMessage, Safari, local files", "**Kimi K3 US-hosted added 2026-08-04**", "Projects + Model Council"] },
   ],
 
   pros: [
@@ -27,6 +27,7 @@ export const perplexity: ToolReview = {
     "Pro search mode deeply researches your question across multiple sources before answering",
     "Faster than ChatGPT for factual research and current events",
     "Pro now includes weekly Computer use, so the $20 plan lets you try the agent without buying credits",
+    "Perplexity for Engineering (Dec 17, 2026) adds a coding agent to the Pro and Max plans. You can switch between models from different companies in the middle of a task",
   ],
   cons: [
     "Not great for creative tasks -- it's a research tool, not a creative partner",
@@ -36,6 +37,26 @@ export const perplexity: ToolReview = {
     "The weekly Computer use in Pro runs only on the Light setting. Higher settings need credits",
   ],
   knownIssues: [
+    {
+      description: "Perplexity for Engineering: a coding agent for Pro and Max (2026-12-17). It runs in the Mac app and in the Perplexity CLI on macOS and Linux. You can use models from different companies, switch in the middle of a task, or have one model write code while another reviews it. Tasks can run on your laptop, a remote server or a GPU machine. You can bring over chats and skills from Claude Code or Codex. Perplexity says its CLI leads the Artificial Analysis Coding Agent Index at 60.2, with Gemini 4 Carbon writing and Claude Opus 5.5 reviewing. GitHub Copilot is close behind at 60.1. The post does not say how much use each plan includes.",
+      source: "Perplexity (perplexity.ai/hub/blog/introducing-perplexity-for-engineering, publishedAt 2026-12-17) -- fetched 2026-12-21",
+      date: "2026-12-17",
+    },
+    {
+      description: "Perplexity updated its Search API for developers (2026-12-21). The fast tier still costs $1 per 1,000 requests. Perplexity says it now answers in 130 milliseconds at the median and searches an index of 100 billion pages. In its own comparison, the fast tier averaged 73.3% across 12 groups of tests. Exa Auto averaged 68.4% and Parallel Advanced 63.3%. Seven of the 12 groups are Perplexity's own tests. It left out two popular public tests because it thinks their answers have leaked onto the web. This is a tool for developers who build their own apps.",
+      source: "Perplexity (perplexity.ai/hub/blog/improving-perplexity-search-api, dated Dec 21, 2026, read via Firecrawl) -- fetched 2026-12-21",
+      date: "2026-12-21",
+    },
+    {
+      description: "API changes for developers (2026-12-14 to 2026-12-18). Gemini Helium joined the Agent API and Orchestrator API on December 18, at $1.50 per 1M input tokens and $7.50 output. The Agent API's medium effort level now runs on Perplexity's own Hydra 1 Flash instead of GPT-6 Luna. You can pin the older version if you need it. The Orchestrator API has made images and videos since December 14. Seedance 2.5 video costs $0.2312 a second at 720p. The free rates for DeepSeek V4.1 Flash and GLM 5.3 Flash ended on December 16, so those two models now cost money.",
+      source: "Perplexity API docs changelog (docs.perplexity.ai/docs/resources/changelog, December 2026 entries, 'As of December 14', 'As of December 16' and 'As of December 18, 2026'; medium@2026-12-17.0) -- fetched 2026-12-21",
+      date: "2026-12-18",
+    },
+    {
+      description: "New in the app: GPT-6.3 Astra for Max users (2026-12-16). Max and Enterprise Max users can pick OpenAI's GPT-6.3 Astra in Search and Computer. It replaces GPT-6.2 Astra in the model picker. Perplexity also now offers its six security Teammates to Max users, not only to Enterprise. Perplexity Finance shows US stock prices overnight, from 9 PM to 4 AM Eastern time, Sunday through Thursday nights. Enterprise admins can choose which models each role may use.",
+      source: "Perplexity changelog (perplexity.ai/changelog/multiplayer-teammates-gpt-6-3-astra-and-security-teammates, dated 12/16/26, read via Firecrawl) -- fetched 2026-12-21",
+      date: "2026-12-16",
+    },
     {
       description: "Guardian 1 Decider: a cheap security-checking model for developers (2026-12-16). Perplexity released a model that reads logs, agent sessions or emails and answers a yes-or-no security question with a probability. It writes no text, so it is fast and cheap. It costs $0.02 per 1M input tokens, the same as Decider v1.3, and output is free. It reads up to 262,144 tokens. It is on the Decisions API, OpenRouter and the Batch API, which now accepts files of up to 50,000 Decisions requests and aims to finish within 24 hours. On Perplexity's own SecDetect benchmark it scored 0.9229 AUPRC against 0.8736 for Decider v1.3. On 48 outside benchmarks it averaged 0.8136, about level with Claude Haiku 5.5 at 0.8120. The older pplx-decider-flash-v1.2 model retires on December 28, 2026. This is an API product, not a feature of the Perplexity app. Also on Dec 16, Enterprise admins gained a CrowdStrike Falcon option for Computer sandboxes; see our Perplexity Computer page.",
       source: "Perplexity (perplexity.ai/hub/blog/perplexity-guardian-1-decider-for-cybersecurity and perplexity.ai/hub/blog/crowdstrike-falcon-adds-sandbox-visibility, both dated Dec 16, 2026, read via Firecrawl); Perplexity API docs changelog (docs.perplexity.ai/docs/resources/changelog, which dates the Decisions API support 'As of December 15, 2026') -- fetched 2026-12-17",
@@ -47,7 +68,7 @@ export const perplexity: ToolReview = {
       date: "2026-12-16",
     },
     {
-      description: "Model changes for developers, read on December 14, 2026. Perplexity's API changelog now lists GPT-6.3 Astra on the Agent API and the Orchestrator API. It costs the same as GPT-6.2 Astra: $8 per 1M input tokens, $0.40 cached and $40 output, up to 272,000 input tokens. GPT-5 is gone from the model lists because OpenAI set December 11 as its last day, so apps that still call it must switch. Claude Opus 4.5 and Claude Sonnet 4.5 leave on January 22, 2027. This is about the API only. We found no Perplexity page that says GPT-6.3 Astra is in the main app, and the app changelog still ends on November 24.",
+      description: "[Update: GPT-6.3 Astra is now in the main app for Max users. See the December 16 changelog entry.] Model changes for developers, read on December 14, 2026. Perplexity's API changelog now lists GPT-6.3 Astra on the Agent API and the Orchestrator API. It costs the same as GPT-6.2 Astra: $8 per 1M input tokens, $0.40 cached and $40 output, up to 272,000 input tokens. GPT-5 is gone from the model lists because OpenAI set December 11 as its last day, so apps that still call it must switch. Claude Opus 4.5 and Claude Sonnet 4.5 leave on January 22, 2027. This is about the API only. We found no Perplexity page that says GPT-6.3 Astra is in the main app, and the app changelog still ends on November 24.",
       source: "Perplexity API docs changelog (docs.perplexity.ai/docs/resources/changelog, 'December 2026' entries, no day given); Perplexity changelog (perplexity.ai/changelog, newest entry 11/24/26, read via Firecrawl) -- fetched 2026-12-14",
       date: "2026-12-14",
     },
@@ -191,8 +212,14 @@ export const perplexity: ToolReview = {
   notFor: "Creative writing, brainstorming, or tasks where you need a conversational AI partner. Use Claude or ChatGPT for that.",
   verdict: "Perplexity is the best AI tool for research, period. The citation system means you can actually trust and verify answers instead of blindly hoping the AI didn't hallucinate. It's not trying to be ChatGPT -- it's trying to replace Google for research queries, and it's succeeding. If you do any kind of research work, the Pro plan is worth it.",
 
-  lastReviewedDate: "2026-12-17",
+  lastReviewedDate: "2026-12-21",
   dataSources: [
+    { name: "Perplexity: Introducing Perplexity for Engineering (2026-12-17)", url: "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering", dateAccessed: "2026-12-21" },
+    { name: "Perplexity: Engineering Teammates take on everyday work (2026-12-18)", url: "https://www.perplexity.ai/hub/blog/engineering-teammates-take-on-everyday-work", dateAccessed: "2026-12-21" },
+    { name: "Perplexity: Improving the Perplexity Search API (2026-12-21)", url: "https://www.perplexity.ai/hub/blog/improving-perplexity-search-api", dateAccessed: "2026-12-21" },
+    { name: "Perplexity API docs: Changelog (December 14 to 18, 2026 entries)", url: "https://docs.perplexity.ai/docs/resources/changelog", dateAccessed: "2026-12-21" },
+    { name: "Perplexity changelog: Multiplayer Teammates, GPT-6.3 Astra, and Security Teammates (12/16/26)", url: "https://www.perplexity.ai/changelog/multiplayer-teammates-gpt-6-3-astra-and-security-teammates", dateAccessed: "2026-12-21" },
+    { name: "Perplexity pricing page, re-checked (Pro $17 and Max $167 a month billed annually)", url: "https://www.perplexity.ai/hub/pricing", dateAccessed: "2026-12-21" },
     { name: "Perplexity: Perplexity Guardian 1 Decider for cybersecurity (2026-12-16)", url: "https://www.perplexity.ai/hub/blog/perplexity-guardian-1-decider-for-cybersecurity", dateAccessed: "2026-12-17" },
     { name: "Perplexity: Hydra -- scaling multi-agent reinforcement learning for research (2026-12-16)", url: "https://www.perplexity.ai/hub/blog/hydra-multi-agent-rl-for-research", dateAccessed: "2026-12-17" },
     { name: "Perplexity: Perplexity integrates with CrowdStrike Falcon for added sandbox visibility (2026-12-16)", url: "https://www.perplexity.ai/hub/blog/crowdstrike-falcon-adds-sandbox-visibility", dateAccessed: "2026-12-17" },
@@ -251,6 +278,6 @@ export const perplexity: ToolReview = {
     tone: "Clean, web-grounded, and clinical. Perplexity treats every answer like a research brief -- short intro, bullet findings, inline citations -- rather than a conversation.",
     quirks: "Hedges less than Claude because it is citing sources rather than stating opinions. Pro Search and Deep Research modes sound almost academic; casual chat feels stiff compared to ChatGPT.",
   },
-  metaTitle: "Perplexity AI Review 2026: Pro Adds Weekly Computer Use",
-  metaDescription: "Perplexity AI review: the $20 Pro plan now includes weekly Computer use (Nov 25, 2026). Free plan limits, Max features, new models and the Chrome extension.",
+  metaTitle: "Perplexity AI Review 2026: Search, Computer and Coding",
+  metaDescription: "Perplexity AI review: Perplexity for Engineering, a coding agent, joined the Pro and Max plans on Dec 17, 2026. Prices, Free plan limits and Computer use.",
 };

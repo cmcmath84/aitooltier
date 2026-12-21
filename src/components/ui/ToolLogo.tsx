@@ -29,6 +29,7 @@ const logoMap: Record<string, string> = {
   "gpt-live": "/logos/openai.png",
   "gpt-rosalind": "/logos/openai.png",
   "gpt-cyber": "/logos/openai.png",
+  "gpt-ada": "/logos/openai.png",
   "character-ai": "/logos/character-ai.png",
   gemini: "/logos/gemini.png",
   grok: "/logos/grok.png",

@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const museSpark: ToolReview = {
   slug: "muse-spark",
   name: "Muse Spark + Muse Wonder (Meta)",
-  tagline: "**Meta removed the cheap Contributor price from its Muse Spark API on December 16, 2026, and launched Muse Video 2 and Muse Image 2 the same day.** Developers now pay from $0.07 / $0.35 per 1M tokens for Muse Ember 1.1, whose free week has ended, up to $4 / $20 for Muse Wonder. The Muse agent app is free with limits, or $20 or $100 a month, and opened in India on December 15.",
+  tagline: "**Meta released Muse Glimmer 1.5 on December 18, 2026, a free open model that runs on a Mac or a PC with one consumer graphics card. The day before, it opened its Muse Realtime Voice model to developers at $0.02 per minute.** Text models on the API cost from $0.07 / $0.35 per 1M tokens for Muse Ember 1.1 up to $4 / $20 for Muse Wonder, and the Muse agent app is free with limits, or $20 or $100 a month.",
   category: "ai-llms",
   url: "https://dev.meta.ai",
 
@@ -22,12 +22,13 @@ export const museSpark: ToolReview = {
     { plan: "Muse Power", price: "$20", period: "month", features: ["500M Muse tokens per week", "Muse Wonder is coming to the Muse app for subscribers first (announced 2026-10-12)"] },
     { plan: "Muse Maximum", price: "$100", period: "month", features: ["3B Muse tokens per week", "Highest Muse app usage tier"] },
     { plan: "Meta Model API: Muse Wonder", price: "$4.00 / $20.00 per 1M tokens", features: ["muse-wonder-1.0, 1,048,576-token context, reasoning effort minimal to max", "Cached input $0.20 per 1M", "Standard mode only on pay-as-you-go (no Contributor discount)", "In preview; OpenAI-SDK compatible (base_url change)"] },
-    { plan: "Meta Model API: Muse Spark 1.3 / 1.2 / 1.1", price: "$1.25 / $4.25 per 1M tokens", features: ["Cached input $0.15 per 1M", "Contributor mode was removed from Model API and Muse Code pay-as-you-go on December 16, 2026. Requests to the old contributor model IDs now fail. It had cost $0.10 in / $0.20 out in exchange for Meta training on your content", "No long-context premium", "Web search grounding $2.50 per 1,000 queries on top of tokens"] },
+    { plan: "Meta Model API: Muse Spark 1.3 / 1.2 / 1.1", price: "$1.25 / $4.25 per 1M tokens", features: ["Cached input $0.15 per 1M", "Contributor mode was removed from Model API and Muse Code pay-as-you-go on December 16, 2026. Requests to the old contributor model IDs now fail. It had cost $0.10 in / $0.20 out in exchange for Meta training on your content", "No long-context premium", "Web search grounding $2.50 per 1,000 queries on top of tokens", "Code execution (a Python sandbox on Meta servers) is free until 11:59pm UTC on January 15, 2027; you still pay for tokens"] },
     { plan: "Meta Model API: Muse Ember 1.1 (from 2026-12-08)", price: "$0.07 / $0.35 per 1M tokens", features: ["muse-ember-1.1: the free launch week ended at 11:59pm PT on December 15, 2026, and these rates now apply. Rate limit is 3,000 RPM and 4,000,000 TPM", "Cached input $0.002 per 1M; the same rate at every context length, with no long-context premium", "1M-token context, up to 512K output tokens", "Also on Muse Code, Google Cloud, Cloudflare, Oracle, OpenCode, OpenRouter, Vercel and Box"] },
     { plan: "Meta Model API: Muse Ember 1.0 (from 2026-11-09)", price: "$0.10 / $0.50 per 1M tokens", features: ["muse-ember-1.0, 1M-token context, up to 512K output tokens, reasoning effort minimal to max (default max)", "Cached input $0.004 per 1M", "Requests over 200K input tokens are billed entirely at long-context rates: $0.30 input / $0.012 cached / $1.50 output per 1M", "Standard mode only (no Contributor variant); also in Muse Code on pay-as-you-go and every subscription", "Web search grounding $2.50 per 1,000 queries on top of tokens"] },
     { plan: "Meta Model API: Muse Video 2 / Muse Image 2 (from 2026-12-16)", price: "$0.08 per second / $0.01 per image", features: ["muse-video-2.0: clips of 4 to 30 seconds with sound, 720p only; input video is billed at the same $0.08 per second", "muse-image-2.0: billed per image returned, the same rate as Muse Image 1", "Both are also available in Muse Code and in the Muse app", "Full detail is on our Meta Muse (Image + Video) page"] },
+    { plan: "Meta Model API: Muse Realtime Voice (from 2026-12-17)", price: "$0.02 per minute", features: ["muse-realtime-voice-1.0: speech-to-speech model for voice agents, over 200 voices, 11 supported languages", "Billed per second from connect to disconnect, including silence", "Work handed to a Muse text model is billed separately at that model's token rates"] },
     { plan: "Muse Code subscriptions", price: "Subscription", features: ["Terminal coding agent (beta 2026-08-05, out of beta 2026-08-31)", "3D models since 2026-11-20: about 30 per 5-hour period on Everyday, more on higher plans", "Power and Maximum include Muse Wonder Full; Maximum is 80x the Everyday limit", "CNBC reports Power at $50/mo and Maximum at $200/mo; Meta's docs show prices only at checkout", "Subscriptions default to Contributor mode (can be turned off). Since December 16, 2026 a subscription is the only place Contributor mode exists"] },
-    { plan: "Muse Spark Open / Muse Glimmer (open weights)", price: "$0 (self-host)", features: ["Spark Open: Muse Model License, BF16 + NVFP4 on Hugging Face (gated, manual approval)", "Glimmer 30B: Apache 2.0, ungated", "Hosted Spark Open on Baseten, Fireworks AI, Groq, Modal, Nebius, OpenRouter, Together AI"] },
+    { plan: "Muse Spark Open / Muse Glimmer (open weights)", price: "$0 (self-host)", features: ["Spark Open: Muse Model License, BF16 + NVFP4 on Hugging Face (gated, manual approval)", "Glimmer 1.5 (2026-12-18) and Glimmer 1.0, both 30B: Apache 2.0", "muse-inference: Meta's free tool for running Glimmer on a Mac or PC", "Hosted Spark Open on Baseten, Fireworks AI, Groq, Modal, Nebius, OpenRouter, Together AI"] },
   ],
 
   pros: [
@@ -35,8 +36,9 @@ export const museSpark: ToolReview = {
     "Muse Wonder gives Meta a genuine frontier tier for the first time -- Meta says Wonder Full tops DeepSWE and SWE-Marathon in independent third-party runs and competes with Claude Fable 5.1 and GPT-6 Astra on agentic evals",
     "Muse Spark 1.3 is one of the cheapest capable agentic models on any first-party API: $1.25/$4.25 per 1M with no long-context premium. The cheaper Contributor price ($0.10/$0.20) was removed from the API on December 16, 2026",
     "Meta calls Muse Spark Open the most capable US open-weight model to date (Artificial Analysis Intelligence Index 39 on its model card), with day-one support in SGLang, vLLM, TensorRT-LLM, Transformers, MLX, llama.cpp and Unsloth",
-    "Muse Glimmer is Apache 2.0 -- Meta's most permissive open licence yet -- and runs a 30B agent model in 24-32GB of VRAM (233 tok/s on an RTX 5090 with its DFlash drafter, per Meta)",
+    "Muse Glimmer 1.5 (2026-12-18) is free under Apache 2.0 and runs a 30B agent model on a Mac or a 24 GB graphics card. Meta's model card puts it at 34 on the Artificial Analysis Intelligence Index, ahead of Qwen4-35B-A3B at 25 and Inkling 2 Mini at 20",
     "The Muse app is a real agent, not a chatbot: it keeps working after you close the app, checks out with Link by Stripe (purchase protections, one-time cards) and asks before sending email or buying",
+    "Muse Realtime Voice gives developers a voice agent model at $0.02 per minute, and it can hand work to your own agent while it keeps talking",
     "Natively multimodal across the line: Spark Open and Wonder take text, image, video and audio input with a 1M-token context",
     "Meta Model API is OpenAI-SDK compatible -- switching an existing app is a base_url and model-ID change",
     "Distribution advantage: Muse runs inside WhatsApp, and Meta AI across Facebook, Instagram and WhatsApp stays free",
@@ -47,10 +49,21 @@ export const museSpark: ToolReview = {
     "Contributor mode is the default on Muse Code subscriptions: Meta trains on your prompts, code and files unless you turn it off",
     "Muse Code subscription prices are not printed in Meta's own docs (shown only at checkout); the $50/$200 figures are press-reported",
     "Muse Spark Open needs at least 700GB of VRAM at NVFP4 (2TB at BF16), and its Hugging Face repo is manually gated",
+    "Muse Realtime Voice bills for the whole time a call is connected, even when nobody speaks, and server-side lookups cost extra tokens",
     "Muse Spark 1.3 does not fully support audio input yet -- Meta recommends 1.2 or Muse Voice Transcribe for audio",
     "The Muse app is still limited to a few places: the US, Canada, the UK, the EU, Australia, Singapore and India. Privacy is also a fair concern given Meta's data practices",
   ],
   knownIssues: [
+    {
+      description: "Muse Glimmer 1.5 is Meta's new open model for running agents on your own computer (2026-12-18). It has about 30 billion parameters, takes text, images and video, and is free under the Apache 2.0 license. Meta's model card shows a big jump over version 1.0. It scores 34 on the Artificial Analysis Intelligence Index, up from 6, and 74.1 on DeepSWE v1.1, up from 4.4. Meta says 32 GB of RAM is enough for a million tokens of context with its 4-bit settings, and a 24 GB graphics card fits 512K. A new free tool, muse-inference, downloads the model and runs it on Apple Silicon, NVIDIA or AMD hardware, even offline.",
+      source: "Meta AI Research 'Muse Glimmer 1.5: Pushing the Frontier of Local Agentic Models' (research.meta.ai/blog/muse-glimmer-1-5, JSON-LD 2026-12-18); Hugging Face model card meta-models/Muse-Glimmer-1.5-30B (Apache 2.0, benchmark table); dev.meta.ai/docs/muse-glimmer/muse-inference -- fetched 2026-12-21",
+      date: "2026-12-18",
+    },
+    {
+      description: "Meta gave developers its speech-to-speech model, Muse Realtime Voice, on December 17, 2026. It already runs voice calls in the Muse app. On the Meta Model API it costs $0.02 per minute, billed from connect to disconnect, so silence counts too. It can hand hard questions to a Muse text model or to your own agent and keep talking while the work runs. Those handoffs are billed separately. You can pick from more than 200 voices. The docs list 11 supported languages. Meta says Artificial Analysis scored it 87 on its Speech-to-Speech Index at $1.41 per hour, including the text model. It is also available through LiveKit and Pipecat.",
+      source: "Meta AI Research 'Introducing Muse Realtime Voice' (research.meta.ai/blog/muse-realtime-voice, JSON-LD 2026-12-17); Meta Model API docs: Speech to speech with Muse Realtime Voice, and Pricing and rate limits -- fetched 2026-12-21",
+      date: "2026-12-17",
+    },
     {
       description: "Meta launched Muse Video 2 and Muse Image 2 on December 16, 2026. Muse Video 2 is Meta's first video model with a public API price. It makes clips of 4 to 30 seconds with matching sound, and can continue or edit a clip. It costs $0.08 per second of video on the Meta Model API, at 720p only. Muse Image 2 costs $0.01 per image, the same as before. The Muse app uses both models to build longer videos from several clips and to edit a chosen frame. Developers can also reach them through Muse Code. Meta published no benchmark scores. Separately, the Muse app opened to adults in India on December 15, on iOS and WhatsApp, with Android coming soon.",
       source: "Meta AI Research 'Introducing Muse Video 2 and Muse Image 2' (research.meta.ai/blog/muse-video2-and-image2); Meta newsroom 'Tell Your Story With New Muse Image and Video Features' (December 16, 2026) and 'Muse Is Now Available in India' (December 15, 2026); dev.meta.ai/docs/pricing-rate-limits and /docs/muse-video -- fetched 2026-12-17",
@@ -157,12 +170,19 @@ export const museSpark: ToolReview = {
       date: "2026-04",
     },
   ],
-  bestFor: "Developers who want a cheap, capable agentic model (Muse Spark 1.3 on the Meta Model API, or Muse Ember 1.1 at $0.07 / $0.35 per 1M for high-volume sub-agent work), teams that want a frontier open-weight model they can self-host (Muse Spark Open), and local-agent builders on one consumer GPU (Muse Glimmer). The Muse app suits people in the US, UK, EU, Canada, Australia, Singapore or India who want an agent that does errands.",
+  bestFor: "Developers who want a cheap, capable agentic model (Muse Spark 1.3 on the Meta Model API, or Muse Ember 1.1 at $0.07 / $0.35 per 1M for high-volume sub-agent work), teams that want a frontier open-weight model they can self-host (Muse Spark Open), and people who want to run agents on their own Mac or PC (Muse Glimmer 1.5). The Muse app suits people in the US, UK, EU, Canada, Australia, Singapore or India who want an agent that does errands.",
   notFor: "Anyone who needs Meta's very best model over an API (Wonder Full is subscription-only in Muse Code), anyone unwilling to opt out of Contributor mode training, and people outside the US, UK, EU, Canada, Australia, Singapore and India who want the Muse app today.",
-  verdict: "Six months ago Muse Spark was a free chatbot with no API. It is now a full Meta stack: a frontier model (Muse Wonder), a cheap agentic workhorse (Spark 1.3), a small model for sub-agents (Muse Ember, 2026-11-09, now 1.1 at $0.07 / $0.35), the strongest US open-weight model at launch (Spark Open), an Apache-licensed local model (Glimmer), a terminal coding agent (Muse Code) and a consumer agent app (Muse). The pricing is aggressive and the open-weight releases are serious. The catches are that Meta's best model stays behind a Muse Code subscription, and that Muse Code subscriptions let Meta train on your content unless you turn that off. The same trade for a cheaper API price ended on December 16, 2026, when Meta removed the Contributor model IDs from its API.",
+  verdict: "Six months ago Muse Spark was a free chatbot with no API. It is now a full Meta stack: a frontier model (Muse Wonder), a cheap agentic workhorse (Spark 1.3), a small model for sub-agents (Muse Ember, 2026-11-09, now 1.1 at $0.07 / $0.35), the strongest US open-weight model at launch (Spark Open), an Apache-licensed local model (Glimmer, now 1.5), a voice model for developers (Muse Realtime Voice at $0.02 per minute), a terminal coding agent (Muse Code) and a consumer agent app (Muse). The pricing is aggressive and the open-weight releases are serious. The catches are that Meta's best model stays behind a Muse Code subscription, and that Muse Code subscriptions let Meta train on your content unless you turn that off. The same trade for a cheaper API price ended on December 16, 2026, when Meta removed the Contributor model IDs from its API.",
 
-  lastReviewedDate: "2026-12-17",
+  lastReviewedDate: "2026-12-21",
   dataSources: [
+    { name: "Meta AI Research: Muse Glimmer 1.5 (2026-12-18)", url: "https://research.meta.ai/blog/muse-glimmer-1-5", dateAccessed: "2026-12-21" },
+    { name: "Hugging Face: Muse Glimmer 1.5 30B model card (Apache 2.0)", url: "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/raw/main/README.md", dateAccessed: "2026-12-21" },
+    { name: "Meta AI Research: Introducing Muse Realtime Voice (2026-12-17)", url: "https://research.meta.ai/blog/muse-realtime-voice", dateAccessed: "2026-12-21" },
+    { name: "Meta Model API docs: Speech to speech with Muse Realtime Voice", url: "https://dev.meta.ai/docs/muse-realtime-voice", dateAccessed: "2026-12-21" },
+    { name: "Meta Model API docs: Run Muse Glimmer locally with Muse Inference", url: "https://dev.meta.ai/docs/muse-glimmer/muse-inference", dateAccessed: "2026-12-21" },
+    { name: "Meta Model API: Pricing and rate limits (Muse Realtime Voice $0.02 per minute; token prices unchanged)", url: "https://dev.meta.ai/docs/pricing-rate-limits", dateAccessed: "2026-12-21" },
+    { name: "Meta Model API docs: Code execution (free pilot until January 15, 2027)", url: "https://dev.meta.ai/docs/code-execution", dateAccessed: "2026-12-21" },
     { name: "Meta Model API: Pricing and rate limits (Contributor mode removed; Muse Ember 1.1 free notice gone; Muse Video 2 and Muse Image 2 rows)", url: "https://dev.meta.ai/docs/pricing-rate-limits", dateAccessed: "2026-12-17" },
     { name: "Meta Model API docs: Muse Spark (contributor model IDs removed December 16, 2026)", url: "https://dev.meta.ai/docs/muse-spark", dateAccessed: "2026-12-17" },
     { name: "Meta AI Research: Introducing Muse Video 2 and Muse Image 2 (2026-12-16)", url: "https://research.meta.ai/blog/muse-video2-and-image2", dateAccessed: "2026-12-17" },
@@ -227,8 +247,9 @@ export const museSpark: ToolReview = {
   },
   systemRequirements: [
     { variant: "Muse Spark Open 816B-A42B (NVFP4)", min: "700GB+ VRAM, e.g. one 4-GPU Blackwell node, or two Mac Studios with M5 Ultra (512GB each) over Thunderbolt 5 with MLX", max: "2TB VRAM for BF16", notes: "Muse Model License; Hugging Face repo gated with manual approval; Unsloth Dynamic GGUFs go down to 2-bit for workstation use" },
-    { variant: "Muse Glimmer 30B", min: "24GB VRAM (K-Quant-17GB, about 1.0% degradation)", max: "64GB VRAM at full precision", notes: "Apache 2.0; 32GB tier (K-Quant-Dynamic) shows 0.2% degradation per Meta" },
+    { variant: "Muse Glimmer 1.5 30B (4-bit)", min: "24GB VRAM (up to 512K context, or 1M with the vision encoder moved to the CPU)", max: "32GB RAM for 1M context with a 4-bit KV cache", notes: "Apache 2.0; INT4 build for Apple Silicon, AMD, Intel and older NVIDIA cards, NVFP4 build for NVIDIA Blackwell cards such as the RTX 50 series; figures per Meta" },
+    { variant: "Muse Glimmer 1.0 30B", min: "24GB VRAM (K-Quant-17GB, about 1.0% degradation)", max: "64GB VRAM at full precision", notes: "Apache 2.0; 32GB tier (K-Quant-Dynamic) shows 0.2% degradation per Meta" },
   ],
-  metaTitle: "Muse Spark, Wonder + Ember Review 2026: Meta Model Pricing",
-  metaDescription: "Meta Muse review: Contributor API pricing ended December 16, 2026. API prices: Muse Ember 1.1 ($0.07/$0.35), Spark 1.3 ($1.25/$4.25), Wonder ($4/$20).",
+  metaTitle: "Muse Review 2026: Glimmer 1.5, Realtime Voice, API Prices",
+  metaDescription: "Meta Muse review: Glimmer 1.5 (free, open) and Muse Realtime Voice ($0.02/min). API: Ember 1.1 $0.07/$0.35, Spark 1.3 $1.25/$4.25, Wonder $4/$20.",
 };

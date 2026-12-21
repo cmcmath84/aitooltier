@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const elevenlabs: ToolReview = {
   slug: "elevenlabs",
   name: "ElevenLabs",
-  tagline: "AI voice platform for speech, transcription, voice agents, music and sound. **On Dec 15, 2026 it launched Eleven Dubbing v2.5, which dubs video into more than 90 languages and can translate sung vocals, at the same $2.20 a minute as v2.** Voice Design v4 followed on Dec 16, and the first month of Starter is $1 until Dec 29.",
+  tagline: "AI voice platform for speech, transcription, voice agents, music and sound. **On Dec 17, 2026 it launched Eleven Lipsync, which makes the lips in a video match a new voice track, for $3.30 a minute on the API.** Eleven Dubbing v2.5 translates the voices at $2.20 a minute, and the first month of Starter is $1 until Dec 29.",
   category: "ai-voice-audio",
   url: "https://elevenlabs.io",
 
@@ -18,11 +18,12 @@ export const elevenlabs: ToolReview = {
   hasFreeTier: true,
   pricing: [
     { plan: "Free", price: "$0", features: ["10,000 credits/mo", "3 custom voices", "Eleven v4 / v4 Turbo access (2026-09-28; v3 remains as previous generation)", "Personal use only"] },
-    { plan: "Starter", price: "$6", period: "month", features: ["30,000 credits/mo", "First month $1, then $6 a month. The pricing page says the offer ends December 29 (read 2026-12-14; it said December 15 on 2026-12-03, and earlier end dates were extended too)", "10 custom voices", "Commercial license", "Pricing cut ~50% in Feb 2026"] },
+    { plan: "Starter", price: "$6", period: "month", features: ["30,000 credits/mo", "First month $1, then $6 a month. The pricing page says the offer ends December 29 (read 2026-12-21; it said December 15 on 2026-12-03, and earlier end dates were extended too)", "10 custom voices", "Commercial license", "Pricing cut ~50% in Feb 2026"] },
     { plan: "Creator", price: "$22", period: "month", features: ["121,000 credits/mo", "First month $11", "30 custom voices", "Professional Voice Cloning", "Eleven v4 expressive speech (2026-09-28) -- v3 stays available as the previous generation"] },
     { plan: "Realtime API (Eleven Realtime v1 Mini / v1 Max, 2026-10-20)", price: "$0.08", period: "minute of connected audio, plus LLM tokens", features: ["v1 Mini: $0.20 input / $6.00 output per 1M tokens", "v1 Max: $1.80 input / $9.00 output per 1M tokens", "Burst above your concurrency limit: $0.16 per minute", "OpenAI Realtime-compatible WebSocket API; also selectable in ElevenAgents"] },
     { plan: "Speech to Text API (Scribe v3 / Scribe v3 Live, 2026-11-10)", price: "$0.20", period: "hour of audio (Scribe v3); Scribe v3 Live $0.22 per hour", features: ["Same rates as Scribe v2 ($0.20) and Scribe v2 Realtime ($0.22)", "Keyterm prompting: +$0.05 per hour on batch and live models (the v3 Live keyterm library is also $0.05)", "Transcript editing: +$0.066 per hour on batch and live models", "Model IDs scribe_v3 and scribe_v3_live; on subscription plans Speech to Text draws about 330 credits per minute"] },
     { plan: "Dubbing API (Dubbing v2.5 / v2, v2.5 from 2026-12-15)", price: "$2.20", period: "minute of source audio, per target language", features: ["Dubbing v2.5 keeps the speaker's voice and emotion in 90+ languages and can dub sung vocals", "Send a full-mix audio or video file; no stem separation needed", "Dubbing v1 automatic is $0.33 a minute with a watermark and $0.50 without", "Billing example from ElevenLabs: a 10-minute video in 3 languages is 30 minutes"] },
+    { plan: "Lipsync API (Eleven Lipsync, 2026-12-17)", price: "$3.30", period: "minute of video, up to 1080p", features: ["4K video costs $4.95 a minute", "Videos up to 60 minutes at 1080p or 15 minutes in 4K", "Handles scenes with several speakers", "Also in ElevenCreative and the hosted ElevenLabs MCP server"] },
     { plan: "11.ai (Alpha)", price: "Included", features: ["MCP-based voice-first personal assistant", "Persistent context across tasks", "Launched June 2025 as alpha proof-of-concept; access still gated, ongoing maturation through 2026"] },
     { plan: "Enterprise (IBM watsonx)", price: "Custom", features: ["Agentic voice for enterprise via IBM partnership (March 25 2026)", "Regulated-industry voice cloning", "Volume pricing"] },
   ],
@@ -32,17 +33,34 @@ export const elevenlabs: ToolReview = {
     "11.ai (alpha launched June 2025, still gated through 2026) is the first serious MCP-based voice-first personal assistant -- persistent context across tasks, talk-not-type agent workflows",
     "Audio Effects (2026-12-07) adds phone-line filters, background noise, room sound, distance and stereo panning at generation time in Text to Speech, Agents, Flows and the API",
     "Eleven Dubbing v2.5 (2026-12-15) dubs video into 90+ languages, including sung vocals, from one full-mix file at $2.20 a minute on the API",
+    "Eleven Lipsync (2026-12-17) moves the lips in a video to match a new voice track, so one company now covers both the sound and the picture of a dub",
     "Voice cloning from just a few minutes of audio remains shockingly accurate, now with stronger consent/verification after 2025 deepfake incidents",
     "~50% pricing cut in February 2026 (post-$500M raise at $11B valuation) makes the Starter and Creator tiers significantly more affordable than in 2025",
   ],
   cons: [
     "Eleven v4 is exposed through the Text to Dialogue API with a 10,000-character limit per request, and the launch post gave no price (the API pricing page now lists v4 at $0.08 and v4 Turbo at $0.04 per 1K characters, checked 2026-10-29); Google's 3.8 Flash TTS (9/23) ships with a public per-token rate card, which ElevenLabs' plans do not map to directly",
+    "Dubbing a video with matching lips adds up: $2.20 a minute for the voice plus $3.30 a minute for Lipsync on the API, for each language",
     "Character limits mean costs still add up fast for long-form content (audiobooks, podcasts) even after the 2026 price cut",
     "Free tier restricts you to personal use -- need to pay for commercial",
     "11.ai is alpha-only -- not yet GA and access is gated",
     "Mistral Voxtral TTS (March 2026) now offers open-source 4B-param speech for free -- the gap has narrowed for self-hosting use cases",
   ],
   knownIssues: [
+    {
+      description: "Eleven Lipsync is the company's first lip sync model (2026-12-17, vendor-primary). You give it a video and a new voice track. It changes the mouth of each person who is speaking and leaves everyone else as filmed. It is meant to work with Dubbing v2.5, so a dubbed speaker also looks right. It can also replace a line in a finished video, as long as the new line lasts as long as the old one. On the API it costs $3.30 a minute up to 1080p and $4.95 a minute in 4K. It is in ElevenAPI, ElevenCreative and the hosted ElevenLabs MCP server. The post includes no test scores.",
+      source: "ElevenLabs blog (elevenlabs.io/blog/eleven-lipsync, JSON-LD datePublished 2026-12-17); elevenlabs.io/pricing/api -- fetched 2026-12-21",
+      date: "2026-12-17",
+    },
+    {
+      description: "Apps in ElevenCreative turn a repeated job into a small tool (2026-12-17, vendor-primary). An App does one task, such as placing a product photo in a new scene or dubbing a clip with matching lips. You add your files and press run, and anyone on your team can reuse it. ElevenLabs says the library has hundreds of ready-made Apps. If none fits, you describe what you want to Producer, the ElevenCreative agent, and it builds one. The post gives no price and does not say which plans include Apps.",
+      source: "ElevenLabs blog (elevenlabs.io/blog/elevencreative-apps, JSON-LD datePublished 2026-12-17) -- fetched 2026-12-21",
+      date: "2026-12-17",
+    },
+    {
+      description: "ElevenLabs Academy is open to everyone (2026-12-21, vendor-primary). It is a free site with courses on building voice agents. The main course, ElevenAgents 101, has eight modules and 28 lessons. You need a free ElevenLabs account. A voice tutor answers questions during the lessons, and you get a certificate at the end that you can add to LinkedIn. Two more courses are only for ElevenLabs partners. The certificate comes from ElevenLabs itself, so it shows you know this one product.",
+      source: "ElevenLabs blog (elevenlabs.io/blog/elevenlabs-academy, JSON-LD datePublished 2026-12-21) -- fetched 2026-12-21",
+      date: "2026-12-21",
+    },
     {
       description: "Eleven Dubbing v2.5 can dub songs (2026-12-15, vendor-primary). ElevenLabs launched a new dubbing model that keeps the emotion of the original speaker in more than 90 languages. It can also translate sung vocals. You pass in a full video or audio file, and it returns a full mix with new vocals while the music stays the same. In ElevenLabs' own tests against Dubbing v2, word error rate fell 60%, undubbed segments fell 64% and leftover source accent fell 51%. Vimeo, monday.com and eToro are launch partners. It is available in ElevenCreative, ElevenAPI and ElevenMusic. The API pricing page lists 'Dubbing v2.5 / v2' at $2.20 a minute, the same rate v2 had before. Transcript editing and cloning-strength control are for enterprise API customers.",
       source: "ElevenLabs blog (elevenlabs.io/blog/eleven-dubbing-v2-5, JSON-LD datePublished 2026-12-15) + elevenlabs.io/pricing/api compared with our 2026-12-14 copy -- fetched 2026-12-17",
@@ -187,8 +205,13 @@ export const elevenlabs: ToolReview = {
   notFor: "Users who only need occasional text-to-speech (browser TTS is free), or open-source purists (Mistral Voxtral fills that niche now).",
   verdict: "ElevenLabs remained the clear voice-quality leader through 2026 and, with Eleven v4 and v4 Turbo (2026-09-28), re-founded that lead on a new architecture rather than another v3 tune: #1 on Artificial Analysis' Provider Voice Arena, ~75% blind preference over Cartesia Sonic 3.6, Inworld TTS-2 and Google's brand-new Gemini 3.8 Flash and Flash-Lite TTS, 90+ languages, and a ~100ms Turbo path co-designed with ElevenAgents. The February 2026 $500M raise at $11B, the ~50% price cut, the 8/24 CLI and the 9/10 Universal Music Group deal round out a company that now competes on catalog rights and agent latency as much as on raw voice quality. The pressure is real, though: Google's 3.8 TTS pair arrived five days earlier with voice design from a prompt, 30-second replication and a published $9-per-1M-audio-token rate card, and Mistral's Voxtral covers the open-source end. For content creators and agent builders ElevenLabs is still the default; the gap is now measured in points of preference, not generations.",
 
-  lastReviewedDate: "2026-12-17",
+  lastReviewedDate: "2026-12-21",
   dataSources: [
+    { name: "ElevenLabs: Introducing Eleven Lipsync (2026-12-17)", url: "https://elevenlabs.io/blog/eleven-lipsync", dateAccessed: "2026-12-21" },
+    { name: "ElevenLabs: Introducing Apps in ElevenCreative (2026-12-17)", url: "https://elevenlabs.io/blog/elevencreative-apps", dateAccessed: "2026-12-21" },
+    { name: "ElevenLabs: ElevenLabs Academy is now open to everyone (2026-12-21)", url: "https://elevenlabs.io/blog/elevenlabs-academy", dateAccessed: "2026-12-21" },
+    { name: "ElevenLabs API pricing: Eleven Lipsync $3.30 (1080p) and $4.95 (4K) per minute", url: "https://elevenlabs.io/pricing/api", dateAccessed: "2026-12-21" },
+    { name: "ElevenLabs pricing: Starter $1 first month ends December 29, re-read", url: "https://elevenlabs.io/pricing", dateAccessed: "2026-12-21" },
     { name: "ElevenLabs: The world's first dubbing model that can sing -- Eleven Dubbing v2.5 (2026-12-15)", url: "https://elevenlabs.io/blog/eleven-dubbing-v2-5", dateAccessed: "2026-12-17" },
     { name: "ElevenLabs: Introducing Voice Design v4 (2026-12-16)", url: "https://elevenlabs.io/blog/voice-design-v4", dateAccessed: "2026-12-17" },
     { name: "ElevenLabs: Introducing ElevenAPI Wrapped (2026-12-16)", url: "https://elevenlabs.io/blog/elevenapi-wrapped", dateAccessed: "2026-12-17" },
@@ -255,6 +278,6 @@ export const elevenlabs: ToolReview = {
   ],
   affiliateUrl: "https://elevenlabs.io",
   status: "active",
-  metaTitle: "ElevenLabs Review 2026: Scribe v3, Eleven v4, Realtime",
-  metaDescription: "ElevenLabs review, Dec 2026. Best AI voices with Eleven v4, Scribe v3 transcription at $0.20 an hour and voice agents. Starter $6, Creator $22.",
+  metaTitle: "ElevenLabs Review 2026: Lipsync, Dubbing v2.5, Eleven v4",
+  metaDescription: "ElevenLabs review, Dec 2026. Best AI voices with Eleven v4, new Eleven Lipsync at $3.30 a minute and voice agents. Starter is $6, Creator is $22.",
 };

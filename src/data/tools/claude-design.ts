@@ -20,7 +20,7 @@ export const claudeDesign: ToolReview = {
     {
       plan: "Claude Free",
       price: "$0",
-      features: ["Claude Design is available on the Free plan", "New designs and slide decks are created as artifacts in Claude", "No design systems in Claude on this plan", "The old claude.ai/design site closed on 2026-12-14; old projects can still be moved or downloaded from the Artifacts page, called Your library on this plan"],
+      features: ["Claude Design is available on the Free plan", "Claude Sheets and Claude Whiteboards too (rolling out since 2026-12-17; whiteboards cannot be shared on Free)", "New designs and slide decks are created as artifacts in Claude", "No design systems in Claude on this plan", "The old claude.ai/design site closed on 2026-12-14; old projects can still be moved or downloaded from the Artifacts page, called Your library on this plan"],
     },
     {
       plan: "Claude Pro (via claude.ai)",
@@ -37,7 +37,7 @@ export const claudeDesign: ToolReview = {
     {
       plan: "Claude Team / Enterprise",
       price: "Per seat",
-      features: ["Owner can set an organization default design system", "Owners can use 'Move everything' to bring over all projects, templates and design systems", "Enterprise: design systems are off by default -- an owner must turn artifacts and design systems on"],
+      features: ["Owner can set an organization default design system", "Claude Motion for animations, out of beta since 2026-12-17 (Team and Enterprise only)", "Owners can use 'Move everything' to bring over all projects, templates and design systems", "Enterprise: design systems are off by default -- an owner must turn artifacts and design systems on"],
     },
   ],
 
@@ -55,6 +55,11 @@ export const claudeDesign: ToolReview = {
     "Anthropic's CPO leaving Figma's board the same week (per TechCrunch) signals the competitive positioning is intentional and adversarial. Figma, Canva, and Adobe will respond -- expect feature leapfrogging through 2026",
   ],
   knownIssues: [
+    {
+      description: "The tools that sit next to Claude Design left beta on December 17, 2026. Claude Sheets makes spreadsheets, and Claude Whiteboards gives a team one shared board for ideas. Claude can turn a board into a document or a slide deck. Both are rolling out to every plan, including Free, but Free users cannot share a board. Claude Motion turns your own charts, text, shapes and images into animations, and you can edit any word, number or timing afterwards. It is only on Team and Enterprise plans. In Claude Data, which makes dashboards, live sharing and certified queries also left beta. On Enterprise, Sheets, Whiteboards and Motion turn on by default on January 6, 2027 for eligible organizations that have not chosen a setting.",
+      source: "Claude changelog: 'Claude Sheets is now generally available', 'Claude Whiteboards is now generally available', 'Claude Motion is now generally available' and 'Claude Data certified queries and live sharing now generally available' (all Dec 17, 2026); claude.com/pricing -- fetched 2026-12-21",
+      date: "2026-12-17",
+    },
     {
       description: "Anthropic closed the old Claude Design site on December 14, 2026. Going to claude.ai/design now opens Claude, where new designs open on a full canvas. You can no longer open projects on the old site, fix their files, or read their chats and comments. You can still save the projects themselves. Open the Artifacts page in Claude, which is called 'Your library' on Free, Pro, Max and Ultra plans. Then open the menu on a project's row and choose 'Move to Claude' or 'Download project'. The page lists up to 300 of your most recent old projects. A move cannot be undone. Anthropic deletes what is left some time after closing and gives no exact date. Claude Code 2.1.349 (December 16) removed `/design-login`, and `/design-sync` now publishes only to design system artifacts.",
       source: "Claude changelog: 'Claude Design is now built into Claude' (claude.com/changelog/claude-design-built-into-claude, Dec 14, 2026); Claude Help Center: Move from standalone Claude Design to Claude (support.claude.com/en/articles/17440474, dateModified 2026-12-15); Claude Code CHANGELOG.md section 2.1.349 -- fetched 2026-12-17",
@@ -76,7 +81,7 @@ export const claudeDesign: ToolReview = {
       date: "2026-12-02",
     },
     {
-      description: "NEW SIBLING ARTIFACT TYPES -- CLAUDE SHEETS, WHITEBOARDS AND DATA -- AND DESIGN SYSTEMS NOW APPLY TO CLAUDE DATA (2026-11-10, vendor-primary): Anthropic launched Claude Whiteboards and Claude Sheets in beta and made Claude Dashboards generally available as Claude Data, 'available on all paid plans'. Its announcement says these 'work with its existing abilities to create documents, slide decks, and designs', and that 'since Claude carries the same context through every step, an idea can carry over from a whiteboard to a spreadsheet to a dashboard'; a whiteboard can be turned into a doc or deck. For design-system owners the relevant line is 'Design systems are now supported in Claude Data', so a migrated design system now styles dashboards as well as designs and slides. Nothing in the announcement changes Claude Design's own plan availability or the 2026-12-14 closing date of the standalone site. Claude Motion (beta on Team and Enterprise plans, on by default on Team and off by default on Enterprise) is referenced as the artifact type for short animations.",
+      description: "NEW SIBLING ARTIFACT TYPES -- CLAUDE SHEETS, WHITEBOARDS AND DATA -- AND DESIGN SYSTEMS NOW APPLY TO CLAUDE DATA (2026-11-10, vendor-primary): Anthropic launched Claude Whiteboards and Claude Sheets in beta and made Claude Dashboards generally available as Claude Data, 'available on all paid plans'. Its announcement says these 'work with its existing abilities to create documents, slide decks, and designs', and that 'since Claude carries the same context through every step, an idea can carry over from a whiteboard to a spreadsheet to a dashboard'; a whiteboard can be turned into a doc or deck. For design-system owners the relevant line is 'Design systems are now supported in Claude Data', so a migrated design system now styles dashboards as well as designs and slides. Nothing in the announcement changes Claude Design's own plan availability or the 2026-12-14 closing date of the standalone site. Claude Motion (beta on Team and Enterprise plans, on by default on Team and off by default on Enterprise) is referenced as the artifact type for short animations. **Update 2026-12-17:** Sheets, Whiteboards and Motion have left beta (see the newer entry).",
       source: "Anthropic (claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors and claude.com/resources/articles/sheets-whiteboards-data, JSON-LD datePublished 2026-11-10; support.claude.com/en/articles/17454997-get-started-with-claude-motion) -- fetched 2026-11-11",
       date: "2026-11-10",
     },
@@ -100,8 +105,14 @@ export const claudeDesign: ToolReview = {
   notFor: "Full production design workflows that end at Claude Design rather than continue in Figma or Canva. Also not ideal for heavily visual/illustrative work where Midjourney, Nano Banana 2, or a human illustrator will outperform on the image side. Use Gamma or Canva AI for pure slide generation if you do not already live in the Claude ecosystem.",
   verdict: "Claude Design is the most credible move into AI-native design tooling since Figma AI and Canva AI shipped in 2024. Launching the day after Opus 4.7, on the same Anthropic reasoning stack, gives it a quality foundation the pure-play AI design startups cannot match. The 'replaces the starting point, not the workflow' positioning is exactly right -- Anthropic is not trying to be your whole design stack, just the one that eliminates the blank canvas. For anyone already paying for Claude, it is essentially a free new capability worth trying in week one. For serious designers, expect this to become a routine ideation layer feeding into Figma, not a Figma replacement. The old standalone site closed on December 14, 2026. If you left projects there, move or download them from the Artifacts page in Claude soon, because Anthropic will delete what is left.",
 
-  lastReviewedDate: "2026-12-17",
+  lastReviewedDate: "2026-12-21",
   dataSources: [
+    { name: "Claude changelog: Claude Motion is now generally available (2026-12-17)", url: "https://claude.com/changelog/claude-motion-is-now-generally-available", dateAccessed: "2026-12-21" },
+    { name: "Claude changelog: Claude Sheets is now generally available (2026-12-17)", url: "https://claude.com/changelog/claude-sheets-is-generally-available", dateAccessed: "2026-12-21" },
+    { name: "Claude changelog: Claude Whiteboards is now generally available (2026-12-17)", url: "https://claude.com/changelog/claude-whiteboards-is-now-generally-available", dateAccessed: "2026-12-21" },
+    { name: "Claude changelog: Claude Data certified queries and live sharing now generally available (2026-12-17)", url: "https://claude.com/changelog/claude-data-certified-queries-live-sharing-ga", dateAccessed: "2026-12-21" },
+    { name: "Claude pricing: Design, Slides, Docs, Sheets and Whiteboards on every plan; Motion on Team and Enterprise", url: "https://claude.com/pricing", dateAccessed: "2026-12-21" },
+    { name: "Claude Help Center: Move from standalone Claude Design to Claude (modified 2026-12-15; unchanged, still no deletion date)", url: "https://support.claude.com/en/articles/17440474-move-from-standalone-claude-design-to-claude", dateAccessed: "2026-12-21" },
     { name: "Claude changelog: Claude Design is now built into Claude (2026-12-14)", url: "https://claude.com/changelog/claude-design-built-into-claude", dateAccessed: "2026-12-17" },
     { name: "Claude Help Center: Move from standalone Claude Design to Claude (modified 2026-12-15; site closed 2026-12-14)", url: "https://support.claude.com/en/articles/17440474-move-from-standalone-claude-design-to-claude", dateAccessed: "2026-12-17" },
     { name: "Claude changelog: Design and Slides are now generally available in Claude Desktop on 3P (2026-12-15)", url: "https://claude.com/changelog/design-and-slides-desktop-3p-generally-available", dateAccessed: "2026-12-17" },

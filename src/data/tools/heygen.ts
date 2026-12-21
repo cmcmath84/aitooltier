@@ -83,15 +83,25 @@ export const heygen: ToolReview = {
     "Template library is extensive and actually usable -- not just filler templates nobody would use",
   ],
   cons: [
-    "Credit math is opaque -- a minute of finished video can eat several credits, so the 600-credit Creator plan goes faster than the number suggests",
+    "Credits go fast. At 1080p, Avatar 6 Turbo uses 20 credits a minute and Avatar 6 Pro uses 40, so Creator's 600 credits make about 30 minutes of Turbo video",
     "The Creator $29 -> Pro $49 -> Business $149 ladder climbs fast once you need real volume or multiple seats",
     "Avatar gestures and body movement looked robotic in our earlier testing, especially in longer monologues; we have not re-tested with Avatar 6",
     "Rendering can be slow -- complex videos with multiple scenes regularly take 15-20 minutes",
   ],
   knownIssues: [
     {
-      description: "HeyGen released Avatar 6, its newest talking-avatar model. Its technical report is dated November 17. From one photo, plus an optional short recording, it copies how a person looks, talks and moves, at up to 2K and with no length limit in the model. HeyGen says it ranks first against nine commercial avatar products, but that is HeyGen's own test. The Free plan gets limited trial access. Creator gets Avatar 6 Turbo, and Pro and Business get Avatar 6 Pro. Avatar 6 videos can run 1 minute on Free and 30 minutes on paid plans. Plan prices did not change. Avatar 6 joined the developer docs on November 27.",
-      source: "HeyGen Research: Avatar 6 Technical Report (2026-11-17), heygen.com/pricing, HeyGen developer changelog feed (2026-11-27)",
+      description: "HeyGen will change the default avatar engine in its API on January 1, 2027. From that date, a request that does not name an engine will use Avatar 6 instead of Avatar IV. If you want to keep Avatar IV, set the engine to avatar_iv in your code before then. A second notice, on December 18, says links to generated speech may stop working after about 7 days. Download the audio file and keep your own copy.",
+      source: "HeyGen developer changelog feed (2026-12-10 and 2026-12-18)",
+      date: "2026-12-10",
+    },
+    {
+      description: "HeyGen shared its November updates on December 3, 2026. The biggest one for developers is HeyGen Decision 1, announced on November 20. It checks text, images, video or audio against questions you write, and returns answers with probabilities. Creative Studio gained Seedance 2.5 Flash on November 13 and Ideogram 4.6 on November 19. Voice Audio Tags let you add cues such as [whispers] or [laughs] to a script through the API. HeyGen also works inside ChatGPT and Claude. Videos you make there use the same plan credits as the website.",
+      source: "HeyGen blog: What's new at HeyGen, November 2026 (2026-12-03), HeyGen help center: credit-based pricing plans",
+      date: "2026-12-03",
+    },
+    {
+      description: "HeyGen released Avatar 6, its newest talking-avatar model. Its technical report is dated November 17. From one photo, plus an optional short recording, it copies how a person looks, talks and moves, at up to 2K and with no length limit in the model. HeyGen says it ranks first against nine commercial avatar products, but that is HeyGen's own test. The Free plan gets limited trial access. Creator gets Avatar 6 Turbo, and Pro and Business get Avatar 6 Pro. Avatar 6 videos can run 1 minute on Free and 30 minutes on paid plans. Plan prices did not change. At 1080p, Turbo uses 20 credits a minute and Pro uses 40. Avatar 6 joined the developer docs on November 27.",
+      source: "HeyGen Research: Avatar 6 Technical Report (2026-11-17), heygen.com/pricing, HeyGen developer changelog feed (2026-11-27), HeyGen help center credit rates (checked 2026-12-21)",
       date: "2026-11-17",
     },
     {
@@ -151,14 +161,15 @@ export const heygen: ToolReview = {
   verdict:
     "HeyGen edges out Synthesia on lip-sync quality and the Instant Avatar feature is a genuine differentiator for personal branding. The video translation is also a strong unique feature. But the credit-based pricing is frustrating -- you'll burn through your monthly allotment faster than expected, and the Business plan is expensive for what you get. Best for teams doing high-volume personalized video outreach where the per-video time savings justify the cost.",
 
-  lastReviewedDate: "2026-12-03",
+  lastReviewedDate: "2026-12-21",
   dataSources: [
+    { name: "HeyGen blog: What's new at HeyGen, November 2026 (2026-12-03)", url: "https://www.heygen.com/blog/heygen-november-2026-release", dateAccessed: "2026-12-21" },
     { name: "HeyGen Research: Avatar 6 Technical Report (2026-11-17)", url: "https://www.heygen.com/research/avatar-6-model", dateAccessed: "2026-12-03" },
     { name: "HeyGen: Avatar 6 model page", url: "https://www.heygen.com/models/heygen-avatar-6", dateAccessed: "2026-12-03" },
     { name: "HeyGen blog: HeyGen Voice Turbo (updated 2026-11-30)", url: "https://www.heygen.com/blog/heygen-voice-turbo", dateAccessed: "2026-12-03" },
-    { name: "HeyGen developer changelog feed", url: "https://developers.heygen.com/changelog/rss.xml", dateAccessed: "2026-12-03" },
-    { name: "HeyGen pricing page", url: "https://www.heygen.com/pricing", dateAccessed: "2026-12-03" },
-    { name: "HeyGen help center: credit-based pricing plans explained", url: "https://help.heygen.com/en/articles/15125761-heygen-credit-based-pricing-plans-explained", dateAccessed: "2026-12-03" },
+    { name: "HeyGen developer changelog feed", url: "https://developers.heygen.com/changelog/rss.xml", dateAccessed: "2026-12-21" },
+    { name: "HeyGen pricing page", url: "https://www.heygen.com/pricing", dateAccessed: "2026-12-21" },
+    { name: "HeyGen help center: credit-based pricing plans explained", url: "https://help.heygen.com/en/articles/15125761-heygen-credit-based-pricing-plans-explained", dateAccessed: "2026-12-21" },
     { name: "HeyGen blog: What's new at HeyGen, October 2026", url: "https://www.heygen.com/blog/heygen-october-2026-release", dateAccessed: "2026-12-03" },
     { name: "HeyGen: Announcing Avatar V (2026-05-04)", url: "https://www.heygen.com/blog/announcing-avatar-v", dateAccessed: "2026-05-13" },
     { name: "HeyGen blog: product updates", url: "https://www.heygen.com/blog/category/product-updates", dateAccessed: "2026-11-05" },

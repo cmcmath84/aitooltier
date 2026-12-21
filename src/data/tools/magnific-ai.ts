@@ -110,6 +110,11 @@ export const magnificAi: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Magnific's API can now build whole designs and edit videos (2026-12-15 to 2026-12-21). These tools are for developers who use version 2 of the API. Since Dec 15 it can create, resize and export editable designs, including layered Photoshop files. On Dec 16 it added Google's Nano Banana 3 image model at up to 8K, a background replacement tool, and Magic cut, which joins up to 11 videos. A key frames tool shows up to three frames of a video idea before you pay for the clip. Enterprise teams can connect their own model accounts since Dec 17. Plan prices have not changed. Kling Image 4.0 costs no credits in Relax mode on Plus, Pro and Business until December 25.",
+      source: "Magnific API changelog (docs.magnific.com/changelog/2026, entries dated December 15, 16, 17 and 21, 2026); magnific.com/pricing -- fetched 2026-12-21",
+      date: "2026-12-16",
+    },
+    {
       description: "Magnific has renamed two things. The Premium+ plan is now Plus. Unlimited is now called Relax mode, which lets you use selected models without spending credits. Magnific says prices, credits and benefits stay the same. Separately, the pricing page says Nano Banana Pro and five other image models or settings are moving from Relax mode to credits on Plus and Business. Current subscribers keep them free until their next renewal. New subscribers pay credits from day one. Pro keeps Nano Banana Pro free. The upscaler is not part of Relax mode on any plan. Magnific gives no date for these changes.",
       source: "Magnific Docs: Plans and pricing; magnific.com/pricing",
       date: "2026-12",
@@ -159,8 +164,10 @@ export const magnificAi: ToolReview = {
   notFor: "Photographers looking for clean, faithful upscaling of real photos. Topaz gives you more accurate results (Topaz upscalers are also bundled in Magnific Plus and Pro). Also not worth it if you only upscale a few images a month.",
   verdict: "Magnific does something no other tool does as well: it invents plausible detail when upscaling, making low-res AI art look stunning at high resolution. The quality ceiling is high. Since the Freepik rebrand the upscaler is no longer sold on its own to new users. It comes bundled in Magnific plans that start at $20 a month. There is a free plan, but it is only big enough for a quick look. If you're an AI artist producing work regularly, or you want the wider creative suite anyway, it's worth it. If you only want occasional upscaling, paying for the whole suite is hard to justify.",
 
-  lastReviewedDate: "2026-12-14",
+  lastReviewedDate: "2026-12-21",
   dataSources: [
+    { name: "Magnific API changelog (entries to December 21, 2026)", url: "https://docs.magnific.com/changelog/2026", dateAccessed: "2026-12-21" },
+    { name: "Magnific pricing (unchanged; Kling Image 4.0 in Relax mode until Dec 25)", url: "https://www.magnific.com/pricing", dateAccessed: "2026-12-21" },
     { name: "Magnific pricing (magnific.com, formerly Freepik)", url: "https://www.magnific.com/pricing", dateAccessed: "2026-12-14" },
     { name: "Magnific Docs: Plans and pricing", url: "https://www.magnific.com/ai/docs/plans-and-pricing", dateAccessed: "2026-12-14" },
     { name: "Magnific Docs: AI credits and limits", url: "https://www.magnific.com/ai/docs/ai-credits-and-limits", dateAccessed: "2026-12-14" },

@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const replit: ToolReview = {
   slug: "replit",
   name: "Replit",
-  tagline: "A cloud workspace with an AI agent that builds full apps from your prompts. New in December 2026: Cloud Agents can review GitHub pull requests on Enterprise, and security scans that use OpenAI's Daybreak models are in early access. The free Starter plan is closed to new users, so paid plans start at $20 a month.",
+  tagline: "A cloud workspace with an AI agent that builds full apps from your prompts. New in December 2026: Cloud Agents can review pull requests and follow network rules on Enterprise, and security scans that use OpenAI's Daybreak models are in early access. The free Starter plan is closed to new users, so paid plans start at $20 a month.",
   category: "ai-code-assistants",
   url: "https://replit.com",
 
@@ -67,6 +67,11 @@ export const replit: ToolReview = {
     "No option to use previous Agent versions -- you're stuck with whatever the current model is",
   ],
   knownIssues: [
+    {
+      description: "Replit's December 18, 2026 update focused on safety controls. Enterprise admins can now limit which websites and servers a Cloud Agent sandbox may reach, using Network Policies. A project can be set to Full access or Limited, and deny rules always win. Replit Database now tests database changes on a temporary copy of your live data before you publish, and it has a new page that shows slow and active queries. Code reviews now cover GitLab merge requests as well as GitHub pull requests, still on Enterprise only. Replit Voice, a system-wide dictation tool, is in beta on the desktop app for Mac and Windows.",
+      source: "Replit changelog (docs.replit.com/updates/2026/12/18/changelog, 2026-12-18) -- fetched 2026-12-21",
+      date: "2026-12-18",
+    },
     {
       description: "Replit opened early access to security scanning in Cloud Agents on December 17, 2026. The scans use OpenAI models through OpenAI's Daybreak Trusted Access program for defenders. An authorized user types /scan in a Cloud Agent chat and sets the scope. A group of agents then reviews the code, builds and runs the app in isolated sandboxes, and proves high-priority findings with a working test. Fixes arrive as one pull request each, and engineers approve them. Replit only scans source code your organization owns and does not test live endpoints without it. On its own benchmark the scanner found 47 of 65 known vulnerabilities, a 72.3% recall, in 59 minutes per repository on average. Access is by waitlist. Replit says Enterprise customers do not need a separate arrangement with OpenAI.",
       source: "Replit blog: OpenAI Daybreak Trusted Access on Replit (replit.com/blog/openai-daybreak-early-access, 2026-12-17) -- fetched 2026-12-17",
@@ -152,8 +157,9 @@ export const replit: ToolReview = {
   notFor: "Professional developers who already have a local setup. You'll find the editor slow, the AI agent unreliable for production code, and the pricing hard to justify when Cursor + your own hosting is cheaper and more controllable.",
   verdict: "Replit is the most accessible way to go from zero to a working web app without touching a terminal, and since August 2026 it is also more predictable to pay for at the entry level. Free Mode covers chat and everyday tasks inside the $20 subscription, and a router decides when a job needs a bigger model. There is no free plan for new users any more, and Core support is now AI only. The old complaint still holds once work escalates into Power or Max Mode, where credits burn as before, and the 2025 database-deletion incident plus the instruction-following misses have not gone away. Great for learning, prototyping and the growing list of non-coding tasks Replit keeps adding; still risky for production without a human in the loop.",
 
-  lastReviewedDate: "2026-12-17",
+  lastReviewedDate: "2026-12-21",
   dataSources: [
+    { name: "Replit changelog, December 18, 2026 (Network Policies, migration checks, Replit Voice beta, GitLab reviews)", url: "https://docs.replit.com/updates/2026/12/18/changelog", dateAccessed: "2026-12-21" },
     { name: "Replit blog: OpenAI Daybreak Trusted Access on Replit (2026-12-17)", url: "https://replit.com/blog/openai-daybreak-early-access", dateAccessed: "2026-12-17" },
     { name: "Replit blog: Replit Cloud Agents can now review pull requests (2026-12-16)", url: "https://replit.com/blog/cloud-agents-code-review", dateAccessed: "2026-12-17" },
     { name: "Replit changelog, 2026-12-11 (GPT-6.3 Astra in Max Mode, 30+ models, Work IQ, Anything import)", url: "https://docs.replit.com/updates/2026/12/11/changelog.md", dateAccessed: "2026-12-17" },

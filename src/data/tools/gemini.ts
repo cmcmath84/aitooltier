@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const gemini: ToolReview = {
   slug: "gemini",
   name: "Gemini (Google)",
-  tagline: "Google's AI assistant and model family. **The free Gemini agent launched on December 14 in four countries. On December 16 Google added Gemini Live 1, a new voice model, and Gemini Titanium, a cyber defense model for vetted partners only.** For developers, Gemini 4 Neon costs $3 / $15 per 1M tokens, Hydrogen $1.50 / $7.50 with a free API tier, and Carbon $4 / $20.",
+  tagline: "Google's AI assistant and model family. **Gemini Helium, a faster everyday model, launched on December 18 and is rolling out to everyone in the Gemini app. It also runs the new Gemini agent, which is free in four countries.** For developers, Helium costs $1.50 / $7.50 per 1M tokens and has a free API tier. Neon costs $3 / $15 and Carbon $4 / $20.",
   category: "ai-llms",
   url: "https://gemini.google.com",
 
@@ -30,16 +30,22 @@ export const gemini: ToolReview = {
       features: ["Model id gemini-4-neon; paid tier only", "Cached input $0.15 per 1M (implicit caching only)", "Batch and Flex $1.50 / $7.50; Priority $5.40 / $27", "1M-token context window shared by input and output", "Four thinking levels: low, medium, high (default) and xhigh"],
     },
     {
+      plan: "API (Gemini Helium, launched 2026-12-18)",
+      price: "$1.50 / $7.50",
+      period: "per 1M tokens (input/output); free API tier available",
+      features: ["Model id gemini-helium; the successor to Hydrogen at the same price", "Cached input $0.075 per 1M (implicit caching only)", "Batch and Flex $0.75 / $3.75; Priority $2.70 / $13.50", "1M-token context window shared by input and output", "Five thinking levels: minimal, low, medium, high (default) and xhigh"],
+    },
+    {
       plan: "API (Gemini 4 Hydrogen, launched 2026-11-12)",
       price: "$1.50 / $7.50",
       period: "per 1M tokens (input/output); free API tier available",
-      features: ["Model id gemini-4-hydrogen; Google uses free-tier data to improve its products, but not paid-tier data", "Cached input $0.075 per 1M (implicit caching only)", "Batch and Flex $0.75 / $3.75; Priority $2.70 / $13.50", "1M-token context window at one flat price", "Four thinking levels: low, medium, high (default) and xhigh"],
+      features: ["Model id gemini-4-hydrogen; Google uses free-tier data to improve its products, but not paid-tier data", "Cached input $0.075 per 1M (implicit caching only)", "Batch and Flex $0.75 / $3.75; Priority $2.70 / $13.50", "1M-token context window at one flat price", "Still on sale after Helium launched. Google lists no end date for it (checked 2026-12-21)"],
     },
     {
       plan: "API (Gemini Live 1, 2026-12-16)",
       price: "$3 / $12",
       period: "per 1M audio tokens (about $0.005 per minute in, $0.018 per minute out)",
-      features: ["Model id gemini-live-1; free tier available; more than 70 languages and over 2,000 voices", "Text $0.75 in / $4.50 out per 1M; image or video input $1.00 per 1M", "Cached input is 95% off: $0.15 audio and $0.0375 text per 1M", "Gemini Live Duplex 1 (gemini-live-duplex-1): $0.09 per minute of audio or $0.105 with video, billed per second, plus thinking tokens at $1.50 in / $7.50 out per 1M; free tier available", "gemini-4-live (2026-12-02) stays available at the same token prices", "Gemini 4 Live Translate: $3.50 in / $21 out per 1M audio tokens, about $0.0368 per minute in total"],
+      features: ["Model id gemini-live-1; free tier available; more than 70 languages and over 2,000 voices", "Text $0.75 in / $4.50 out per 1M; image or video input $1.00 per 1M", "Cached input is 95% off: $0.15 audio and $0.0375 text per 1M", "Gemini Live Duplex 1 (gemini-live-duplex-1): $0.09 per minute of audio or $0.105 with video, billed per second, plus thinking tokens at $1.50 in / $7.50 out per 1M; free tier available", "Duplex 1 standby mode for quiet sessions: $0.02 per minute, paid tier only, and you have to turn it on", "gemini-4-live (2026-12-02) stays available at the same token prices", "Gemini 4 Live Translate: $3.50 in / $21 out per 1M audio tokens, about $0.0368 per minute in total"],
     },
     {
       plan: "API (Gemini Decision 2 / Decisions API, 2026-12-15)",
@@ -56,25 +62,25 @@ export const gemini: ToolReview = {
     {
       plan: "Free",
       price: "$0",
-      features: ["Gemini 4 Hydrogen, used when Gemini's automatic model picker chooses it", "New Gemini agent in the US, Canada, Australia and South Korea (rolling out from 2026-12-14)", "Image generation and editing, Deep Research and Gemini Live", "Tasks in Gemini in the US, Japan, Korea, Canada, Australia and India (from 2026-11-17)", "32K-token context window", "15 GB of storage"],
+      features: ["Gemini Helium, used when Gemini's automatic model picker chooses it (from 2026-12-18)", "New Gemini agent in the US, Canada, Australia and South Korea (rolling out from 2026-12-14)", "Image generation and editing, Deep Research and Gemini Live", "Tasks in Gemini in the US, Japan, Korea, Canada, Australia and India (from 2026-11-17)", "32K-token context window", "15 GB of storage"],
     },
     {
       plan: "Google AI Plus",
       price: "$4.99",
       period: "month",
-      features: ["Gemini 4 Hydrogen", "2x the usage limits of Free", "Video generation and Daily Brief", "200 Google Flow credits", "128K-token context window", "400 GB of storage"],
+      features: ["Gemini Helium", "2x the usage limits of Free", "Video generation and Daily Brief", "200 Google Flow credits", "128K-token context window", "400 GB of storage"],
     },
     {
       plan: "Google AI Pro",
       price: "$19.99",
       period: "month",
-      features: ["Gemini 4 Neon and Gemini 4 Hydrogen in the Gemini app (Carbon there is Ultra only)", "Neon, Carbon and Hydrogen in Google Antigravity on paid plans", "4x the usage limits of Free", "1M-token context window", "1,000 Google Flow credits", "$10 a month in Google Cloud credits", "5 TB of storage and YouTube Premium Lite (varies by country)"],
+      features: ["Gemini Neon and Gemini Helium in the Gemini app (Carbon there is Ultra only)", "Helium in AI Mode in Search (from 2026-12-18)", "Neon, Carbon, Helium and Hydrogen in Google Antigravity on paid plans", "4x the usage limits of Free", "1M-token context window", "1,000 Google Flow credits", "$10 a month in Google Cloud credits", "5 TB of storage and YouTube Premium Lite (varies by country)"],
     },
     {
       plan: "Google AI Ultra",
       price: "From $99.99",
       period: "month ($99.99 for 5x AI Pro limits, $199.99 for 20x)",
-      features: ["Gemini 4 Carbon in the Gemini app and AI Mode in Search", "Highest access to Neon and Hydrogen", "Project Genie (Genie 4 rolling out from 2026-11-18)", "10,000 or 25,000 Google Flow credits", "$40 a month in Google Cloud credits", "Storage starting at 20 TB and a YouTube Premium Family plan (varies by country)", "Pilot to 2027-01-09: a separate monthly allowance for Gemini 4 in eligible third-party coding agents (personal accounts only)"],
+      features: ["Gemini 4 Carbon in the Gemini app and AI Mode in Search", "Highest access to Neon and Helium", "Project Genie (Genie 4 rolling out from 2026-11-18)", "10,000 or 25,000 Google Flow credits", "$40 (5x plan) or $100 (20x plan) a month in Google Cloud credits", "Storage starting at 20 TB and a YouTube Premium Family plan (varies by country)", "Pilot to 2027-01-09: a separate monthly allowance for Gemini 4 in eligible third-party coding agents (personal accounts only)"],
     },
     {
       plan: "API (Gemini 3.8 Flash, Flash-Lite and speech models)",
@@ -88,7 +94,7 @@ export const gemini: ToolReview = {
     "The new Gemini agent (2026-12-14) is free. It can sort your inbox, plan your day and run web errands in the background, with no extra setup if you already use Gmail and Calendar",
     "Gemini 4 Carbon (GA 2026-11-10) is open to every paying API developer, and Google says it ranks #1 on CursorBench 4.0, Perplexity's WANDR and Zapier's AutomationBench (vendor-reported ranks as of 2026-11-10)",
     "Gemini 4 Neon costs less than Carbon ($3 / $15 against $4 / $20), and Google says it ranks #3 on the Artificial Analysis Intelligence Index with a score of 61 (vendor-reported, as of 2026-11-18)",
-    "Gemini 4 Hydrogen brings the Gemini 4 generation to free users in the Gemini app, Search and the API",
+    "Gemini Helium (2026-12-18) gives free users Google's newest everyday model in the Gemini app, and developers can try it on a free API tier",
     "1M-token context window on the Gemini 4 models and on the AI Pro and Ultra plans",
     "Best Google Workspace integration (Gmail, Docs, Drive, Calendar)",
     "Free tier is more generous than Claude's",
@@ -106,6 +112,16 @@ export const gemini: ToolReview = {
     "The Gemini app UI feels like Google slapped AI onto an existing product",
   ],
   knownIssues: [
+    {
+      description: "Gemini Helium launched on December 18, 2026. It is Google's new fast model for everyday work, and it takes over from Gemini Hydrogen at the same price: $1.50 per 1M input tokens and $7.50 per 1M output tokens. It has a free API tier and a 1M-token context window. Google says its default setting matches Hydrogen's best intelligence score while using over 40% fewer output tokens. It scored 55 on the updated Artificial Analysis Intelligence Index v5.1, up from 50 for Hydrogen (vendor-reported, as of 2026-12-18). Helium is now the default model for the new Gemini agent. Free users of the Gemini app get it when the automatic picker chooses it. AI Pro and Ultra subscribers also get it in AI Mode in Search. Hydrogen stays in the API with no end date listed.",
+      source: "Google blog: 'Gemini Helium: fast AI for high-volume workloads' (blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/, JSON-LD datePublished 2026-12-18); Gemini API release notes 'December 18, 2026', pricing and deprecations pages (aistudio.google.com/docs) -- read 2026-12-21",
+      date: "2026-12-18",
+    },
+    {
+      description: "Smaller Google updates (December 17 to 21, 2026). Three older text-to-speech preview models were due to end on December 18. Google now lists January 30, 2027 for them instead. They are gemini-3.1-flash-tts-preview, gemini-2.5-flash-preview-tts and gemini-2.5-pro-preview-tts. Google suggests moving to Gemini 3.8 Flash TTS or Flash-Lite TTS. The Gemini API can now pick the best way to read a video by itself. It handles short clips one way and long videos another, and Helium does this by default. Standby mode for Gemini Live Duplex 1 is also live now, at $0.02 per minute while nobody is talking. On December 17 Google still marked it as coming soon. It works over WebRTC connections only for now. Google Finance, which has AI answers about markets and stocks, came to iPhone worldwide on December 17.",
+      source: "Gemini API deprecations and pricing pages (aistudio.google.com/docs) compared with our 2026-12-17 copies, which listed December 18, 2026 and marked standby as coming soon; Gemini API release notes 'December 18, 2026'; Google blog 'Google Finance app launches globally on iOS' (JSON-LD datePublished 2026-12-17) -- read 2026-12-21",
+      date: "2026-12-18",
+    },
     {
       description: "Google announced Gemini Titanium, a model built for cyber defense (December 16, 2026). Regular developers cannot buy it. It is open only to approved partners in Fairwind Beacon, a new and stricter tier of Google's Fairwind Program for trusted defenders. Google names critical infrastructure operators, allied governments and authorized security testers. Select partners have it now through the API, at $6 per 1M input tokens and $30 per 1M output tokens. Google says it will reach its CodeMender patching agent in the coming weeks. Google reports 92.2% on SEC-bench Pro and says five researchers and research groups found more than 100 zero-day flaws with it in 48 hours. These are Google's own figures.",
       source: "Google blog: 'Advancing frontier cyber defense with Gemini Titanium' (blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/, JSON-LD datePublished 2026-12-16) -- fetched 2026-12-17",
@@ -192,7 +208,7 @@ export const gemini: ToolReview = {
       date: "2026-12-01",
     },
     {
-      description: "Gemini 2.5 calls now go to newer models, and we corrected some end dates (2026-12-01): Calls to gemini-2.5-pro now go to Gemini 3.8 Flash. Calls to gemini-2.5-flash now go to Gemini 3.5 Flash-Lite. Each call is billed at the newer model's price. Gemini 2.5 Flash-Lite is not affected. **Correction:** this page gave November 17 as the end date for five preview models. Google now lists December 18, 2026 for three text-to-speech previews: gemini-3.1-flash-tts-preview, gemini-2.5-flash-preview-tts and gemini-2.5-pro-preview-tts. It lists March 31, 2027 for gemini-2.5-flash-native-audio-preview-12-2025. It lists no date for gemini-3.1-flash-live-preview.",
+      description: "Gemini 2.5 calls now go to newer models, and we corrected some end dates (2026-12-01): Calls to gemini-2.5-pro now go to Gemini 3.8 Flash. Calls to gemini-2.5-flash now go to Gemini 3.5 Flash-Lite. Each call is billed at the newer model's price. Gemini 2.5 Flash-Lite is not affected. **Correction:** this page gave November 17 as the end date for five preview models. Google then listed December 18, 2026 for three text-to-speech previews: gemini-3.1-flash-tts-preview, gemini-2.5-flash-preview-tts and gemini-2.5-pro-preview-tts. It has since moved that date to January 30, 2027. It lists March 31, 2027 for gemini-2.5-flash-native-audio-preview-12-2025. It lists no date for gemini-3.1-flash-live-preview.",
       source: "Gemini API release notes 'December 1, 2026' (aistudio.google.com/docs/changelog) and deprecations (aistudio.google.com/docs/deprecations) -- fetched 2026-12-03",
       date: "2026-12-01",
     },
@@ -489,10 +505,17 @@ export const gemini: ToolReview = {
   ],
   bestFor: "Google Workspace power users. If you live in Gmail, Docs, and Drive, Gemini integrates directly into your workflow. Also great for developers who want a low-cost API with a 1M-token context window.",
   notFor: "Anyone who needs the best raw output quality. Claude and GPT-4 both write better. Also not for anyone spooked by Google's history of abandoning products.",
-  verdict: "Gemini's strength is the ecosystem play. The 1M context window is genuinely useful for long documents, and the Google Workspace integration is something neither OpenAI nor Anthropic can match. But purely as an LLM, the output quality is a step behind Claude and GPT-4. Pick Gemini if you're deep in Google's ecosystem. Otherwise, the other two are better standalone. The new Gemini agent (December 14, 2026) makes the case stronger, because it is free and already sits next to your mail and calendar. As of December 3, 2026 there are three Gemini 4 models to choose from. Carbon ($4 / $20 per 1M tokens) is for the hardest work, and needs AI Ultra in the Gemini app. Neon ($3 / $15) comes with AI Pro and suits most serious work. Hydrogen ($1.50 / $7.50) is fast and has a free tier. Argon is gone: since December 15 its API calls run on Carbon.",
+  verdict: "Gemini's strength is the ecosystem play. The 1M context window is genuinely useful for long documents, and the Google Workspace integration is something neither OpenAI nor Anthropic can match. But purely as an LLM, the output quality is a step behind Claude and GPT-4. Pick Gemini if you're deep in Google's ecosystem. Otherwise, the other two are better standalone. The new Gemini agent (December 14, 2026) makes the case stronger, because it is free and already sits next to your mail and calendar. As of December 21, 2026 there are three main models to choose from. Carbon ($4 / $20 per 1M tokens) is for the hardest work, and needs AI Ultra in the Gemini app. Neon ($3 / $15) comes with AI Pro and suits most serious work. Helium ($1.50 / $7.50) is fast, has a free API tier and is the best place to start. It takes over from Hydrogen, which is still available at the same price. Argon is gone: since December 15 its API calls run on Carbon.",
 
-  lastReviewedDate: "2026-12-17",
+  lastReviewedDate: "2026-12-21",
   dataSources: [
+    { name: "Google: Introducing Gemini Helium (2026-12-18)", url: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/", dateAccessed: "2026-12-21" },
+    { name: "Gemini API release notes: December 18, 2026 (Gemini Helium GA)", url: "https://aistudio.google.com/docs/changelog", dateAccessed: "2026-12-21" },
+    { name: "Gemini API docs: What's new in Gemini Helium", url: "https://aistudio.google.com/docs/whats-new-gemini-helium", dateAccessed: "2026-12-21" },
+    { name: "Gemini API pricing (read 2026-12-21): Helium $1.50 / $7.50; Live Duplex 1 standby $0.02 per minute", url: "https://aistudio.google.com/docs/pricing", dateAccessed: "2026-12-21" },
+    { name: "Gemini API deprecations (read 2026-12-21): Hydrogen has no end date; TTS previews moved to 2027-01-30", url: "https://aistudio.google.com/docs/deprecations", dateAccessed: "2026-12-21" },
+    { name: "Google: gemini.google/subscriptions (read 2026-12-21): Helium on Plus and up; Cloud credits $10, $40 and $100", url: "https://gemini.google/subscriptions/", dateAccessed: "2026-12-21" },
+    { name: "Google Finance app launches globally on iOS (2026-12-17)", url: "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/", dateAccessed: "2026-12-21" },
     { name: "Google: Advancing frontier cyber defense with Gemini Titanium (2026-12-16)", url: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/", dateAccessed: "2026-12-17" },
     { name: "Google: Gemini Live 1 and Gemini Live Duplex 1 (2026-12-16)", url: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/", dateAccessed: "2026-12-17" },
     { name: "Google: Gemini Decision 2: A frontier decision model (2026-12-15)", url: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/", dateAccessed: "2026-12-17" },
@@ -635,6 +658,6 @@ export const gemini: ToolReview = {
     tone: "Neutral, thorough, and slightly corporate. Gemini leans academic, cites sources readily in Deep Research mode, and keeps its tone even across topics -- rarely funny, rarely snarky.",
     quirks: "Tightly integrated with Google products -- pulls from Search and Workspace by default, which is useful for grounded answers but means you hear Google's worldview. Can feel evasive or overly safe on opinionated or politically charged questions.",
   },
-  metaTitle: "Gemini Review 2026: New Gemini Agent, Live and Gemini 4",
-  metaDescription: "Gemini review: the new Gemini agent (Dec 14) is free in 4 countries. Neon $3/$15, Hydrogen $1.50/$7.50, Carbon $4/$20 per 1M tokens; AI Pro $19.99.",
+  metaTitle: "Gemini Review 2026: Helium, the New Agent and Live",
+  metaDescription: "Gemini review: Helium launched Dec 18 at $1.50/$7.50 per 1M tokens with a free API tier. Neon $3/$15, Carbon $4/$20. AI Pro is $19.99 a month.",
 };

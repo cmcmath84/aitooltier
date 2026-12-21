@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const kimi: ToolReview = {
   slug: "kimi",
   name: "Kimi K3.1 Pro / K3 (Moonshot)",
-  tagline: "**Kimi K3.1 Pro is the current flagship from Moonshot, with open weights and an API price of $2 / $10 per 1M tokens. On December 15, 2026 it became available in GitHub Copilot.** The older K2 models are due to retire by the end of December 2026. The Kimi app has a free plan and four paid plans from $19 to $199 a month.",
+  tagline: "**Kimi K3.1 Pro is the current flagship from Moonshot, with open weights and an API price of $2 / $10 per 1M tokens. GitHub Copilot added it on December 15, 2026 and dropped the older Kimi K3 three days later.** The older K2 models are due to retire by the end of December 2026. The Kimi app has a free plan and four paid plans from $19 to $199 a month.",
   category: "ai-local-models",
   url: "https://www.moonshot.cn",
 
@@ -78,7 +78,12 @@ export const kimi: ToolReview = {
   ],
   knownIssues: [
     {
-      description: "Kimi K3.1 Pro is now in GitHub Copilot (2026-12-15). GitHub made it generally available for Copilot Pro, Pro+, Max, Business and Enterprise plans on usage-based billing. GitHub hosts the model on Fireworks AI and bills it at Moonshot AI's per-token list rates. It is off by default for Business and Enterprise, so an admin must enable it. Annual plans that still use premium requests do not include it. The older Kimi K3 is set to leave Copilot on December 18, 2026. Separately, kimi.ai now has a page for a 3D game creator in Kimi Build. It says you can describe a game, play it in the browser and share a link. That page has no date.",
+      description: "Kimi K3 left GitHub Copilot on December 18, 2026. GitHub removed it from every Copilot feature, including chat and agent mode, and suggests Kimi K3.1 Pro instead. GitHub's price list shows Kimi K3.1 Pro at $2 for input, $0.20 for cached input and $10 for output per 1M tokens, the same as Moonshot's own rates. If a Copilot script or team setting still names Kimi K3, change it. Business and Enterprise admins may need to turn on Kimi K3.1 Pro first, because it is off by default for them. This change is only about Copilot. It does not change Kimi's own apps or API.",
+      source: "GitHub Changelog: 2026-12-18-github-copilot-models-deprecated-on-december-18-2026; GitHub Docs: Models and pricing for GitHub Copilot (Moonshot AI table) -- fetched 2026-12-21",
+      date: "2026-12-18",
+    },
+    {
+      description: "Kimi K3.1 Pro is now in GitHub Copilot (2026-12-15). GitHub made it generally available for Copilot Pro, Pro+, Max, Business and Enterprise plans on usage-based billing. GitHub hosts the model on Fireworks AI and bills it at Moonshot AI's per-token list rates. It is off by default for Business and Enterprise, so an admin must enable it. Annual plans that still use premium requests do not include it. The older Kimi K3 left Copilot on December 18, 2026. Separately, kimi.ai now has a page for a 3D game creator in Kimi Build. It says you can describe a game, play it in the browser and share a link. That page has no date.",
       source: "GitHub Changelog: 2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot and 2026-12-15-github-copilot-models-deprecated-on-december-14-2026; Kimi (kimi.ai/capabilities/3d-game-creator, no date on page) -- fetched 2026-12-17",
       date: "2026-12-15",
     },
@@ -160,10 +165,12 @@ export const kimi: ToolReview = {
   ],
   bestFor: "Agentic coding workflows, tool-use agents, long-horizon repository work (1M context), and teams who want near-frontier quality at a fraction of frontier pricing -- K3.1 Pro is $10 per 1M output tokens.",
   notFor: "Solo developers or hobbyists who want to run models locally -- the K3 weights are public now, but 2.8T parameters is datacenter territory, far beyond consumer hardware. Use Qwen3-Coder-Next or DeepSeek for self-hosting today.",
-  verdict: "Kimi K3.1 Pro is the Kimi model to test. It costs $2 / $10 per 1M tokens, which is a third less than K3. Moonshot reports a Terminal-Bench 4.0 score within a point of Claude Opus 5.5, but outside tests are still pending. The weights are public under the Kimi K3.1 Pro License, so read the terms before commercial use. At 2.8T parameters the model needs a data center, so most people should use the API or the Kimi app. Western teams can also use K3 inside GitHub Copilot or Perplexity. If you still use a K2 model, move before the end of December 2026.",
+  verdict: "Kimi K3.1 Pro is the Kimi model to test. It costs $2 / $10 per 1M tokens, which is a third less than K3. Moonshot reports a Terminal-Bench 4.0 score within a point of Claude Opus 5.5, but outside tests are still pending. The weights are public under the Kimi K3.1 Pro License, so read the terms before commercial use. At 2.8T parameters the model needs a data center, so most people should use the API or the Kimi app. Western teams can also use K3.1 Pro inside GitHub Copilot. If you still use a K2 model, move before the end of December 2026.",
 
-  lastReviewedDate: "2026-12-17",
+  lastReviewedDate: "2026-12-21",
   dataSources: [
+    { name: "GitHub Changelog: GitHub Copilot models deprecated on December 18, 2026 (Kimi K3 removed)", url: "https://github.blog/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/", dateAccessed: "2026-12-21" },
+    { name: "GitHub Docs: Models and pricing for GitHub Copilot (Kimi K3.1 Pro $2 / $0.20 / $10)", url: "https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing", dateAccessed: "2026-12-21" },
     { name: "GitHub Changelog: Kimi K3.1 Pro is now available in GitHub Copilot (2026-12-15)", url: "https://github.blog/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/", dateAccessed: "2026-12-17" },
     { name: "GitHub Changelog: GitHub Copilot models deprecated on December 14, 2026 -- Kimi K3 moves to December 18 (2026-12-15)", url: "https://github.blog/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/", dateAccessed: "2026-12-17" },
     { name: "Kimi Research and Tech Blog index (newest post is still Kimi K3.1 Pro, 2026-10-24)", url: "https://www.kimi.ai/blog/", dateAccessed: "2026-12-17" },

@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const chatgptWork: ToolReview = {
   slug: "chatgpt-work",
   name: "ChatGPT Work",
-  tagline: "OpenAI's long-running work agent. It gathers information from your connected apps, works for hours, and returns finished documents, sheets, slides and web apps. **On December 14, 2026 OpenAI folded Work into the main ChatGPT conversation on Plus, Pro and Business and began removing the separate Work tab, so you now reach its tools by choosing medium reasoning or higher.** Its usage now comes from one allowance shared with the rest of ChatGPT and Codex.",
+  tagline: "OpenAI's long-running work agent. It gathers information from your connected apps, works for hours, and returns finished documents, sheets, slides and web apps. **Since December 18, 2026 you can also show it live video or your phone screen while you talk through a task.** Work is now part of the main ChatGPT conversation on Plus, Pro and Business, so you reach its tools by choosing medium reasoning or higher.",
   category: "ai-personal-agents",
   url: "https://openai.com/index/chatgpt-for-your-most-ambitious-work/",
 
@@ -23,7 +23,7 @@ export const chatgptWork: ToolReview = {
       features: [
         "Since 2026-12-14 the Work tools live in the main ChatGPT conversation on Plus, Pro and Business, with Enterprise in an opt-in beta: choose medium reasoning or higher to make slides, build sites, edit cloud files or use the built-in browser",
         "One allowance shared with ChatGPT and Codex since 2026-12-14: five-hour and weekly limits on Plus and Business Standard, a weekly limit only on Pro and Business Premium; text chats on Instant do not count",
-        "Skydive, the Mac control tool for Pro and Business Premium (since 2026-12-14), draws on the same allowance",
+        "Skydive, the computer control tool for Pro and Business Premium (Mac since 2026-12-14, Windows since 2026-12-18), draws on the same allowance",
         "Web + mobile: rolling out 2026-07-09 to Pro, Enterprise, and Edu first; Plus + Business 'over the next few days'",
         "Desktop app (Mac + Windows): Chat, Work, and Codex available on EVERY plan including Free, globally, day one",
         "Usage is metered like Codex -- complex tasks draw more of your plan's included usage (same structure as Codex per OpenAI's help docs)",
@@ -34,6 +34,7 @@ export const chatgptWork: ToolReview = {
         "Business Premium seats: $125 a month, or $100 billed annually, with 5x the Standard usage and no five-hour limit (available since 2026-08-25)",
         "GPT-6.1 Terra in Work from 2026-10-26 on Plus, Pro, Business, Enterprise and Edu (plan usage limits unchanged; not available with UAE inference residency)",
         "Free and Go get GPT-6 Luna in the desktop app (from 2026-09-22)",
+        "Live video and phone screen sharing in Work from 2026-12-18 on Plus, Pro and Business, in the iOS and Android apps",
         "Voice inside Work on web and mobile from 2026-09-23 -- speak to create docs, decks and sheets or use connected apps; unfinished tasks continue in text after the call",
         "Enterprise/Edu admins get spend controls, group limits, and per-user overrides in the Admin Console",
       ],
@@ -58,6 +59,26 @@ export const chatgptWork: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Voice in Work moved to GPT-Live-1.2 on December 18, 2026. On Plus and Pro you can now share your phone camera or phone screen while you talk in Chat or Work. For example, you can walk ChatGPT through a form on your screen and ask it to finish the task. Eligible Business workspaces get it too, depending on workspace permissions. In Enterprise workspaces an admin setting controls who sees the camera and screen controls. Sharing works only in the iOS and Android apps. If an action needs your approval, you still have to tap it. Saying yes out loud does not count.",
+      source: "ChatGPT release notes 'December 18, 2026'; OpenAI Help Center: ChatGPT Voice (help.openai.com/en/articles/20001274) -- fetched 2026-12-21",
+      date: "2026-12-18",
+    },
+    {
+      description: "Two desktop changes came on December 18, 2026. Skydive now runs on Windows as well as Mac, still for Pro plans and Business Premium seats. A holiday promo that is rolling out gradually lets eligible Plus and Business Standard users try it free for up to 60 minutes a week. That trial ends on January 2, 2027 at 10 AM Pacific. OpenAI also said it will end support for the ChatGPT desktop app on Intel Macs on January 15, 2027. The app will not be switched off, but fixes are no longer promised. A task that ran only on your Mac can be reopened only on that Mac, so move your files and projects first.",
+      source: "OpenAI: Meet Skydive ('Update on December 18, 2026'); OpenAI Help Center articles 20001745, 20001753 and 20001756; ChatGPT release notes 'December 18, 2026' -- fetched 2026-12-21",
+      date: "2026-12-18",
+    },
+    {
+      description: "ChatGPT got a Marketing plugin on December 18, 2026. You show it where your brand guide, templates, customer research and past campaigns live, and it uses them to plan, write and measure the next one. It connects to other plugins for the hands-on steps, such as Asana for plans, Canva or Figma for designs, and HubSpot for email. OpenAI does not name a separate price. App access depends on your setup and permissions. The time savings in OpenAI's post are quotes from customers, not measured tests.",
+      source: "OpenAI: Market beyond your means (openai.com/index/market-beyond-your-means/, December 18, 2026) -- fetched 2026-12-21",
+      date: "2026-12-18",
+    },
+    {
+      description: "Your dot is on Apple Watch since December 17, 2026. In the new ChatGPT watch app you can read messages from your dot, type or dictate a reply, or start a voice call with it. The watch works on its own over Wi-Fi or cellular once you sign in with your iPhone. You need an active dot, watchOS 26 or later, and a Plus, Pro or Business plan, and you must be 18 or older. Regular ChatGPT chats are not on the watch. Enterprise, Edu and Healthcare workspaces do not get the app, and neither does any workspace that requires single sign-on.",
+      source: "ChatGPT release notes 'December 17, 2026: Your dot on Apple Watch' (help.openai.com/en/articles/6825453-chatgpt-release-notes) -- fetched 2026-12-21",
+      date: "2026-12-17",
+    },
+    {
       description: "Email for dots started rolling out on Plus on December 15, 2026. Pro and Business got it on December 8. You claim an address for your dot, then forward it a thread or CC it and say how to help. On Plus, Pro and Business you can also ask your dot to email other people for you. It sends from its own address, reads the replies and keeps you in CC unless you say otherwise. Anyone it emails can reply, but only you can give it instructions. Once you approve what to send and to whom, it can send without asking again. On Enterprise a dot still takes email only from you, and the feature is off by default.",
       source: "ChatGPT release notes 'December 15, 2026: Email your dot on ChatGPT Plus' (help.openai.com/en/articles/6825453-chatgpt-release-notes) -- fetched 2026-12-17",
       date: "2026-12-15",
@@ -68,7 +89,7 @@ export const chatgptWork: ToolReview = {
       date: "2026-12-14",
     },
     {
-      description: "Skydive, launched on December 14, 2026, is a faster way for ChatGPT to operate a computer. The desktop app already had Computer Use, which works from screenshots. Skydive watches a live video of your Mac screen and takes spoken or typed instructions while it works. OpenAI says it responds 17 times faster at Default speed than the older computer use, and finishes OSWorld 2.1 tasks in about 2 minutes against 11. It is only for Pro plans and Business Premium seats, on macOS 26 or later. Pro users in the EEA, the UK and Switzerland do not have it yet. Skydive shares your allowance with ChatGPT and Codex. If you use that allowance up in one, you have reached your limit in all three.",
+      description: "Skydive, launched on December 14, 2026, is a faster way for ChatGPT to operate a computer. The desktop app already had Computer Use, which works from screenshots. Skydive watches a live video of your Mac screen and takes spoken or typed instructions while it works. OpenAI says it responds 17 times faster at Default speed than the older computer use, and finishes OSWorld 2.1 tasks in about 2 minutes against 11. It is only for Pro plans and Business Premium seats, on macOS 26 or later. Pro users in the EEA, the UK and Switzerland do not have it yet. Windows support followed on December 18. Skydive shares your allowance with ChatGPT and Codex. If you use that allowance up in one, you have reached your limit in all three.",
       source: "OpenAI: Meet Skydive (openai.com/index/meet-skydive/, December 14, 2026); OpenAI Help Center: Using Skydive on your Mac (help.openai.com/en/articles/20001745) -- fetched 2026-12-17",
       date: "2026-12-14",
     },
@@ -217,8 +238,15 @@ export const chatgptWork: ToolReview = {
   notFor: "Anyone who needs automation that behaves the same way every time, teams on non-OpenAI stacks, or privacy-sensitive orgs not ready to hand an agent connected-app access. For pure coding, Codex/Claude Code/Cursor remain the sharper tools.",
   verdict: "ChatGPT Work takes the approach of OpenAI's coding agent and applies it to everyday office work. Since December 14, 2026 it is no longer a separate tab on Plus, Pro and Business. The same tools now appear in any ChatGPT conversation at medium reasoning or higher, and ChatGPT can switch up by itself. It connects to your apps through one plugin directory, runs for hours, asks before important steps, and publishes finished files and Sites. GPT-6.3 Astra, added on December 11, 2026, is the model for the hardest projects and can take in video and audio. GPT-6.2 Sol is the cheaper default for everyday work. Dots add a second way to work, and since 2026-12-02 they come with Plus. There are two main cautions. Heavy runs use up a Plus plan quickly, and that allowance is now shared with Codex and the rest of ChatGPT. And any agent that reads your email and files can be tricked by hidden instructions, a risk OpenAI has reduced but not removed. Plus, Pro and Business users should try it. Enterprise admins should decide on model and dots settings before January 14, 2027, when dots billing starts.",
 
-  lastReviewedDate: "2026-12-17",
+  lastReviewedDate: "2026-12-21",
   dataSources: [
+    { name: "ChatGPT release notes (December 17 and 18, 2026)", url: "https://help.openai.com/en/articles/6825453-chatgpt-release-notes", dateAccessed: "2026-12-21" },
+    { name: "OpenAI Help Center: ChatGPT Voice (camera and screen sharing in Chat and Work)", url: "https://help.openai.com/en/articles/20001274", dateAccessed: "2026-12-21" },
+    { name: "OpenAI: Meet Skydive (updated December 18, 2026: now on Windows)", url: "https://openai.com/index/meet-skydive/", dateAccessed: "2026-12-21" },
+    { name: "OpenAI Help Center: Using Skydive on Mac and Windows", url: "https://help.openai.com/en/articles/20001745", dateAccessed: "2026-12-21" },
+    { name: "OpenAI Help Center: Skydive holiday promo (ends January 2, 2027)", url: "https://help.openai.com/en/articles/20001753", dateAccessed: "2026-12-21" },
+    { name: "OpenAI Help Center: End of Intel Mac support for ChatGPT and Codex (January 15, 2027)", url: "https://help.openai.com/en/articles/20001756", dateAccessed: "2026-12-21" },
+    { name: "OpenAI: Market beyond your means -- ChatGPT for Marketing (December 18, 2026)", url: "https://openai.com/index/market-beyond-your-means/", dateAccessed: "2026-12-21" },
     { name: "ChatGPT release notes (December 14 and 15, 2026: Chat and Work merged, dot email on Plus)", url: "https://help.openai.com/en/articles/6825453-chatgpt-release-notes", dateAccessed: "2026-12-17" },
     { name: "OpenAI Help Center: Bringing Chat and Work together in ChatGPT", url: "https://help.openai.com/en/articles/20001733", dateAccessed: "2026-12-17" },
     { name: "OpenAI Help Center: Understanding ChatGPT and Codex shared usage limits", url: "https://help.openai.com/en/articles/20001625", dateAccessed: "2026-12-17" },

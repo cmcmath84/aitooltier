@@ -22,6 +22,7 @@ import { grok } from "./grok";
 import { museSpark } from "./muse-spark";
 import { gptRosalind } from "./gpt-rosalind";
 import { gptCyber } from "./gpt-cyber";
+import { gptAda } from "./gpt-ada";
 import { maiThinking1 } from "./mai-thinking-1";
 
 // Local & Open-Weight LLMs
@@ -212,6 +213,7 @@ export const tools: ToolReview[] = [
   museSpark,
   gptRosalind,
   gptCyber,
+  gptAda,
   maiThinking1,
   // Local & Open-Weight LLMs
   llama,

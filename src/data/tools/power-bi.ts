@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const powerBi: ToolReview = {
   slug: "power-bi",
   name: "Power BI",
-  tagline: "**Power BI's separate Copilot is being replaced by Microsoft Copilot. Microsoft moved the default switch from December 8 to December 18, 2026, and the old version retires on January 15, 2027.** Power BI turns company data into charts and dashboards. Pro costs $14 and Premium Per User costs $24 per user a month, paid yearly.",
+  tagline: "**Power BI's separate Copilot is being replaced by Microsoft Copilot. The default switch was due on December 18, 2026, and the old version retires on January 15, 2027.** Power BI turns company data into charts and dashboards. Pro costs $14 and Premium Per User costs $24 per user a month, paid yearly.",
   category: "ai-data-analytics",
   url: "https://powerbi.microsoft.com",
 
@@ -56,7 +56,7 @@ export const powerBi: ToolReview = {
     "More people can ask questions in plain English: Microsoft is opening Fabric IQ in the Power BI service to people without a Copilot Premium license (preview, December 2026)",
   ],
   cons: [
-    "Two things you may rely on are going away: standalone Power BI Copilot on January 15, 2027, and all R and Python visuals in May 2027, including ones in reports you already published",
+    "Three things you may rely on are going away: standalone Power BI Copilot on January 15, 2027, Q&A on January 22, 2027 for iPhone and iPad dashboards and in February for the rest, and all R and Python visuals in May 2027, including ones in reports you already published",
     "The learning curve is brutal -- DAX alone takes months to get comfortable with, and the UI has layers of complexity",
     "Copilot features sit behind Premium Per User or Fabric capacity, and the per-user prices rose 40% on Pro ($10 to $14) and 20% on PPU ($20 to $24) -- the feature everyone wants costs the most, and it costs more than it did",
     "Performance degrades noticeably with large datasets (10M+ rows) unless you're on Premium capacity",
@@ -64,7 +64,12 @@ export const powerBi: ToolReview = {
   ],
   knownIssues: [
     {
-      description: "Microsoft moved the Copilot switch to December 18. A Power BI blog post on December 7, 2026 says Microsoft Copilot will be on by default, and standalone Power BI Copilot off by default, starting December 18, 2026. The earlier date was December 8, and a Microsoft Learn page still showed that date on December 9. If an admin has already set either option, that choice stays. Standalone Power BI Copilot retires on January 15, 2027, together with Copilot inside workspace apps. Admins can turn the standalone version back on until then. Copilot inside reports is not affected. Microsoft is also opening the preview to people without a Copilot Premium license. The Approved for Copilot setting will retire too, on a date not yet announced.",
+      description: "Microsoft previewed Power BI Desktop for Apps on December 15, 2026. You describe an app in chat, and an agent builds it from a semantic model you already have. You can publish it to a Pro workspace or one on Fabric capacity. You turn it on under Options, in Preview features. The December update also moved a deadline. The Q&A feature on dashboards in the Power BI app for iPhone and iPad now ends on January 22, 2027. The other Q&A features still end in February 2027. The next full feature update is due in February 2027.",
+      source: "Microsoft Fabric Community, Power BI Updates Blog: Power BI December 2026 Feature Summary; Build apps from your semantic models with Power BI Desktop for Apps (Preview) (both 2026-12-15), fetched 2026-12-21",
+      date: "2026-12-15",
+    },
+    {
+      description: "Microsoft moved the Copilot switch to December 18. A Power BI blog post on December 7, 2026 says Microsoft Copilot will be on by default, and standalone Power BI Copilot off by default, starting December 18, 2026. The earlier date was December 8, and a Microsoft Learn page still showed that date on December 9. If an admin has already set either option, that choice stays. Standalone Power BI Copilot retires on January 15, 2027, together with Copilot inside workspace apps. Admins can turn the standalone version back on until then. Copilot inside reports is not affected. Microsoft is also opening the preview to people without a Copilot Premium license. The Approved for Copilot setting will retire too, on a date not yet announced. Update 2026-12-21: the December 18 switch was due but is not confirmed. Microsoft's post still words it as upcoming, and the Learn page still shows December 8.",
       source: "Microsoft Fabric Community, Power BI Updates Blog: Retiring standalone Power BI Copilot in favor of Microsoft Copilot (Preview) (dated December 7, 2026), read via Firecrawl 2026-12-09; Microsoft Learn: Microsoft Copilot in Power BI and Fabric (updated 2026-12-03), fetched 2026-12-09",
       date: "2026-12-07",
     },
@@ -101,18 +106,21 @@ export const powerBi: ToolReview = {
   ],
   bestFor: "Enterprise teams already invested in the Microsoft stack who need serious BI capabilities. The Copilot integration makes it more accessible, but Power BI's real strength is still its depth for trained analysts.",
   notFor: "Teams that depend on R or Python visuals, which stop working in May 2027. Small teams or individuals who just want quick insights from a CSV. If you don't need enterprise features and Microsoft integration, tools like Tableau or even Google Sheets with Gemini are simpler starting points.",
-  verdict: "Power BI is the most feature-complete BI platform on the market, and adding Copilot AI on top makes it even more powerful for users who know what they're doing. The natural language querying genuinely helps bridge the gap between analysts and business users. But let's be honest -- Power BI was complex before Copilot, and it's still complex. The AI doesn't magically flatten the learning curve; it just adds another layer on top. If your organization is already on Microsoft 365, Power BI is the obvious choice. If you're starting fresh, the total cost of ownership (licensing plus training time) is worth thinking hard about. Plan for two changes: standalone Power BI Copilot gives way to Microsoft Copilot on January 15, 2027, and R and Python visuals stop working in May 2027.",
+  verdict: "Power BI is the most feature-complete BI platform on the market, and adding Copilot AI on top makes it even more powerful for users who know what they're doing. The natural language querying genuinely helps bridge the gap between analysts and business users. But let's be honest -- Power BI was complex before Copilot, and it's still complex. The AI doesn't magically flatten the learning curve; it just adds another layer on top. If your organization is already on Microsoft 365, Power BI is the obvious choice. If you're starting fresh, the total cost of ownership (licensing plus training time) is worth thinking hard about. Plan for three changes in 2027: standalone Power BI Copilot gives way to Microsoft Copilot on January 15, Q&A ends in January and February, and R and Python visuals stop working in May.",
 
-  lastReviewedDate: "2026-12-09",
+  lastReviewedDate: "2026-12-21",
   dataSources: [
-    { name: "Power BI Updates Blog: Retiring standalone Power BI Copilot in favor of Microsoft Copilot, preview (2026-12-07; defaults change December 18, retirement January 15, 2027)", url: "https://community.fabric.microsoft.com/blog/fbc_pbiupdatesblog/retiring-standalone-power-bi-copilot-in-favor-of-microsoft-copilot-preview/5454486", dateAccessed: "2026-12-09" },
-    { name: "Microsoft Learn: Microsoft Copilot in Power BI and Fabric, preview (updated 2026-12-03; still lists December 8)", url: "https://learn.microsoft.com/en-us/fabric/iq/connectors/copilot-power-bi-fabric", dateAccessed: "2026-12-09" },
-    { name: "Microsoft Learn: What's new in Power BI (November 2026 update)", url: "https://learn.microsoft.com/en-us/power-bi/fundamentals/whats-new", dateAccessed: "2026-12-09" },
+    { name: "Power BI Updates Blog: Power BI December 2026 Feature Summary (2026-12-15)", url: "https://community.fabric.microsoft.com/blog/fbc_pbiupdatesblog/power-bi-december-2026-feature-summary/5452242", dateAccessed: "2026-12-21" },
+    { name: "Power BI Updates Blog: Power BI Desktop for Apps, preview (2026-12-15)", url: "https://community.fabric.microsoft.com/blog/fbc_pbiupdatesblog/build-apps-from-your-semantic-models-with-power-bi-desktop-for-apps-preview/5464415", dateAccessed: "2026-12-21" },
+    { name: "Microsoft Learn: Standalone Copilot in Power BI (updated 2026-12-09; says it is retiring)", url: "https://learn.microsoft.com/en-us/power-bi/explore-reports/copilot-chat-with-data-standalone", dateAccessed: "2026-12-21" },
+    { name: "Power BI Updates Blog: Retiring standalone Power BI Copilot in favor of Microsoft Copilot, preview (2026-12-07; defaults change December 18, retirement January 15, 2027)", url: "https://community.fabric.microsoft.com/blog/fbc_pbiupdatesblog/retiring-standalone-power-bi-copilot-in-favor-of-microsoft-copilot-preview/5454486", dateAccessed: "2026-12-21" },
+    { name: "Microsoft Learn: Microsoft Copilot in Power BI and Fabric, preview (updated 2026-12-03; still lists December 8)", url: "https://learn.microsoft.com/en-us/fabric/iq/connectors/copilot-power-bi-fabric", dateAccessed: "2026-12-21" },
+    { name: "Microsoft Learn: What's new in Power BI (November 2026 update)", url: "https://learn.microsoft.com/en-us/power-bi/fundamentals/whats-new", dateAccessed: "2026-12-21" },
     { name: "Microsoft Fabric Community: Power BI November 2026 Feature Summary", url: "https://community.fabric.microsoft.com/blog/fbc_pbiupdatesblog/power-bi-november-2026-feature-summary/5414287", dateAccessed: "2026-12-03" },
     { name: "Microsoft Learn: What's new in Power BI (November 2026 update)", url: "https://learn.microsoft.com/en-us/power-bi/fundamentals/whats-new", dateAccessed: "2026-12-03" },
     { name: "Microsoft Fabric Community: Fabric on-demand billing and F0 capacity, preview (2026-11-23)", url: "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/fabric-on-demand-billing-and-zero-provisioned-f0-capacity-preview/5377585", dateAccessed: "2026-12-03" },
     { name: "Microsoft Fabric Community: Retirement of R and Python visuals in Power BI (2026-11-09)", url: "https://community.fabric.microsoft.com/blog/fbc_pbiupdatesblog/announcing-the-retirement-of-r-and-python-visuals-in-power-bi/5400748", dateAccessed: "2026-12-03" },
-    { name: "Microsoft Power BI pricing -- Pro $14, Premium Per User $24 (paid yearly), Fabric capacity footnotes", url: "https://www.microsoft.com/en-us/microsoft-fabric/features/power-bi/pricing", dateAccessed: "2026-12-03" },
+    { name: "Microsoft Power BI pricing -- Pro $14, Premium Per User $24 (paid yearly), Fabric capacity footnotes", url: "https://www.microsoft.com/en-us/microsoft-fabric/features/power-bi/pricing", dateAccessed: "2026-12-21" },
     { name: "Microsoft Power BI official site", dateAccessed: "2026-03-31" },
     { name: "Reddit r/PowerBI", dateAccessed: "2026-03-31" },
     { name: "G2 Reviews", dateAccessed: "2026-03-31" },

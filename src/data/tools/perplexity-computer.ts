@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const perplexityComputer: ToolReview = {
   slug: "perplexity-computer",
   name: "Perplexity Computer",
-  tagline: "**Perplexity Computer is an AI agent that does tasks on a computer for you, and since 2026-11-25 paid Pro plans include some use each week.** The included use runs on the Light setting, and higher settings need credits. Max and Enterprise users also get Teammates, long-running agents that come as ready-made roles and, since Dec 9, can work with several people in one shared Project.",
+  tagline: "Perplexity Computer is an AI agent that does tasks on a computer for you. **On December 18, 2026, it got 12 ready-made engineering Teammates, long-running agents that review code, look into failing tests and watch live apps.** Teammates need a Max or Enterprise plan. Paid Pro plans include some Computer use each week on the Light setting.",
   category: "ai-personal-agents",
   url: "https://www.perplexity.ai/hub/blog/introducing-perplexity-computer",
 
@@ -25,6 +25,7 @@ export const perplexityComputer: ToolReview = {
         "Computer use every week since 2026-11-25, on the Light setting. Higher settings need credits",
         "The week starts with your first task and resets seven days later. Unused use does not carry over",
         "Works in the Mac, Windows and mobile apps, and through the browser extension",
+        "Perplexity for Engineering, a coding agent in the Mac app and the Perplexity CLI (since 2026-12-17)",
         "Deep Research",
         "Comet browser (Mac, Windows, iOS, Android)",
       ],
@@ -37,7 +38,10 @@ export const perplexityComputer: ToolReview = {
         "35,000 bonus credits and 10,000 credits a month for Computer",
         "Multiagent: up to 16 agents on different models work on one job",
         "Teammates on web, Mac, iOS and Android, with voice calls",
-        "Pre-built Teammates since 2026-12-07 on the web, iOS and the Mac app. Perplexity says Android is coming soon",
+        "Pre-built Teammates since 2026-12-07 on the web, iOS and the Mac app",
+        "12 engineering Teammates since 2026-12-18 on the web, iOS, Android and the Mac app",
+        "Six security Teammates, listed for Max as well as Enterprise in the 2026-12-16 changelog",
+        "GPT-6.3 Astra in the model picker, in place of GPT-6.2 Astra (2026-12-16 changelog)",
         "Shared Projects where colleagues and several Teammates work together, on the web since 2026-12-09",
         "Unlimited Deep Research",
         "Advanced Comet browser",
@@ -72,17 +76,32 @@ export const perplexityComputer: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Twelve ready-made engineering Teammates (2026-12-18). Each one has a single repeating job. Deep Code Reviewer looks for bugs before code is merged. Shadow Engineer looks into failed builds. Browser QA Engineer clicks through a test version of your site. Others check security, speed, cloud costs and releases. They connect to tools such as GitHub, GitLab, Jira, Datadog and Sentry. Each Teammate reports back with a draft change, and an engineer must approve merges and deploys. They are for Max and Enterprise plans, on the web, iOS, Android and the Mac app. Pro and Free users need to upgrade.",
+      source: "Perplexity (perplexity.ai/hub/blog/engineering-teammates-take-on-everyday-work, publishedAt 2026-12-18) -- fetched 2026-12-21",
+      date: "2026-12-18",
+    },
+    {
+      description: "Perplexity for Engineering turns Computer into a coding tool (2026-12-17). It is included with Pro and Max, and runs in the Mac app and the Perplexity CLI on macOS and Linux. Connected Devices lets one task run on your laptop and another on a remote server or GPU machine. You can check on agents from the web, Slack or your phone. Perplexity ran the same models on Terminal-Bench 4.1 in Computer and in their makers' own tools. It says scores stayed within two points, while API costs were 28% lower than Claude Code and 21% lower than Codex. That is Perplexity's own test.",
+      source: "Perplexity (perplexity.ai/hub/blog/introducing-perplexity-for-engineering, publishedAt 2026-12-17) -- fetched 2026-12-21",
+      date: "2026-12-17",
+    },
+    {
+      description: "GPT-6.3 Astra, security Teammates for Max, and installable apps (2026-12-16). Max and Enterprise Max users can now pick GPT-6.3 Astra in Computer. It takes the place of GPT-6.2 Astra in the model picker. The changelog does not say whether the High setting moved to it as well. The six security Teammates, first offered to Enterprise, are now listed for Max users too. If Computer builds you a web app, you can install it from Chrome or Edge and open it in its own window. Enterprise admins can approve credit requests and see who is near a usage limit.",
+      source: "Perplexity changelog (perplexity.ai/changelog/multiplayer-teammates-gpt-6-3-astra-and-security-teammates, dated 12/16/26, read via Firecrawl) -- fetched 2026-12-21",
+      date: "2026-12-16",
+    },
+    {
       description: "CrowdStrike Falcon can now watch Computer sandboxes (2026-12-16). Every Computer task runs in an isolated sandbox. Enterprise admins can now run a CrowdStrike Falcon sensor inside those sandboxes. Each session then shows up in the company's own Falcon console, next to its other machines, so the security team can review what the agent did with tools it already uses. An admin turns it on in account settings with the company's CrowdStrike customer ID. It is opt-in. The sensor can only reach an approved list of CrowdStrike connections. What a team sees depends on the Falcon modules it already has. Perplexity says it is available now on all Enterprise subscriptions. You need your own CrowdStrike account, and the post names no extra Perplexity fee.",
       source: "Perplexity (perplexity.ai/hub/blog/crowdstrike-falcon-adds-sandbox-visibility, dated Dec 16, 2026, read via Firecrawl) -- fetched 2026-12-17",
       date: "2026-12-16",
     },
     {
-      description: "Several people can now work with the same Teammates (2026-12-09). You invite colleagues into a shared Project, or add a Teammate to a Slack channel. Everyone can then edit the same files, and one Project can hold several Teammates with different jobs and permissions. Only invited people can give instructions. When a Teammate needs sign-off, only the Project owner is asked, so pick that person with care. It is on the web for Max subscribers, and Enterprise admins can turn on Teammates for their organization. Perplexity says wider access comes in the weeks after launch. As of December 14, its app changelog does not mention GPT-6.3 Astra, so we still list GPT-6.2 models for the Light and High settings.",
+      description: "Several people can now work with the same Teammates (2026-12-09). You invite colleagues into a shared Project, or add a Teammate to a Slack channel. Everyone can then edit the same files, and one Project can hold several Teammates with different jobs and permissions. Only invited people can give instructions. When a Teammate needs sign-off, only the Project owner is asked, so pick that person with care. It is on the web for Max subscribers, and Enterprise admins can turn on Teammates for their organization. Perplexity says wider access comes in the weeks after launch. [Update: the December 16 app changelog adds GPT-6.3 Astra to the model picker for Max users. See that entry.]",
       source: "Perplexity (perplexity.ai/hub/blog/multiplayer-teammates, dated Dec 9, 2026); Perplexity changelog (perplexity.ai/changelog, newest entry 11/24/26) -- both read via Firecrawl, fetched 2026-12-14",
       date: "2026-12-09",
     },
     {
-      description: "Security Teammates for Enterprise (2026-12-08). Perplexity made its security Teammates and security plugins available to Perplexity Enterprise customers. Admins connect their security tools through built-in plugins and choose what each Teammate may do. There are six roles, including Security Triage Analyst, Dependency Security Engineer and Cloud Security Engineer. They investigate alerts, gather evidence and prepare tested fixes. They ask a person before any major step, such as locking a device or merging code. Each task runs in its own sandbox, and several AI models check each other's findings. Perplexity says its own security team already uses them for nearly all daily work. No price was given.",
+      description: "[Update: the December 16 changelog lists these for Max users too.] Security Teammates for Enterprise (2026-12-08). Perplexity made its security Teammates and security plugins available to Perplexity Enterprise customers. Admins connect their security tools through built-in plugins and choose what each Teammate may do. There are six roles, including Security Triage Analyst, Dependency Security Engineer and Cloud Security Engineer. They investigate alerts, gather evidence and prepare tested fixes. They ask a person before any major step, such as locking a device or merging code. Each task runs in its own sandbox, and several AI models check each other's findings. Perplexity says its own security team already uses them for nearly all daily work. No price was given.",
       source: "Perplexity (perplexity.ai/hub/blog/always-on-defense-with-perplexity-teammates, hub index date Dec 8, 2026; read via Firecrawl) -- fetched 2026-12-09",
       date: "2026-12-08",
     },
@@ -146,8 +165,12 @@ export const perplexityComputer: ToolReview = {
   notFor: "People who need heavy agent use at a low price, because higher settings need credits. It is also a poor fit if your data must stay on your own systems, unless you run it locally or through Valarian. It works in the browser, in apps, by email and in Slack, but not in chat apps such as Telegram.",
   verdict: "Perplexity Computer is one of the most capable hosted personal agents in 2026. It got easier to try in November, when paid Pro plans started to include some use each week. Heavy users still need credits or the $200 Max plan. The main worries are cost, and the risk that a web page tricks the agent with hidden instructions. Try it on Pro first. Choose OpenClaw or Hermes with your own API key if you want lower cost or more control.",
 
-  lastReviewedDate: "2026-12-17",
+  lastReviewedDate: "2026-12-21",
   dataSources: [
+    { name: "Perplexity: Engineering Teammates take on everyday work (2026-12-18)", url: "https://www.perplexity.ai/hub/blog/engineering-teammates-take-on-everyday-work", dateAccessed: "2026-12-21" },
+    { name: "Perplexity: Introducing Perplexity for Engineering (2026-12-17)", url: "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering", dateAccessed: "2026-12-21" },
+    { name: "Perplexity changelog: Multiplayer Teammates, GPT-6.3 Astra, and Security Teammates (12/16/26)", url: "https://www.perplexity.ai/changelog/multiplayer-teammates-gpt-6-3-astra-and-security-teammates", dateAccessed: "2026-12-21" },
+    { name: "Perplexity pricing page, re-checked (Pro $17 and Max $167 a month billed annually, 10,000 monthly credits on Max)", url: "https://www.perplexity.ai/hub/pricing", dateAccessed: "2026-12-21" },
     { name: "Perplexity: Perplexity integrates with CrowdStrike Falcon for added sandbox visibility (2026-12-16)", url: "https://www.perplexity.ai/hub/blog/crowdstrike-falcon-adds-sandbox-visibility", dateAccessed: "2026-12-17" },
     { name: "Perplexity: Teammates now work together, and with your whole team (2026-12-09)", url: "https://www.perplexity.ai/hub/blog/multiplayer-teammates", dateAccessed: "2026-12-14" },
     { name: "Perplexity changelog (newest entry still 11/24/26)", url: "https://www.perplexity.ai/changelog", dateAccessed: "2026-12-14" },
@@ -176,7 +199,7 @@ export const perplexityComputer: ToolReview = {
   ],
   affiliateUrl: "https://www.perplexity.ai/",
   status: "active",
-  poweredBy: "GPT-6.2 Sol on the Light setting and GPT-6.2 Astra on High (since 2026-11-24); other frontier models in the Custom setting; PPLX 27B or Qwen 3.8 27B in Portable Computer; GLM 5.2 served sessions as of 2026-09-21",
-  metaTitle: "Perplexity Computer Review 2026: Now in the Pro Plan",
-  metaDescription: "Perplexity Computer review: Pro includes weekly use since Nov 25, 2026. Ready-made Teammates, security Teammates for Enterprise, Multiagent and what Max adds.",
+  poweredBy: "GPT-6.2 Sol on the Light setting and GPT-6.2 Astra on High (as listed 2026-11-24); GPT-6.3 Astra replaced GPT-6.2 Astra in the Max model picker (2026-12-16 changelog); other frontier models in the Custom setting; PPLX 27B or Qwen 3.8 27B in Portable Computer; GLM 5.2 served sessions as of 2026-09-21",
+  metaTitle: "Perplexity Computer Review 2026: Engineering Teammates",
+  metaDescription: "Perplexity Computer review: 12 engineering Teammates for Max and Enterprise (Dec 18, 2026), a coding agent for Pro, and weekly use in the $20 Pro plan.",
 };

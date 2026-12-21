@@ -21,9 +21,9 @@ export const maiThinking1: ToolReview = {
       plan: "Microsoft Foundry (Global deployment)",
       price: "$2.00 / $8.00 per 1M tokens",
       features: [
-        "Input $2.00, cached input $0.20, output $8.00 per 1M tokens (Azure Foundry Models pricing page, checked 2026-12-03)",
+        "Input $2.00, cached input $0.20, output $8.00 per 1M tokens (Azure Foundry Models pricing page, checked 2026-12-21)",
         "Public preview on Microsoft Foundry since 2026-08-12 (private preview at the 2026-06-02 launch)",
-        "256K-token context window, function calling, developer instructions",
+        "256K-token context window and up to 64,000 output tokens per the Foundry catalog (Microsoft's own model page says 128K context)", "Function calling and developer instructions",
         "Chat Completions API compatible",
       ],
     },
@@ -33,7 +33,7 @@ export const maiThinking1: ToolReview = {
       features: [
         "Microsoft said on 2026-06-02 that its models are 'going to be widely available for developers on OpenRouter', Fireworks and Baseten",
         "Baseten's own 2026-06-02 post: 'MAI-Thinking-1 will be available on Baseten soon' (early-access application)",
-        "Not listed in OpenRouter's public model catalog as of 2026-12-03",
+        "Not listed in OpenRouter's public model catalog as of 2026-12-21",
       ],
     },
     {
@@ -55,12 +55,18 @@ export const maiThinking1: ToolReview = {
     "256K context + Chat Completions API compatibility makes it a near drop-in for existing reasoning workloads, and Foundry access is now self-serve public preview rather than private preview",
   ],
   cons: [
-    "Third-party availability lagged the announcement: Baseten, Fireworks and OpenRouter were announced as coming on 2026-06-02, and OpenRouter's catalog still had no MAI-Thinking-1 listing on 2026-12-03 -- in practice this is a Foundry model",
+    "Microsoft's own pages disagree on context size: the Foundry catalog says 256K tokens and the model page says 128K (both read 2026-12-21)",
+    "Third-party availability lagged the announcement: Baseten, Fireworks and OpenRouter were announced as coming on 2026-06-02, and OpenRouter's catalog still had no MAI-Thinking-1 listing on 2026-12-21 -- in practice this is a Foundry model",
     "Still a preview: Foundry access is public preview, not general availability, six months after launch, and Microsoft's seven November models did not include a new version",
     "Microsoft's benchmark and preference numbers are self-reported; independent AIME / SWE-Bench Pro confirmation typically lags announcement by several weeks",
     "No open weights -- this is an API/Foundry model, not a self-hostable open-weight release like Phi or the local-LLM tier",
   ],
   knownIssues: [
+    {
+      description: "Still a preview, still $2 / $8, and Microsoft's pages disagree on one number (checked 2026-12-21). The Foundry catalog lists MAI-Thinking-1 as Preview, with the same version from June 2026. Azure's price page still shows $2 input, $0.20 cached input and $8 output per 1M tokens. The catalog gives a 256K-token context window and up to 64,000 output tokens. Microsoft's own model page, last changed on December 14, says 128K. Test long inputs before you rely on the larger figure. OpenRouter still does not list the model, and Microsoft's blog has no new post about it since Ignite in November.",
+      source: "Microsoft Foundry model catalog (ai.azure.com/catalog/models/MAI-Thinking-1); Azure Foundry Models pricing; Microsoft AI model page (page metadata modified 2026-12-14) and blog index; OpenRouter model API -- fetched 2026-12-21",
+      date: "2026-12-21",
+    },
     {
       description: "No new version at Ignite, and the price is unchanged. Microsoft announced seven new models on November 17, 2026, but MAI-Thinking-1 did not get a successor. For coding, Microsoft now points to a separate model, MAI Code 2. On December 3, MAI-Thinking-1 was still in public preview on Foundry at $2 input, $0.20 cached input and $8 output per 1M tokens, and OpenRouter still did not list it. The model page now lets you sign in and chat in MAI Labs, for personal, non-commercial use only. Microsoft also says MAI Licensed Weights are coming soon, so some customers can run MAI models in their own Azure account.",
       source: "Microsoft AI: Microsoft Ignite 2026 and MAI Licensed Weights (both 2026-11-17), MAI-Thinking-1 model page; Azure Foundry Models pricing; OpenRouter model API (fetched 2026-12-03)",
@@ -96,8 +102,13 @@ export const maiThinking1: ToolReview = {
   notFor: "Anyone who wants a full chat app (MAI Labs is a limited preview for personal, non-commercial use only), teams that need open weights for self-hosting (use the local-LLM tier), anyone who needs a GA service level (still public preview), or teams that want to reach it through OpenRouter, Fireworks or Baseten today (announced, not confirmed live).",
   verdict: "MAI-Thinking-1 is Microsoft's first reasoning model built in-house. Microsoft's own numbers were competitive at launch in June 2026: 97.0% on AIME 2025, 52.8% on SWE-Bench Pro, and a win over Claude Sonnet 4.6 in a human preference test. Six months later it is starting to look dated. It is still a public preview, the benchmarks are still Microsoft's own, and the November 2026 Ignite event brought no new version. The price is fair at $2 in and $8 out per 1M tokens. The promised OpenRouter listing is still missing, so this is mainly a Foundry model for Azure customers. For coding work, look at Microsoft's newer MAI Code 2 first.",
 
-  lastReviewedDate: "2026-12-03",
+  lastReviewedDate: "2026-12-21",
   dataSources: [
+    { name: "Microsoft Foundry model catalog: MAI-Thinking-1 (Lifecycle Preview, 256k context, 64000 output)", url: "https://ai.azure.com/catalog/models/MAI-Thinking-1", dateAccessed: "2026-12-21" },
+    { name: "Microsoft Azure: Foundry Models pricing (MAI-Thinking-1 Global $2 / $0.20 / $8)", url: "https://azure.microsoft.com/en-us/pricing/details/ai-foundry-models/microsoft/", dateAccessed: "2026-12-21" },
+    { name: "Microsoft AI: MAI-Thinking-1 model page (128K context)", url: "https://microsoft.ai/models/mai-thinking-1/", dateAccessed: "2026-12-21" },
+    { name: "Microsoft AI: Blog index (newest post 2026-12-14)", url: "https://microsoft.ai/blog/", dateAccessed: "2026-12-21" },
+    { name: "OpenRouter: public model catalog API (no MAI model listed)", url: "https://openrouter.ai/api/v1/models", dateAccessed: "2026-12-21" },
     { name: "Microsoft AI: Microsoft Ignite 2026 (2026-11-17)", url: "https://microsoft.ai/news/microsoft-ignite-2026/", dateAccessed: "2026-12-03" },
     { name: "Microsoft AI: Introducing MAI Licensed Weights (2026-11-17)", url: "https://microsoft.ai/news/introducing-mai-licensed-weights/", dateAccessed: "2026-12-03" },
     { name: "Microsoft AI: Introducing MAI-Thinking-1 (2026-06-02, updated 2026-08-12)", url: "https://microsoft.ai/news/introducing-mai-thinking-1/", dateAccessed: "2026-12-03" },
