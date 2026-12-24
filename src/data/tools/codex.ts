@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const codex: ToolReview = {
   slug: "codex",
   name: "Codex (OpenAI)",
-  tagline: "OpenAI's coding agent, included with ChatGPT and available as an app, a command-line tool, an IDE extension and a cloud service. **OpenAI will end support for Codex on Intel Macs on January 15, 2027, so move scripts and build machines to an Apple silicon Mac or Linux before then.** GPT-6.3 Astra, at $8 / $40 per 1M API tokens, is the default model for new command-line chats on eligible accounts.",
+  tagline: "OpenAI's coding agent, included with ChatGPT and available as an app, a command-line tool, an IDE extension and a cloud service. **Since December 23, 2026 Codex can add sound effects, instrumental music and speech to a project on paid plans.** OpenAI will end support for Codex on Intel Macs on January 15, 2027, so move scripts and build machines to an Apple silicon Mac or Linux before then.",
   category: "ai-code-assistants",
   url: "https://openai.com/index/introducing-codex/",
 
@@ -51,6 +51,21 @@ export const codex: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Codex can generate sound since December 23, 2026. Describe what you want to hear, and it adds sound effects, ambience, instrumental music or speech to a project such as a game or an animation. It is rolling out to all paid ChatGPT plans, on web and desktop. It cannot make standalone songs or singing, clone a voice, or take audio files as input. Usage limits apply, but the help article gives no numbers. The feature is not in the API.",
+      source: "ChatGPT release notes 'December 23, 2026' (help.openai.com/en/articles/6825453-chatgpt-release-notes); OpenAI Help Center: Generating sound in ChatGPT and Codex (help.openai.com/en/articles/20001764); the OpenAI Deployment Safety Hub lists a Sound System Card dated 2026-12-23 -- fetched 2026-12-24",
+      date: "2026-12-23",
+    },
+    {
+      description: "Codex CLI 0.180.0 came out on December 23, 2026. You can now set reasoning effort with an --effort flag in codex exec and codex review. Eligible workspace-write sessions now default to automatic approval review. Explicit reviewer choices and managed policies still take priority. Codex can also follow long-running MCP tasks to the end and show live progress. Fixes include /export silently leaving out messages when history was only partly loaded, Enter and Backspace in external editors on Windows, and Linux sandbox permissions across symlinks and bind mounts.",
+      source: "OpenAI Codex changelog (learn.chatgpt.com/docs/changelog, entry 2026-12-23, Codex CLI 0.180.0) -- fetched 2026-12-24",
+      date: "2026-12-23",
+    },
+    {
+      description: "The model switch for old GPT-5.6 threads was due to start on December 23, 2026. Codex moves a GPT-5.6 Sol thread to GPT-6.2 Sol, and a GPT-5.6 Terra thread to GPT-6.1 Terra, the next time you send a message. As of 2026-12-24 the Codex changelog still words this as a future step. OpenAI's Business models article now puts it in the present tense, for users signed in with ChatGPT who have access to the replacement model. It adds that GPT-5.6 Luna stays available in Work and Codex, and that Daybreak Blue users keep GPT-5.6 Sol and Terra. Test the new model before you continue a long-running thread.",
+      source: "OpenAI Help Center: ChatGPT Business models and limits (help.openai.com/en/articles/12003714), compared with our copy from 2026-12-21; OpenAI Codex changelog entry 2026-12-02 (learn.chatgpt.com/docs/changelog) -- fetched 2026-12-24",
+      date: "2026-12-23",
+    },
+    {
       description: "A stronger model reached Codex on December 21, 2026, but only for invited partners. GPT-Ada is the first model in OpenAI Voyager, a program for vetted companies and research groups. They can use it in Codex, through the API and on partner platforms. OpenAI says one of its engineers used GPT-Ada to build a JavaScript engine in two days, with about 70 agents working at a time. It also says GPT-Ada agents raised GPT-6.3 Astra's throughput in Codex by more than 30%. There is no public price. Regular Codex plans do not include it, so GPT-6.3 Astra is still the top choice for everyone else.",
       source: "OpenAI: Introducing OpenAI Voyager (openai.com/index/voyager/, December 21, 2026) -- fetched 2026-12-21",
       date: "2026-12-21",
@@ -91,7 +106,7 @@ export const codex: ToolReview = {
       date: "2026-12-04",
     },
     {
-      description: "Missed earlier: GPT-5.6 Sol and GPT-5.6 Terra left the Codex model picker on December 2 for most users. You can keep working in old threads for now. From December 23, Codex will switch models the next time you send a message in one of those threads. GPT-5.6 Sol threads move to GPT-6.2 Sol, and GPT-5.6 Terra threads move to GPT-6.1 Terra. If a long-running thread depends on GPT-5.6 behavior, finish it or test the new model before December 23.",
+      description: "Missed earlier: GPT-5.6 Sol and GPT-5.6 Terra left the Codex model picker on December 2 for most users. You can keep working in old threads for now. The switch was due to start on December 23: Codex changes models the next time you send a message in one of those threads. GPT-5.6 Sol threads move to GPT-6.2 Sol, and GPT-5.6 Terra threads move to GPT-6.1 Terra. As of 2026-12-24 the changelog still words this as a future step, but OpenAI's Business models article now describes the switch in the present tense. If a long-running thread depends on GPT-5.6 behavior, test the new model before you continue it.",
       source: "OpenAI Codex changelog (learn.chatgpt.com/docs/changelog, entry 2026-12-02, 'Retiring GPT-5.6 Sol and Terra in Codex') -- fetched 2026-12-09",
       date: "2026-12-02",
     },
@@ -230,8 +245,12 @@ export const codex: ToolReview = {
   notFor: "Developers who want to approve each small edit as it happens (Claude Code or Cursor may fit better). Also not ideal for complex architectural refactors where the AI needs human guidance throughout the process.",
   verdict: "Codex is OpenAI's answer to Claude Code and Devin, and it has one killer advantage: it's bundled with ChatGPT Plus. If you're already paying $20/mo for ChatGPT, you get a cloud coding agent for free. Running several tasks at once and checking back later is its best feature. The best model got easier to use on December 11, 2026: GPT-6.3 Astra comes with about three times the Plus allowance of GPT-6.2 Astra at the same API price. GPT-6.2 Sol is still the cheaper choice for everyday work. One change to plan around: since December 14, 2026 Codex and ChatGPT share one usage allowance, so heavy use of one leaves less for the other. If you use an Intel Mac, note that official support ends on January 15, 2027. The main limits are strict rules on security work and a token bill that climbs quickly in Persistent mode. For straightforward coding tasks and code review, it's excellent. For work that needs constant back-and-forth, Claude Code's interactive approach is still better.",
 
-  lastReviewedDate: "2026-12-21",
+  lastReviewedDate: "2026-12-24",
   dataSources: [
+    { name: "OpenAI Codex changelog (2026-12-23: Codex CLI 0.180.0; 2026-12-02 GPT-5.6 thread switch note unchanged)", url: "https://learn.chatgpt.com/docs/changelog", dateAccessed: "2026-12-24" },
+    { name: "ChatGPT release notes: December 23, 2026 (sound generation in ChatGPT and Codex)", url: "https://help.openai.com/en/articles/6825453-chatgpt-release-notes", dateAccessed: "2026-12-24" },
+    { name: "OpenAI Help Center: Generating sound in ChatGPT and Codex (all paid plans, web and desktop)", url: "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex", dateAccessed: "2026-12-24" },
+    { name: "OpenAI Help Center: ChatGPT Business models and limits (Codex switches models in affected GPT-5.6 threads)", url: "https://help.openai.com/en/articles/12003714-chatgpt-business-models-and-limits", dateAccessed: "2026-12-24" },
     { name: "Codex changelog (CLI 0.179.0 on 2026-12-17)", url: "https://learn.chatgpt.com/docs/changelog", dateAccessed: "2026-12-21" },
     { name: "OpenAI: Introducing OpenAI Voyager (December 21, 2026) -- GPT-Ada in Codex for invited partners", url: "https://openai.com/index/voyager/", dateAccessed: "2026-12-21" },
     { name: "OpenAI Help Center: End of Intel Mac support for ChatGPT and Codex (January 15, 2027)", url: "https://help.openai.com/en/articles/20001756", dateAccessed: "2026-12-21" },

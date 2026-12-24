@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const cursor: ToolReview = {
   slug: "cursor",
   name: "Grok Build (formerly Cursor)",
-  tagline: "**Cursor is now called Grok Build: its owner, SpaceXSI (formerly xAI), announced the new name on 2026-11-30 and says the core app works as before.** **On December 17, cloud agents gained Mac virtual machines in beta, a day after Windows ones, so they can build and test iPhone apps for you.** New customers buy it through The X Subscription (Plus $8, Premium $30, Super $100, Ultra $200), where Claude, GPT and Gemini cost extra at API prices and are not offered on Plus.",
+  tagline: "**Cursor is now called Grok Build: its owner, SpaceXSI (formerly xAI), announced the new name on 2026-11-30 and says the core app works as before.** **Claude Opus 5.6 and Sonnet 5.6 were on the model list by December 24, 2026, at the same prices as the 5.5 models.** New customers buy it through The X Subscription (Plus $8, Premium $30, Super $100, Ultra $200), where Claude, GPT and Gemini cost extra at API prices and are not offered on Plus.",
   category: "ai-code-assistants",
   url: "https://cursor.com",
 
@@ -73,6 +73,11 @@ export const cursor: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Claude Opus 5.6 and Claude Sonnet 5.6 are on Grok Build's model list. Anthropic launched both on December 21, 2026. They were listed here when we checked on December 24 and were missing from our December 21 copy. The docs page has no date. Prices match the 5.5 models: Opus 5.6 costs $4 input and $20 output per 1M tokens, and Sonnet 5.6 costs $2 and $10. Both handle up to 1M tokens in Max Mode with no long-context surcharge. Thinking is always on, with five effort levels. SpaceXSI's docs also list a Fast mode for Opus 5.6 at twice the rates. Like other outside models, they need Premium or higher and are billed from prepaid credit. Muse Ember 1.1 is still shown as free, although its free period was due to end on December 15.",
+      source: "SpaceXSI Docs: Models and pricing (docs.grok.com/build/agents-window/models-and-pricing.md, also reached via cursor.com/docs/models; undated, both models absent from our 2026-12-21 copy); model pages (docs.grok.com/build/agents-window/models/claude-opus-5-6.md and claude-sonnet-5-6.md) -- fetched 2026-12-24",
+      date: "2026-12-21",
+    },
+    {
       description: "Grok Build's cloud agents can now work on a Mac (2026-12-17). Each agent gets its own virtual machine with Xcode and the iOS Simulator. It can build an iPhone app, test it and send back screenshots and recordings with the pull request. The docs say Mac machines are in beta, come with every plan that includes cloud agents, and cost nothing extra during the beta. Pricing and limits may change. Linux agents can now run the Android emulator too. There are gaps: teams that use Privacy Mode or their own encryption keys cannot run Mac agents yet, and neither can code hosted on GitLab, Azure DevOps or GitHub Enterprise Server.",
       source: "SpaceXSI 'Grok Build adds Mac VMs and Android emulator support' (grok.com/news/grok-build-adds-mac-vms, JSON-LD datePublished 2026-12-17); SpaceXSI Docs: macOS Cloud Agents (docs.grok.com/build/agents-window/cloud-agent/macos) -- fetched 2026-12-21",
       date: "2026-12-17",
@@ -98,7 +103,7 @@ export const cursor: ToolReview = {
       date: "2026-12-10",
     },
     {
-      description: "Meta's Muse Ember 1.1 joined Grok Build's model list on December 10, 2026. [Update: the free period was due to end on December 15. On December 21 the docs still listed the model as free and still carried the old notice, so the switch to paid rates is not confirmed.] The models and pricing docs say it is free until 4:00 PM PST on December 15, 2026. After that it costs $0.07 per 1M input tokens, $0.002 for cached input and $0.35 per 1M output tokens. Like Muse Wonder, it handles up to 1M tokens in Max Mode at the same rates, with no long-context surcharge. It is not offered with US data residency. The docs page is undated and the Grok Build changelog does not mention the model, so the date here is when we first saw it.",
+      description: "Meta's Muse Ember 1.1 joined Grok Build's model list on December 10, 2026. [Update: the free period was due to end on December 15. On December 24 the docs still listed the model as free and still carried the old notice, so the switch to paid rates is not confirmed as of 2026-12-24.] The models and pricing docs say it is free until 4:00 PM PST on December 15, 2026. After that it costs $0.07 per 1M input tokens, $0.002 for cached input and $0.35 per 1M output tokens. Like Muse Wonder, it handles up to 1M tokens in Max Mode at the same rates, with no long-context surcharge. It is not offered with US data residency. The docs page is undated and the Grok Build changelog does not mention the model, so the date here is when we first saw it.",
       source: "SpaceXSI Docs: Models and pricing (docs.grok.com/build/agents-window/models-and-pricing, reached via cursor.com/docs/models; Muse Ember 1.1 absent at 09:02 PST, listed at a 09:18 PST re-check) -- fetched 2026-12-10",
       date: "2026-12-10",
     },
@@ -347,8 +352,11 @@ export const cursor: ToolReview = {
   notFor: "Developers happy with their current editor setup who just want basic autocomplete -- Copilot is still less disruptive for that. Also not for anyone who wants Claude or GPT for every task: those cost extra here, so paying Anthropic or OpenAI directly is simpler.",
   verdict: "Cursor is now Grok Build (renamed 2026-11-30). The app works as before, and models from OpenAI, Anthropic and Google are all still available. What has changed is who sells it and what the price covers. New customers buy The X Subscription, which includes only Grok and Composer models. Claude, GPT and Gemini cost extra at API prices. If you like working with Grok and Composer, Premium at $30 is a fair deal and the agent tools are some of the deepest anywhere: cloud agents, shared Projects, live apps, automatic code review and now a terminal on the same system. If you mainly use Claude or GPT, compare the total cost with paying those companies directly or with GitHub Copilot. Also weigh the October security incident, which Cursor explained openly but which reached some stored agent sessions and support data. For developers going all-in on agents, this is still one of the first tools to try. For everyone else, Claude Code plus Copilot is a simpler setup.",
 
-  lastReviewedDate: "2026-12-21",
+  lastReviewedDate: "2026-12-24",
   dataSources: [
+    { name: "SpaceXSI Docs: Models and pricing (Claude Opus 5.6 and Sonnet 5.6 listed; Muse Ember 1.1 still shown as free on 2026-12-24)", url: "https://docs.grok.com/build/agents-window/models-and-pricing.md", dateAccessed: "2026-12-24" },
+    { name: "SpaceXSI Docs: Claude Opus 5.6 model page (Fast mode at twice the rates)", url: "https://docs.grok.com/build/agents-window/models/claude-opus-5-6.md", dateAccessed: "2026-12-24" },
+    { name: "SpaceXSI Docs: Claude Sonnet 5.6 model page", url: "https://docs.grok.com/build/agents-window/models/claude-sonnet-5-6.md", dateAccessed: "2026-12-24" },
     { name: "SpaceXSI: Grok Build adds Mac VMs and Android emulator support (2026-12-17)", url: "https://grok.com/news/grok-build-adds-mac-vms", dateAccessed: "2026-12-21" },
     { name: "SpaceXSI Docs: macOS Cloud Agents", url: "https://docs.grok.com/build/agents-window/cloud-agent/macos", dateAccessed: "2026-12-21" },
     { name: "Grok Build changelog (Desktop 3.35 and Android 0.4.0, 2026-12-16)", url: "https://grok.com/product/build/changelog", dateAccessed: "2026-12-21" },
@@ -423,7 +431,7 @@ export const cursor: ToolReview = {
   ],
   affiliateUrl: "https://cursor.com",
   status: "active",
-  poweredBy: "Included on paid plans: Grok 4.7, 4.6 and 4.5 and Composer 2.5. At API list price on Premium and up: Claude Fable 5.2, Opus 5.5, Sonnet 5.5 and Haiku 5.5; GPT-6 Astra, Sol and Luna, GPT-6.1 Sol and Terra, GPT-6.2 Astra and Sol, GPT-6.3 Astra; Gemini Helium, Gemini 4 Argon, Carbon, Hydrogen and Neon, Gemini 3.8 Flash and 3.1 Pro; Muse Wonder and Muse Ember 1.1 (model list read 2026-12-21). Voice chat runs on Grok Voice",
+  poweredBy: "Included on paid plans: Grok 4.7, 4.6 and 4.5 and Composer 2.5. At API list price on Premium and up: Claude Fable 5.2, Opus 5.6 and 5.5, Sonnet 5.6 and 5.5, and Haiku 5.5; GPT-6 Astra, Sol and Luna, GPT-6.1 Sol and Terra, GPT-6.2 Astra and Sol, GPT-6.3 Astra; Gemini Helium, Gemini 4 Argon, Carbon, Hydrogen and Neon, Gemini 3.8 Flash and 3.1 Pro; Muse Wonder and Muse Ember 1.1 (model list read 2026-12-24). Voice chat runs on Grok Voice",
   metaTitle: "Cursor Review 2026: Now Grok Build, OpenAI Models Stay",
   metaDescription: "Cursor is now Grok Build (Nov 30, 2026). Cloud agents run on Mac and Windows VMs in beta. Sold via The X Subscription: Plus $8, Premium $30, Super $100.",
 };

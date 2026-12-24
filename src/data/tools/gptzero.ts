@@ -86,14 +86,14 @@ export const gptZero: ToolReview = {
   notFor: "Anyone who expects 100% accuracy. No AI detector is reliable enough to be the sole basis for an accusation of cheating.",
   verdict: "GPTZero is the best AI detector available right now, but that's a low bar. It's more accurate than competitors and the sentence-level highlighting is genuinely useful. But false positives remain a serious issue, especially for non-native English writers. Version 5.0 (November 2026) claims far fewer false positives, but those numbers are GPTZero's own. Use it as one signal among many, not as definitive proof. The fundamental problem is that AI detection is an arms race, and detectors are losing. Note too that GPTZero is now owned by Superhuman, Grammarly's parent, so expect it to show up inside Superhuman Go over time.",
 
-  lastReviewedDate: "2026-12-07",
+  lastReviewedDate: "2026-12-24",
   dataSources: [
     { name: "GPTZero: Introducing GPTZero 5.0 (2026-11-23)", url: "https://gptzero.me/news/introducing-gptzero-5/", dateAccessed: "2026-12-07" },
     { name: "GPTZero: Introducing GPTZero 4o (2026-10-18)", url: "https://gptzero.me/news/introducing-gptzero-4o/", dateAccessed: "2026-12-07" },
     { name: "Superhuman blog: GPTZero is Now Part of Superhuman (2026-09-30)", url: "https://blog.superhuman.com/superhuman-acquires-gptzero/", dateAccessed: "2026-12-07" },
-    { name: "GPTZero pricing -- Free 10K words, Premium $12.99/mo annual, Professional $24.99/mo annual (confirmed unchanged 2026-12-07)", url: "https://gptzero.me/pricing", dateAccessed: "2026-12-07" },
-    { name: "GPTZero news index", url: "https://gptzero.me/news", dateAccessed: "2026-12-07" },
-    { name: "GPTZero official site", url: "https://gptzero.me/", dateAccessed: "2026-12-07" },
+    { name: "GPTZero pricing -- Free 10K words, Premium $12.99/mo annual, Professional $24.99/mo annual (confirmed unchanged 2026-12-24)", url: "https://gptzero.me/pricing", dateAccessed: "2026-12-24" },
+    { name: "GPTZero news index (no product or price news between Dec 7 and Dec 24, 2026)", url: "https://gptzero.me/news", dateAccessed: "2026-12-24" },
+    { name: "GPTZero official site (footer links to Superhuman; legal name GPTZero Inc.)", url: "https://gptzero.me/", dateAccessed: "2026-12-24" },
     { name: "Reddit r/professors", dateAccessed: "2026-04-02" },
     { name: "G2 Reviews", dateAccessed: "2026-04-02" },
     { name: "Independent accuracy benchmarks", dateAccessed: "2026-04-02" },

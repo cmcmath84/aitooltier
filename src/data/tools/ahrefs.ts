@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const ahrefs: ToolReview = {
   slug: "ahrefs",
   name: "Ahrefs",
-  tagline: "The SEO toolset that backlink experts swear by, with huge data and a clean interface. New in November 2026: Traffic Explorer, a $99 a month tool that estimates where any site gets its visitors. A new version of Domain Rating is still delayed, with no new date as of December 21, 2026.",
+  tagline: "The SEO toolset that backlink experts swear by, with huge data and a clean interface. **New in December 2026: Agent Desk, a workspace where the Agent A assistant answers questions, runs scheduled checks and builds reports on paid plans.** Traffic Explorer, added in November, estimates where any site gets its visitors. A new version of Domain Rating is still delayed, with no new date as of December 21, 2026.",
   category: "ai-seo-tools",
   url: "https://ahrefs.com",
 
@@ -68,6 +68,11 @@ export const ahrefs: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Ahrefs launched Agent Desk, a workspace for AI marketing work (announced 2026-12-22 in its November and December update). Ask Ahrefs is now called Agent A and sits at the core of it. Agent A answers questions about your sites, competitors and keywords. It also sends marketing suggestions each morning, creates reports and briefs that teammates can comment on, runs scheduled checks, and works with Notion and Slack. Customers on paid plans below Enterprise have it now, with usage limits set by plan. Enterprise customers must ask their account manager. The same update adds a Paths report in Web Analytics, keyword lists in Site Explorer, Bot Analytics in API v3 and MCP, and write actions in the Ahrefs MCP server.",
+      source: "Ahrefs blog: Agent Desk, Paths report, and more, November-December 2026 (ahrefs.com/blog/new-features-november-december-2026/, JSON-LD datePublished 2026-12-22) -- fetched 2026-12-24",
+      date: "2026-12-22",
+    },
+    {
       description: "Ahrefs explained its AI Prompt Index in a post on December 8, 2026. The index is part of Brand Radar. You type in a brand and see how often AI answers mention it, with no setup. Ahrefs says it holds more than 600 million prompts, with answers from Google AI Overviews, Google AI Mode, Gemini, ChatGPT and Perplexity. It builds the prompts from its own keyword data and Google questions, so they are not copied from real chats. Answers are refreshed once a month. One AI index costs $199 a month. All five cost $699 a month.",
       source: "Ahrefs blog: AI Prompt Visibility Index (2026-12-08)",
       date: "2026-12-08",
@@ -107,8 +112,9 @@ export const ahrefs: ToolReview = {
   notFor: "Small businesses or bloggers on a budget -- the pricing is hard to justify unless SEO is your primary growth channel.",
   verdict: "Ahrefs is the gold standard for backlink analysis and competitive research. The data quality is genuinely best-in-class, and the interface makes complex SEO data approachable. But the pricing is a real barrier. The $29 Starter plan is limited, Lite costs $129 a month with a credit cap, and unlimited credits start at $249. The newer AI features are fine but nothing special. If backlinks and competitive analysis are central to your work, Ahrefs is worth the investment. If you mostly need keyword research and on-page tools, Semrush might give you more for less.",
 
-  lastReviewedDate: "2026-12-21",
+  lastReviewedDate: "2026-12-24",
   dataSources: [
+    { name: "Ahrefs blog: Agent Desk, Paths report, and more (2026-12-22)", url: "https://ahrefs.com/blog/new-features-november-december-2026/", dateAccessed: "2026-12-24" },
     { name: "Ahrefs blog: AI Prompt Visibility Index (2026-12-08)", url: "https://ahrefs.com/blog/ai-prompt-index/", dateAccessed: "2026-12-21" },
     { name: "Ahrefs blog: Brand Radar and its prices (2026-12-08)", url: "https://ahrefs.com/blog/brand-radar/", dateAccessed: "2026-12-21" },
     { name: "Letaido by Ahrefs ($99 a month)", url: "https://letaido.com/", dateAccessed: "2026-12-21" },

@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const glm: ToolReview = {
   slug: "glm",
   name: "GLM / Z.ai (Zhipu AI)",
-  tagline: "**GLM-5.4 launched on 2026-11-23 as the new flagship from Z.ai, at the same API price as GLM-5.3.** Z.ai says it plans to release the weights, but they are not public yet. The newest GLM weights you can download are GLM-5.3 (custom licence) and GLM-5.3-Flash (MIT).",
+  tagline: "**GLM-5.4 weights are now public on Hugging Face under a custom GLM-5.4 License, first seen on December 24, 2026.** GLM-5.4 launched on 2026-11-23 as the Z.ai flagship, at the same API price as GLM-5.3. GLM-5.3-Flash remains the MIT-licensed download.",
   category: "ai-local-models",
   url: "https://z.ai",
 
@@ -20,7 +20,7 @@ export const glm: ToolReview = {
     {
       plan: "Self-hosted (Free)",
       price: "$0",
-      features: ["Licence now depends on the model: GLM-5.2 and GLM-5.3-Flash are MIT (no MAU clauses); the GLM-5.3 flagship ships under a custom 'glm-5.3' licence -- read it before commercial deployment", "Full weights on Hugging Face", "Commercial use fully permitted on the MIT models"],
+      features: ["Licence now depends on the model: GLM-5.2 and GLM-5.3-Flash are MIT (no MAU clauses); GLM-5.4 (public by 2026-12-24) and GLM-5.3 ship under custom licences -- read them before commercial deployment", "Full weights on Hugging Face", "Commercial use fully permitted on the MIT models"],
     },
     {
       plan: "API (Z.ai, GLM-5.4)",
@@ -43,7 +43,7 @@ export const glm: ToolReview = {
         "Lite includes 10,000 credits a week. Pro is 6x Lite and Max is 14x Lite",
         "Every plan supports GLM-5.4, GLM-5.3 and GLM-5.3-Flash",
         "Weekly quota goes 1.5 times as far on GLM-5.4 as on GLM-5.3. Off-peak use counts at half the standard rate",
-        "GLM-5.3-Flash counts at half quota from 2026-11-24 to 2026-12-24",
+        "GLM-5.3-Flash counts at half quota from 2026-11-24 to 2027-01-31 (first set to end on 2026-12-24)",
         "One-time Credits Packs add 10,000, 30,000 or 70,000 credits. They last 2 months, and you can buy 3 a month",
         "Team plans: Standard $88 per seat, Premium $188 per seat",
       ],
@@ -59,13 +59,23 @@ export const glm: ToolReview = {
     "GLM-5.4 takes up to 1M tokens of context and accepts text, images, video and files. GLM models are strong in both Chinese and English",
   ],
   cons: [
-    "GLM-5.4 weights are not public yet. Z.ai also says the model can get stuck in very long thinking loops, and you cannot turn its thinking off",
+    "GLM-5.4 weights use a custom licence, not MIT, with a security review rule for very large companies that sell model access. Z.ai also says the model can get stuck in very long thinking loops, and you cannot turn its thinking off",
     "Smaller Western community than Qwen or DeepSeek -- fewer tutorials, quants, fine-tunes",
     "English tone is noticeably more stilted than Claude or Mistral for creative writing",
     "PRC content filters apply to politically sensitive topics",
     "Ollama support lags behind Qwen/Llama/Mistral release cycles",
   ],
   knownIssues: [
+    {
+      description: "GLM-5.4 weights are now public on Hugging Face. We first saw the zai-org/GLM-5.4 repository on December 24, 2026. It was not in the public list on December 21, and it was last changed on December 23. Z.ai has not posted a release date, so the exact day is not known. Two more repositories, GLM-5.4-BF16 and GLM-5.4-FP8, appeared with it. The download is not gated. The licence is a custom GLM-5.4 License, not MIT. It allows use, changes, fine-tuning and sale. One extra rule applies to companies that sell model access and earn more than 1 billion US dollars over 12 months with their affiliates. They must pass a Z.AI security review before commercial use. The model card points to SGLang, vLLM, TokenSpeed and Transformers for serving.",
+      source: "Hugging Face zai-org/GLM-5.4 (LICENSE file; API record: createdAt 2026-12-01, lastModified 2026-12-23, not gated; model card); zai-org model list compared with our 2026-12-21 copy -- read 2026-12-24",
+      date: "2026-12-23",
+    },
+    {
+      description: "Z.ai extended the GLM-5.3-Flash half-quota offer. The GLM Coding Plan page used to say the offer ran from November 24 to December 24. On December 24, 2026 the page said November 24, 2026 to January 31, 2027. During the offer, GLM-5.3-Flash use counts at 50% of the normal quota. The page gives no date for the change.",
+      source: "Z.ai docs GLM Coding Plan overview (docs.z.ai/devpack/overview), compared with our 2026-12-21 copy -- read 2026-12-24",
+      date: "2026-12-24",
+    },
     {
       description: "GLM-5.4 is the new flagship, but its weights are not out yet (2026-11-23). Z.ai calls it its first loop transformer. It reuses 28 layers of the GLM-5 base for two passes, at about 750B parameters. It takes video, image, text and file input, with 1M context and 128K output. It launched in the GLM Coding Plan, ZCode and Z.ai Chat. The API followed at $1.40 input and $4.40 output per 1M tokens. Z.ai says it plans to open the weights 'after completing necessary safety hardening' and gives no date. They were still not on Hugging Face on December 21. The same post says a 'significantly larger model' comes next and will be ready soon. Z.ai also admits the model can fall into 'marathon thinking' loops. On December 2, Mistral added GLM-5.4 to Mistral Cloud.",
       source: "Z.ai (z.ai/blog/glm-5.4, dated 2026-11-23; docs.z.ai/guides/llm/glm-5.4; docs.z.ai pricing page); Mistral (mistral.ai news, RSS 2026-12-02); Hugging Face zai-org list, newest repos dated 2026-08-25 -- checked 2026-12-03 and again 2026-12-21",
@@ -107,12 +117,15 @@ export const glm: ToolReview = {
       date: "2026-02",
     },
   ],
-  bestFor: "Coding teams that want a strong model at a low price. Use GLM-5.4 through the API or the GLM Coding Plan. Use GLM-5.3-Flash (MIT) or GLM-5.3 (custom licence) if you need to run the weights yourself.",
+  bestFor: "Coding teams that want a strong model at a low price. Use GLM-5.4 through the API or the GLM Coding Plan. To run the weights yourself, use GLM-5.4 or GLM-5.3 (custom licences) or GLM-5.3-Flash (MIT).",
   notFor: "Consumer-facing English content generation (Mistral or Claude write better), or ultra-low-resource deployment (use Gemma 4 or Phi-4 instead).",
-  verdict: "GLM is one of the best value coding families. GLM-5.4 (November 23, 2026) is the new flagship and costs the same as GLM-5.3. Its weights are not public, so for now it is a hosted model. If you need to self-host, GLM-5.3 is the stronger download but has a custom licence. GLM-5.3-Flash is MIT and costs only $0.15 / $0.50 per 1M on the API. The main weakness is the ecosystem: there are fewer Western fine-tunes and tutorials than for Qwen or DeepSeek.",
+  verdict: "GLM is one of the best value coding families. GLM-5.4 (November 23, 2026) is the new flagship and costs the same as GLM-5.3. Its weights became public on Hugging Face in late December 2026 under a custom GLM-5.4 License, so you can now host it yourself if you have the hardware. Read the licence first. GLM-5.3-Flash is MIT and costs only $0.15 / $0.50 per 1M on the API. The main weakness is the ecosystem: there are fewer Western fine-tunes and tutorials than for Qwen or DeepSeek.",
 
-  lastReviewedDate: "2026-12-21",
+  lastReviewedDate: "2026-12-24",
   dataSources: [
+    { name: "Hugging Face: zai-org/GLM-5.4 LICENSE (GLM-5.4 License)", url: "https://huggingface.co/zai-org/GLM-5.4/raw/main/LICENSE", dateAccessed: "2026-12-24" },
+    { name: "Hugging Face API record: zai-org/GLM-5.4 (createdAt 2026-12-01, lastModified 2026-12-23, not gated)", url: "https://huggingface.co/api/models/zai-org/GLM-5.4", dateAccessed: "2026-12-24" },
+    { name: "Z.ai docs: GLM Coding Plan overview (read 2026-12-24; GLM-5.3-Flash half-quota offer now runs to January 31, 2027)", url: "https://docs.z.ai/devpack/overview", dateAccessed: "2026-12-24" },
     { name: "Hugging Face: zai-org models (no GLM-5.4 weights listed)", url: "https://huggingface.co/zai-org", dateAccessed: "2026-12-21" },
     { name: "Z.ai docs: GLM-5.3-Flash, FlashX and FlashX-Legal", url: "https://docs.z.ai/guides/vlm/glm-5.3-flash", dateAccessed: "2026-12-21" },
     { name: "Z.ai docs: GLM Coding Plan overview (GLM-5.3-Flash half-quota offer to December 24)", url: "https://docs.z.ai/devpack/overview", dateAccessed: "2026-12-21" },
@@ -189,5 +202,5 @@ export const glm: ToolReview = {
     quirks: "Strong on multilingual and tool use, weaker at playful conversation. Smaller community fine-tuning ecosystem than Llama or Qwen, so fewer 'flavored' checkpoints to pick from -- most deployments run the base instruction-tune.",
   },
   metaTitle: "GLM-5.4 Review 2026: Price, Open Weights, Coding Plan",
-  metaDescription: "GLM-5.4 review: Z.ai's Nov 23, 2026 flagship costs $1.40/$4.40 per 1M tokens. Weights are not public yet. GLM Coding Plan prices and GLM-5.3 compared.",
+  metaDescription: "GLM-5.4 review: Z.ai's Nov 23, 2026 flagship costs $1.40/$4.40 per 1M tokens. Weights are now public under a custom licence. GLM Coding Plan prices.",
 };

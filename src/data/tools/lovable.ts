@@ -62,6 +62,16 @@ export const lovable: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Newer Claude models and shared memory came to Lovable (2026-12-21 to 2026-12-23, vendor changelog). Since Dec 23, AI features in newer apps can use Claude Opus 5.6 and Claude Sonnet 5.6. Lovable says both cost the same as the 5.5 versions. They have no fast mode here, so Lovable suggests Opus 5.5 when a chat feature needs faster replies. Claude Fable 5.2 was added on Dec 22 and Gemini Helium on Dec 21. Also since Dec 23, Lovable reads the memory of your other projects in the same workspace, so it can reuse a decision you already made. It only reads that memory and never changes it. It follows your cross-project sharing settings.",
+      source: "Lovable changelog (lovable.dev/changelog, 'Dec 21, 2026', 'Dec 22, 2026' and 'Dec 23, 2026') -- fetched 2026-12-24",
+      date: "2026-12-23",
+    },
+    {
+      description: "Lovable's desktop app can now work with Blender (2026-12-22, vendor changelog). You connect it to Blender on your computer. Lovable can then inspect scenes, change objects and materials, and render in your open Blender session. It needs Blender 5.1 or newer and the Blender MCP add-on. The same day, Seedance 2.5 video in app features gained 1080p and 4K. A higher resolution costs more credits. Workspace settings were regrouped under shorter names, and links to the old pages still work. Eleven connectors arrived on Dec 22 and 23, including Clerk, PagerDuty, Postmark and Trello. The Google Maps pause was due on Dec 15. Lovable's docs still describe it in the future tense, so it is not confirmed on the vendor page as of 2026-12-24.",
+      source: "Lovable changelog (lovable.dev/changelog, 'Dec 22, 2026' and 'Dec 23, 2026'); Lovable docs: Google Maps Platform connector (docs.lovable.dev/integrations/google-maps.md) -- fetched 2026-12-24",
+      date: "2026-12-22",
+    },
+    {
       description: "Lovable can now build native iPhone and Android apps (2026-12-17, beta). You describe the app, test it in a cloud simulator or on your phone, and publish it to the App Store and Google Play. If it needs saved data or sign-in, it shares them with a website in the same project. Building uses your normal credits, and so does time in the simulator. Apple charges $99 a year and Google charges $25 once for the developer accounts you need to publish. Until December 31, one message that adds a mobile app gets up to 20 free credits, once per account. Enterprise plans are left out. Each project can have one mobile app, and Lovable cannot remove it later, so use a new project if you are only trying it.",
       source: "Lovable changelog (lovable.dev/changelog, 'Dec 17, 2026'); Lovable docs: Build iPhone and Android apps (docs.lovable.dev/features/mobile-apps) and the offer terms (docs.lovable.dev/promotions/mobile-app-promo-december: December 17, 2026, 15:00 CET to December 31, 2026, 23:59 CET) -- fetched 2026-12-21",
       date: "2026-12-17",
@@ -72,7 +82,7 @@ export const lovable: ToolReview = {
       date: "2026-12-20",
     },
     {
-      description: "Lovable now asks before costly media work, and its iPhone app was rebuilt (2026-12-13 to 2026-12-15, vendor changelog). Since Dec 15, Lovable stops and shows an estimate when a request for images, video or audio would use 5 build credits or more. If the estimate is more than your balance, it suggests a smaller version, such as a shorter clip. Enterprise plans got App levels in beta, which sort apps by how much protection they need. On Dec 14, Gemini Omni 1.2 Flash became the default video model for app features, with clips of up to 15 seconds. The iPhone app was redesigned and opens faster. On Dec 13, the Lovable MCP server began working with Perplexity. The Google Maps pause was due on Dec 15. Lovable's docs still describe it in the future tense, so it is not confirmed as of 2026-12-21.",
+      description: "Lovable now asks before costly media work, and its iPhone app was rebuilt (2026-12-13 to 2026-12-15, vendor changelog). Since Dec 15, Lovable stops and shows an estimate when a request for images, video or audio would use 5 build credits or more. If the estimate is more than your balance, it suggests a smaller version, such as a shorter clip. Enterprise plans got App levels in beta, which sort apps by how much protection they need. On Dec 14, Gemini Omni 1.2 Flash became the default video model for app features, with clips of up to 15 seconds. The iPhone app was redesigned and opens faster. On Dec 13, the Lovable MCP server began working with Perplexity. The Google Maps pause was due on Dec 15. Lovable's docs still describe it in the future tense, so it was not confirmed as of 2026-12-21. See the December 22 entry for the latest check.",
       source: "Lovable changelog (lovable.dev/changelog, entries dated 'Dec 15, 2026', 'Dec 14, 2026' and 'Dec 13, 2026'); Lovable docs (docs.lovable.dev/features/app-levels and docs.lovable.dev/integrations/google-maps: 'keep working without charges until December 15, 2026, 00:00 UTC') -- fetched 2026-12-17",
       date: "2026-12-15",
     },
@@ -216,8 +226,10 @@ export const lovable: ToolReview = {
   notFor: "Experienced developers building production applications with complex business logic. If you need custom backends, specific architectures, or clean maintainable code, you'll outgrow Lovable quickly.",
   verdict: "Lovable is genuinely magical for its target audience. Watching an app materialize from a text description is still impressive, and the 8M user base proves there's massive demand for this. But there's a ceiling, and you'll hit it faster than the marketing suggests. Simple CRUD apps and landing pages? Fantastic. Anything with complex state, custom business logic, or specific architectural needs? The generated code becomes a liability. Use it for prototypes and MVPs, but plan to rewrite if the project takes off. Native iPhone and Android apps arrived in December 2026. They are still in beta, so test well before you publish one.",
 
-  lastReviewedDate: "2026-12-21",
+  lastReviewedDate: "2026-12-24",
   dataSources: [
+    { name: "Lovable changelog (entries Dec 21 to Dec 23, 2026)", url: "https://lovable.dev/changelog", dateAccessed: "2026-12-24" },
+    { name: "Lovable docs: Google Maps Platform connector (Dec 15 pause still worded as upcoming on 2026-12-24)", url: "https://docs.lovable.dev/integrations/google-maps.md", dateAccessed: "2026-12-24" },
     { name: "Lovable docs: Test your mobile app on phones (simulator time uses credits)", url: "https://docs.lovable.dev/features/mobile-apps-test.md", dateAccessed: "2026-12-21" },
     { name: "Lovable changelog (entries Dec 16 to Dec 20, 2026)", url: "https://lovable.dev/changelog", dateAccessed: "2026-12-21" },
     { name: "Lovable docs: Build iPhone and Android apps with Lovable (beta)", url: "https://docs.lovable.dev/features/mobile-apps.md", dateAccessed: "2026-12-21" },
@@ -256,7 +268,7 @@ export const lovable: ToolReview = {
   ],
   affiliateUrl: "https://lovable.dev",
   status: "active",
-  poweredBy: "Claude (Anthropic) for the builder agent; AI features inside generated apps default to Gemini 3.8 Flash (since 2026-09-08) with Claude Opus 5.5, Sonnet 5.5 and Haiku 5.5, GPT-6.3 Astra (since 2026-12-11), GPT-6.2 and Gemini 4 options, and GPT Transcribe as the default speech-to-text model since 2026-10-16",
+  poweredBy: "Claude (Anthropic) for the builder agent; AI features inside generated apps default to Gemini 3.8 Flash (since 2026-09-08) with Claude Opus 5.6 and Sonnet 5.6 (since 2026-12-23), Claude Fable 5.2 (since 2026-12-22), Opus 5.5, Sonnet 5.5 and Haiku 5.5, GPT-6.3 Astra (since 2026-12-11), GPT-6.2, Gemini Helium (since 2026-12-21) and Gemini 4 options, and GPT Transcribe as the default speech-to-text model since 2026-10-16",
   metaTitle: "Lovable Review 2026: Pro $25, Now Builds Phone Apps",
   metaDescription: "Lovable review, December 2026. Build web apps and native iPhone and Android apps (beta) from plain words. Pro is $25 a month, Business $50.",
 };

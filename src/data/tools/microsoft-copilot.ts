@@ -26,7 +26,7 @@ export const microsoftCopilot: ToolReview = {
       plan: "Microsoft 365 Premium (consumer; Copilot Pro no longer listed)",
       price: "$19.99",
       period: "month",
-      features: ["$199.99/year", "Advanced Copilot chat with extensive usage", "Extensive usage for AI image creation in Copilot", "Copilot in Word, Excel, PowerPoint for the subscription owner", "Everything in Microsoft 365 Family (which is $12.99/month)", "Limited-time offers on 2026-12-03: $13.99 for the first month, or $139.99 for the first year"],
+      features: ["$199.99/year", "Advanced Copilot chat with extensive usage", "Extensive usage for AI image creation in Copilot", "Copilot in Word, Excel, PowerPoint for the subscription owner", "Everything in Microsoft 365 Family (which is $12.99/month)", "Limited-time offers on 2026-12-24: $13.99 for the first month, or $139.99 for the first year"],
     },
     {
       plan: "Microsoft 365 Copilot Business (add-on)",
@@ -55,6 +55,11 @@ export const microsoftCopilot: ToolReview = {
     "Microsoft 365 Premium at $19.99/month only makes sense if you want the Office apps and storage too -- ChatGPT Plus costs about the same and offers a better chat experience -- and at work the agentic features (Cowork, Code, Autopilot) are metered in Copilot Credits on top of the $30 licence",
   ],
   knownIssues: [
+    {
+      description: "Mid-December check: no price or plan changes. Microsoft's release notes for December 2 to 15, 2026 list small additions, such as Sales skills in Copilot Cowork, new Researcher output formats and adding search results to Copilot Workspaces. They do not mention general availability for Copilot Code. On December 24 the prices were the same: $30 per user for enterprises, $21 for Copilot Business, and $19.99 a month for Microsoft 365 Premium. The $18 Copilot Business offer still ends on December 31, 2026. It needs a yearly commitment and covers the first year only.",
+      source: "Microsoft Learn: Release notes for Microsoft 365 Copilot (updates released December 2 to December 15, 2026); Microsoft Copilot pricing pages (business and enterprise) and Microsoft Store plan comparison, all fetched 2026-12-24",
+      date: "2026-12-15",
+    },
     {
       description: "Home and Office in Copilot are now generally available. At Ignite on November 17, 2026, Microsoft made Home (Chat and Cowork in one place) and Office in Copilot (real Word, Excel and PowerPoint files) available to all work customers. Creating Office files is included in the Copilot subscription. Copilot Code will become generally available 'in the coming weeks', and its hosting service, Copilot Managed Runtime, already is. Autopilot, the always-on agent, began rolling out to customers in the Frontier early-access program. Workspaces, which replaces Copilot Notebooks, is also in Frontier. Today, a command center for mail and calendar, is in private preview.",
       source: "Microsoft Copilot Blog: Copilot at Microsoft Ignite (microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/), fetched 2026-12-03",
@@ -120,14 +125,15 @@ export const microsoftCopilot: ToolReview = {
   notFor: "Anyone who wants the best conversational AI experience -- ChatGPT and Claude both feel more natural to talk to.",
   verdict: "Microsoft Copilot is a solid free chat assistant, and it is built into Windows and Edge. Its free web search is useful for quick research. As a chat partner it still feels cautious and corporate next to ChatGPT or Claude. The paid side depends on who you are. At home, Microsoft 365 Premium ($19.99 a month) makes sense mainly if you want the Office apps and storage too. At work, Copilot got better in November 2026: Home now combines chat, agents and real Word, Excel and PowerPoint files, and that is included in the subscription ($30 per user, or $21 for small businesses). Cowork, Code and Autopilot tasks still cost extra through Copilot Credits. Small businesses that want the $18 first-year price need to buy by December 31, 2026.",
 
-  lastReviewedDate: "2026-12-03",
+  lastReviewedDate: "2026-12-24",
   dataSources: [
+    { name: "Microsoft Learn: Release notes for Microsoft 365 Copilot (page updated 2026-12-16)", url: "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes", dateAccessed: "2026-12-24" },
     { name: "Microsoft Copilot Blog: Copilot at Microsoft Ignite (2026-11-17)", url: "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/", dateAccessed: "2026-12-03" },
     { name: "The Official Microsoft Blog: Introducing the new Copilot with Home, Code and Autopilot (2026-09-25)", url: "https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/", dateAccessed: "2026-11-11" },
     { name: "Microsoft Copilot Blog: Claude models into the EU Data Boundary (2026-11-05)", url: "https://www.microsoft.com/en-us/copilot/blog/2026/11/05/bringing-claude-models-in-microsoft-copilot-into-the-eu-data-boundary/", dateAccessed: "2026-11-11" },
-    { name: "Microsoft Copilot plans and pricing -- business", url: "https://www.microsoft.com/en-us/copilot/pricing/business", dateAccessed: "2026-12-03" },
-    { name: "Microsoft Copilot plans and pricing -- enterprise", url: "https://www.microsoft.com/en-us/copilot/pricing/enterprise", dateAccessed: "2026-12-03" },
-    { name: "Microsoft Store: compare Microsoft 365 plans (Personal, Family, Premium)", url: "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products", dateAccessed: "2026-12-03" },
+    { name: "Microsoft Copilot plans and pricing -- business", url: "https://www.microsoft.com/en-us/copilot/pricing/business", dateAccessed: "2026-12-24" },
+    { name: "Microsoft Copilot plans and pricing -- enterprise", url: "https://www.microsoft.com/en-us/copilot/pricing/enterprise", dateAccessed: "2026-12-24" },
+    { name: "Microsoft Store: compare Microsoft 365 plans (Personal, Family, Premium)", url: "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products", dateAccessed: "2026-12-24" },
     { name: "Microsoft 365 blog: Copilot Cowork is now GA (2026-06-16, usage-based Copilot Credits)", url: "https://www.microsoft.com/en-us/microsoft-365/blog/2026/06/16/copilot-cowork-is-now-generally-available/", dateAccessed: "2026-07-04" },
     { name: "Microsoft Build 2026 newsroom (Scout, Autopilots, Copilot, GitHub app)", url: "https://news.microsoft.com/build-2026/", dateAccessed: "2026-06-02" },
     { name: "Microsoft Partner Center April 2026 announcements", url: "https://learn.microsoft.com/en-us/partner-center/announcements/2026-april", dateAccessed: "2026-04-21" },

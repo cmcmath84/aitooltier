@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const invideoAi: ToolReview = {
   slug: "invideo-ai",
   name: "InVideo AI",
-  tagline: "**InVideo now sells itself as an agentic video editor with a real timeline, and AI agents such as Claude, ChatGPT and Codex can drive it through invideo MCP or its CLI.** It still turns text prompts into edited videos, with generative models such as Seedance and Nano Banana paid for in credits.",
+  tagline: "**InVideo now sells itself as an agentic video editor with a real timeline, and AI agents such as Claude, ChatGPT and Codex can drive it through invideo MCP or its CLI.** It still turns text prompts into edited videos, with generative models such as Seedance and Nano Banana paid for in credits. A Christmas sale seen on December 24, 2026 cuts Max to $450 for the first year on annual billing, then $1,800 a year.",
   category: "ai-video-generators",
   url: "https://invideo.io",
 
@@ -26,13 +26,13 @@ export const invideoAi: ToolReview = {
     {
       plan: "Plus",
       price: "$60",
-      period: "seat/month monthly; $24 billed annually",
+      period: "seat/month monthly; $30 billed annually ($360 a year), as shown on 2026-12-24",
       features: ["2,000 credits per seat/mo (about 625 Nano Banana Pro images or 52 Seedance 2 videos)", "Agent Two Lite, Pro and Ultra; all models including Seedance 2.5 and 2.0 at 4K", "Up to 10 seats plus 10 free guest seats with 190 credits each", "600 GB storage, 200 premium stock clips, early access features"],
     },
     {
       plan: "Max",
       price: "$150",
-      period: "seat/month monthly; $60 billed annually",
+      period: "seat/month monthly; $37 billed annually in the Christmas sale ($450 for the first year, then $1,800 a year), as shown on 2026-12-24",
       features: ["5,000 credits per seat/mo (8,000 and 10,000 options)", "Everything in Plus", "Up to 20 seats plus 20 free guest seats with 190 credits each", "2,000 GB storage, 500 premium stock clips, lowest cost per credit"],
     },
   ],
@@ -48,9 +48,14 @@ export const invideoAi: ToolReview = {
     "Output looks like a stock footage slideshow -- it won't pass for custom-produced content",
     "AI voiceover is clearly synthetic and lacks the natural cadence of real narration",
     "Limited control over individual clips and transitions without manual editing",
-    "At $20-150 per seat per month ($10-60 on annual billing) and credit-metered generation, it's expensive for what is often automated stock footage assembly",
+    "At $20-150 per seat per month and credit-metered generation, it's expensive for what is often automated stock footage assembly. Annual billing was $10-37 a seat per month in the December 2026 Christmas sale, but Max renews at $1,800 a year",
   ],
   knownIssues: [
+    {
+      description: "Christmas sale changes the annual prices (seen on December 24, 2026). The pricing page shows a Christmas sale banner with up to 75% off annual plans. Monthly prices are unchanged at $20, $60 and $150 per seat. On annual billing, Starter is $10 a seat per month, or $120 a year. Plus is $30, or $360 a year, up from the $24 we saw on December 7. Max is $37, billed as $450 for the first year and then $1,800 a year. The page gives no end date for the sale. Separately, the help page says the unlimited image offer has ended. Plans that already include it keep it until December 31, 2026, and after that image generation uses credits. Extra credits can be bought and last 12 months.",
+      source: "InVideo pricing page (invideo.io/pricing, title 'Pricing | invideo AI') and help page 'How Do Credits Work?' (invideo.io/help/billing/how-do-credits-work/) -- fetched 2026-12-24 via curl",
+      date: "2026-12-24",
+    },
     {
       description: "Prices re-checked on December 7, 2026. Monthly prices are unchanged at $20, $60 and $150 per seat. Annual billing got cheaper for the two top plans. Plus is now $24 a seat per month billed annually, or $288 a year, down from $30. Max is $60 billed annually, or $720 a year, down from $75. Starter stays at $10. Max now comes in 5,000, 8,000 or 10,000 credit sizes. Plus includes 10 free guest seats and Max includes 20, each with 190 credits. The pricing FAQ says a cancelled plan drops to the Free plan, so a free tier still exists. Unused credits still do not roll over.",
       source: "InVideo pricing page (invideo.io/pricing, title 'Pricing | invideo AI') and help page 'How Do Credits Work?' (invideo.io/help/billing/how-do-credits-work/) -- fetched 2026-12-07 via curl",
@@ -86,12 +91,12 @@ export const invideoAi: ToolReview = {
   notFor: "Anyone who needs polished, professional-looking video content. The output screams 'AI-generated stock footage compilation.'",
   verdict: "InVideo AI is impressive as a concept -- type a prompt, get a video. But the reality is that the output looks like what it is: AI-assembled stock footage with a synthetic voiceover. It's useful for quick social media content where production quality isn't critical, but don't expect to fool anyone into thinking these are professionally produced. For the price, tools like CapCut or even Canva's video editor give you more control. InVideo is now pushing a full timeline editor that AI agents can drive, which answers some of the control complaints, but we have not re-tested its output since that shift.",
 
-  lastReviewedDate: "2026-12-07",
+  lastReviewedDate: "2026-12-24",
   dataSources: [
-    { name: "InVideo AI pricing -- Starter $20/$10, Plus $60/$24, Max $150/$60 per seat (monthly/annual), credit-based (checked 2026-12-07)", url: "https://invideo.io/pricing", dateAccessed: "2026-12-07" },
-    { name: "InVideo help: How Do Credits Work?", url: "https://invideo.io/help/billing/how-do-credits-work/", dateAccessed: "2026-12-07" },
+    { name: "InVideo AI pricing -- Starter $20/$10, Plus $60/$30, Max $150/$37 per seat (monthly/annual), Christmas sale, Max $450 first year then $1,800 a year (checked 2026-12-24)", url: "https://invideo.io/pricing", dateAccessed: "2026-12-24" },
+    { name: "InVideo help: How Do Credits Work? (unlimited image offer ended; existing plans keep it until 2026-12-31)", url: "https://invideo.io/help/billing/how-do-credits-work/", dateAccessed: "2026-12-24" },
     { name: "invideo docs -- agents, MCP, CLI, exports", url: "https://docs.invideo.io/", dateAccessed: "2026-12-07" },
-    { name: "InVideo official site", url: "https://invideo.io/", dateAccessed: "2026-12-07" },
+    { name: "InVideo official site (title: invideo Editor)", url: "https://invideo.io/", dateAccessed: "2026-12-24" },
     { name: "G2 Reviews", dateAccessed: "2026-04-02" },
     { name: "Reddit r/VideoEditing", dateAccessed: "2026-04-02" },
     { name: "Trustpilot reviews", dateAccessed: "2026-04-02" },

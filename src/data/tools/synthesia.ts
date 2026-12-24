@@ -91,6 +91,11 @@ export const synthesia: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Synthesia replaced its holiday offer with a New Year offer. The holiday offer ended on December 21, 2026 at 10:00 GMT, as its terms said. The new offer runs from 10:00 GMT on December 22, 2026 to 10:00 GMT on January 11, 2027. It is for new customers and for free users who move to a paid plan. The discount covers the first billing period only. After that the plan renews at the standard rate. The regular prices on this page are unchanged: Starter $19, Pro $89 and Team $99 a month. Check the first-period price on the pricing page before you pay.",
+      source: "Synthesia pricing page (synthesia.io/pricing, offer terms: 'Offer valid from 10:00 GMT on 22 December 2026 to 10:00 GMT on 11 January 2027') -- fetched 2026-12-24",
+      date: "2026-12-22",
+    },
+    {
       description:
         "Synthesia videos now remember where you stopped, and Syren got easier to share (2026-12-14 to 2026-12-18). Signed-in viewers can leave a training video and pick it up at the same spot, with their quiz answers saved. This also works for videos used in a learning system through SCORM. In ChatGPT, you can pin Synthesia Home to your sidebar to reuse or share recent Syren videos. Syren videos now get a public link as soon as you publish. You can also turn on a visible 'AI Generated' label for them. Developers can pull quiz and survey results through the Analytics API. Enterprise admins can set monthly credit limits per person, starting at 5,000. Regular plan prices have not changed.",
       source: "Synthesia product updates (synthesia.io/updates, entries dated 12/14, 12/15, 12/17 and 12/18/2026); synthesia.io/pricing -- fetched 2026-12-21",
@@ -158,8 +163,9 @@ export const synthesia: ToolReview = {
   verdict:
     "Synthesia is the best tool for a very specific job: creating lots of talking-head videos quickly, especially in multiple languages. For corporate training and internal comms, it's a no-brainer, and the new Syren agent plus Roleplay and Survey Sessions widen what you can make. Pricing runs on shared credits: Basic is free, Starter is $19, Pro is $89 and Team is $99 a month. That is cheap to start but harder to forecast once you lean on Syren. The Team plan is the one to look at if two to five people make videos together. The uncanny valley problem is still real, and for anything customer-facing, the AI-generated look can actually hurt your brand more than help it. Know what you're using it for before you commit.",
 
-  lastReviewedDate: "2026-12-21",
+  lastReviewedDate: "2026-12-24",
   dataSources: [
+    { name: "Synthesia pricing page (New Year offer, 22 December 2026 to 11 January 2027; regular prices unchanged)", url: "https://www.synthesia.io/pricing", dateAccessed: "2026-12-24" },
     { name: "Synthesia pricing page (regular prices unchanged; holiday terms end 21 December 10:00 GMT)", url: "https://www.synthesia.io/pricing", dateAccessed: "2026-12-21" },
     { name: "Synthesia product updates (entries to 2026-12-18)", url: "https://www.synthesia.io/updates", dateAccessed: "2026-12-21" },
     { name: "Synthesia pricing page", url: "https://www.synthesia.io/pricing", dateAccessed: "2026-12-14" },

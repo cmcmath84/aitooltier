@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const paperclip: ToolReview = {
   slug: "paperclip",
   name: "Paperclip",
-  tagline: "**Dec 2026: the Paperclip Runner is now the default for new agents (v2026.1106.0), and v2026.1207.0 added a headless pc command with channels and task queues.** Open-source orchestration layer that turns your AI agents into a company -- org charts, budgets, governance, and heartbeats for the whole team. Hosted Paperclip Cloud is still on a waitlist",
+  tagline: "**Paperclip v2026.1221.0 (December 21, 2026) adds a cap on attempted runs and an Emergency STOP that cancels all running work for a company.** Open-source orchestration layer that turns your AI agents into a company -- org charts, budgets, governance, and heartbeats for the whole team. Hosted Paperclip Cloud is still on a waitlist",
   category: "ai-agent-orchestration",
   url: "https://paperclip.ing/",
 
@@ -53,7 +53,7 @@ export const paperclip: ToolReview = {
   pros: [
     "Actually solves the problem agent frameworks don't -- not 'how do I build an agent' but 'how do I run fifteen of them without losing track of cost, state, or what they did yesterday'",
     "Bring-your-own-agent is the right call -- Paperclip doesn't fight with OpenClaw or Claude Code, it manages them, so you don't have to pick a single runtime",
-    "Hard budget enforcement with auto-pause at 100% is the feature everyone else is missing -- no more $400 token surprises from a runaway loop (enforcement uses recorded spend, so in-flight work can still overshoot slightly)",
+    "Hard budget enforcement with auto-pause at 100% is the feature everyone else is missing -- no more $400 token surprises from a runaway loop (enforcement uses recorded spend, so in-flight work can still overshoot slightly; v2026.1221.0 added a cap on attempted runs and an Emergency STOP)",
     "Ticket system plus immutable audit log means you can actually review what your agents did, which matters the moment one of them does something dumb (they will)",
   ],
   cons: [
@@ -63,6 +63,11 @@ export const paperclip: ToolReview = {
     "Hosted Paperclip Cloud is still waitlist-only with no published price, so today you run and patch the Node.js server yourself -- company import/export lets you reuse org setups across instances, but the roadmap still lists broader company-template distribution as 'eventually'",
   ],
   knownIssues: [
+    {
+      description: "Paperclip v2026.1221.0 adds hard stops for a runaway company (2026-12-21). Budget policies can now cap attempted runs over a rolling 24-hour, 72-hour or 7-day window, next to the spend budgets. A new Emergency STOP blocks new starts, cancels queued and running work, and shows proof that everything stopped. A new AI billing policy can be set to subscription-only, which refuses metered API-key connections. Ten more connectors join, including HubSpot, Figma, Dropbox, Trello, Attio and Canva. Speko voice calls are no longer experimental. Before you upgrade, note that the experimental Cases feature is removed and the Slack connector is now two connectors, Slack and Slackbot. The release has 292 commits.",
+      source: "Paperclip changelog v2026.1221.0 (paperclip.ing/changelog/v2026.1221.0/, JSON-LD datePublished 2026-12-21), vendor-primary -- fetched 2026-12-24",
+      date: "2026-12-21",
+    },
     {
       description: "Five releases shipped since our last review, v2026.1106.0 to v2026.1214.0. The Paperclip Runner is now the default for new agents: 'new Claude, Codex, OpenCode, and Pi agents start on the native Runner on qualified macOS and Linux hosts' (2026-11-06). GitHub Copilot joined as a native harness in the same release. v2026.1117.0 made the Coordinator layout and Agent Chat standard. v2026.1202.0 lets a cut-off run continue 'in a fresh run from its last saved work'. v2026.1207.0 added a headless pc command and an SDK with channels and claimable task queues, and made Google Antigravity a regular harness. v2026.1214.0 (2026-12-14) is a speed and quality release. Hosted Paperclip Cloud is still waitlist-only with no price. The repo shows 122,563 GitHub stars as of 2026-12-17.",
       source: "Paperclip changelog v2026.1106.0 to v2026.1214.0 (paperclip.ing/changelog/), paperclip.ing homepage, GitHub README + API (vendor-primary)",
@@ -108,8 +113,9 @@ export const paperclip: ToolReview = {
   notFor: "Anyone who only needs one agent. Also not the right pick if you want a drag-and-drop workflow builder -- Paperclip is opinionated about the 'company' model and will feel rigid if you wanted something like Zapier for AI.",
   verdict: "Paperclip is the most interesting open-source launch of Q1 2026, full stop. Passing 122k GitHub stars by December 2026 isn't an accident -- it's solving a problem the category has ignored, which is what happens when you have fifteen agents, ten tabs, and no audit trail. The design choices are correct: BYO agent, hard budgets, immutable tickets, governance gates. If you have one agent, skip this and come back later. If you have three, install it this weekend. If you have ten, you already needed this six months ago.",
 
-  lastReviewedDate: "2026-12-17",
+  lastReviewedDate: "2026-12-24",
   dataSources: [
+    { name: "Paperclip changelog: v2026.1221.0 (2026-12-21)", url: "https://paperclip.ing/changelog/v2026.1221.0/", dateAccessed: "2026-12-24" },
     { name: "Paperclip changelog: v2026.1214.0 (2026-12-14)", url: "https://paperclip.ing/changelog/v2026.1214.0/", dateAccessed: "2026-12-17" },
     { name: "Paperclip changelog: v2026.1207.0 (2026-12-07)", url: "https://paperclip.ing/changelog/v2026.1207.0/", dateAccessed: "2026-12-17" },
     { name: "Paperclip changelog: v2026.1202.0 (2026-12-02)", url: "https://paperclip.ing/changelog/v2026.1202.0/", dateAccessed: "2026-12-17" },

@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const claude: ToolReview = {
   slug: "claude",
   name: "Claude (Anthropic)",
-  tagline: "Anthropic's AI assistant, known for strong writing and coding. **Claude Sheets and Claude Whiteboards left beta on December 17, 2026 and are rolling out to every plan, including Free. Claude can also translate a live conversation out loud on your phone (beta on Pro, Max and Ultra).** The top model is Claude Fable 5.2 ($8 / $40 per 1M tokens), but Anthropic suggests starting with Claude Opus 5.5 ($4 / $20) for most work.",
+  tagline: "Anthropic's AI assistant, known for strong writing and coding. **Claude Opus 5.6 and Claude Sonnet 5.6 arrived on December 21, 2026 at the same prices as the 5.5 models, and Sonnet 5.6 is now the default model on the Free plan.** The top model is still Claude Fable 5.2 ($8 / $40 per 1M tokens), but Anthropic suggests starting with Claude Opus 5.6 ($4 / $20) for most work.",
   category: "ai-llms",
   url: "https://claude.ai",
 
@@ -20,13 +20,13 @@ export const claude: ToolReview = {
     {
       plan: "Free",
       price: "$0",
-      features: ["Limited messages/day", "Claude Sheets and Claude Whiteboards (rolling out since 2026-12-17; whiteboards cannot be shared on Free), plus Claude Design, Slides and Docs", "Claude Sonnet 5 (default as of 2026-06-30); Sonnet 5.5 shipped 2026-09-28 at the same API price", "Basic features"],
+      features: ["Limited messages/day", "Claude Sheets and Claude Whiteboards (rolling out since 2026-12-17; whiteboards cannot be shared on Free), plus Claude Design, Slides and Docs", "Claude Sonnet 5.6 is the default model (since 2026-12-21)", "Basic features"],
     },
     {
       plan: "Pro",
       price: "$20",
       period: "month",
-      features: ["5x more usage than Free", "Fable models are paid with usage credits (the Fable 5.2 launch-week allowance ended 2026-11-16)", "Claude Sheets and Claude Whiteboards (out of beta since 2026-12-17) and Claude Data", "Live spoken translation in the phone app (beta on Pro, Max and Ultra from 2026-12-17)", "Home Screen widgets in the phone app (beta on Pro, Max and Ultra from 2026-12-14)", "Claude for Outlook add-in generally available on all paid plans (2026-12-16)", "Claude Duet agent app (no waitlist since 2026-12-10; not in the EEA, UK or Switzerland); shares the same usage limits","Claude Opus 5.5 (2026-09-22) -- the new leading Claude model, Fable 5.1-level on most work; Opus 5 remains", "Sonnet 5 / Sonnet 5.5 (2026-09-28) for everyday work", "Five-hour usage limits raised 2026-09-22 plus a saveable rate-limit reset", "Effort control + extended thinking", "Priority access"],
+      features: ["5x more usage than Free", "Fable models are paid with usage credits (the Fable 5.2 launch-week allowance ended 2026-11-16)", "Claude Sheets and Claude Whiteboards (out of beta since 2026-12-17) and Claude Data", "Live spoken translation in the phone app (beta on Pro, Max and Ultra from 2026-12-17)", "Home Screen widgets in the phone app (beta on Pro, Max and Ultra from 2026-12-14)", "Claude for Outlook add-in generally available on all paid plans (2026-12-16)", "Claude Duet agent app (no waitlist since 2026-12-10; not in the EEA, UK or Switzerland); shares the same usage limits","Claude Opus 5.6 and Claude Sonnet 5.6 (both 2026-12-21) on all paid plans", "Up to 2x usage from 2026-12-21 to 2027-01-03 at 4 p.m. PT on eligible plans (accounts created before 2026-12-21 at 10 a.m. PT)", "Claude 3D Builds (beta on Pro, Max and Ultra since 2026-12-21)", "Five-hour usage limits raised 2026-09-22 plus a saveable rate-limit reset", "Effort control + extended thinking", "Priority access"],
     },
     {
       plan: "Max",
@@ -47,13 +47,25 @@ export const claude: ToolReview = {
       features: ["Anthropic's top generally available model -- the same underlying model as Mythos 5.2 with cyber and biology safeguards; output up to 30% faster than Fable 5.1", "Fast mode $16 / $80 per 1M for up to 2.5x speed (Claude Code, Claude Platform, Claude Models on Google Cloud, Microsoft Foundry hosted on Anthropic)", "1M context, 128K max output, Jun 2026 cutoff, Batch $4 / $20; `claude-fable-5-2` on the Claude Platform, AWS, Google Cloud and Microsoft Azure", "Safeguards block most cybersecurity and research-biology tasks (the answer comes from Opus 4.8 or Opus 5 instead); 30-day retention for safety monitoring unless on Enterprise Frontier Safeguards; preserved thinking applies to all API accounts"],
     },
     {
-      plan: "API (Opus 5.5, launched 2026-09-22)",
+      plan: "API (Opus 5.6, launched 2026-12-21)",
+      price: "$4 / $20",
+      period: "per 1M tokens (input/output) -- same as Opus 5.5; cache reads $0.20, 5-minute cache writes $5, 1-hour writes $8",
+      features: ["Anthropic's suggested starting model for most work; `claude-opus-5-6` on the Claude Platform, Amazon Bedrock, Google Cloud and Microsoft Foundry", "1M context, 128K max output, Oct 2026 knowledge cutoff, Batch $2 / $10", "Fast mode $8 / $40 per 1M on Google Cloud only for now; Anthropic says it is coming soon to the Claude Platform", "Thinking is always on; needs 30-day data retention unless your organization is approved for zero data retention; some biology, cybersecurity, cryptography and LLM-pretraining requests are answered by an older model"],
+    },
+    {
+      plan: "API (Sonnet 5.6, launched 2026-12-21)",
+      price: "$2 / $10",
+      period: "per 1M tokens (input/output) -- same as Sonnet 5.5; cache reads $0.10, 5-minute cache writes $2.50, 1-hour writes $4",
+      features: ["Default model on the Free plan; `claude-sonnet-5-6` on the Claude Platform, Amazon Bedrock, Google Cloud and Microsoft Foundry", "1M context, 128K max output, Oct 2026 knowledge cutoff, Batch $1 / $5", "Thinking is always on and the default effort is medium; requests that turn thinking off return an error", "Anthropic says it costs around 10% more than Sonnet 5.5 at default settings in Claude Code, because it uses more tools"],
+    },
+    {
+      plan: "API (Opus 5.5, launched 2026-09-22; superseded by Opus 5.6 on 2026-12-21, still active)",
       price: "$4 / $20",
       period: "per 1M tokens (input/output) -- 20% below Opus 5; cache reads $0.20 (60% below Opus 5), cache writes $5",
       features: ["Fable 5.1-level on most work per Anthropic; 40% cheaper than Opus 5 on typical workloads at default settings", "Fast mode $8 / $40 per 1M for up to 2.5x speed (Claude API, Claude Code, Claude Models on Google Cloud managed by Anthropic, and Microsoft Foundry hosted on Azure)", "1M context, Jun 2026 cutoff, Batch $2 / $10; `claude-opus-5-5` on Bedrock, Vertex AI and Microsoft Foundry day one", "Ships with Fable-class cyber/bio safeguards (cyber tasks fall back to Opus 4.8) and thinking cannot be turned off"],
     },
     {
-      plan: "API (Sonnet 5.5, launched 2026-09-28)",
+      plan: "API (Sonnet 5.5, launched 2026-09-28; superseded by Sonnet 5.6 on 2026-12-21, still active)",
       price: "$2 / $10",
       period: "per 1M tokens (input/output) -- unchanged from Sonnet 5; cache reads $0.10 since 2026-10-07 (was $0.20), cache writes $2.50",
       features: ["Up to 30% cheaper per task than Sonnet 5 through fewer tokens, output 30%+ faster", "Terminal-Bench 4.0 70.6% (Sonnet 5: 10.3%); CursorBench 4.0 55.5%; GDPval-AA 1844 vs Opus 5.5's 1846 (vendor numbers)", "1M context, Jun 2026 cutoff, Batch $1 / $5; `claude-sonnet-5-5` on all platforms", "First Sonnet with cyber safeguards and reasoning-extraction classifiers; thinking-off users must adopt `between_tools`"],
@@ -68,7 +80,7 @@ export const claude: ToolReview = {
       plan: "API (Opus 5)",
       price: "$5 / $25",
       period: "per 1M tokens (input/output)",
-      features: ["Launched 2026-07-24 as `claude-opus-5`; same rate as Opus 4.8, half of Fable 5's $10/$50", "Default model on Claude Max, strongest model on Claude Pro; also on Claude Code and Claude Cowork", "Anthropic's stated positioning: within 0.5% of Fable 5's peak CursorBench 3.2 score at half the cost per task", "Available via the Claude API, Google Cloud, and Bedrock (anthropic.claude-opus-5)"],
+      features: ["Launched 2026-07-24 as `claude-opus-5`; same rate as Opus 4.8, half of Fable 5's $10/$50", "At its July 2026 launch it was the default model on Claude Max and the strongest model on Claude Pro", "Anthropic's stated positioning: within 0.5% of Fable 5's peak CursorBench 3.2 score at half the cost per task", "Available via the Claude API, Google Cloud, and Bedrock (anthropic.claude-opus-5)"],
     },
     {
       plan: "API (Opus 4.8)",
@@ -80,7 +92,7 @@ export const claude: ToolReview = {
       plan: "API (Sonnet 5)",
       price: "$2 / $10",
       period: "per 1M tokens (input/output) -- NOW THE STANDARD PRICE; the scheduled 2026-09-01 rise to $3 / $15 was cancelled",
-      features: ["Launched 2026-06-30 as the 'most agentic Sonnet yet' -- approaches Opus 4.8 quality at lower cost", "Default model on Free + Pro; also on Max/Team/Enterprise, Claude Code, and the API (claude-sonnet-5)", "Updated tokenizer (input maps to ~1.0-1.35x more tokens depending on content type)", "OSWorld-Verified 78.5%; scored 0.0% on cyber-exploit-development evals (safety)"],
+      features: ["Launched 2026-06-30 as the 'most agentic Sonnet yet' -- approaches Opus 4.8 quality at lower cost", "Was the default model on Free and Pro at launch (the Free default is Sonnet 5.6 since 2026-12-21); API ID claude-sonnet-5", "Updated tokenizer (input maps to ~1.0-1.35x more tokens depending on content type)", "OSWorld-Verified 78.5%; scored 0.0% on cyber-exploit-development evals (safety)"],
     },
     {
       plan: "API (Fable 5.1 and Fable 5 -- superseded by Fable 5.2 on 2026-11-09, both still active)",
@@ -91,10 +103,11 @@ export const claude: ToolReview = {
   ],
 
   pros: [
-    "Claude Fable 5.2 (2026-11-09) raises the ceiling and cuts the price at once: $8 / $40 per 1M (Fable 5.1 was $10 / $50), output up to 30% faster, and on Anthropic's FrontierCode 2.0 it roughly matches Opus 5.5's best score at High effort (45.3% vs 45.5%) for about half the cost per task and reaches 49.1% at Xhigh, the highest of any released model Anthropic tested. Vendor-published numbers, third-party verification pending",
+    "Claude Opus 5.6 and Claude Sonnet 5.6 (2026-12-21) are a large step up at the same prices as the 5.5 models. On Anthropic's FrontierCode 2.0 test at Medium effort, Opus 5.6 scores 56% against 31% for Opus 5.5, and Sonnet 5.6 scores 47% against 15% for Sonnet 5.5. Free users get Sonnet 5.6 by default. These are Anthropic's own numbers and are not independently verified",
+    "Claude Fable 5.2 (2026-11-09) raises the ceiling and cuts the price at once: $8 / $40 per 1M (Fable 5.1 was $10 / $50), output up to 30% faster, and on Anthropic's FrontierCode 2.0 it roughly matches Opus 5.5's best score at High effort (45.3% vs 45.5%) for about half the cost per task and reaches 49.1% at Xhigh, the highest of any released model Anthropic had tested at that time. Vendor-published numbers, third-party verification pending",
     "Claude Haiku 5.5 (2026-10-07) makes the small Claude genuinely cheap: $0.10 / $0.50 per 1M for prompts under 100K, with Anthropic's own table showing it ahead of GPT-6 Luna on GDPval-AA (1620 vs 1437), OSWorld 2.1 offline (72.4% vs 48.9%) and Terminal-Bench 4.0 (39.2% vs 16.4%). Vendor-published numbers, third-party verification pending",
-    "Opus 5.5 (2026-09-22) is the new price-performance anchor at the top of the range: Fable 5.1-level results on most work at $4/$20 with $0.20 cache reads, 40% cheaper than Opus 5 on typical workloads, 30%+ faster output, and vendor-table leads on Terminal-Bench 4.0 (66.4%), FrontierCode (54.4%), CursorBench 4.0 (57.8%) and GDPval-AA (1846)",
-    "Sonnet 5.5 (2026-09-28) turns the $2/$10 tier into a real coding model -- Terminal-Bench 4.0 70.6% vs Sonnet 5's 10.3%, CursorBench 55.5% within two points of Opus 5.5, up to 30% cheaper per task through token efficiency and 30%+ faster",
+    "Opus 5.5 (2026-09-22) was the price-performance anchor until Opus 5.6 replaced it on 2026-12-21: Fable 5.1-level results on most work at $4/$20 with $0.20 cache reads, 40% cheaper than Opus 5 on typical workloads, 30%+ faster output, and vendor-table leads on Terminal-Bench 4.0 (66.4%), FrontierCode (54.4%), CursorBench 4.0 (57.8%) and GDPval-AA (1846)",
+    "Sonnet 5.5 (2026-09-28) first turned the $2/$10 tier into a real coding model -- Terminal-Bench 4.0 70.6% vs Sonnet 5's 10.3%, CursorBench 55.5% within two points of Opus 5.5, up to 30% cheaper per task through token efficiency and 30%+ faster",
     "Best writing quality of any LLM -- and Opus 5.5 (2026-09-22) writes more naturally still: Anthropic says it puts the key point first and testers called it clearer than Opus 5, which directly addresses the most common complaint about the previous generation",
     "1M token context window for enterprise API means it can process entire codebases, huge document sets, or long agent traces without chunking",
     "Opus 4.8 is built for agentic work -- Anthropic says it is a more effective collaborator with notably improved judgment in agent scenarios and is roughly 4x less likely than 4.7 to let code flaws slip through",
@@ -102,9 +115,11 @@ export const claude: ToolReview = {
     "High-res vision (3.75MP images, 2,576px long edge) means charts, diagrams, whiteboards, and dense UIs work properly",
   ],
   cons: [
+    "Opus 5.6 and Sonnet 5.6 (2026-12-21) launch with Anthropic's strictest safeguards so far. Some biology, cybersecurity, cryptography, number theory and LLM-pretraining requests are passed to an older model. Anthropic says the blocks are conservative for now and will stop some harmless work",
+    "Moving API code from the 5.5 models to 5.6 can break it. Thinking cannot be turned off on Sonnet 5.6, structured outputs no longer guarantee a schema match, and thinking summaries no longer stream. Opus 5.6 also needs 30-day data retention unless your organization is approved for zero data retention",
     "Fable 5.2 is the most restricted Claude on the API: its classifiers block penetration testing, exploit generation and most research-biology tasks (the answer comes from Opus 4.8 or Opus 5 instead), prompts and responses are retained for 30 days for safety monitoring unless an eligible enterprise joins Enterprise Frontier Safeguards (public beta since 2026-11-23), and preserved thinking now applies to every API account -- integrations that rewrite earlier turns (client-side compaction, injected system reminders, mid-session tool changes) get errors until they are updated",
     "Haiku 5.5's low price has a cliff: any request whose prompt runs over 100,000 tokens (cache reads and writes count toward that) bills the whole request at five times the rate, $0.50 / $2.50 -- long-context and agent loops that grow past 100K lose most of the saving",
-    "Opus 5.5 and Sonnet 5.5 both ship gated: Opus 5.5 carries Fable-class cyber and bio safeguards that transparently re-route most cybersecurity tasks to Opus 4.8 (verification programs are the way through), thinking can no longer be switched off on Opus 5.5, and Sonnet users who ran thinking off must migrate to the new `between_tools` setting",
+    "Opus 5.5 and Sonnet 5.5 (the previous models, still available) also ship gated: Opus 5.5 carries Fable-class cyber and bio safeguards that transparently re-route most cybersecurity tasks to Opus 4.8 (verification programs are the way through), thinking can no longer be switched off on Opus 5.5, and Sonnet users who ran thinking off must migrate to the new `between_tools` setting",
     "Anthropic itself says benchmark margins have become a less reliable guide and that the Opus 5.5 vs Fable 5.1 gap 'is narrower than these scores suggest' -- and the Opus 5.5 scores were measured with safeguard fallbacks to older models, so treat the table as directional",
     "Free tier is more limited than ChatGPT's -- you hit the cap faster",
     "No image generation built in (unlike ChatGPT with DALL-E)",
@@ -112,6 +127,26 @@ export const claude: ToolReview = {
     "Can be overly cautious and refuse requests that are perfectly fine",
   ],
   knownIssues: [
+    {
+      description: "Claude Opus 5.6 and Claude Sonnet 5.6 launched on December 21, 2026. Prices match the 5.5 models. Opus 5.6 costs $4 / $20 per 1M tokens and Sonnet 5.6 costs $2 / $10. Sonnet 5.6 is now the default model on the Free plan, and both models are on every paid plan. On Enterprise they stay off until an owner turns them on, and on January 5, 2027 Enterprise access and defaults update unless an owner opts out. Anthropic says both models are much better at coding, reading charts and 3D work. On its FrontierCode 2.0 test at Medium effort, Opus 5.6 scored 56% against 31% for Opus 5.5, and Sonnet 5.6 scored 47% against 15% for Sonnet 5.5. These are Anthropic's own numbers. Claude Fable 5.2 is still the model Anthropic recommends for the hardest work.",
+      source: "Anthropic: 'Introducing Claude Opus 5.6 and Claude Sonnet 5.6' (anthropic.com/claude-opus-5-6-and-sonnet-5-6, Dec 21, 2026); Claude changelog: 'Claude Opus 5.6 and Claude Sonnet 5.6' (claude.com/changelog/claude-opus-5-6-and-sonnet-5-6, Dec 21, 2026); Claude Platform docs: models overview and pricing -- fetched 2026-12-24",
+      date: "2026-12-21",
+    },
+    {
+      description: "The new models come with stricter safeguards (December 21, 2026). In most cases an automated check passes a blocked request to an older model and tells you. On Opus 5.6 and Sonnet 5.6 this covers most research on cryptography and number theory, plus some biology work. The existing blocks on cybersecurity tasks such as writing exploits also apply. Opus 5.6 passes work on pretraining large language models to Opus 5.5 as well. Anthropic says the blocks are conservative and will stop some harmless work at first. For businesses, Opus 5.6 on the API needs 30-day data retention unless the organization is approved for zero data retention. Free, Pro, Max and Ultra plans see no change in data retention. Anthropic also published an updated constitution for Claude.",
+      source: "Anthropic: 'Introducing Claude Opus 5.6 and Claude Sonnet 5.6' (anthropic.com/claude-opus-5-6-and-sonnet-5-6, Dec 21, 2026); Claude changelog: 'Claude Opus 5.6 and data retention' (Dec 21, 2026, updated December 22); Claude Help Center: Covered Models (Opus 5.6 designation date December 21, 2026) -- fetched 2026-12-24",
+      date: "2026-12-21",
+    },
+    {
+      description: "Double usage for the holidays, 3D Builds and projects that talk to each other (December 21 and 22, 2026). Anthropic is giving up to twice the usage on eligible Pro, Max, Ultra, Team and seat-based Enterprise plans from December 21, 2026 until January 3, 2027 at 4 p.m. PT. Accounts created before December 21 at 10 a.m. PT get it automatically. Most eligible users also got one free limit reset, which had to be used by December 24 at 11:59 p.m. PT. Claude 3D Builds is a new beta on Pro, Max and Ultra plans. You describe an object, and Claude designs a 3D model that you can test and then export as STL, 3MF or STEP files. Since December 22, one project can message your other projects, in beta on Pro, Max and Ultra plans.",
+      source: "Anthropic: 'Introducing Claude Opus 5.6 and Claude Sonnet 5.6' (anthropic.com/claude-opus-5-6-and-sonnet-5-6, Dec 21, 2026); Claude changelog: 'Introducing Claude 3D Builds, now in beta' (Dec 21, 2026) and 'Projects can now message each other' (Dec 22, 2026); Claude blog: 'Turn ideas into physical objects with Claude 3D Builds' -- fetched 2026-12-24",
+      date: "2026-12-22",
+    },
+    {
+      description: "Developer changes that came with the 5.6 models (December 21 and 22, 2026). Code written for the 5.5 models can break on 5.6. Thinking cannot be turned off on Sonnet 5.6, and requests that use the `between_tools` setting return a 400 error. Its default effort is medium, not high. On both models, structured outputs no longer guarantee a match with your schema. A response that cannot match ends with the new stop reason `schema_enforcement_failed`. Thinking summaries now arrive all at once instead of streaming. Fast mode for Opus 5.6 costs $8 / $40 per 1M tokens and runs only on Google Cloud for now. On December 22, Anthropic added Resumable Messages in beta, which lets a cut-off response continue from where it stopped. Thinking titles, short status lines shown while Claude thinks, are also in beta.",
+      source: "Claude changelog: 'Thinking is always on in Claude Sonnet 5.6', 'Structured outputs change on Claude Opus 5.6 and Claude Sonnet 5.6' and 'Thinking summaries no longer stream on Claude Opus 5.6 and Claude Sonnet 5.6' (all Dec 21, 2026); Claude Platform release notes for December 21 and December 22, 2026; Claude Platform docs: fast mode and pricing -- fetched 2026-12-24",
+      date: "2026-12-22",
+    },
     {
       description: "Claude's spreadsheets and whiteboards are out of beta (December 17, 2026). Claude Sheets and Claude Whiteboards are rolling out to every plan, including Free. Ask for a budget or a tracker in any chat, and Claude builds a working sheet with tabs and formulas. You can fill a tab from a connected app and refresh it with a click. You can also move sliders to test different scenarios. Free users cannot share whiteboards by link or invite. Claude Motion, which makes animations, is generally available on Team and Enterprise plans only. In Claude Data, certified queries and live sharing also left beta. On Enterprise plans, Sheets, Whiteboards and Motion turn on by default on January 6, 2027 for eligible organizations that have not chosen a setting.",
       source: "Claude changelog: 'Claude Sheets is now generally available', 'Claude Whiteboards is now generally available', 'Claude Motion is now generally available' and 'Claude Data certified queries and live sharing now generally available' (all Dec 17, 2026); claude.com/pricing -- fetched 2026-12-21",
@@ -143,7 +178,7 @@ export const claude: ToolReview = {
       date: "2026-12-14",
     },
     {
-      description: "Claude Duet is out of research preview (December 10, 2026). Claude Duet is a separate app that watches your connected email, calendar and chats and starts work without being asked. It is now open to every Pro, Max, Ultra and Team subscriber on iPhone, Android, Mac and the web, with no waitlist. The EEA, the UK and Switzerland are not included yet. Team plans were due to get it switched on December 17, unless an owner kept it off. Anthropic's help page, last updated December 18, still had not confirmed that as of December 21. Enterprise plans can ask for a private beta. It runs on Claude Opus 5.5 and uses the same limits as the rest of your plan, so big jobs can use them up faster. See /tools/claude-duet for the full review.",
+      description: "Claude Duet is out of research preview (December 10, 2026). Claude Duet is a separate app that watches your connected email, calendar and chats and starts work without being asked. It is now open to every Pro, Max, Ultra and Team subscriber on iPhone, Android, Mac and the web, with no waitlist. The EEA, the UK and Switzerland are not included yet. Most Team plans in supported countries now have it on by default unless an owner turns it off. Anthropic's help page confirmed this in an update on December 22. Enterprise plans can ask for a private beta. It ran on Claude Opus 5.5 at launch, and since December 21 you can pick the model on Pro, Max and Ultra plans. It uses the same limits as the rest of your plan, so big jobs can use them up faster. See /tools/claude-duet for the full review.",
       source: "Claude blog: 'Work has a new rhythm with Claude Duet' (claude.com/resources/articles/claude-duet-waitlist-lifted) and Claude changelog 'Claude Duet is out of research preview' (Dec 10, 2026) -- fetched 2026-12-14",
       date: "2026-12-10",
     },
@@ -153,7 +188,7 @@ export const claude: ToolReview = {
       date: "2026-12-11",
     },
     {
-      description: "Other Claude changes from December 10 to 12, 2026. Uptime on Claude's status page is now the share of requests that succeed, shown separately for each model class, claude.ai and Claude Code. Enterprise organizations can set project tags through the Admin API, in beta, so cost reports match their own codes. You can now accept an artifact invite with your existing Claude account, even if it went to a different email address. The older QuickBooks connector is also on its way out. It leaves the marketplace on December 22 and stops working in January 2027, so move to the new QuickBooks plugin.",
+      description: "Other Claude changes from December 10 to 12, 2026. Uptime on Claude's status page is now the share of requests that succeed, shown separately for each model class, claude.ai and Claude Code. Enterprise organizations can set project tags through the Admin API, in beta, so cost reports match their own codes. You can now accept an artifact invite with your existing Claude account, even if it went to a different email address. The older QuickBooks connector is also on its way out. It was due to leave the marketplace on December 22. The vendor pages we checked had not confirmed that as of December 24. It stops working in January 2027, so move to the new QuickBooks plugin.",
       source: "Claude changelog (claude.com/changelog), entries dated Dec 7 and Dec 10 to 12, 2026 -- fetched 2026-12-14",
       date: "2026-12-11",
     },
@@ -208,12 +243,12 @@ export const claude: ToolReview = {
       date: "2026-12-01",
     },
     {
-      description: "The new version of Claude projects is in beta on Team and Enterprise plans (2026-11-30). A project now has one main chat, called the coordinator. You describe the work there, and Claude splits it into threads that run at the same time. New projects are private to the person who made them. Old ones stay as classic projects, and upgrading is optional. For eligible Team organizations the feature was due to start turning on by default on December 17, 2026, unless an owner selected Keep disabled. The Help Center article has not been edited since December 3, so this is not confirmed as of December 21. Anthropic's Help Center moved that date back from December 9 on Dec 3, although the launch post still says December 9. On Enterprise it stays off until an owner turns it on. Prices do not change, but a project uses plan limits faster than a single chat. Organizations with zero data retention, HIPAA setups or their own encryption keys cannot use it.",
+      description: "The new version of Claude projects is in beta on Team and Enterprise plans (2026-11-30). A project now has one main chat, called the coordinator. You describe the work there, and Claude splits it into threads that run at the same time. New projects are private to the person who made them. Old ones stay as classic projects, and upgrading is optional. For eligible Team organizations the feature was due to start turning on by default on December 17, 2026, unless an owner selected Keep disabled. The Help Center article has not been edited since December 3, so this is not confirmed as of December 24. Anthropic's Help Center moved that date back from December 9 on Dec 3, although the launch post still says December 9. On Enterprise it stays off until an owner turns it on. Prices do not change, but a project uses plan limits faster than a single chat. Organizations with zero data retention, HIPAA setups or their own encryption keys cannot use it.",
       source: "Claude blog (claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise, JSON-LD 2026-11-30); support.claude.com/en/articles/18672918 (modified 2026-11-30); release notes -- fetched 2026-12-03. Team default date: support.claude.com/en/articles/18672918 (modified 2026-12-03, now 'December 17, 2026') -- fetched 2026-12-07",
       date: "2026-11-30",
     },
     {
-      description: "Older models are being retired (2026-11-23 to 2026-11-30). Claude Sonnet 4.5 was retired on Nov 30, except on Amazon Bedrock through bedrock-runtime. Anthropic's suggested replacement is Sonnet 5.5. Claude Opus 4.5 was deprecated on Nov 23 and retires on 2027-01-22, with Opus 5.5 as the replacement. Fast mode on Opus 4.8 reached its Nov 30 removal date, and Anthropic's fast mode page no longer lists it. Fast mode now covers Fable 5.2, Mythos 5.2 and Opus 5.5, plus Opus 5 in research preview. Separately, the pricing page no longer offers free test credits to new API accounts. The smallest credit purchase is $5. That page gives no date for the change; our Nov 12 copy still promised free credits.",
+      description: "Older models are being retired (2026-11-23 to 2026-11-30). Claude Sonnet 4.5 was retired on Nov 30, except on Amazon Bedrock through bedrock-runtime. Anthropic's suggested replacement is Sonnet 5.5. Claude Opus 4.5 was deprecated on Nov 23 and retires on 2027-01-22. Since December 21 the suggested replacement is Opus 5.6, or Opus 5.5 if you cannot meet its data retention rule. Fast mode on Opus 4.8 reached its Nov 30 removal date, and Anthropic's fast mode page no longer lists it. Fast mode now covers Fable 5.2, Mythos 5.2 and Opus 5.5, plus Opus 5 in research preview. Separately, the pricing page no longer offers free test credits to new API accounts. The smallest credit purchase is $5. That page gives no date for the change; our Nov 12 copy still promised free credits.",
       source: "Claude Platform docs (about-claude/model-deprecations, build-with-claude/fast-mode, about-claude/pricing), compared with copies saved 2026-11-12 -- fetched 2026-12-03",
       date: "2026-11-30",
     },
@@ -565,10 +600,27 @@ export const claude: ToolReview = {
   ],
   bestFor: "Writers, analysts, developers, and anyone who values quality of output over quantity of features. If you care about how good the actual text is, Claude is the best.",
   notFor: "People who want an all-in-one platform with image generation, plugins, and browsing built in. ChatGPT's ecosystem is bigger.",
-  verdict: "Claude is the LLM you pick when quality matters more than features, and the Claude 5.5 family (Opus 5.5 on 2026-09-22, Sonnet 5.5 on 2026-09-28) is the strongest version of that argument yet. Opus 5.5 does Fable 5.1-level work at $4/$20 with $0.20 cache reads -- 40% cheaper than Opus 5 on typical workloads by Anthropic's measurement -- and leads its own table on Terminal-Bench 4.0, FrontierCode, CursorBench and GDPval-AA, though Anthropic is unusually candid that the real-world gap to Fable 5.1 is narrower than the numbers. Sonnet 5.5 is the bigger practical shift for most people: the $2/$10 model now posts 70.6% on Terminal-Bench 4.0 where Sonnet 5 managed 10.3%, and it does it with fewer tokens and faster. The catch is the safeguard regime that now reaches down to Opus and, for cyber, to Sonnet: most security work is re-routed to older models unless you are verified, and thinking cannot be disabled on Opus 5.5. Fable 5.2 (2026-11-09) is now the top model at $8/$40 for the hardest long-horizon work -- 20% cheaper than Fable 5.1, up to 30% faster, with about 55% fewer safeguard blocks -- and Anthropic itself still recommends starting with Opus 5.5 for most coding and knowledge tasks and moving up to Fable only when the work needs it; for everything else the 5.5 pair is the better buy. Scores held at 8.5 pending third-party verification of the vendor table.",
+  verdict: "Claude is the assistant you pick when quality matters more than features. Claude Opus 5.6 and Claude Sonnet 5.6, released on December 21, 2026, make that case stronger at the same prices as before: $4 / $20 per 1M tokens for Opus 5.6 and $2 / $10 for Sonnet 5.6. Anthropic's own tests show large gains over the 5.5 models in coding, chart reading and 3D work, and Free users now get Sonnet 5.6 by default. Fable 5.2 ($8 / $40) is still the model Anthropic recommends for the hardest long-running work, but it suggests starting with Opus 5.6. The catch is the safeguards. Some biology, cybersecurity, cryptography and AI-pretraining requests are passed to older models, and Anthropic says the blocks are stricter than they need to be for now. Opus 5.6 on the API also needs 30-day data retention unless your organization is approved for zero data retention. Scores are held at 8.5 until independent tests confirm Anthropic's numbers.",
 
-  lastReviewedDate: "2026-12-21",
+  lastReviewedDate: "2026-12-24",
   dataSources: [
+    { name: "Anthropic: Introducing Claude Opus 5.6 and Claude Sonnet 5.6 (2026-12-21)", url: "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6", dateAccessed: "2026-12-24" },
+    { name: "Claude changelog: Claude Opus 5.6 and Claude Sonnet 5.6 (2026-12-21)", url: "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6", dateAccessed: "2026-12-24" },
+    { name: "Claude changelog: Claude Opus 5.6 and data retention (2026-12-21, updated 2026-12-22)", url: "https://claude.com/changelog/claude-opus-5-6-data-retention", dateAccessed: "2026-12-24" },
+    { name: "Claude changelog: Thinking is always on in Claude Sonnet 5.6 (2026-12-21)", url: "https://claude.com/changelog/claude-sonnet-5-6-thinking-always-on", dateAccessed: "2026-12-24" },
+    { name: "Claude changelog: Structured outputs change on Claude Opus 5.6 and Claude Sonnet 5.6 (2026-12-21)", url: "https://claude.com/changelog/structured-outputs-v2", dateAccessed: "2026-12-24" },
+    { name: "Claude changelog: Thinking summaries no longer stream on Claude Opus 5.6 and Claude Sonnet 5.6 (2026-12-21)", url: "https://claude.com/changelog/thinking-summaries-no-longer-stream", dateAccessed: "2026-12-24" },
+    { name: "Claude changelog: Introducing Claude 3D Builds, now in beta (2026-12-21)", url: "https://claude.com/changelog/design-3d-parts-in-claude", dateAccessed: "2026-12-24" },
+    { name: "Claude blog: Turn ideas into physical objects with Claude 3D Builds (2026-12-21)", url: "https://claude.com/resources/articles/claude-3d-builds", dateAccessed: "2026-12-24" },
+    { name: "Claude changelog: Projects can now message each other (2026-12-22)", url: "https://claude.com/changelog/projects-can-message-each-other", dateAccessed: "2026-12-24" },
+    { name: "Claude Platform docs: Models overview (Opus 5.6 and Sonnet 5.6: 1M context, 128K output, Oct 2026 cutoff)", url: "https://platform.claude.com/docs/en/models/overview", dateAccessed: "2026-12-24" },
+    { name: "Claude Platform docs: Pricing (Opus 5.6 and Sonnet 5.6 rows, cache, batch and fast mode prices)", url: "https://platform.claude.com/docs/en/about-claude/pricing", dateAccessed: "2026-12-24" },
+    { name: "Claude Platform release notes (December 21 and December 22, 2026)", url: "https://platform.claude.com/docs/en/release-notes/overview", dateAccessed: "2026-12-24" },
+    { name: "Claude Platform docs: Fast mode (Opus 5.6 on Google Cloud only)", url: "https://platform.claude.com/docs/en/build-with-claude/fast-mode", dateAccessed: "2026-12-24" },
+    { name: "Claude Platform docs: Model deprecations (Opus 4.5 retires 2027-01-22, replacement Opus 5.6 or Opus 5.5)", url: "https://platform.claude.com/docs/en/about-claude/model-deprecations", dateAccessed: "2026-12-24" },
+    { name: "Claude Help Center: Covered Models (Opus 5.6 designated 2026-12-21)", url: "https://support.claude.com/en/articles/15425695-covered-models", dateAccessed: "2026-12-24" },
+    { name: "Claude Help Center: Get started with Claude Duet (modified 2026-12-22; on by default for most Team plans)", url: "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet", dateAccessed: "2026-12-24" },
+    { name: "Claude Help Center: Turn on the new version of projects for your Team or Enterprise organization (unchanged; Team default-on still in future tense)", url: "https://support.claude.com/en/articles/18672918", dateAccessed: "2026-12-24" },
     { name: "Claude changelog: Claude Sheets is now generally available (2026-12-17)", url: "https://claude.com/changelog/claude-sheets-is-generally-available", dateAccessed: "2026-12-21" },
     { name: "Claude changelog: Claude Whiteboards is now generally available (2026-12-17)", url: "https://claude.com/changelog/claude-whiteboards-is-now-generally-available", dateAccessed: "2026-12-21" },
     { name: "Claude changelog: Claude Motion is now generally available (2026-12-17)", url: "https://claude.com/changelog/claude-motion-is-now-generally-available", dateAccessed: "2026-12-21" },
@@ -741,8 +793,11 @@ export const claude: ToolReview = {
   affiliateUrl: "https://claude.ai",
   status: "active",
   benchmarks: {
-    modelName: "Claude Fable 5.2 (launched 2026-11-09) for the four rows marked Fable 5.2 -- numbers Anthropic states in the text of its launch post (its benchmark table and charts are image-only and are not transcribed here); on the same tests Anthropic gives Opus 5.5 45.5% (FrontierCode 2.0 best score), 65.3 (BenchCAD 2.1) and 64.4% (Chartography, no tools, Max effort). Remaining rows: Claude Opus 5.5 (launched 2026-09-22) -- Anthropic's own table, adaptive thinking at max effort unless noted; safeguard fallbacks to Opus 4.8 (cyber) and Opus 5 (bio) were active, which Anthropic says likely lowers these scores. Third-party verification pending; Sonnet 5.5 (2026-09-28) posts 70.6% Terminal-Bench 4.0 / 55.5% CursorBench / 1844 GDPval-AA on the same table",
+    modelName: "Claude Opus 5.6 and Claude Sonnet 5.6 (launched 2026-12-21) for the three rows marked 5.6 -- numbers Anthropic states in the text of its launch post (the benchmark table there is image-only and is not transcribed here); on FrontierCode 2.0 at medium effort Anthropic gives Opus 5.5 31% and Sonnet 5.5 15%. Claude Fable 5.2 (launched 2026-11-09) for the four rows marked Fable 5.2 -- numbers Anthropic states in the text of its launch post (its benchmark table and charts are image-only and are not transcribed here); on the same tests Anthropic gives Opus 5.5 45.5% (FrontierCode 2.0 best score), 65.3 (BenchCAD 2.1) and 64.4% (Chartography, no tools, Max effort). Remaining unmarked rows are older: Claude Opus 5.5 (launched 2026-09-22) -- Anthropic's own table, adaptive thinking at max effort unless noted; safeguard fallbacks to Opus 4.8 (cyber) and Opus 5 (bio) were active, which Anthropic says likely lowers these scores. Third-party verification pending; Sonnet 5.5 (2026-09-28) posts 70.6% Terminal-Bench 4.0 / 55.5% CursorBench / 1844 GDPval-AA on the same table",
     scores: [
+      { name: "FrontierCode 2.0 (Opus 5.6, medium effort)", score: 56, maxScore: 100, unit: "%" },
+      { name: "FrontierCode 2.0 (Sonnet 5.6, medium effort)", score: 47, maxScore: 100, unit: "%" },
+      { name: "AA Intelligence Index v5.1 (Opus 5.6, max effort)", score: 65, maxScore: 100, unit: "pts" },
       { name: "FrontierCode 2.0 (Fable 5.2, xhigh effort)", score: 49.1, maxScore: 100, unit: "%" },
       { name: "BenchCAD 2.1 with tools (Fable 5.2, max effort)", score: 83.5, maxScore: 100, unit: "pts" },
       { name: "Chartography, no tools (Fable 5.2, medium effort)", score: 66.4, maxScore: 100, unit: "%" },
@@ -757,13 +812,13 @@ export const claude: ToolReview = {
       { name: "GDPval-AA v2.1 (Artificial Analysis)", score: 1846, maxScore: 2000, unit: "Elo" },
     ],
     chatbotArenaElo: 1510,
-    lastUpdated: "2026-11-11",
+    lastUpdated: "2026-12-24",
   },
   personality: {
     oneLiner: "The thoughtful consultant",
     tone: "Measured, careful, and slightly formal. Claude explains tradeoffs rather than handing back one-liner answers, asks clarifying questions when a request is ambiguous, and hedges openly when it is not confident.",
     quirks: "More willing than most models to refuse edgy or ambiguous requests, pushes back on premises it disagrees with, and will flag when you are probably asking the wrong question instead of just answering the one you typed.",
   },
-  metaTitle: "Claude Review 2026: Sheets, Fable 5.2 and Opus 5.5",
-  metaDescription: "Claude review. Sheets and Whiteboards are now on every plan, Free included. Fable 5.2 ($8/$40) leads, and Opus 5.5 ($4/$20) fits most work.",
+  metaTitle: "Claude Review 2026: Opus 5.6, Sonnet 5.6 and Fable 5.2",
+  metaDescription: "Claude review. Opus 5.6 ($4/$20) and Sonnet 5.6 ($2/$10) launched Dec 21, 2026. Sonnet 5.6 is the Free default. Fable 5.2 ($8/$40) stays on top.",
 };

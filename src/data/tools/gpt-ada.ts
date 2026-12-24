@@ -64,6 +64,11 @@ export const gptAda: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "OpenAI published a closer look at GPT-Ada making 3D animation on December 23, 2026. In the post, called Animating worlds, the model writes code and uses professional 3D tools to build characters, environments and camera moves. Artists can edit each part separately and refine a scene with follow-up prompts or by hand. OpenAI says it also used GPT-Ada to turn the world of an animated film into a playable game. This is a research preview, not a product you can buy. Access has not changed: it still runs through OpenAI Voyager, and animation and film teams are invited to get in touch. The post gives no price and no public release date.",
+      source: "OpenAI: Animating worlds (openai.com/index/animating-worlds/, December 23, 2026) -- fetched 2026-12-24",
+      date: "2026-12-23",
+    },
+    {
       description: "OpenAI announced GPT-Ada on December 21, 2026. It is the first model in OpenAI Voyager, a new program that gives chosen companies and research groups early access to OpenAI's newest work. This is not a public launch. OpenAI calls it a limited, invitation-only preview for trusted enterprises. They must pass eligibility checks, meet geographic requirements and accept extra terms. Approved partners can use GPT-Ada in Codex, through the API and on partner platforms. AMD, Shopify, Epic Games, Higgsfield and Diode Computers are quoted in the post. OpenAI says it plans to bring many of these abilities to its public models but gives no date.",
       source: "OpenAI: Introducing OpenAI Voyager (openai.com/index/voyager/, December 21, 2026); GPT-Ada system card addendum (deploymentsafety.openai.com/gpt-ada) -- fetched 2026-12-21",
       date: "2026-12-21",
@@ -103,8 +108,9 @@ export const gptAda: ToolReview = {
   notFor: "Individuals, small teams and anyone who needs a model today. Use GPT-6.3 Astra instead, in ChatGPT, Codex or the API. Also not for buyers who need a public price, or for teams that need independent test results before they commit.",
   verdict: "GPT-Ada looks like OpenAI's strongest model, but almost nobody can use it yet. It arrived on December 21, 2026 as the first model in OpenAI Voyager, a program for a small group of vetted partners. OpenAI's claims are bold, above all in chip design and in building large software with many agents. Most of them come from OpenAI itself, and the outside tests published so far show a smaller lead over GPT-6.2 Astra. There is no public price and no date for wider access. That is why the overall score is low even though the model scores high on quality. If your organization has a problem worth a partnership, register your interest with OpenAI, or ask your GitHub account team about the Copilot preview. If not, use GPT-6.3 Astra. It is on sale now at $8 / $40 per 1M tokens and comes with ChatGPT Plus.",
 
-  lastReviewedDate: "2026-12-21",
+  lastReviewedDate: "2026-12-24",
   dataSources: [
+    { name: "OpenAI: Animating worlds (December 23, 2026): GPT-Ada preview for editable 3D animation", url: "https://openai.com/index/animating-worlds/", dateAccessed: "2026-12-24" },
     { name: "OpenAI: Introducing OpenAI Voyager (December 21, 2026)", url: "https://openai.com/index/voyager/", dateAccessed: "2026-12-21" },
     { name: "OpenAI: Addendum to GPT-6.3 Astra System Card: GPT-Ada (access terms, risk ratings, alignment tests, Epoch AI and UK AISI results)", url: "https://deploymentsafety.openai.com/gpt-ada", dateAccessed: "2026-12-21" },
     { name: "OpenAI: GPT-Ada helps physicists make progress on decades-old problems (December 21, 2026)", url: "https://openai.com/index/gpt-ada-physics/", dateAccessed: "2026-12-21" },

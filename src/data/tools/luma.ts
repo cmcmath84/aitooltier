@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const luma: ToolReview = {
   slug: "luma",
   name: "Luma (formerly Dream Machine)",
-  tagline: "**The Dream Machine name is gone -- lumalabs.ai/dream-machine now redirects to the Luma app, sold as 'Luma Agents', and plans are credit-based at $30 / $90 / $300 a month.** One canvas for Luma's own Ray3.2 video and Uni-1.1 image models plus Kling 4.5 Preview, Seedance 2.6, Veo 3.1, MiniMax H3 and Flux 3, with Scenes storyboards, Layers editing and an MCP connector for ChatGPT and Claude",
+  tagline: "**Luma Build, an app store inside Luma where you find, remix and build creative tools, began early access on December 21, 2026.** Luma (formerly Dream Machine) puts its own Ray3.2 video and Uni-1.1 image models on one canvas with Kling 4.5 Preview, Seedance 2.6, Veo 3.1 and others. Plans are credit-based at $30, $90 and $300 a month.",
   category: "ai-video-generators",
   url: "https://lumalabs.ai/app",
 
@@ -62,6 +62,7 @@ export const luma: ToolReview = {
   ],
 
   pros: [
+    "Luma Build (early access from 2026-12-21) lets you find, remix or build small creative tools that open on your canvas",
     "Brand Kit and Character Library (2026-11-25) keep logos, fonts, products and recurring characters consistent, and are open to every Luma user",
     "Speed is the real differentiator -- clips generate in under a minute, which makes iteration actually practical",
     "Model aggregation is smart -- Ray3.2, Kling 4.0 and 4.5 Preview, Seedance 2.5 and 2.6, Veo 3.1, MiniMax H3 and Flux 3 for video, plus Uni-1.1, GPT Image and Nano Banana for stills, all billed from one credit pool instead of separate subscriptions (Sora dropped from the model picker after the 2026-04-26 OpenAI consumer shutdown)",
@@ -75,6 +76,11 @@ export const luma: ToolReview = {
     "The product has moved upmarket toward agencies and brand teams (Luma Agents, Variants, Team and Enterprise plans) -- hobbyists get a busier canvas and a $90 or $300 step-up if they outgrow Plus",
   ],
   knownIssues: [
+    {
+      description: "Luma Build began early access on December 21, 2026. It is an app store inside Luma. You can search for a small creative tool and open it on your canvas next to your work. You can copy another maker's app and change it. You can also describe a new tool in plain words and let Luma build a first version, with no code. You can publish what you build for others to use. Luma says access will widen in waves over the coming weeks. Building and running apps uses your Luma credits, and Luma has not said how many. Enterprise workspaces get it as a beta that an admin must switch on.",
+      source: "Luma news: Introducing Luma Build: the app store for creatives (lumalabs.ai/news/introducing-luma-build, JSON-LD datePublished 2026-12-21) -- fetched 2026-12-24",
+      date: "2026-12-21",
+    },
     {
       description: "Checked 2026-12-21: Luma's price list has new models. Kling 4.5 Preview costs 22 credits a second at 480p and 82 at 1080p. Seedance 2.6 costs 82 credits a second at 720p, 203 at 1080p and 327 at 4K. Gemini Omni 1.2 Flash, MiniMax H3 Max and Gemini Nano Banana 3 are listed too. Luma does not say when it added them, so the date here is the day we saw them. Plan prices are the same: $30, $90 and $300 a month. The pricing page no longer mentions free trial credits, but Luma's help pages still say you can try it free before you choose a plan.",
       source: "lumalabs.ai/pricing and Luma Learning Hub: Frequently Asked Questions About The New Luma Agents App (both fetched 2026-12-21)",
@@ -125,8 +131,9 @@ export const luma: ToolReview = {
   notFor: "Anyone on a tight budget -- there is no standing free plan on the pricing page and paid plans start at $30/month with credits that go quickly at 1080p. Filmmakers who want a dedicated editing timeline may still prefer Runway.",
   verdict: "Luma has outgrown the Dream Machine name: the product is now simply Luma, pitched as creative agents for brand and agency teams, and the value proposition is model aggregation plus workflow. Being able to run the same shot through Ray3.2, Kling 4.0, Seedance 2.5 and Veo 3.1 from one board is genuinely useful, and Scenes (approve the storyboard before paying for the render), Layers and Variants are real production features rather than demos. The trade-off is cost and complexity: plans are credit-based at $30 / $90 / $300 a month, a 5-second 1080p Ray3.2 clip is 400 credits, and the quality ceiling still depends on which model you pick. The OpenAI Sora consumer shutdown (2026-04-26) removed one model-picker option, but the catalog is now broader than it was then. Plus at $30/mo is a reasonable entry point for video experimentation; Pro and Ultra only make sense at commercial volume.",
 
-  lastReviewedDate: "2026-12-21",
+  lastReviewedDate: "2026-12-24",
   dataSources: [
+    { name: "Luma news: Introducing Luma Build: the app store for creatives (2026-12-21)", url: "https://lumalabs.ai/news/introducing-luma-build", dateAccessed: "2026-12-24" },
     { name: "Luma Learning Hub: FAQ about the new Luma Agents app (free trial wording)", url: "https://lumalabs.ai/learning-hub/frequently-asked-questions-about-the-new-luma-agents-app", dateAccessed: "2026-12-21" },
     { name: "Luma news: Introducing Brand Kit and Character Library (2026-11-25)", url: "https://lumalabs.ai/news/brand-kit-character-library", dateAccessed: "2026-12-03" },
     { name: "Luma: Plans & Pricing (Plus / Pro / Ultra, per-model credit costs)", url: "https://lumalabs.ai/pricing", dateAccessed: "2026-12-21" },

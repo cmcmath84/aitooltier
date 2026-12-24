@@ -88,6 +88,11 @@ export const ideogram: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Ideogram published its own benchmark of image-to-SVG tools on December 16, 2026. It converted 78 logos and illustrations with six tools and ranked five of them by how closely each SVG matched the source. Ideogram's vectorizer had the highest median PSNR at 34.02 dB and was closest on 45 of 78 images. Vectorizer.AI was second at 33.62 dB and had the higher median SSIM. Ideogram says the gap between the two is not statistically significant. Ideogram ran the test on its own image set, so treat it as a vendor claim. A conversion costs $0.10 through the API. Separately, an undated Creator Program page, seen 2026-12-24, offers accepted creators a free account and a 20% commission. People who subscribe through a creator link get 100 bonus priority credits.",
+      source: "Ideogram: AI vectorizer benchmark (ideogram.ai/benchmarks/vector/, JSON-LD datePublished 2026-12-16); Ideogram Creator Program (ideogram.ai/features/creators-club/, undated) -- fetched 2026-12-24",
+      date: "2026-12-16",
+    },
+    {
       description: "Ideogram 4.6 Dev released as open weights (2026-12-09, vendor-primary). You can download the 9.3B-parameter model and run it on your own computer. It edits images from a plain-language request, makes images from text, and goes up to 4096 x 4096 pixels. The 8-bit and 4-bit versions fit on one 24 GB graphics card. The license allows free non-commercial use, plus commercial use if your total yearly revenue is under $1 million. The code is Apache 2.0. Ideogram says the hosted Precise Edit mode has extra systems that are not in the open release, so results can differ.",
       source: "ideogram.ai/models/4.6-dev/ ('released on December 9, 2026'), Hugging Face ideogram-ai model listing (fetched 2026-12-14)",
       date: "2026-12-09",
@@ -142,8 +147,10 @@ export const ideogram: ToolReview = {
   notFor: "Anyone who wants to try before paying (new accounts get no free credits), companies over $1M a year that expect free commercial open weights, and pure artistic image work where Midjourney still leads.",
   verdict: "Ideogram is still the best at putting readable text in images, and it has become a very strong image editor too. Ideogram 4.6 edits the same picture over many rounds without wrecking the rest of it, works at up to 4K, and now has open weights that small businesses can use for free. The platform also runs other labs' image and video models on one credit balance. The trade-off is the price of entry. New accounts get no free credits, so the real starting point is a $10 credit pack or Plus at $20 a month ($16 billed yearly), and yearly plans cost more than they did in November. For typography-heavy marketing work and repeated edits it remains a clear pick; pure artistic image work still favors Midjourney.",
 
-  lastReviewedDate: "2026-12-14",
+  lastReviewedDate: "2026-12-24",
   dataSources: [
+    { name: "Ideogram: AI vectorizer benchmark (2026-12-16) -- 78 images, median PSNR 34.02 dB, $0.10 per conversion", url: "https://ideogram.ai/benchmarks/vector/", dateAccessed: "2026-12-24" },
+    { name: "Ideogram Creator Program: free account and 20% commission (undated, seen 2026-12-24)", url: "https://ideogram.ai/features/creators-club/", dateAccessed: "2026-12-24" },
     { name: "Ideogram official site", url: "https://ideogram.ai", dateAccessed: "2026-12-14" },
     { name: "Ideogram pricing (subscription, credits, API)", url: "https://ideogram.ai/pricing/", dateAccessed: "2026-12-14" },
     { name: "Ideogram 4.6 model page (released 2026-11-19)", url: "https://ideogram.ai/models/4.6/", dateAccessed: "2026-12-14" },

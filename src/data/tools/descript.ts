@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const descript: ToolReview = {
   slug: "descript",
   name: "Descript",
-  tagline: "Edit audio and video by editing the text, like a document. **Since December 18, 2026, Descript can regenerate up to 1,200 characters of video at once, up from 50.** Paid plans are Hobbyist $24, Creator $35 and Business $65 per person a month, or $16, $24 and $50 with annual billing. Each plan limits your media hours and AI credits.",
+  tagline: "Edit audio and video by editing the text, like a document. **Since December 22, 2026, you can open and edit a Descript project inside the ChatGPT sidebar.** Descript can also regenerate up to 1,200 characters of video at once, up from 50. Paid plans are Hobbyist $24, Creator $35 and Business $65 per person a month, or $16, $24 and $50 with annual billing. Each plan limits your media hours and AI credits.",
   category: "ai-voice-audio",
   url: "https://www.descript.com",
 
@@ -62,6 +62,11 @@ export const descript: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "You can now edit Descript projects inside ChatGPT (2026-12-22, vendor changelog). A Descript project opens in the ChatGPT sidebar. There you can play it back, cut video by editing the transcript, add captions, and publish or share without leaving the chat. You can also upload a video in ChatGPT and ask Descript to transcribe it and add captions. To set it up, connect the Descript app in ChatGPT. If you connected it before, Descript says to disconnect and reconnect it under Settings, Plugins, Descript. The changelog entry does not say which Descript or ChatGPT plans it needs.",
+      source: "Descript changelog: Edit Descript projects inside ChatGPT (descript.canny.io, entry publishedAt 2026-12-22) -- fetched 2026-12-24",
+      date: "2026-12-22",
+    },
+    {
       description: "Video Regenerate now works on whole paragraphs (2026-12-18). Descript raised the limit from 50 to 1,200 characters at a time. You can fix or add a full paragraph of video with AI, without filming again. Highlight a part of your script and click Regenerate. The pricing page lists video regenerate from the Hobbyist plan up. Descript's help center also explains Erase & replace, which removes an object or person from a clip or swaps it for something you describe. It uses AI credits, and it works only in the Descript app, not through Underlord or the API. Descript gives no launch date for that one. Prices have not changed.",
       source: "Descript changelog (descript.canny.io/changelog, 'December 18, 2026' entry); Descript help: Erase or replace objects in a video with AI (help.descript.com/generative-media/erase-and-replace); descript.com/pricing -- fetched 2026-12-21",
       date: "2026-12-18",
@@ -106,8 +111,9 @@ export const descript: ToolReview = {
   notFor: "Professional video editors who need precise frame-level control and complex compositing.",
   verdict: "Descript genuinely changed how I think about editing. The text-based approach isn't a gimmick -- it's a fundamentally faster way to cut podcasts and talking-head videos. The AI features like filler word removal and Studio Sound save real time. It's not going to replace Premiere for cinematic work, but for content creators who spend most of their time cutting interviews and cleaning up audio, it's the best tool available right now.",
 
-  lastReviewedDate: "2026-12-21",
+  lastReviewedDate: "2026-12-24",
   dataSources: [
+    { name: "Descript changelog: Edit Descript projects inside ChatGPT (2026-12-22)", url: "https://descript.canny.io/announcements/edit-descript-projects-inside-chatgpt", dateAccessed: "2026-12-24" },
     { name: "Descript changelog (newest entry 2026-12-18)", url: "https://descript.canny.io/changelog", dateAccessed: "2026-12-21" },
     { name: "Descript changelog: Regenerate full paragraphs of video without reshooting (2026-12-18)", url: "https://descript.canny.io/announcements/regenerate-full-paragraphs-of-video-without-reshooting", dateAccessed: "2026-12-21" },
     { name: "Descript help: Erase or replace objects in a video with AI", url: "https://help.descript.com/generative-media/erase-and-replace.md", dateAccessed: "2026-12-21" },

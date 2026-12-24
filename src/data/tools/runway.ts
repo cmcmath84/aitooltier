@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const runway: ToolReview = {
   slug: "runway",
   name: "Runway",
-  tagline: "Professional AI video generator and editing suite, now at runway.com, with Free, Standard $15, Pro $35 and Max $95 plans. **Every paid plan now includes App Studio, which builds custom creative apps from a plain-language request, and Runway Ads, which makes ad variants and publishes the ones you approve to Meta, Google and TikTok.** Its own main video model is still Gen-4.5, next to outside models such as Kling 4.0, Seedance 2.5 and Nano Banana 3.",
+  tagline: "Professional AI video generator and editing suite at runway.com, with Free, Standard $15, Pro $35 and Max $95 plans. **Every paid plan includes App Studio and Runway Ads, and Kling 4.5 Preview and ACE Music 1.0 joined in mid-December 2026.** For developers, Runway Dev sells Runway's and other labs' video, image and audio models through one API at $0.01 per credit.",
   category: "ai-video-generators",
   url: "https://runway.com",
 
@@ -46,9 +46,16 @@ export const runway: ToolReview = {
       period: "seat/month",
       features: ["$55/seat/month billed yearly", "6,900 credits per seat each month in one shared pool", "Up to nine people, 1TB of storage"],
     },
+    {
+      plan: "Runway Dev API (pay as you go)",
+      price: "$0.01",
+      period: "credit",
+      features: ["For developers; separate from the app plans above, with no subscription", "Each model has its own rate, for example Aleph 2.0 at $0.28 per second and Seedance 2.6 at $0.72 per second at 1080p (dev.runway.com/pricing, checked 2026-12-24)", "Model Router, Recipes, Workflows and a plugin for coding agents", "An Enterprise tier adds support for zero data retention and uptime commitments"],
+    },
   ],
 
   pros: [
+    "Runway Dev puts Runway's and other labs' models behind one API key at $0.01 per credit, and a plugin lets Claude Code, Codex and Cursor build with it (2026-11-02)",
     "App Studio (2026-10-26) and Runway Ads (generally available 2026-10-27) come with every paid plan at no extra fee. They draw on the credits you already have",
     "Gen-4.5 was #1 on the Artificial Analysis text-to-video leaderboard (1,247 Elo as of 2026-04) -- ahead of Kling, Pika, Runway Gen-4, and Veo 3.0",
     "Gen-4 Turbo ships native 4K output (Gen-3 topped out at 720p native / 4K upscale)",
@@ -65,6 +72,16 @@ export const runway: ToolReview = {
     "Competition is closing -- Kling 3.0 and Veo 3.1 are both credible alternatives at similar price points",
   ],
   knownIssues: [
+    {
+      description: "Runway now has a full sales page for Runway Dev, its API platform for developers. The page is not dated. It was not linked from Runway's site on December 21, and it says Runway checked rival prices on December 22, 2026. Runway Dev itself launched in July, so this is an update. One API key now covers video, image and audio models from Runway and other labs. The catalog counts 39 video, 31 image and 16 audio entries, including Seedance 2.6, Kling 4.5 Preview and Aleph 2.0. You pay as you go at $0.01 per credit. Runway lists Seedance 2.6 at $0.72 per second at 1080p and says fal charges $1.24. That comparison is Runway's own. The router is now called Model Router. A plugin for Claude Code, Codex and Cursor came out on November 2, 2026.",
+      source: "Runway Dev product page (runwayml.com/runway-dev, undated; 'We checked prices for fal on December 22, 2026'); dev.runway.com/models and dev.runway.com/pricing; Runway news: Runway Dev is in Claude Code, Codex and Cursor (runway.com/news/developers/runway-dev-plugins-for-coding-agents, JSON-LD 2026-11-02) -- fetched 2026-12-24",
+      date: "2026-12-22",
+    },
+    {
+      description: "Mid-December additions: Kling 4.5 Preview, 3D models and music (2026-12-15 to 2026-12-16). On December 15 Runway added Kling 4.5 Preview on paid plans, with drafts you can enhance later. The same day, Runway Agent gained 3D model creation from a product photo, sketch or prompt. Runway MCP gained character swap for video. Mirelo SFX 2.1 added an Enhance Audio button that adds sound to a clip while keeping the dialogue. On December 16 ACE Music 1.0 arrived on paid plans. It makes music in any style and exports mp3, wav or flac. Plan prices are unchanged at $15, $35 and $95 a month.",
+      source: "Runway changelog (runway.com/changelog, entries Dec 15 and Dec 16, 2026); Runway pricing (runway.com/pricing) -- fetched 2026-12-24",
+      date: "2026-12-16",
+    },
     {
       description: "December updates: Nano Banana 3 and campaign setup in Runway Ads (2026-12-04 to 2026-12-08). Google's Nano Banana 3 image model reached paid plans on Dec 8, with output up to 8K and up to 14 reference images. On Dec 7 Runway made HappyWan and HappyWan Prime available to everyone, and says they match Seedance 2.5 quality at a lower cost. Runway Ads can now create Meta campaigns and ad sets (Dec 4). Since Dec 7 its agent can also set them up in chat, and shows an approval card before anything goes live. Asset Search (Dec 4) finds images and videos by describing them. Runway's site also offers new Enterprise customers who sign by 12/31 bonus credits equal to what they use in their first 60 days or until 12/31, whichever ends first. A minimum spend applies.",
       source: "Runway changelog (runway.com/changelog, entries Dec 4, Dec 7 and Dec 8, 2026); Runway Enterprise Bonus Credit Terms (runway.com/code-terms/enterprise-bonus-terms) -- fetched 2026-12-09",
@@ -150,8 +167,14 @@ export const runway: ToolReview = {
   notFor: "Casual users or anyone on a tight budget. Credits disappear fast (especially at 4K), and the free tier barely lets you try it. For experimentation, Pika or Kling at similar price points are more forgiving.",
   verdict: "Runway remains the professional-tier pick for AI video in 2026. Gen-4.5 (shipped 2025-12-01) was #1 on Artificial Analysis's text-to-video leaderboard at 1,247 Elo as of April 2026, with native 4K via Gen-4 Turbo and meaningful improvements in motion and physics over Gen-3. The creative suite -- inpainting, motion brush, video-to-video -- is still the widest in the market. Downsides are unchanged from Gen-3: credits burn fast (worse at 4K), 10-second clip cap, competition from Kling 3.0 and Veo 3.1 is tightening. If you need the best available quality or the full creative toolset, Runway. If you're budget-conscious or experimenting, Pika or Kling first.",
 
-  lastReviewedDate: "2026-12-09",
+  lastReviewedDate: "2026-12-24",
   dataSources: [
+    { name: "Runway Dev product page (undated; fal prices checked December 22, 2026)", url: "https://runwayml.com/runway-dev", dateAccessed: "2026-12-24" },
+    { name: "Runway Dev model catalog (39 video, 31 image, 16 audio entries; 7 Recipes)", url: "https://dev.runway.com/models", dateAccessed: "2026-12-24" },
+    { name: "Runway Dev API pricing ($0.01 per credit; per-model rates; comparison against fal)", url: "https://dev.runway.com/pricing", dateAccessed: "2026-12-24" },
+    { name: "Runway news: Runway Dev is in Claude Code, Codex and Cursor (2026-11-02)", url: "https://runway.com/news/developers/runway-dev-plugins-for-coding-agents", dateAccessed: "2026-12-24" },
+    { name: "Runway changelog (Dec 15 and Dec 16, 2026: Kling 4.5 Preview, 3D Modeling in Agent, Character Swap in MCP, Mirelo SFX 2.1, ACE Music 1.0)", url: "https://runway.com/changelog", dateAccessed: "2026-12-24" },
+    { name: "Runway pricing (Free, Standard $15, Pro $35, Max $95 re-checked)", url: "https://runway.com/pricing", dateAccessed: "2026-12-24" },
     { name: "Runway changelog (Dec 4 to Dec 8, 2026: Runway Ads Meta campaigns, HappyWan, Nano Banana 3, Asset Search)", url: "https://runway.com/changelog", dateAccessed: "2026-12-09" },
     { name: "Runway: Introducing Runway App Studio (2026-10-26)", url: "https://runway.com/news/company-news/introducing-runway-app-studio", dateAccessed: "2026-12-09" },
     { name: "Runway: Runway Ads is generally available (2026-10-27)", url: "https://runway.com/news/company-news/runway-ads", dateAccessed: "2026-12-09" },

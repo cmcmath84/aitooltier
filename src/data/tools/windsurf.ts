@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const windsurf: ToolReview = {
   slug: "windsurf",
   name: "Devin Desktop (formerly Windsurf)",
-  tagline: "Devin Desktop is the VS Code-based editor that was called Windsurf until June 2, 2026. **Version 3.17.19, released on December 14, 2026, added Devin Outcomes, so you can give a Bot a goal and a dollar budget from inside the editor.** Cognition's own SWE-2.1 model stays free here on Pro, Max and Teams with no end date. Teams is a flat $80 a month for up to 100 people, with no extra charge for editor seats.",
+  tagline: "Devin Desktop is the VS Code-based editor that was called Windsurf until June 2, 2026. **Version 3.18.2, released on December 21, 2026, lets Devin Local control apps on your computer, and Claude Opus 5.6 and Sonnet 5.6 arrived the same day.** Cognition's own SWE-2.1 model stays free here on Pro, Max and Teams with no end date, and Teams is a flat $80 a month for up to 100 people.",
   category: "ai-code-assistants",
   url: "https://devin.ai/desktop",
 
@@ -67,7 +67,7 @@ export const windsurf: ToolReview = {
 
   pros: [
     "The Agent Command Center lets you supervise local and cloud agents from one window. Since v3.13.4 (2026-11-17) it has tabs, and local sessions keep running after you close the app",
-    "Devin's cloud agent is built in, so it can work in the background while you edit. Devin Bots joined in v3.14.30819 (2026-11-17), and an in-app browser the agent can control in v3.15.14 (2026-11-25)",
+    "Devin's cloud agent is built in, so it can work in the background while you edit. Devin Bots joined in v3.14.30819 (2026-11-17), an in-app browser the agent can control in v3.15.14 (2026-11-25), and computer use for local sessions in v3.18.2 (2026-12-21)",
     "Autocomplete remains fast and accurate -- on par with GitHub Copilot and sometimes better for boilerplate code. Free tier is still among the most generous in the category",
     "Built on VS Code like Grok Build (the former Cursor), so your extensions and keybindings carry over without friction. Cognition keeps investing -- weekly Devin Desktop releases through autumn 2026, a free SWE model on paid plans, and over $3 billion raised at a $78 billion valuation (2026-12-03)",
   ],
@@ -79,6 +79,11 @@ export const windsurf: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Version 3.18.2 (2026-12-21) lets Devin Local control apps on your computer. Cognition calls this Computer Use, and it works on macOS, Windows and Linux. Devin reads an app through its accessibility data first, then falls back to screenshots, mouse and keyboard. Actions need your approval, which you can give once, for the session or permanently. It will not control OS security dialogs or Devin Desktop itself. On a Mac you must grant Accessibility and Screen Recording permissions. The same release lets Remote SSH open Windows hosts that run the OpenSSH server, and adds a Start Devin at login setting on macOS and Linux. Claude Opus 5.6 and Sonnet 5.6 also arrived in Devin Desktop on December 21. See our Devin page for the test scores.",
+      source: "Devin Desktop changelog (docs.devin.ai/desktop/changelog, 'v3.18.2 December 21, 2026'); Devin docs: Devin Local Computer Use (docs.devin.ai/desktop/devin-local/computer-use); Devin blog (devin.ai/blog/claude-opus-5-6-sonnet-5-6, 2026-12-21) -- fetched 2026-12-24",
+      date: "2026-12-21",
+    },
+    {
       description: "Two bug-fix releases for Devin Desktop: 3.17.22 (2026-12-17) and 3.17.27 (2026-12-20). The first fixes updates on Windows that failed with an 'Access is denied' error. The second stops empty console windows from flashing on Windows, and stops the window freezing when you view large file edits. Restarting the app also no longer gives all your recent local sessions the same time. Neither release adds features or changes a price. Separately, Cognition said on December 17 that Devin now gives Gemini 4 Neon many of the tasks it used to give Claude Opus 5.5. See our Devin page for the test results.",
       source: "Devin Desktop changelog (docs.devin.ai/desktop/changelog, 'v3.17.22 December 17, 2026' and 'v3.17.27 December 20, 2026'); Devin blog (devin.ai/blog/neon-vs-opus, 2026-12-17) -- fetched 2026-12-21",
       date: "2026-12-20",
@@ -89,7 +94,7 @@ export const windsurf: ToolReview = {
       date: "2026-12-14",
     },
     {
-      description: "The old Teams quota seats were due to retire around December 12, 2026. Cognition set that deadline in its November 12 post. We found no later post, changelog entry or release note that confirms it happened, and that was still true on December 21. Devin's plan docs now say Teams has no per-member allowance, and everyone draws from shared credits. If your team still had quota seats, check your plan and credit balance before you rely on them. As of December 14, the newest Devin Desktop version is still 3.17.16, released on December 9, and the plan prices have not changed.",
+      description: "The old Teams quota seats were due to retire around December 12, 2026. Cognition set that deadline in its November 12 post. We found no later post, changelog entry or release note that confirms it happened, and that was still true on December 24. Devin's plan docs now say Teams has no per-member allowance, and everyone draws from shared credits. If your team still had quota seats, check your plan and credit balance before you rely on them. As of December 14, the newest Devin Desktop version is still 3.17.16, released on December 9, and the plan prices have not changed.",
       source: "Devin blog (devin.ai/blog/devin-teams-plan, 2026-11-12); Devin docs: self-serve plans (docs.devin.ai/admin/billing/self-serve); Devin Desktop changelog; devin.ai/pricing -- fetched 2026-12-14",
       date: "2026-12-12",
     },
@@ -198,8 +203,11 @@ export const windsurf: ToolReview = {
   notFor: "Developers who just want great autocomplete and inline chat -- Grok Build (the former Cursor) or Copilot is simpler, and there is no individual tier between the $20 Pro and $200 Max plans. Also not for teams with strict data-residency needs that preclude Cognition's cloud agents (unless you buy the Enterprise dedicated deployment).",
   verdict: "The Windsurf name is gone. Since June 2, 2026 this product is Devin Desktop, part of one Devin family: you supervise work in the editor, and Devin Cloud works on its own. The editor kept its VS Code base and your extensions still work. Cascade, the old built-in agent, was removed in v3.9.19 (2026-09-08). For agent-heavy work this is a first-tier choice alongside Grok Build (the former Cursor). If you only want autocomplete and chat, Grok Build or Copilot is simpler. Plans are Free, Pro $20, Max $200 and Teams at a flat $80 for up to 100 people, which is now easy to budget for. Cognition raised over $3 billion at a $78 billion valuation in December 2026, so it has the money to keep building.",
 
-  lastReviewedDate: "2026-12-21",
+  lastReviewedDate: "2026-12-24",
   dataSources: [
+    { name: "Devin Desktop changelog (v3.18.2, December 21, 2026)", url: "https://docs.devin.ai/desktop/changelog", dateAccessed: "2026-12-24" },
+    { name: "Devin docs: Devin Local Computer Use (requirements and safety limits)", url: "https://docs.devin.ai/desktop/devin-local/computer-use", dateAccessed: "2026-12-24" },
+    { name: "Devin blog: Claude Opus 5.6 and Claude Sonnet 5.6 are now available in Devin (2026-12-21)", url: "https://devin.ai/blog/claude-opus-5-6-sonnet-5-6", dateAccessed: "2026-12-24" },
     { name: "Devin Desktop changelog (3.17.22 and 3.17.27)", url: "https://docs.devin.ai/desktop/changelog", dateAccessed: "2026-12-21" },
     { name: "Devin blog: Neon vs Opus (2026-12-17)", url: "https://devin.ai/blog/neon-vs-opus", dateAccessed: "2026-12-21" },
     { name: "Devin Desktop changelog (v3.17.19, v3.17.20 and v3.17.21, December 14 and 15, 2026)", url: "https://docs.devin.ai/desktop/changelog", dateAccessed: "2026-12-17" },
@@ -235,7 +243,7 @@ export const windsurf: ToolReview = {
   ],
   affiliateUrl: "https://devin.ai/desktop",
   status: "active",
-  poweredBy: "Cognition SWE-2.1 (since 2026-11-24) and SWE-2 + frontier models from OpenAI (GPT-6.3 Astra since 2026-12-11), Anthropic, Google and SpaceXSI (formerly xAI) plus open source models (user selects) + Devin Cloud agent",
+  poweredBy: "Cognition SWE-2.1 (since 2026-11-24) and SWE-2 + frontier models from OpenAI (GPT-6.3 Astra since 2026-12-11), Anthropic (Claude Opus 5.6 and Sonnet 5.6 since 2026-12-21), Google and SpaceXSI (formerly xAI) plus open source models (user selects) + Devin Cloud agent",
   metaTitle: "Devin Desktop (Formerly Windsurf) Review: What Changed",
-  metaDescription: "Windsurf is now Devin Desktop. New: Devin Outcomes with dollar budgets (Dec 14) and GPT-6.3 Astra. Free, Pro $20, Max $200, Teams a flat $80 for up to 100.",
+  metaDescription: "Windsurf is now Devin Desktop. New: computer use for Devin Local (Dec 21) and Claude Opus 5.6. Free, Pro $20, Max $200, Teams a flat $80 for up to 100.",
 };

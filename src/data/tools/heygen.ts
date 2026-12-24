@@ -90,6 +90,11 @@ export const heygen: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "HeyGen made a breaking change to its video translation API on December 22, 2026. Links to translated videos, audio and caption files are now signed and stop working within 7 days. These links did not expire before. The older v2 translation endpoints change the same way. If your app saves these links or shows them directly, download each file and keep your own copy. To get a fresh link, ask the API for the translation again. This follows the December 18 notice about speech links. The switch of the default API engine to Avatar 6 on January 1, 2027 is still ahead.",
+      source: "HeyGen developer changelog feed (developers.heygen.com/changelog/rss.xml), item 'Video translation URLs expire', pubDate 22 Dec 2026 -- fetched 2026-12-24",
+      date: "2026-12-22",
+    },
+    {
       description: "HeyGen will change the default avatar engine in its API on January 1, 2027. From that date, a request that does not name an engine will use Avatar 6 instead of Avatar IV. If you want to keep Avatar IV, set the engine to avatar_iv in your code before then. A second notice, on December 18, says links to generated speech may stop working after about 7 days. Download the audio file and keep your own copy.",
       source: "HeyGen developer changelog feed (2026-12-10 and 2026-12-18)",
       date: "2026-12-10",
@@ -161,8 +166,9 @@ export const heygen: ToolReview = {
   verdict:
     "HeyGen edges out Synthesia on lip-sync quality and the Instant Avatar feature is a genuine differentiator for personal branding. The video translation is also a strong unique feature. But the credit-based pricing is frustrating -- you'll burn through your monthly allotment faster than expected, and the Business plan is expensive for what you get. Best for teams doing high-volume personalized video outreach where the per-video time savings justify the cost.",
 
-  lastReviewedDate: "2026-12-21",
+  lastReviewedDate: "2026-12-24",
   dataSources: [
+    { name: "HeyGen developer changelog feed (2026-12-22: Video translation URLs expire)", url: "https://developers.heygen.com/changelog/rss.xml", dateAccessed: "2026-12-24" },
     { name: "HeyGen blog: What's new at HeyGen, November 2026 (2026-12-03)", url: "https://www.heygen.com/blog/heygen-november-2026-release", dateAccessed: "2026-12-21" },
     { name: "HeyGen Research: Avatar 6 Technical Report (2026-11-17)", url: "https://www.heygen.com/research/avatar-6-model", dateAccessed: "2026-12-03" },
     { name: "HeyGen: Avatar 6 model page", url: "https://www.heygen.com/models/heygen-avatar-6", dateAccessed: "2026-12-03" },

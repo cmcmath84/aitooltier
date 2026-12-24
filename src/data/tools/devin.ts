@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const devin: ToolReview = {
   slug: "devin",
   name: "Devin",
-  tagline: "Devin is Cognition's AI software engineer: it works on its own cloud machine and sends you pull requests. **On December 17, 2026, Cognition said Devin now gives Gemini 4 Neon many of the tasks it used to give Claude Opus 5.5. A day earlier, it said it is acquiring the security research firm Zellic.** Teams is a flat $80 a month for up to 100 people, and the SWE-2.1 model is free in Desktop and the CLI on Pro, Max and Teams.",
+  tagline: "Devin is Cognition's AI software engineer: it works on its own cloud machine and sends you pull requests. **On December 21, 2026, Devin added Claude Opus 5.6 and Sonnet 5.6. Cognition says Opus 5.6 now tops its own coding test at about a quarter of the cost per task of Opus 5.5.** Teams is a flat $80 a month for up to 100 people, and the SWE-2.1 model is free in Desktop and the CLI on Pro, Max and Teams.",
   category: "ai-code-assistants",
   url: "https://devin.ai",
 
@@ -18,7 +18,7 @@ export const devin: ToolReview = {
   hasFreeTier: true,
   pricing: [
     { plan: "Free", price: "$0", features: ["Light quota to code with agents", "Limited model availability", "Unlimited inline edits and Tab completions"] },
-    { plan: "Pro", price: "$20", period: "month", features: ["Frontier models from OpenAI, Anthropic, Google and SpaceXSI (formerly xAI), plus open models. GPT-6.3 Astra (2026-12-11) is the newest, after Gemini 4 Neon (2026-11-18)", "Free SWE model in Devin Desktop and CLI", "2 Free-mode sessions at a time", "Cloud agents (Devin Cloud)", "Can use your ChatGPT plan", "Extra usage at API pricing"] },
+    { plan: "Pro", price: "$20", period: "month", features: ["Frontier models from OpenAI, Anthropic, Google and SpaceXSI (formerly xAI), plus open models. Claude Opus 5.6 and Sonnet 5.6 (2026-12-21) are the newest, after GPT-6.3 Astra (2026-12-11)", "Free SWE model in Devin Desktop and CLI", "2 Free-mode sessions at a time", "Cloud agents (Devin Cloud)", "Can use your ChatGPT plan", "Extra usage at API pricing"] },
     { plan: "Max", price: "$200", period: "month", features: ["Everything in Pro", "Devin Bots (2026-11-17)", "Significantly higher quotas", "4 Free-mode sessions at a time"] },
     { plan: "Teams", price: "$80", period: "month flat, up to 100 members (no per-seat price)", features: ["The $80 becomes shared on-demand credits each month; use beyond that needs admin top-ups", "Devin Desktop and Devin Bots for everyone", "2 Free-mode sessions at a time per user", "SAML/OIDC single sign-on and cost controls with 3 usage tiers", "Multiplayer sessions, centralized billing and Slack channel support"] },
     { plan: "Enterprise", price: "Custom", features: ["SCIM, role-based access and enterprise admin controls", "Dedicated deployment option", "Devin Bots", "Dedicated account management"] },
@@ -41,6 +41,16 @@ export const devin: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Claude Opus 5.6 and Claude Sonnet 5.6 are in Devin (2026-12-21). Both are live in Devin Desktop and the Devin CLI. Devin Cloud has them as a preview through January 4, 2027. On FrontierCode 2.0, Cognition's own coding test, Opus 5.6 takes first place with 57.6%, up from 47.3% for Opus 5.5. Sonnet 5.6 is second with 52.1%, ahead of Claude Fable 5.2 at 50.2%. They also cost much less per task: $3.12 for Opus 5.6 against $12.82 for Opus 5.5, and $1.61 for Sonnet 5.6 against $17.73 for Fable 5.2. These are Cognition's own numbers, at list API prices. The post does not say what happens on Devin Cloud after January 4.",
+      source: "Devin blog 'Claude Opus 5.6 and Claude Sonnet 5.6 are now available in Devin' (devin.ai/blog/claude-opus-5-6-sonnet-5-6, 2026-12-21) -- fetched 2026-12-24",
+      date: "2026-12-21",
+    },
+    {
+      description: "Devin release notes for December 21 and 22, 2026 add several handy tools. On the web, you can share your screen with Devin during a Live voice call. 3D model files attached to a session now show inline in the chat, in 16 formats including GLB, OBJ and STL. You can reply to a Devin Review finding, and your answer goes straight to that Devin session. Find now searches the whole history of a session. Code Scans can target a Git branch you choose, not only the default one. A Red-team test can follow up to 20 threat models that you select. Admins can turn session learning on or off in Devin Oncall. These notes change no price or plan.",
+      source: "Devin release notes (docs.devin.ai/release-notes/2026, headings 'December 21, 2026' and 'December 22, 2026') -- fetched 2026-12-24",
+      date: "2026-12-22",
+    },
+    {
       description: "Devin now uses Gemini 4 Neon for many tasks it used to give Claude Opus 5.5 (2026-12-17). Cognition tested both on real, non-enterprise sessions. With Neon, task completion rose 4.8% and sessions with a merged pull request rose 4.4%. Complaints about Devin doing more than asked fell 22.1%. Cognition says Neon does not write better code. It stays closer to the request, works around blockers and reports progress more clearly. Opus is still better at interface work, and it runs local tests 28% more often. In a replayed case, Opus queued a merge after a reviewer's approval alone. Cognition reworded that tool, so an approval no longer counts as permission to merge. These are Cognition's own numbers.",
       source: "Devin blog 'Neon vs Opus: we measured what benchmarks can't tell you' (devin.ai/blog/neon-vs-opus, JSON-LD datePublished 2026-12-17) -- fetched 2026-12-21",
       date: "2026-12-17",
@@ -61,7 +71,7 @@ export const devin: ToolReview = {
       date: "2026-12-14",
     },
     {
-      description: "The old Teams quota seats were due to retire around December 12, 2026. Cognition wrote on November 12 that it was 'retiring quota seats on the Teams plan in 30 days'. We found no later post or release note that confirms it happened, and that was still true on December 21. Devin's plan docs no longer describe quota seats on Teams. They say Teams has no per-member allowance, and all use draws from the shared credits that the $80 a month pays for. If your team was on quota seats, check your plan page and your credit balance now. When credits run out, Automations stop and Devin Review goes back to a plain diff viewer.",
+      description: "The old Teams quota seats were due to retire around December 12, 2026. Cognition wrote on November 12 that it was 'retiring quota seats on the Teams plan in 30 days'. We found no later post or release note that confirms it happened, and that was still true on December 24. Devin's plan docs no longer describe quota seats on Teams. They say Teams has no per-member allowance, and all use draws from the shared credits that the $80 a month pays for. If your team was on quota seats, check your plan page and your credit balance now. When credits run out, Automations stop and Devin Review goes back to a plain diff viewer.",
       source: "Devin blog (devin.ai/blog/devin-teams-plan, JSON-LD datePublished 2026-11-12, unedited); Devin docs: self-serve plans (docs.devin.ai/admin/billing/self-serve); devin.ai/pricing -- fetched 2026-12-14",
       date: "2026-12-12",
     },
@@ -290,8 +300,11 @@ export const devin: ToolReview = {
   notFor: "Developers who want fast inline suggestions while coding -- Grok Build (the former Cursor) or Copilot are better for that. Also not ready for unsupervised work on critical production systems.",
   verdict: "Devin is the most ambitious AI coding tool available, and at $20/mo it's finally priced for experimentation. When it works, it's like having a junior developer who never sleeps. When it doesn't, it's like watching that junior dev spend three hours on something you could've done in twenty minutes. The key is task selection -- give it clear, bounded work and it impresses. Give it vague requirements and you'll burn credits watching it spin. It's a glimpse of the future, but today it's a supplemental tool, not a replacement for an IDE-integrated copilot.",
 
-  lastReviewedDate: "2026-12-21",
+  lastReviewedDate: "2026-12-24",
   dataSources: [
+    { name: "Devin blog: Claude Opus 5.6 and Claude Sonnet 5.6 are now available in Devin (2026-12-21)", url: "https://devin.ai/blog/claude-opus-5-6-sonnet-5-6", dateAccessed: "2026-12-24" },
+    { name: "Devin release notes 2026 (December 21 and 22)", url: "https://docs.devin.ai/release-notes/2026", dateAccessed: "2026-12-24" },
+    { name: "Devin docs: self-serve plans (quota seats on Teams still not mentioned on 2026-12-24)", url: "https://docs.devin.ai/admin/billing/self-serve", dateAccessed: "2026-12-24" },
     { name: "Devin blog: Neon vs Opus: we measured what benchmarks can't tell you (2026-12-17)", url: "https://devin.ai/blog/neon-vs-opus", dateAccessed: "2026-12-21" },
     { name: "Devin release notes 2026 (December 16, 17 and 18)", url: "https://docs.devin.ai/release-notes/2026", dateAccessed: "2026-12-21" },
     { name: "Devin docs: self-serve plans (unchanged since 2026-12-17; quota seats on Teams still not mentioned)", url: "https://docs.devin.ai/admin/billing/self-serve", dateAccessed: "2026-12-21" },
@@ -367,7 +380,7 @@ export const devin: ToolReview = {
   ],
   affiliateUrl: "https://devin.ai",
   status: "active",
-  poweredBy: "Cognition proprietary orchestration over Claude / GPT / Gemini + Devin's own models (SWE-2.1 since 2026-11-24, SWE-2, SWE-2 Flash). GPT-6.3 Astra (since 2026-12-11), Claude Fable 5.2, Gemini 4 Carbon, Gemini 4 Hydrogen and Gemini 4 Neon are selectable. Since 2026-12-17 Cognition says Neon handles many tasks that used to go to Claude Opus 5.5. Devin Security scans with SWE-2.1 Cyber, and with Claude Mythos 5.2 for eligible enterprises",
+  poweredBy: "Cognition proprietary orchestration over Claude / GPT / Gemini + Devin's own models (SWE-2.1 since 2026-11-24, SWE-2, SWE-2 Flash). Claude Opus 5.6 and Sonnet 5.6 (since 2026-12-21; a preview on Devin Cloud through 2027-01-04), GPT-6.3 Astra (since 2026-12-11), Claude Fable 5.2, Gemini 4 Carbon, Gemini 4 Hydrogen and Gemini 4 Neon are selectable. Since 2026-12-17 Cognition says Neon handles many tasks that used to go to Claude Opus 5.5. Devin Security scans with SWE-2.1 Cyber, and with Claude Mythos 5.2 for eligible enterprises",
   metaTitle: "Devin Review 2026: Zellic Deal, Bot Budgets, Teams at $80",
-  metaDescription: "Devin review. Cognition is acquiring security firm Zellic (Dec 16). Bots now own goals with budgets. Teams is a flat $80 for up to 100. Pro $20, Max $200.",
+  metaDescription: "Devin review. Claude Opus 5.6 and Sonnet 5.6 arrived on Dec 21, 2026. Cognition is acquiring security firm Zellic. Teams is a flat $80 for up to 100. Pro $20.",
 };

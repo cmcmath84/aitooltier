@@ -38,6 +38,16 @@ export const perplexity: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "New in the app: Gemini Helium for Pro and Max (2026-12-22). Perplexity's app changelog says Pro and Max subscribers can now pick Google's Gemini Helium in Search and Computer. In Perplexity's own Frontier Knowledge Work test, Helium at Extra High reasoning scored 23.3% against 16.3% for Claude Opus 5.5, at 32% lower cost. That is Perplexity's number, not an outside ranking. The same update lets you open files that Computer made in Google Docs, Sheets and Slides, or in Word, Excel and PowerPoint. You edit them yourself and save the result as a new version. See our Perplexity Computer page for that. The rest of the update repeats launches already listed below.",
+      source: "Perplexity changelog (perplexity.ai/changelog/perplexity-for-engineering-gemini-helium-and-editing-in-google-workspace-and-office, listed as 12/22/26 on perplexity.ai/changelog) -- fetched 2026-12-24",
+      date: "2026-12-22",
+    },
+    {
+      description: "More API changes for developers (2026-12-21 to 2026-12-23). The Search API gained image search and video search endpoints on December 23. Each request is billed as one standard search and returns up to 10 results. Seedance 2.6 video joined the Orchestrator API at $0.2528 a second at 720p and $0.622 at 1080p. Google Gemini models can now run on a slower flex tier at half the listed token rates. Claude Opus 5.6 and Sonnet 5.6 arrived on both APIs on December 21, at $4 / $20 and $2 / $10 per 1M tokens. On December 22, the Agent API's medium effort level went back to GPT-6 Luna, and the Hydra 1 Flash version stays available if you pin it. GPT Image 2 leaves the Orchestrator API on February 10, 2027.",
+      source: "Perplexity API docs changelog (docs.perplexity.ai/docs/resources/changelog, December 2026 entries 'As of December 21', 'As of December 22' and 'As of December 23, 2026'; GPT Image 2 entry undated) -- fetched 2026-12-24",
+      date: "2026-12-23",
+    },
+    {
       description: "Perplexity for Engineering: a coding agent for Pro and Max (2026-12-17). It runs in the Mac app and in the Perplexity CLI on macOS and Linux. You can use models from different companies, switch in the middle of a task, or have one model write code while another reviews it. Tasks can run on your laptop, a remote server or a GPU machine. You can bring over chats and skills from Claude Code or Codex. Perplexity says its CLI leads the Artificial Analysis Coding Agent Index at 60.2, with Gemini 4 Carbon writing and Claude Opus 5.5 reviewing. GitHub Copilot is close behind at 60.1. The post does not say how much use each plan includes.",
       source: "Perplexity (perplexity.ai/hub/blog/introducing-perplexity-for-engineering, publishedAt 2026-12-17) -- fetched 2026-12-21",
       date: "2026-12-17",
@@ -48,7 +58,7 @@ export const perplexity: ToolReview = {
       date: "2026-12-21",
     },
     {
-      description: "API changes for developers (2026-12-14 to 2026-12-18). Gemini Helium joined the Agent API and Orchestrator API on December 18, at $1.50 per 1M input tokens and $7.50 output. The Agent API's medium effort level now runs on Perplexity's own Hydra 1 Flash instead of GPT-6 Luna. You can pin the older version if you need it. The Orchestrator API has made images and videos since December 14. Seedance 2.5 video costs $0.2312 a second at 720p. The free rates for DeepSeek V4.1 Flash and GLM 5.3 Flash ended on December 16, so those two models now cost money.",
+      description: "API changes for developers (2026-12-14 to 2026-12-18). Gemini Helium joined the Agent API and Orchestrator API on December 18, at $1.50 per 1M input tokens and $7.50 output. The Agent API's medium effort level moved to Perplexity's own Hydra 1 Flash, then went back to GPT-6 Luna on December 22, 2026. See the December 23 entry. The Orchestrator API has made images and videos since December 14. Seedance 2.5 video costs $0.2312 a second at 720p. The free rates for DeepSeek V4.1 Flash and GLM 5.3 Flash ended on December 16, so those two models now cost money.",
       source: "Perplexity API docs changelog (docs.perplexity.ai/docs/resources/changelog, December 2026 entries, 'As of December 14', 'As of December 16' and 'As of December 18, 2026'; medium@2026-12-17.0) -- fetched 2026-12-21",
       date: "2026-12-18",
     },
@@ -212,8 +222,11 @@ export const perplexity: ToolReview = {
   notFor: "Creative writing, brainstorming, or tasks where you need a conversational AI partner. Use Claude or ChatGPT for that.",
   verdict: "Perplexity is the best AI tool for research, period. The citation system means you can actually trust and verify answers instead of blindly hoping the AI didn't hallucinate. It's not trying to be ChatGPT -- it's trying to replace Google for research queries, and it's succeeding. If you do any kind of research work, the Pro plan is worth it.",
 
-  lastReviewedDate: "2026-12-21",
+  lastReviewedDate: "2026-12-24",
   dataSources: [
+    { name: "Perplexity changelog index (newest entry 12/22/26)", url: "https://www.perplexity.ai/changelog", dateAccessed: "2026-12-24" },
+    { name: "Perplexity changelog 12/22/26: Perplexity for Engineering, Gemini Helium, editing in Google Workspace and Microsoft Office", url: "https://www.perplexity.ai/changelog/perplexity-for-engineering-gemini-helium-and-editing-in-google-workspace-and-office", dateAccessed: "2026-12-24" },
+    { name: "Perplexity API docs: Changelog (image and video search, Seedance 2.6, flex tier on Gemini, Claude 5.6, medium effort back on GPT-6 Luna, GPT Image 2 leaving 2027-02-10)", url: "https://docs.perplexity.ai/docs/resources/changelog.md", dateAccessed: "2026-12-24" },
     { name: "Perplexity: Introducing Perplexity for Engineering (2026-12-17)", url: "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering", dateAccessed: "2026-12-21" },
     { name: "Perplexity: Engineering Teammates take on everyday work (2026-12-18)", url: "https://www.perplexity.ai/hub/blog/engineering-teammates-take-on-everyday-work", dateAccessed: "2026-12-21" },
     { name: "Perplexity: Improving the Perplexity Search API (2026-12-21)", url: "https://www.perplexity.ai/hub/blog/improving-perplexity-search-api", dateAccessed: "2026-12-21" },

@@ -76,6 +76,11 @@ export const perplexityComputer: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "You can now edit Computer files in Google Workspace and Microsoft Office (2026-12-22). Open a document, spreadsheet or presentation that Computer made in Google Docs, Sheets or Slides, or in Word, Excel or PowerPoint. Make your own changes, then click Finish editing to bring them back as a new version. Every round of edits stays in the version history. Perplexity says this works on the web for all Computer users with a connected Google Drive, Microsoft 365 or Notion account. A new Excel viewer shows charts, formatting and the formula behind each cell without a download. Pro and Max subscribers can also pick Gemini Helium for Computer tasks.",
+      source: "Perplexity changelog (perplexity.ai/changelog/perplexity-for-engineering-gemini-helium-and-editing-in-google-workspace-and-office, listed as 12/22/26 on perplexity.ai/changelog) -- fetched 2026-12-24",
+      date: "2026-12-22",
+    },
+    {
       description: "Twelve ready-made engineering Teammates (2026-12-18). Each one has a single repeating job. Deep Code Reviewer looks for bugs before code is merged. Shadow Engineer looks into failed builds. Browser QA Engineer clicks through a test version of your site. Others check security, speed, cloud costs and releases. They connect to tools such as GitHub, GitLab, Jira, Datadog and Sentry. Each Teammate reports back with a draft change, and an engineer must approve merges and deploys. They are for Max and Enterprise plans, on the web, iOS, Android and the Mac app. Pro and Free users need to upgrade.",
       source: "Perplexity (perplexity.ai/hub/blog/engineering-teammates-take-on-everyday-work, publishedAt 2026-12-18) -- fetched 2026-12-21",
       date: "2026-12-18",
@@ -165,8 +170,10 @@ export const perplexityComputer: ToolReview = {
   notFor: "People who need heavy agent use at a low price, because higher settings need credits. It is also a poor fit if your data must stay on your own systems, unless you run it locally or through Valarian. It works in the browser, in apps, by email and in Slack, but not in chat apps such as Telegram.",
   verdict: "Perplexity Computer is one of the most capable hosted personal agents in 2026. It got easier to try in November, when paid Pro plans started to include some use each week. Heavy users still need credits or the $200 Max plan. The main worries are cost, and the risk that a web page tricks the agent with hidden instructions. Try it on Pro first. Choose OpenClaw or Hermes with your own API key if you want lower cost or more control.",
 
-  lastReviewedDate: "2026-12-21",
+  lastReviewedDate: "2026-12-24",
   dataSources: [
+    { name: "Perplexity changelog index (newest entry 12/22/26)", url: "https://www.perplexity.ai/changelog", dateAccessed: "2026-12-24" },
+    { name: "Perplexity changelog 12/22/26: editing in Google Workspace and Microsoft Office, Excel viewer, Gemini Helium in Computer", url: "https://www.perplexity.ai/changelog/perplexity-for-engineering-gemini-helium-and-editing-in-google-workspace-and-office", dateAccessed: "2026-12-24" },
     { name: "Perplexity: Engineering Teammates take on everyday work (2026-12-18)", url: "https://www.perplexity.ai/hub/blog/engineering-teammates-take-on-everyday-work", dateAccessed: "2026-12-21" },
     { name: "Perplexity: Introducing Perplexity for Engineering (2026-12-17)", url: "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering", dateAccessed: "2026-12-21" },
     { name: "Perplexity changelog: Multiplayer Teammates, GPT-6.3 Astra, and Security Teammates (12/16/26)", url: "https://www.perplexity.ai/changelog/multiplayer-teammates-gpt-6-3-astra-and-security-teammates", dateAccessed: "2026-12-21" },

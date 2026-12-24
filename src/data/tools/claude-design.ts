@@ -56,6 +56,11 @@ export const claudeDesign: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Claude can now design 3D objects (December 21, 2026). Claude 3D Builds is a new kind of artifact, in beta on Pro, Max and Ultra plans. It works on the web, in the desktop app and on iPhone and Android. You describe an object or share a photo, sketch or CAD file, and Claude builds a 3D model you can change. You can test it in a simulation and run a stress test, which gives only an early estimate. Then you export STL or 3MF files for 3D printing, or a STEP file for other CAD software. Each design uses more of your plan's limit than a normal chat. Anthropic also says its new Opus 5.6 and Sonnet 5.6 models are better at visual and front-end design work.",
+      source: "Claude changelog: 'Introducing Claude 3D Builds, now in beta' (claude.com/changelog/design-3d-parts-in-claude, Dec 21, 2026); Claude blog: 'Turn ideas into physical objects with Claude 3D Builds' (claude.com/resources/articles/claude-3d-builds); Anthropic: 'Introducing Claude Opus 5.6 and Claude Sonnet 5.6' (Dec 21, 2026) -- fetched 2026-12-24",
+      date: "2026-12-21",
+    },
+    {
       description: "The tools that sit next to Claude Design left beta on December 17, 2026. Claude Sheets makes spreadsheets, and Claude Whiteboards gives a team one shared board for ideas. Claude can turn a board into a document or a slide deck. Both are rolling out to every plan, including Free, but Free users cannot share a board. Claude Motion turns your own charts, text, shapes and images into animations, and you can edit any word, number or timing afterwards. It is only on Team and Enterprise plans. In Claude Data, which makes dashboards, live sharing and certified queries also left beta. On Enterprise, Sheets, Whiteboards and Motion turn on by default on January 6, 2027 for eligible organizations that have not chosen a setting.",
       source: "Claude changelog: 'Claude Sheets is now generally available', 'Claude Whiteboards is now generally available', 'Claude Motion is now generally available' and 'Claude Data certified queries and live sharing now generally available' (all Dec 17, 2026); claude.com/pricing -- fetched 2026-12-21",
       date: "2026-12-17",
@@ -105,8 +110,11 @@ export const claudeDesign: ToolReview = {
   notFor: "Full production design workflows that end at Claude Design rather than continue in Figma or Canva. Also not ideal for heavily visual/illustrative work where Midjourney, Nano Banana 2, or a human illustrator will outperform on the image side. Use Gamma or Canva AI for pure slide generation if you do not already live in the Claude ecosystem.",
   verdict: "Claude Design is the most credible move into AI-native design tooling since Figma AI and Canva AI shipped in 2024. Launching the day after Opus 4.7, on the same Anthropic reasoning stack, gives it a quality foundation the pure-play AI design startups cannot match. The 'replaces the starting point, not the workflow' positioning is exactly right -- Anthropic is not trying to be your whole design stack, just the one that eliminates the blank canvas. For anyone already paying for Claude, it is essentially a free new capability worth trying in week one. For serious designers, expect this to become a routine ideation layer feeding into Figma, not a Figma replacement. The old standalone site closed on December 14, 2026. If you left projects there, move or download them from the Artifacts page in Claude soon, because Anthropic will delete what is left.",
 
-  lastReviewedDate: "2026-12-21",
+  lastReviewedDate: "2026-12-24",
   dataSources: [
+    { name: "Claude changelog: Introducing Claude 3D Builds, now in beta (2026-12-21)", url: "https://claude.com/changelog/design-3d-parts-in-claude", dateAccessed: "2026-12-24" },
+    { name: "Claude blog: Turn ideas into physical objects with Claude 3D Builds (2026-12-21)", url: "https://claude.com/resources/articles/claude-3d-builds", dateAccessed: "2026-12-24" },
+    { name: "Anthropic: Introducing Claude Opus 5.6 and Claude Sonnet 5.6 (2026-12-21)", url: "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6", dateAccessed: "2026-12-24" },
     { name: "Claude changelog: Claude Motion is now generally available (2026-12-17)", url: "https://claude.com/changelog/claude-motion-is-now-generally-available", dateAccessed: "2026-12-21" },
     { name: "Claude changelog: Claude Sheets is now generally available (2026-12-17)", url: "https://claude.com/changelog/claude-sheets-is-generally-available", dateAccessed: "2026-12-21" },
     { name: "Claude changelog: Claude Whiteboards is now generally available (2026-12-17)", url: "https://claude.com/changelog/claude-whiteboards-is-now-generally-available", dateAccessed: "2026-12-21" },

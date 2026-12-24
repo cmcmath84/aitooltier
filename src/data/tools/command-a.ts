@@ -85,6 +85,11 @@ export const commandA: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Cohere and Aleph Alpha are now one company (2026-12-23). Cohere says its business combination with Aleph Alpha, a German AI company, 'has officially completed following all required regulatory approvals'. The combined company operates globally under the Cohere brand. Ilhan Scheer joins as Chief Operating Officer and Samuel Weinbach as Chief Research Officer. Cohere says it will keep investing in Canada and Germany, and will work more closely with Schwarz Digits and STACKIT on European infrastructure. The post announces no change to Command models, prices or licences. Cohere's changelog has no new Command entry, and its newest item is still Parse 5.1 from December 16.",
+      source: "Cohere blog (cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination, JSON-LD datePublished 2026-12-23); Cohere changelog (docs.cohere.com/changelog) and deprecations page (docs.cohere.com/docs/deprecations) -- fetched 2026-12-24",
+      date: "2026-12-23",
+    },
+    {
       description: "Cohere's newest launches are not Command models (2026-12-16 and 2026-12-17). On Dec 17, Cohere introduced North Code, a coding platform for large companies. Its agents write code, review pull requests and can check each one for security problems. It works with models from any provider, and Cohere says it builds on open-source projects including OpenCode. It runs on dedicated Cohere infrastructure today, with on-premises planned for 2027. It is sold through Cohere's sales team, and no price is public. On Dec 16, Cohere released Parse 5.1, a document parsing model for 80 languages, at $1.00 per 1,000 pages, down from $1.50. Parse 5.0 is deprecated on February 15, 2027. Cohere's deprecations page lists no retirement date for any Command A model as of 2026-12-17.",
       source: "Cohere blog (cohere.com/blog/introducing-north-code, JSON-LD datePublished 2026-12-17; cohere.com/blog/parse-5-1, 2026-12-16) + Cohere changelog (docs.cohere.com/changelog, December 16, 2026) + docs.cohere.com/docs/deprecations -- fetched 2026-12-17",
       date: "2026-12-17",
@@ -124,8 +129,11 @@ export const commandA: ToolReview = {
   notFor: "Teams that require Apache-2.0 / MIT licensing should skip the original Command A and use Command A+ or other permissive models (Qwen, GLM, Granite, gpt-oss, or Arcee Trinity under OpenMDW-1.1). Also not the right pick for consumer chat or for peak-benchmark chasing; Command A optimizes for enterprise fit, not leaderboard position.",
   verdict: "Cohere Command A is the most credible enterprise-multilingual open-weight family in 2026, and Command A+ (2026-05-20) fixed its biggest weakness. The original 111B model covers 23 languages and deploys on 2x H100, but its weights are CC-BY-NC 4.0, so commercial self-hosting needs a Cohere enterprise contract. Command A+ is Apache 2.0, covers 48 languages, folds vision and reasoning into one 218B-total / 25B-active MoE that still fits on 2x H100, and is listed as free with a rate-limited API key; production API use goes through Cohere sales. For new deployments, start with Command A+; the original remains the choice only if you need its 256K context.",
 
-  lastReviewedDate: "2026-12-17",
+  lastReviewedDate: "2026-12-24",
   dataSources: [
+    { name: "Cohere docs: Deprecations (newest entry 2026-12-16, Parse 5.0; no Command A model listed)", url: "https://docs.cohere.com/docs/deprecations.md", dateAccessed: "2026-12-24" },
+    { name: "Cohere changelog (newest entry still Parse 5.1, December 16, 2026; no new Command entry)", url: "https://docs.cohere.com/changelog", dateAccessed: "2026-12-24" },
+    { name: "Cohere: Cohere and Aleph Alpha complete business combination (2026-12-23)", url: "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination", dateAccessed: "2026-12-24" },
     { name: "Cohere: Introducing North Code (2026-12-17)", url: "https://cohere.com/blog/introducing-north-code", dateAccessed: "2026-12-17" },
     { name: "Cohere: Parse 5.1 (2026-12-16)", url: "https://cohere.com/blog/parse-5-1", dateAccessed: "2026-12-17" },
     { name: "Cohere changelog: Parse 5.1 (December 16, 2026); no new Command entry", url: "https://docs.cohere.com/changelog", dateAccessed: "2026-12-17" },
@@ -155,6 +163,6 @@ export const commandA: ToolReview = {
       notes: "CC-BY-NC 4.0 on weights (research only). Commercial requires Cohere enterprise contract",
     },
   ],
-  metaTitle: "Cohere Command A and A+ Review 2026: Enterprise-Multilingual Open-Weight LLM",
+  metaTitle: "Cohere Command A and A+ Review 2026: Open-Weight LLM",
   metaDescription: "Cohere Command A review. Command A+: Apache 2.0 MoE, 25B active of 218B, 48 languages, vision, reasoning, 2x H100, free API key with caps. Original is CC-BY-NC.",
 };

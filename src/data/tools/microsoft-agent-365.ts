@@ -59,6 +59,11 @@ export const microsoftAgent365: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Third-party agents: a December recap. On December 16, 2026, Microsoft explained how Agent 365 brings in agents from other companies through Connected Platforms. An admin connects a platform, and its agents sync into the Microsoft 365 agent registry while they keep running where they are. Microsoft named the 11 platforms whose synced agents get their own Microsoft Entra Agent ID: Salesforce Agentforce, Amazon AgentCore, Google Vertex AI, Databricks, Snowflake, Anthropic Claude Managed Agents, OpenAI, Oracle, SAP, ServiceNow and UiPath. It says that rollout will complete in December. A guided setup wizard, activity monitoring and the dynamic risk level are still in preview. Prices were unchanged on December 24: $15 alone, or $99 with Microsoft 365 E7.",
+      source: "Microsoft Tech Community: How Microsoft Agent 365 brings third-party agents into view (2026-12-16); microsoft.com/en-us/microsoft-agent-365 (fetched 2026-12-24)",
+      date: "2026-12-16",
+    },
+    {
       description:
         "Ignite 2026 security and identity updates. On November 17, 2026, Defender runtime protection for local agents became generally available on Windows. It can block harmful instructions before an agent acts. Discovery of local agents in Defender is also generally available and covers more than 60 agents. Agents from Salesforce, Amazon, Google, Databricks, Snowflake, Anthropic, OpenAI and others are getting their own Microsoft Entra Agent ID; Microsoft says that rollout will finish in December. A single risk level for each agent, and one view for managing agents across several company accounts, are both in preview. Microsoft says more than 50 million agents are registered.",
       source: "Microsoft Tech Community: What's new in Microsoft Agent 365: Ignite 2026 (2026-11-17), fetched 2026-12-03",
@@ -114,8 +119,9 @@ export const microsoftAgent365: ToolReview = {
   verdict:
     "Agent 365 answers a question most big companies now have: which AI agents are running here, who owns them, and can we stop one that misbehaves? It finds agents from Microsoft, from other companies, and on employee PCs, and puts them in one list. Since November 2026 it can also block attacks on local agents on Windows. Microsoft says more than 50 million agents are registered. The cost is real: at $15 per user a month paid yearly, 5,000 people cost $900,000 a year. Many new features are still previews. It fits large organizations already on Microsoft 365 best. If you have Microsoft 365 E7 ($99 per user a month), Agent 365 is included.",
 
-  lastReviewedDate: "2026-12-03",
+  lastReviewedDate: "2026-12-24",
   dataSources: [
+    { name: "Microsoft Tech Community: How Microsoft Agent 365 brings third-party agents into view (2026-12-16)", url: "https://techcommunity.microsoft.com/blog/agent-365-blog/how-microsoft-agent-365-brings-third-party-agents-into-view/4583016", dateAccessed: "2026-12-24" },
     {
       name: "Microsoft Tech Community: What's new in Microsoft Agent 365: Ignite 2026 (2026-11-17)",
       url: "https://techcommunity.microsoft.com/blog/agent-365-blog/whats-new-in-microsoft-agent-365-ignite-2026/4571753",
@@ -124,7 +130,7 @@ export const microsoftAgent365: ToolReview = {
     {
       name: "Microsoft Agent 365 product and pricing page",
       url: "https://www.microsoft.com/en-us/microsoft-agent-365",
-      dateAccessed: "2026-12-03",
+      dateAccessed: "2026-12-24",
     },
     {
       name: "Microsoft Security Blog: Agent 365 GA (2026-05-01)",
@@ -134,7 +140,7 @@ export const microsoftAgent365: ToolReview = {
     {
       name: "Microsoft Learn: Agent 365 overview",
       url: "https://learn.microsoft.com/en-us/microsoft-agent-365/overview",
-      dateAccessed: "2026-11-02",
+      dateAccessed: "2026-12-24",
     },
     {
       name: "Microsoft Tech Community: What's new in Agent 365 - September 2026",

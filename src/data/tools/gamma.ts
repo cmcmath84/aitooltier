@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const gamma: ToolReview = {
   slug: "gamma",
   name: "Gamma",
-  tagline: "AI presentation maker that turns a prompt, document or old deck into a finished deck in minutes. **Since Dec 2, 2026, Gamma 5 can also make image slides and webpages through its agent.** Paid plans start at $9 a month billed yearly, or $12 month to month. The extra 30% off offer from early December has ended.",
+  tagline: "AI presentation maker that turns a prompt, document or old deck into a finished deck in minutes. **New on December 23, 2026: Gamma can build a brand kit from your website, and the agent can save a repeat job as a skill.** Gamma 5 also makes image slides and webpages. Paid plans start at $9 a month billed yearly, or $12 month to month.",
   category: "ai-design-tools",
   url: "https://gamma.app",
 
@@ -57,6 +57,11 @@ export const gamma: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Gamma's December 2026 update adds brand import and skills (2026-12-23, vendor changelog). Give Gamma your website, your brand files, or both. It pulls your colors, fonts, logos and imagery into a brand board for you to confirm, then builds on-brand templates and decks. That is on Free, Plus, Pro, Ultra and Team plans. Skills let you save a repeat job and run it by typing a slash. They are rolling out to Free, Plus, Pro and Ultra workspaces. One click now converts a Classic gamma or template to Gamma 5, and you can revert. The agent can work through open comments, search the web for images and show each source, and take a new instruction while it is still working. Workspace admins get a Content Center, with most actions on Business and Enterprise plans. Enterprise customers can buy Gamma through AWS Marketplace.",
+      source: "Gamma changelog: What's new in Gamma, December 2026 (meetgamma.canny.io, entry publishedAt 2026-12-23) -- fetched 2026-12-24",
+      date: "2026-12-23",
+    },
+    {
       description: "Image slides and webpages arrive in Gamma 5, plus a ChatGPT sidebar (2026-12-02, vendor changelog). Image slides used to be called Studio mode. 'Each slide is one AI-generated image, with text you can still edit.' Webpages lets the agent build landing pages and personal sites through chat. The November round-up, published the same day, adds three things. You can build and edit decks in the ChatGPT sidebar. Gamma keeps Aptos, Arial, Calibri, Cambria and Times New Roman when you import a PowerPoint. Plus now includes '1,500 credits a month, up from 1,000', and unused credits can build up to 3,000.",
       source: "Gamma changelog (meetgamma.canny.io/changelog, entries publishedAt 2026-12-02T00:39Z and 2026-12-02T04:24Z) -- fetched 2026-12-03",
       date: "2026-12-02",
@@ -96,8 +101,9 @@ export const gamma: ToolReview = {
   notFor: "Corporate teams locked into PowerPoint/Google Slides workflows, or designers who need pixel-perfect control over every element.",
   verdict: "Gamma is the best AI presentation tool right now, and it's not particularly close. The speed from prompt to polished deck is impressive, and the web-native format genuinely adds value over traditional slides. The catch is that it's a different format -- if your audience expects a .pptx file, the export quality drops noticeably. For web-shared presentations, it's excellent. For traditional slide decks, you'll still want PowerPoint.",
 
-  lastReviewedDate: "2026-12-21",
+  lastReviewedDate: "2026-12-24",
   dataSources: [
+    { name: "Gamma changelog: What's new in Gamma, December 2026 (published 2026-12-23)", url: "https://meetgamma.canny.io/announcements/whats-new-in-gamma-december-2026", dateAccessed: "2026-12-24" },
     { name: "Gamma help center: paid plans and credits", url: "https://help.gamma.app/en/articles/8077107-about-upgrading-your-workspace-to-gamma-s-paid-plans", dateAccessed: "2026-12-21" },
     { name: "Gamma changelog (entries published 2026-12-02)", url: "https://meetgamma.canny.io/changelog", dateAccessed: "2026-12-21" },
     { name: "Gamma plans and pricing (yearly and monthly prices; 30% offer gone)", url: "https://gamma.app/pricing", dateAccessed: "2026-12-21" },

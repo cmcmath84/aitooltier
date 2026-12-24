@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const nemotron: ToolReview = {
   slug: "nemotron",
   name: "Nemotron (Nvidia)",
-  tagline: "Nvidia's family of open-weight AI models, built to run fast on Nvidia chips. **On December 18, 2026, Nvidia posted Nemotron-Labs Cascade-3, a free 30B model for coding agents that can run on one GPU.** Nemotron 3.5 Decision makes quick choices for AI agents, Super VL reads text, images and video, and Nemotron 4 is planned for early 2027.",
+  tagline: "Nvidia's family of open-weight AI models, built to run fast on Nvidia chips. **On December 22, 2026, Nvidia posted Nemotron-Labs Dory2.0, a 4B research model that reruns its own layers to trade compute for accuracy. Cascade-3, a free 30B model for coding agents, came on December 18.** Nemotron 3.5 Decision makes quick choices for AI agents, Super VL reads text, images and video, and Nemotron 4 is planned for early 2027.",
   category: "ai-local-models",
   url: "https://www.nvidia.com/en-us/ai-data-science/foundation-models/nemotron/",
 
@@ -38,6 +38,7 @@ export const nemotron: ToolReview = {
     "Licenses allow commercial use: OpenMDW-1.1 on Nemotron 3.5 and the Nvidia Open Model License on earlier models",
     "Wide range of sizes, from Bolt E4B in a 4GB version to Ultra at 550B",
     "Nemotron 3.5 Decision (Dec 15, 2026) is a small 8B model for fast agent choices such as picking a tool or sorting tickets, so a bigger model handles only the hard steps",
+    "Nemotron-Labs Dory2.0 4B (Dec 22, 2026) is a research model that can rerun its layers one to four times per request, trading compute for accuracy",
     "Nemotron-Labs Cascade-3 (Dec 18, 2026) is a small open model tuned for coding agents. It has only about 3B parameters active at a time and works with Claude Code, OpenCode and OpenHands",
   ],
   cons: [
@@ -48,6 +49,11 @@ export const nemotron: ToolReview = {
     "Names and sizes are confusing, with Ultra, Super VL, Lightning, Bolt and several speech and search models",
   ],
   knownIssues: [
+    {
+      description: "Nvidia posted Nemotron-Labs Dory2.0 4B, a small research model, on December 22, 2026. It has 4B parameters and reruns one shared block of layers up to four times per request. More loops mean more compute and better answers, with no extra parameters. Nvidia reports that going from one loop to four lifts AIME25 from 74.8 to 94.6 and SWE-bench Verified from 47.1 to 65.5. It supports up to 256K tokens of context and English only. The licence is OpenMDW 1.1. Nvidia recommends two loops as the default. Support in vLLM is still under review, so you need a special build for now. Nvidia calls it a research model, and the scores are its own.",
+      source: "NVIDIA model card on Hugging Face (nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16, 'Release Date: December 22, 2026', OpenMDW License Agreement 1.1) -- read 2026-12-24",
+      date: "2026-12-22",
+    },
     {
       description: "Nvidia posted Nemotron-Labs Cascade-3, an open model for coding agents (2026-12-18). It has 30B parameters with about 3B active at a time, and it was further trained from Nemotron 3 Nano. Nvidia says it built nearly 1M practice tasks for it, covering software fixes, terminal work, web pages, security and 3D scenes. It works with Claude Code, OpenCode, OpenHands and mini-swe-agent. Nvidia's example runs it on one GPU. The licence is OpenMDW-1.1, which allows commercial use. Nvidia calls it 'best-in-class', but it shows its scores only as an image, so we do not repeat them. A technical report is promised.",
       source: "NVIDIA model card on Hugging Face (nvidia/Nemotron-Labs-Cascade-3-30B-A3B, repository created 2026-12-18, license openmdw-1.1); NVIDIA research page (research.nvidia.com/labs/nemotron/nemotron-cascade-3/) -- fetched 2026-12-21",
@@ -123,8 +129,9 @@ export const nemotron: ToolReview = {
   notFor: "Apple Silicon / AMD GPU users -- Mamba hybrid kernels are Nvidia-first. Also not ideal if you want maximum community support (use Llama or Qwen).",
   verdict: "Nemotron is Nvidia's bet that architecture innovation (hybrid Mamba-Transformer MoE) beats pure scale. The bet largely pays off: the 3.5 family now runs from a 4GB Bolt model on a PC to Super VL on a server with several GPUs. It is not the top scorer, and Nvidia's own tables show rivals ahead on coding. If you're deployed on Nvidia hardware and need efficient long-context inference, Nemotron is the natural pick. If you're not on Nvidia or need absolute frontier quality, Qwen3 or DeepSeek are stronger options.",
 
-  lastReviewedDate: "2026-12-21",
+  lastReviewedDate: "2026-12-24",
   dataSources: [
+    { name: "Hugging Face model card: nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16 (release date 2026-12-22)", url: "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16/raw/main/README.md", dateAccessed: "2026-12-24" },
     { name: "Hugging Face model card: nvidia/Nemotron-Labs-Cascade-3-30B-A3B", url: "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B/raw/main/README.md", dateAccessed: "2026-12-21" },
     { name: "NVIDIA research: Nemotron-Labs Cascade-3", url: "https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/", dateAccessed: "2026-12-21" },
     { name: "Mistral: Mistral 5. Nano and Flash, trained with the Nemotron team (2026-12-17)", url: "https://mistral.ai/news/mistral-5/", dateAccessed: "2026-12-21" },

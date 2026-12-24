@@ -113,6 +113,11 @@ export const gemini: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Google DeepMind described a security oversight agent for AI agents (December 22, 2026). It checks an agent's actions before they run. It mixes rule-based code and Google tools such as Open Source Insights with selective AI reasoning. Google says it cut successful prompt injections by nearly 3x, alongside existing safeguards, in Gray Swan AI testing on Gemini 3.8 Flash. Google also says nearly 99% of actions in its live internal workflows passed without interruption. This is an early assessment with a white paper. Google's summary names no product, price or release date, so nothing changes for Gemini users yet. The Gemini API release notes had no entry newer than December 18 when we read them on December 24.",
+      source: "Google (blog.google 'Bringing real-time security oversight to AI agents', 2026-12-22); Gemini API release notes (aistudio.google.com/docs/changelog, newest heading 'December 18, 2026') -- read 2026-12-24",
+      date: "2026-12-22",
+    },
+    {
       description: "Gemini Helium launched on December 18, 2026. It is Google's new fast model for everyday work, and it takes over from Gemini Hydrogen at the same price: $1.50 per 1M input tokens and $7.50 per 1M output tokens. It has a free API tier and a 1M-token context window. Google says its default setting matches Hydrogen's best intelligence score while using over 40% fewer output tokens. It scored 55 on the updated Artificial Analysis Intelligence Index v5.1, up from 50 for Hydrogen (vendor-reported, as of 2026-12-18). Helium is now the default model for the new Gemini agent. Free users of the Gemini app get it when the automatic picker chooses it. AI Pro and Ultra subscribers also get it in AI Mode in Search. Hydrogen stays in the API with no end date listed.",
       source: "Google blog: 'Gemini Helium: fast AI for high-volume workloads' (blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/, JSON-LD datePublished 2026-12-18); Gemini API release notes 'December 18, 2026', pricing and deprecations pages (aistudio.google.com/docs) -- read 2026-12-21",
       date: "2026-12-18",
@@ -507,8 +512,10 @@ export const gemini: ToolReview = {
   notFor: "Anyone who needs the best raw output quality. Claude and GPT-4 both write better. Also not for anyone spooked by Google's history of abandoning products.",
   verdict: "Gemini's strength is the ecosystem play. The 1M context window is genuinely useful for long documents, and the Google Workspace integration is something neither OpenAI nor Anthropic can match. But purely as an LLM, the output quality is a step behind Claude and GPT-4. Pick Gemini if you're deep in Google's ecosystem. Otherwise, the other two are better standalone. The new Gemini agent (December 14, 2026) makes the case stronger, because it is free and already sits next to your mail and calendar. As of December 21, 2026 there are three main models to choose from. Carbon ($4 / $20 per 1M tokens) is for the hardest work, and needs AI Ultra in the Gemini app. Neon ($3 / $15) comes with AI Pro and suits most serious work. Helium ($1.50 / $7.50) is fast, has a free API tier and is the best place to start. It takes over from Hydrogen, which is still available at the same price. Argon is gone: since December 15 its API calls run on Carbon.",
 
-  lastReviewedDate: "2026-12-21",
+  lastReviewedDate: "2026-12-24",
   dataSources: [
+    { name: "Google: Bringing real-time security oversight to AI agents (2026-12-22)", url: "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/", dateAccessed: "2026-12-24" },
+    { name: "Gemini API release notes (read 2026-12-24; newest entry is still December 18, 2026)", url: "https://aistudio.google.com/docs/changelog", dateAccessed: "2026-12-24" },
     { name: "Google: Introducing Gemini Helium (2026-12-18)", url: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/", dateAccessed: "2026-12-21" },
     { name: "Gemini API release notes: December 18, 2026 (Gemini Helium GA)", url: "https://aistudio.google.com/docs/changelog", dateAccessed: "2026-12-21" },
     { name: "Gemini API docs: What's new in Gemini Helium", url: "https://aistudio.google.com/docs/whats-new-gemini-helium", dateAccessed: "2026-12-21" },

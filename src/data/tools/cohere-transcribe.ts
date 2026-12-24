@@ -33,7 +33,7 @@ export const cohereTranscribe: ToolReview = {
       price: "$0",
       features: [
         "Hosted inference via the V2 Audio Transcriptions API (model names cohere-transcribe-2.0 and cohere-transcribe-2.0-nano)",
-        "Trial limit for Audio Transcriptions: 5 requests/min",
+        "Trial limit for Audio Transcriptions: 20 requests/min and 1,000 requests/month (docs checked 2026-12-24)",
         "Trial keys may not be used for production or commercial purposes",
         "Production keys are pay-as-you-go; production transcription limits via Cohere sales",
       ],
@@ -42,7 +42,7 @@ export const cohereTranscribe: ToolReview = {
       plan: "Cohere Model Vault (production)",
       price: "Per GPU-hour",
       features: [
-        "Dedicated deployment, priced by GPU type and number of replicas. Transcribe 2 runs on one H100 80GB per replica in a Standard Vault",
+        "Dedicated deployment, priced by GPU type and number of replicas. Transcribe 2 runs on one H100 80GB per replica in a Standard Vault and is not yet offered in Encrypted Vaults",
         "Published on-demand rates, e.g. H100 80GB $6.25/GPU-hr (promotional $4.25 through 2027-03-31)",
         "Fixed or Flex plans; monthly and annual commit pricing via sales",
         "Cohere North enterprise platform integration",
@@ -65,6 +65,11 @@ export const cohereTranscribe: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Cohere and Aleph Alpha completed their combination, and trial limits changed (2026-12-23). Cohere says the deal 'has officially completed following all required regulatory approvals'. The combined company operates under the Cohere brand. The post announces no change to Transcribe, its prices or its Apache 2.0 licence. We rechecked this page on December 24. Cohere's docs now give trial keys 20 transcription requests a minute and 1,000 a month. This page said 5 a minute before. Model Vault rates are unchanged, with an H100 80GB at $6.25 an hour, or $4.25 on the promotional rate through March 31, 2027. Pay-as-you-go access on OpenRouter is still listed as coming soon. The changelog has no Transcribe entry after December 7.",
+      source: "Cohere blog (cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination, JSON-LD datePublished 2026-12-23); docs.cohere.com/docs/rate-limits; docs.cohere.com/docs/transcribe; cohere.com/pricing (Model Vault table, read via Firecrawl); docs.cohere.com/changelog; Hugging Face API for CohereLabs/cohere-transcribe-2.0 (apache-2.0, not gated) -- fetched 2026-12-24",
+      date: "2026-12-23",
+    },
+    {
       description: "Transcribe 2 and Transcribe 2 Nano launched (2026-12-07). Cohere released two new open speech-to-text models under Apache 2.0. Transcribe 2 has 2B parameters and Nano has 450M. Both cover the same 14 languages. Both now return word timestamps, detect the language on their own, and offer verbatim or clean transcripts. Cohere says Transcribe 2 is the most accurate open model on the Open ASR Leaderboard as of December 4, with 4.39% English WER. Speaker diarization and custom vocabulary are still missing. Both models are on the Cohere API, Model Vault and Hugging Face. Cohere says OpenRouter per-minute pricing is coming soon.",
       source: "Cohere blog (cohere.com/blog/transcribe-2, JSON-LD 2026-12-07); Cohere release notes (changelog slug 2026-12-07-transcribe-2); docs.cohere.com/docs/transcribe; Hugging Face model cards CohereLabs/cohere-transcribe-2.0 and -2.0-nano (createdAt 2026-12-04, apache-2.0); cohere.com/pricing -- fetched 2026-12-07",
       date: "2026-12-07",
@@ -75,7 +80,7 @@ export const cohereTranscribe: ToolReview = {
       date: "2026-11-05",
     },
     {
-      description: "PRICING: MODEL VAULT RATES PUBLISHED, TRIAL API LIMITS (checked 2026-11-05, vendor-primary): cohere.com/pricing says of Model Vault 'Pricing is based on the GPUs your model runs on and the number of replicas.' and lists on-demand hourly rates per GPU (e.g. A100 80GB $3.50, H100 80GB $6.25, B200 192GB $9.75) with lower promotional rates through March 31, 2027 (H100 80GB $4.25); 'Fixed or Flex pricing plans available'. Trial keys: 'API calls made from a Trial API key are free. However, trial keys are rate limited and are not permitted to be used for production or commercial purposes.' The rate-limits doc gives Audio Transcriptions a trial limit of '5 req / min'; production limits go through sales.",
+      description: "PRICING: MODEL VAULT RATES PUBLISHED, TRIAL API LIMITS (checked 2026-11-05, vendor-primary): cohere.com/pricing says of Model Vault 'Pricing is based on the GPUs your model runs on and the number of replicas.' and lists on-demand hourly rates per GPU (e.g. A100 80GB $3.50, H100 80GB $6.25, B200 192GB $9.75) with lower promotional rates through March 31, 2027 (H100 80GB $4.25); 'Fixed or Flex pricing plans available'. Trial keys: 'API calls made from a Trial API key are free. However, trial keys are rate limited and are not permitted to be used for production or commercial purposes.' The rate-limits doc gives Audio Transcriptions a trial limit of '5 req / min'; production limits go through sales. [Update 2026-12-24: the doc now lists '20 req / min, 1,000 req / month' for trial keys.]",
       source: "cohere.com/pricing, docs.cohere.com/docs/rate-limits (vendor-primary)",
       date: "2026-11-05",
     },
@@ -85,7 +90,7 @@ export const cohereTranscribe: ToolReview = {
       date: "2026-11-02",
     },
     {
-      description: "OWNERSHIP: DEFINITIVE COHERE + ALEPH ALPHA AGREEMENT SIGNED, CLOSING PENDING (2026-09-16, vendor-primary): Cohere announced 'the signing of a definitive business combination agreement with Aleph Alpha'. The combined company will operate globally as Cohere and be 'dual-headquartered in Berlin and in Toronto'; 'The transaction remains subject to final regulatory approvals.' and is 'expected to close later this year'. No Transcribe product change has been announced, and the Hugging Face listing still shows license apache-2.0 (checked 2026-11-05).",
+      description: "[Update 2026-12-23: the combination has completed. See the newest entry.] OWNERSHIP: DEFINITIVE COHERE + ALEPH ALPHA AGREEMENT SIGNED, CLOSING PENDING (2026-09-16, vendor-primary): Cohere announced 'the signing of a definitive business combination agreement with Aleph Alpha'. The combined company will operate globally as Cohere and be 'dual-headquartered in Berlin and in Toronto'; 'The transaction remains subject to final regulatory approvals.' and is 'expected to close later this year'. No Transcribe product change has been announced, and the Hugging Face listing still shows license apache-2.0 (checked 2026-11-05).",
       source: "Cohere blog: Cohere and Aleph Alpha sign agreement (cohere.com/blog/cohere-and-aleph-alpha-sign-agreement), vendor-primary",
       date: "2026-09-16",
     },
@@ -95,7 +100,7 @@ export const cohereTranscribe: ToolReview = {
       date: "2026-07-07",
     },
     {
-      description: "OWNERSHIP-CHANGE WATCH (2026-04-24): Cohere announced it is 'joining forces' with Aleph Alpha. Vendor blog (cohere.com/blog/cohere-alephalpha-join-forces) frames this as a merger / strategic combination rather than a clean acquisition, backed by Schwarz Group as lead investor with EUR 500M (USD 600M) Series E structured financing. STACKIT (Schwarz Digits' sovereign cloud) will serve as the 'technical backbone of this transatlantic AI initiative', targeting regulated sectors (public sector, finance, defense, energy, manufacturing, telecom, healthcare). Effective date / closing date not specified; deal announced as planned/pending. No immediate product or pricing changes for Cohere Transcribe customers, but a future combined-entity roadmap may reshape model lineup, support guarantees, and pricing -- worth tracking before any new long-term Cohere Model Vault commitment.",
+      description: "[Update 2026-12-23: the combination has completed. See the newest entry.] OWNERSHIP-CHANGE WATCH (2026-04-24): Cohere announced it is 'joining forces' with Aleph Alpha. Vendor blog (cohere.com/blog/cohere-alephalpha-join-forces) frames this as a merger / strategic combination rather than a clean acquisition, backed by Schwarz Group as lead investor with EUR 500M (USD 600M) Series E structured financing. STACKIT (Schwarz Digits' sovereign cloud) will serve as the 'technical backbone of this transatlantic AI initiative', targeting regulated sectors (public sector, finance, defense, energy, manufacturing, telecom, healthcare). Effective date / closing date not specified; deal announced as planned/pending. No immediate product or pricing changes for Cohere Transcribe customers, but a future combined-entity roadmap may reshape model lineup, support guarantees, and pricing -- worth tracking before any new long-term Cohere Model Vault commitment.",
       source: "Cohere blog: Cohere and Aleph Alpha join forces (cohere.com/blog/cohere-alephalpha-join-forces), TechCrunch, CNBC",
       date: "2026-04-24",
     },
@@ -119,8 +124,14 @@ export const cohereTranscribe: ToolReview = {
   notFor: "Call-center and meeting-transcription products that need speaker diarization and streaming out of the box -- Grok STT, Deepgram, or AssemblyAI ship those features. Also not ideal for rare-language workloads (sub-Saharan African languages, indigenous languages) where Whisper Large's 99-language coverage is still hard to beat.",
   verdict: "Cohere Transcribe 2 (December 2026) is one of the best open speech-to-text models you can self-host. Cohere says it leads open models on the Open ASR Leaderboard, and it is Apache 2.0, so you can self-host it with no licence fee. It fixes two big gaps in the first model: it now gives word timestamps and detects the language by itself. Cohere says the 450M Nano model beats the original 2B model, and it runs on a laptop. It still has no speaker diarization, no custom vocabulary and no streaming, so it will not replace full platforms for call centers or meetings. For batch transcription and local dictation it is a strong default. Pair it with a TTS model for a complete voice stack.",
 
-  lastReviewedDate: "2026-12-07",
+  lastReviewedDate: "2026-12-24",
   dataSources: [
+    { name: "Hugging Face API: CohereLabs/cohere-transcribe-2.0 (apache-2.0, not gated, last modified 2026-12-14)", url: "https://huggingface.co/api/models/CohereLabs/cohere-transcribe-2.0", dateAccessed: "2026-12-24" },
+    { name: "Cohere release notes (newest entries: Parse 5.1 on 2026-12-16, Transcribe 2 on 2026-12-07)", url: "https://docs.cohere.com/changelog", dateAccessed: "2026-12-24" },
+    { name: "Cohere pricing (Model Vault GPU rates unchanged; H100 80GB $6.25, promotional $4.25 through March 31, 2027)", url: "https://cohere.com/pricing", dateAccessed: "2026-12-24" },
+    { name: "Cohere docs: Cohere Transcribe models (Standard Vaults only, OpenRouter still coming soon)", url: "https://docs.cohere.com/docs/transcribe.md", dateAccessed: "2026-12-24" },
+    { name: "Cohere docs: rate limits (Audio Transcriptions trial limit 20 req / min, 1,000 req / month)", url: "https://docs.cohere.com/docs/rate-limits.md", dateAccessed: "2026-12-24" },
+    { name: "Cohere: Cohere and Aleph Alpha complete business combination (2026-12-23)", url: "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination", dateAccessed: "2026-12-24" },
     { name: "Cohere blog: Introducing Transcribe 2 (2026-12-07)", url: "https://cohere.com/blog/transcribe-2", dateAccessed: "2026-12-07" },
     { name: "Cohere docs: Cohere Transcribe models (Transcribe 2, Nano, limits)", url: "https://docs.cohere.com/docs/transcribe", dateAccessed: "2026-12-07" },
     { name: "Hugging Face model card: CohereLabs/cohere-transcribe-2.0 (created 2026-12-04, Apache 2.0)", url: "https://huggingface.co/CohereLabs/cohere-transcribe-2.0", dateAccessed: "2026-12-07" },

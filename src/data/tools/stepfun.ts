@@ -81,7 +81,7 @@ export const stepfun: ToolReview = {
       date: "2026-12-01",
     },
     {
-      description: "Step Plan tiers changed on November 24, 2026, and voice models became paid. Step Plan now has three tiers: Flash Plus at $9.99, Flash Pro at $29 and Flash Max at $59 a month. Flash Max now gives 20,000M credits a month instead of 40,000M, and Flash Mini is no longer sold. Existing subscribers keep their old terms. Since October 15, Step 5 Preview has used twice the credits in weekday peak hours on Step Plan, and Step 5 follows the same rule. StepAudio 3 voice models ended their free period on November 23. The older stepaudio-2.5-realtime model retires on December 24, 2026.",
+      description: "Step Plan tiers changed on November 24, 2026, and voice models became paid. Step Plan now has three tiers: Flash Plus at $9.99, Flash Pro at $29 and Flash Max at $59 a month. Flash Max now gives 20,000M credits a month instead of 40,000M, and Flash Mini is no longer sold. Existing subscribers keep their old terms. Since October 15, Step 5 Preview has used twice the credits in weekday peak hours on Step Plan, and Step 5 follows the same rule. StepAudio 3 voice models ended their free period on November 23. The older stepaudio-2.5-realtime model was due to retire on December 24, 2026. On that day StepFun's lifecycle page still said it was expected to retire on December 24, so the removal is not confirmed.",
       source: "StepFun docs: Step Plan tier change notice, Step Plan overview, Step Plan usage notice (platform.stepfun.com, zh), Pricing and Rate Limits, Model Lifecycle and Deprecations -- fetched 2026-12-10",
       date: "2026-11-24",
     },
@@ -115,8 +115,9 @@ export const stepfun: ToolReview = {
   notFor: "English-first creative writing, non-technical users, or workflows that touch politically sensitive topics (PRC content filters apply). Also not the right pick if you need the absolute best Western-community ecosystem -- Llama, Qwen, or DeepSeek will have more third-party tooling.",
   verdict: "StepFun is the notable Chinese open-weight lab outside the top three (DeepSeek, Alibaba/Qwen, Zhipu/GLM). Step 5 Preview (September 2026) moves it into the 600B-class flagship tier with 27B active parameters, up to 1M context and open weights, priced at $1.00 input / $2.70 output per 1M tokens on StepFun's API. Step 5 (December 2026) replaced it as the API flagship at the same price. StepFun's own tests show it doing more with fewer tokens, but its weights are not out. The Preview's licence is the catch: it is Apache-2.0-style but adds attribution and commercial-licence conditions at large scale, so teams that need plain Apache 2.0 should look at Step 3.7 Flash. The Hugging Face card publishes benchmarks only as a chart, and Western community adoption is still early. Worth adding to any Chinese open-weight shortlist alongside DeepSeek and Qwen.",
 
-  lastReviewedDate: "2026-12-10",
+  lastReviewedDate: "2026-12-24",
   dataSources: [
+    { name: "StepFun docs: Model Lifecycle and Deprecations (read 2026-12-24; stepaudio-2.5-realtime still 'expected to retire on December 24, 2026')", url: "https://platform.stepfun.ai/docs/en/guides/model-migration", dateAccessed: "2026-12-24" },
     { name: "StepFun: Introducing Step 5", url: "https://www.stepfun.com/step-5", dateAccessed: "2026-12-10" },
     { name: "StepFun docs: Step 5", url: "https://platform.stepfun.ai/docs/en/guides/models/step-5", dateAccessed: "2026-12-10" },
     { name: "StepFun docs: Pricing and Rate Limits (Step 5, Step 5 Preview, Step 3.7 Flash, Step 3.5 Flash, StepAudio 3)", url: "https://platform.stepfun.ai/docs/en/guides/pricing/details", dateAccessed: "2026-12-10" },

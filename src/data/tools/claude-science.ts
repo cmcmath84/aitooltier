@@ -69,6 +69,16 @@ export const claudeScience: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "New Claude models add stricter biology blocks (December 21, 2026). Anthropic says Claude Opus 5.6 has stronger biology research skills than any model it has released. It also says biology requests blocked on Opus 5.6 are passed to Opus 5, and those blocked on Sonnet 5.6 are passed to Sonnet 5.5. This is the first time a Sonnet model has these biology safeguards. Anthropic warns that the blocks will catch some unrelated work while it reduces false alarms. Researchers who need broader access can ask their organization to apply to the Life Sciences Verification Program.",
+      source: "Anthropic: 'Introducing Claude Opus 5.6 and Claude Sonnet 5.6' (anthropic.com/claude-opus-5-6-and-sonnet-5-6, Dec 21, 2026) -- fetched 2026-12-24",
+      date: "2026-12-21",
+    },
+    {
+      description: "Claude Science in Claude has interactive viewers (seen in Anthropic's docs on 2026-12-24; the page gives no date). On a computer you can open a result beside your chat and explore it. The docs list single-cell maps, gene expression heatmaps and volcano plots, protein structures, small molecules, sequence alignments and genome tracks. You can also ask for an animation of data that changes over time. On a phone or tablet you only see a picture or text. Files over 10 MB do not open in a viewer. Animations do not play in shared chats and are not available in the new version of projects.",
+      source: "Claude docs: 'Interactive viewers in Claude Science in Claude' (claude.com/docs/claude-science-in-claude/interactive-viewers) -- undated page, fetched 2026-12-24",
+      date: "2026-12-24",
+    },
+    {
       description: "Anthropic is offering up to $100 million in grants to test biology ideas found by Claude (December 17, 2026). Teams of Claude agents searched public genetic data, and Anthropic chose several hundred of the best ideas for an open catalog called Claude Conjectures. Each idea has evidence behind it but has not been confirmed by experiment. Each accepted project gets $120,000 in cash plus $100,000 in Claude credits. Applicants must work at an academic or nonprofit institution. They also need Claude Team or Enterprise, and the Team plan for scientists counts. There is no fixed deadline, and reviews start in the first week of January. Anthropic also released a protein and DNA database connector for Claude and an open-source tool called VIA-align, which compares protein shapes.",
       source: "Anthropic: 'Introducing Claude Conjectures' (anthropic.com/conjectures, publishedOn 2026-12-17, updated 2026-12-18 to clarify the grant amounts) -- fetched 2026-12-21",
       date: "2026-12-17",
@@ -123,8 +133,10 @@ export const claudeScience: ToolReview = {
   notFor: "Anyone who needs clinical or diagnostic software, labs that depend on Modal (no plugin in Claude yet), or people without a paid Claude plan.",
   verdict: "Claude Science is a good research helper with a strong record-keeping habit: each figure and table keeps the code that made it. It costs nothing extra on paid Claude plans, and verified academic labs can get standard Team seats for $0. The big change is where it lives. The desktop app ended on December 16, 2026 for most plans and ends on January 8, 2027 for Enterprise, and the work now happens in Claude. If you used the app, add your projects at claude.ai/move-claude-science and check what does not carry over, such as SSH settings and Modal connections. It is still a beta, so an expert must check its results before they are used in research.",
 
-  lastReviewedDate: "2026-12-21",
+  lastReviewedDate: "2026-12-24",
   dataSources: [
+    { name: "Anthropic: Introducing Claude Opus 5.6 and Claude Sonnet 5.6 (2026-12-21)", url: "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6", dateAccessed: "2026-12-24" },
+    { name: "Claude docs: Interactive viewers in Claude Science in Claude (undated; seen 2026-12-24)", url: "https://claude.com/docs/claude-science-in-claude/interactive-viewers.md", dateAccessed: "2026-12-24" },
     { name: "Anthropic: Introducing Claude Conjectures (2026-12-17, updated 2026-12-18)", url: "https://www.anthropic.com/conjectures", dateAccessed: "2026-12-21" },
     { name: "Claude docs: Claude Science desktop app changelog (access ended 2026-12-16, Enterprise ends 2027-01-08)", url: "https://claude.com/docs/claude-science/changelog", dateAccessed: "2026-12-21" },
     { name: "Claude: Making Claude Science easier to use and share (2026-12-15)", url: "https://claude.com/resources/articles/claude-science-easier-to-use-and-share", dateAccessed: "2026-12-17" },

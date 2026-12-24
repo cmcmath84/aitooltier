@@ -67,6 +67,11 @@ export const murfAi: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Murf can now transcribe each channel of a recording separately (2026-12-23, API changelog). This matters to developers who transcribe phone calls. Set multichannel to true on file transcription and every word comes back with its channel. That tells you who said what when a phone system records the agent on one channel and the customer on the other. It works with Finch-Indic and Finch-Global on files with up to 20 channels. Every channel is billed, so a 10-minute stereo file is billed as 20 minutes. Streaming still mixes stereo down to mono.",
+      source: "Murf API changelog (murf.ai/api/docs/changelog, entry dated 'December 23, 2026') -- fetched 2026-12-24",
+      date: "2026-12-23",
+    },
+    {
       description: "Murf's Gen 3 voices now send word timings by default (2026-12-17). This matters to developers, not Studio users. Every answer from the /v1/speech/generate endpoint now includes a wordDurations list. If your code does not expect it, send wordTimestamps set to false. Requests that already set that option behave as before. Live audio streams also got a small fix. After you clear a stream, new text sent in the same context keeps the same voice, so you do not have to send the voice settings again. No price changed in this entry.",
       source: "Murf API changelog (murf.ai/api/docs/changelog, entry dated 'December 17, 2026') -- fetched 2026-12-21",
       date: "2026-12-17",
@@ -106,8 +111,9 @@ export const murfAi: ToolReview = {
   notFor: "Anyone who needs truly emotional or nuanced delivery -- AI voice still can't match a skilled human narrator.",
   verdict: "Murf AI delivers solid text-to-speech that's good enough for explainer videos, e-learning, and podcasts. The voices are natural-sounding and the editor is easy to use. But the pricing feels aggressive for the generation limits you get, and the free tier is too restricted to properly evaluate the product. If you're producing a lot of audio content, the per-hour cost adds up quickly compared to alternatives like ElevenLabs. Murf is also becoming a voice-agent platform. Its API now covers fast speech (Falcon 2.1), transcription (Finch) and on-premises hosting, which matters more to developers than to Studio users.",
 
-  lastReviewedDate: "2026-12-21",
+  lastReviewedDate: "2026-12-24",
   dataSources: [
+    { name: "Murf API changelog (newest entry 2026-12-23: multichannel file transcription)", url: "https://murf.ai/api/docs/changelog.md", dateAccessed: "2026-12-24" },
     { name: "Murf API changelog (newest entry 2026-12-17)", url: "https://murf.ai/api/docs/changelog", dateAccessed: "2026-12-21" },
     { name: "Murf API changelog (December 13 and December 16, 2026 entries: text formatting default, keyterms, word timestamps in all locales)", url: "https://murf.ai/api/docs/changelog", dateAccessed: "2026-12-17" },
     { name: "Murf AI: Pricing -- API tab (Falcon 2.1, Gen3, Finch) and Studio tab (Creator $19, Business $66 billed annually)", url: "https://murf.ai/pricing", dateAccessed: "2026-12-07" },

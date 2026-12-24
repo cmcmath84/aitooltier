@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const kimi: ToolReview = {
   slug: "kimi",
   name: "Kimi K3.1 Pro / K3 (Moonshot)",
-  tagline: "**Kimi K3.1 Pro is the current flagship from Moonshot, with open weights and an API price of $2 / $10 per 1M tokens. GitHub Copilot added it on December 15, 2026 and dropped the older Kimi K3 three days later.** The older K2 models are due to retire by the end of December 2026. The Kimi app has a free plan and four paid plans from $19 to $199 a month.",
+  tagline: "**Moonshot released Kimi K3.2 Flash on December 22, 2026, a faster and cheaper model that is in the Kimi apps now, with an API price of $0.30 / $1.20 per 1M tokens planned for the coming weeks.** Kimi K3.1 Pro is still the flagship, with open weights and an API price of $2 / $10. The older K2 models are due to retire by the end of December 2026, and the Kimi app has a free plan and four paid plans from $19 to $199 a month.",
   category: "ai-local-models",
   url: "https://www.moonshot.cn",
 
@@ -41,6 +41,12 @@ export const kimi: ToolReview = {
       features: ["kimi-k3.1-pro (2026-10-24): $2.00 input, $10.00 output, $0.20 cached input per 1M; cache writes $2.00 (5 min) or $4.00 (1 hour)", "kimi-k3.1-pro-highspeed: $4.00 / $20.00 per 1M at 2-3x the speed of K3.1 Pro", "Batch API at 60% of the standard price (K3.1 Pro and K3)", "1,048,576-token context; reasoning_effort low, high or max (default max)", "Unlocked after a top-up of at least $1; Zero Data Retention available"],
     },
     {
+      plan: "API (Kimi K3.2 Flash -- planned)",
+      price: "$0.30 / $1.20",
+      period: "per 1M tokens (input/output), not live yet",
+      features: ["Announced 2026-12-22; Moonshot says API access and open weights come in the coming weeks", "$0.006 cached input per 1M", "1M token context window, with image and video input", "In Kimi.ai, the Kimi apps, Kimi Work and Kimi Code now"],
+    },
+    {
       plan: "API (Kimi K3)",
       price: "$3 / $15",
       period: "per 1M tokens (input/output)",
@@ -60,6 +66,7 @@ export const kimi: ToolReview = {
   ],
 
   pros: [
+    "Kimi K3.2 Flash (2026-12-22) adds a faster, cheaper option in the Kimi apps, with a planned API price of $0.30 / $1.20 per 1M tokens",
     "K3.1 Pro posts a vendor-reported 65.7% on Terminal-Bench 4.0, within a point of Claude Opus 5.5 (66.4%) and ahead of GPT-6 Astra (58.2%), at $2 / $10 per 1M",
     "Frontier-tier performance -- Elo 1309 on GDPval-AA, behind only OpenAI and Anthropic flagships",
     "Unified thinking + non-thinking modes in one model (no need to swap)",
@@ -77,6 +84,11 @@ export const kimi: ToolReview = {
     "Documentation is heavily Chinese-first -- English docs trail releases",
   ],
   knownIssues: [
+    {
+      description: "Moonshot released Kimi K3.2 Flash on December 22, 2026. It is the company's first Flash model, a smaller and faster model for everyday work. It has a 1M-token context window and accepts images and video. It is available now in Kimi.ai, the Kimi apps, Kimi Work and Kimi Code, and Moonshot says the rollout may take up to 12 hours. API access and open weights are promised 'in the coming weeks'. The planned API price is $0.30 for input and $1.20 for output per 1M tokens, with cached input at $0.006. Moonshot says K3.1 Pro is still stronger on demanding tasks. It also lists three limits: the model over-explains, overthinks at Max effort and may look at files outside the task. The benchmark results in the post are charts only, so we quote no scores.",
+      source: "Moonshot AI blog 'Meet Kimi K3.2 Flash, Our First Flash Model for Everyday Work' (kimi.ai/blog/kimi-k3-2-flash, JSON-LD datePublished 2026-12-22); Hugging Face moonshotai list (no K3.2 Flash repository) -- read 2026-12-24",
+      date: "2026-12-22",
+    },
     {
       description: "Kimi K3 left GitHub Copilot on December 18, 2026. GitHub removed it from every Copilot feature, including chat and agent mode, and suggests Kimi K3.1 Pro instead. GitHub's price list shows Kimi K3.1 Pro at $2 for input, $0.20 for cached input and $10 for output per 1M tokens, the same as Moonshot's own rates. If a Copilot script or team setting still names Kimi K3, change it. Business and Enterprise admins may need to turn on Kimi K3.1 Pro first, because it is off by default for them. This change is only about Copilot. It does not change Kimi's own apps or API.",
       source: "GitHub Changelog: 2026-12-18-github-copilot-models-deprecated-on-december-18-2026; GitHub Docs: Models and pricing for GitHub Copilot (Moonshot AI table) -- fetched 2026-12-21",
@@ -165,10 +177,11 @@ export const kimi: ToolReview = {
   ],
   bestFor: "Agentic coding workflows, tool-use agents, long-horizon repository work (1M context), and teams who want near-frontier quality at a fraction of frontier pricing -- K3.1 Pro is $10 per 1M output tokens.",
   notFor: "Solo developers or hobbyists who want to run models locally -- the K3 weights are public now, but 2.8T parameters is datacenter territory, far beyond consumer hardware. Use Qwen3-Coder-Next or DeepSeek for self-hosting today.",
-  verdict: "Kimi K3.1 Pro is the Kimi model to test. It costs $2 / $10 per 1M tokens, which is a third less than K3. Moonshot reports a Terminal-Bench 4.0 score within a point of Claude Opus 5.5, but outside tests are still pending. The weights are public under the Kimi K3.1 Pro License, so read the terms before commercial use. At 2.8T parameters the model needs a data center, so most people should use the API or the Kimi app. Western teams can also use K3.1 Pro inside GitHub Copilot. If you still use a K2 model, move before the end of December 2026.",
+  verdict: "Kimi K3.1 Pro is the Kimi model to test. It costs $2 / $10 per 1M tokens, which is a third less than K3. Moonshot reports a Terminal-Bench 4.0 score within a point of Claude Opus 5.5, but outside tests are still pending. The weights are public under the Kimi K3.1 Pro License, so read the terms before commercial use. At 2.8T parameters the model needs a data center, so most people should use the API or the Kimi app. Western teams can also use K3.1 Pro inside GitHub Copilot. For lighter work, Kimi K3.2 Flash arrived in the Kimi apps on December 22, 2026, and its API and weights are still to come. If you still use a K2 model, move before the end of December 2026.",
 
-  lastReviewedDate: "2026-12-21",
+  lastReviewedDate: "2026-12-24",
   dataSources: [
+    { name: "Moonshot AI: Meet Kimi K3.2 Flash, Our First Flash Model for Everyday Work (2026-12-22)", url: "https://www.kimi.ai/blog/kimi-k3-2-flash", dateAccessed: "2026-12-24" },
     { name: "GitHub Changelog: GitHub Copilot models deprecated on December 18, 2026 (Kimi K3 removed)", url: "https://github.blog/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/", dateAccessed: "2026-12-21" },
     { name: "GitHub Docs: Models and pricing for GitHub Copilot (Kimi K3.1 Pro $2 / $0.20 / $10)", url: "https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing", dateAccessed: "2026-12-21" },
     { name: "GitHub Changelog: Kimi K3.1 Pro is now available in GitHub Copilot (2026-12-15)", url: "https://github.blog/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/", dateAccessed: "2026-12-17" },
@@ -230,6 +243,6 @@ export const kimi: ToolReview = {
     tone: "Careful and document-focused. Kimi K2.5 shines when you dump a long document in -- replies read as summary-and-citation rather than open chat, leaning on the source material rather than the model's opinions.",
     quirks: "Context handling is the whole pitch. Without a document to anchor to, replies feel plainer than Qwen or DeepSeek. Native Chinese quality is very strong; English is decent but not class-leading.",
   },
-  metaTitle: "Kimi K3.1 Pro Review 2026: Price, Plans, Open Weights",
-  metaDescription: "Kimi K3.1 Pro review: $2/$10 per 1M tokens, open weights and 1M context. Kimi app plans run from free to $199 a month. K2 models retire by end of December.",
+  metaTitle: "Kimi Review 2026: K3.2 Flash, K3.1 Pro, Prices and Plans",
+  metaDescription: "Kimi review: K3.2 Flash launched Dec 22 in the Kimi apps (API planned at $0.30/$1.20). K3.1 Pro costs $2/$10 per 1M tokens. App plans from free to $199.",
 };

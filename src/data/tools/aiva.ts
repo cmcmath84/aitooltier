@@ -23,13 +23,13 @@ export const aiva: ToolReview = {
       features: ["3 downloads per month", "Tracks up to 3 minutes", "MP3 and MIDI", "Copyright owned by AIVA, no monetization, credit to AIVA required"],
     },
     {
-      plan: "Standard (verified 2026-12-07)",
+      plan: "Standard (verified 2026-12-24)",
       price: "EUR 11",
       period: "month, billed annually (+VAT, shown as 26% off); EUR 15/month + VAT billed monthly",
       features: ["15 downloads per month", "Tracks up to 5 minutes", "Limited monetization: YouTube, Twitch, TikTok, Instagram only", "No need to credit AIVA", "Copyright still owned by AIVA"],
     },
     {
-      plan: "Pro (verified 2026-12-07)",
+      plan: "Pro (verified 2026-12-24)",
       price: "EUR 33",
       period: "month, billed annually (+VAT, shown as 33% off); EUR 49/month + VAT billed monthly",
       features: ["300 downloads per month", "Tracks up to 5 min 30 s", "Copyright owned by you, full monetization", "All file formats including high-quality WAV"],
@@ -76,8 +76,11 @@ export const aiva: ToolReview = {
   notFor: "Musicians who want to generate pop, hip-hop, or vocal tracks -- Suno or Udio are better fits. Also not for producers who need fine-grained audio editing tools.",
   verdict: "AIVA carved out a niche in orchestral and cinematic AI music, and within that niche, it's solid. The compositions have a depth that newer AI music tools struggle to match for classical styles. But the EUR 33 a month price tag (billed yearly, plus VAT) for copyright ownership is steep when royalty-free libraries exist, and the lack of vocal generation or modern genre support limits its appeal. If you specifically need cinematic scores and want to own the rights, AIVA delivers. For everything else, look elsewhere.",
 
-  lastReviewedDate: "2026-12-07",
+  lastReviewedDate: "2026-12-24",
   dataSources: [
+    { name: "AIVA pricing page -- Free EUR 0; Standard EUR 11 yearly; Pro EUR 33 yearly, plus VAT; unchanged (Firecrawl, checked 2026-12-24)", url: "https://www.aiva.ai/pricing", dateAccessed: "2026-12-24" },
+    { name: "AIVA pricing card template -- Standard Monthly EUR 15, Pro Monthly EUR 49, plus VAT; footer names Aiva Technologies SARL", url: "https://www.aiva.ai/main.js", dateAccessed: "2026-12-24" },
+    { name: "AIVA Medium blog feed (newest post still October 2018)", url: "https://medium.com/feed/@aivatech", dateAccessed: "2026-12-24" },
     { name: "AIVA pricing page -- Free EUR 0; Standard EUR 11 yearly or EUR 15 monthly; Pro EUR 33 yearly or EUR 49 monthly, plus VAT (verified 2026-12-07)", url: "https://www.aiva.ai/pricing", dateAccessed: "2026-12-07" },
     { name: "AIVA pricing card template (monthly-billing prices)", url: "https://www.aiva.ai/main.js", dateAccessed: "2026-12-07" },
     { name: "AIVA Medium blog feed (last post 2018)", url: "https://medium.com/feed/@aivatech", dateAccessed: "2026-12-07" },

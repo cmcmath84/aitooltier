@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const manusAi: ToolReview = {
   slug: "manus-ai",
   name: "Manus AI",
-  tagline: "**Independent again: Manus says it 'formally resumed independent operations' on 2026-09-01 after separating from Meta, then shipped Manus 2.0 (2026-09-28) -- a new agent harness, event-triggered Automations, Manus Studio with a Video Editor and Game Dev, and the Cue personal-agent app.** Hosted autonomous agent, the 'no DevOps' alternative to OpenClaw and Hermes; credit plans at $20 / $40 / $200 a month, and Manus Flex now lets you bring your own model API key",
+  tagline: "**Manus now sells three individual plans: Free with 300 credits a day, Pro at $20 a month and Max at $200 a month.** December updates added source and style choices for research, a Creations tab and Manus Creative Studio for video. Manus is a hosted autonomous agent and has been independent of Meta since September 1, 2026.",
   category: "ai-personal-agents",
   url: "https://manus.im/",
 
@@ -22,40 +22,33 @@ export const manusAi: ToolReview = {
       price: "$0",
       period: "month",
       features: [
-        "Limited free access -- the live pricing page (checked 2026-11-12) lists only paid tiers and does not state the current free allowance",
-        "Vendor's last published figure: one free daily task (300 credits), from the May 2025 updates entry",
+        "300 credits per day",
+        "Research, websites and slides",
+        "Manus 2.0 Lite model",
+        "3 tasks at once, 2 automations",
       ],
     },
     {
-      plan: "Entry paid tier (standard monthly usage)",
+      plan: "Pro",
       price: "$20",
-      period: "month (annual billing saves 17%)",
-      features: [
-        "4,000 credits per month",
-        "300 refresh credits everyday",
-        "Wide Research, early access to beta features",
-        "20 concurrent tasks, 20 scheduled tasks",
-      ],
-    },
-    {
-      plan: "Mid paid tier (customizable monthly usage)",
-      price: "$40",
       period: "month",
       features: [
-        "8,000 credits per month (usage level is self-set)",
-        "300 refresh credits everyday",
-        "20 concurrent tasks, 20 scheduled tasks",
+        "4,000 credits per month, plus 1,000 bonus credits in the first month",
+        "Access to Manus 2.0 and 2.0 Max",
+        "Custom domains for websites, Wide Research, advanced image and video generation",
+        "Manus Flex: bring your own keys",
+        "20 tasks at once, 20 automations",
       ],
     },
     {
-      plan: "Top paid tier (extended usage)",
+      plan: "Max",
       price: "$200",
       period: "month",
       features: [
-        "40,000 credits per month",
-        "300 refresh credits everyday",
-        "Wide Research for sustained heavy use",
-        "20 concurrent tasks, 20 scheduled tasks",
+        "40,000 credits per month, plus 10,000 bonus credits in the first month",
+        "Pay as you go when credits run out",
+        "One free domain included",
+        "Early access to beta features, priority support",
       ],
     },
     {
@@ -81,11 +74,21 @@ export const manusAi: ToolReview = {
   ],
   cons: [
     "Closed source and vendor-hosted -- your conversations, skills, and credentials live on someone else's servers, which is a hard no for some use cases",
-    "Credit-metered subscription -- every paid tier is a monthly credit allowance (4,000 / 8,000 / 40,000), so the cost ceiling is less predictable than 'I pay Anthropic for tokens' with OpenClaw",
+    "Credit-metered subscription -- every paid plan is a monthly credit allowance (4,000 on Pro, 40,000 on Max), so the cost ceiling is less predictable than 'I pay Anthropic for tokens' with OpenClaw",
     "Governance history you should price in -- the Meta acquisition and its 2026 unwinding ended with some users' data from 2025-12-29 onward being deleted on August 23-24, 2026 and a two-day loss of access for affected accounts",
     "Model choice is still narrower than self-hosting -- Manus Flex (2026-09-29) adds bring-your-own-key through supported providers (OpenRouter, Fireworks, Modal at launch), but only for supported providers, and other services and infrastructure still consume Manus credits",
   ],
   knownIssues: [
+    {
+      description: "Manus now names its individual plans (pricing page checked 2026-12-24). The page shows three cards: Free, Pro and Max. Free gives 300 credits a day, the Manus 2.0 Lite model, 3 tasks at once and 2 automations. Pro is $20 a month with 4,000 credits, Manus 2.0 and 2.0 Max, Wide Research, custom domains and Manus Flex. Max is $200 a month with 40,000 credits, pay-as-you-go use when credits run out, one free domain and priority support. The $40 level with 8,000 credits that we listed in November is no longer shown as its own card. Team is still US$20 per seat a month. The September post saying Manus resumed independent operations is still live, and the site footer reads Manus AI. Manus gives no date for the plan change, so this entry is dated to our check.",
+      source: "Manus pricing page (manus.im/pricing, title 'Manus Plans & Pricing') and team page (manus.im/team) via Firecrawl; manus.im home and manus.im/blog/manus-resumes-independent-operations via curl -- fetched 2026-12-24",
+      date: "2026-12-24",
+    },
+    {
+      description: "December product updates (2026-12-10 and 2026-12-16, Manus updates page). On December 10, Research added specialized searches for academic, news, finance, company and podcast sources, plus a Professional or Explainer writing style. Manus notes that specialized searches use more credits. Slides now creates editable PowerPoint files by default on every plan. Longer videos now start with a storyboard that you can change before the final cut. On December 16, each task got a Creations tab that gathers finished files, and one viewer for images and videos. The newest entry is Manus Creative Studio, which turns a video idea into a script, a storyboard and a full video. The page showed it with a weekday label, Thursday, instead of a date.",
+      source: "Manus updates page (manus.im/updates, entries labelled Dec 10 and Dec 16; Creative Studio labelled 'Thu, 8:49 AM') via Firecrawl -- fetched 2026-12-24",
+      date: "2026-12-16",
+    },
     {
       description: "Manus says it ranked first for slides on DesignArena (2026-12-07, vendor claim). Manus says Manus 2.0 ranked #1 overall on the December 7 slides leaderboard from Intelligence, the team behind DesignArena. As of 2026-12-07 it had an Elo rating of 1315. Claude Opus 5.5 in Claude Code had 1311, Playyy 1285 and Gamma 5 1248. Manus cites more than 2,400 blind comparisons and says it led four of seven categories. The source line calls it a report prepared for Manus by the DesignArena team, so treat it as a vendor claim. The lead over Claude is only four points. No product or price changed, and the Manus updates page lists nothing else new since Manus Flex on Sep 29.",
       source: "Manus blog (manus.im/blog/manus-design-arena-slides, on-page 'December 7, 2026'; leaderboard data 'as of December 7, 2026'); manus.im/updates via Firecrawl -- fetched 2026-12-07",
@@ -129,10 +132,16 @@ export const manusAi: ToolReview = {
   ],
   bestFor: "Non-technical users and small business operators who want an autonomous agent reachable from their phone without running any infrastructure. The right pick if 'I don't want to learn Docker' is a hard requirement and you can live with SaaS tradeoffs.",
   notFor: "Anyone who wants to own their agent's data and skills end-to-end, or who wants to run everything on their own hardware. If self-hosting is an option, OpenClaw or Hermes will give you more control for less ongoing cost.",
-  verdict: "Manus AI is the hosted counterweight to the open-source wave, and after a turbulent 2026 it is an independent company again: the Meta acquisition was unwound and Manus formally resumed independent operations on 2026-09-01, at the cost of a forced data deletion for some users. Four weeks later Manus 2.0 widened the product well beyond chat-driven tasks -- a new harness, event-triggered Automations, purchasable Cloud Computers, Manus Studio with a video editor and game builder, and the Cue personal-agent app -- and Manus Flex opened the door to bring-your-own-key inference. It is still dramatically easier to adopt than OpenClaw or Hermes, and for 80% of would-be agent users that is the feature they actually need. The $20/month entry tier (4,000 credits) is fair if you'd otherwise spend a weekend on setup and $10/month on a VPS. Just go in knowing you're picking convenience and paying for it in credits, lock-in and control.",
+  verdict: "Manus AI is the hosted counterweight to the open-source wave, and after a turbulent 2026 it is an independent company again: the Meta acquisition was unwound and Manus formally resumed independent operations on 2026-09-01, at the cost of a forced data deletion for some users. Four weeks later Manus 2.0 widened the product well beyond chat-driven tasks -- a new harness, event-triggered Automations, purchasable Cloud Computers, Manus Studio with a video editor and game builder, and the Cue personal-agent app -- and Manus Flex opened the door to bring-your-own-key inference. It is still dramatically easier to adopt than OpenClaw or Hermes, and for 80% of would-be agent users that is the feature they actually need. The $20/month Pro plan (4,000 credits) is fair if you'd otherwise spend a weekend on setup and $10/month on a VPS. Just go in knowing you're picking convenience and paying for it in credits, lock-in and control.",
 
-  lastReviewedDate: "2026-12-07",
+  lastReviewedDate: "2026-12-24",
   dataSources: [
+    { name: "Manus Plans and Pricing (Free 300 credits a day, Pro $20 with 4,000 credits, Max $200 with 40,000 credits)", url: "https://manus.im/pricing", dateAccessed: "2026-12-24" },
+    { name: "Manus for Teams and Enterprise (Team US$20 per seat a month or US$200 a year; rechecked, unchanged)", url: "https://manus.im/team", dateAccessed: "2026-12-24" },
+    { name: "Manus Updates (entries dated Dec 10 and Dec 16, 2026, plus Manus Creative Studio)", url: "https://manus.im/updates", dateAccessed: "2026-12-24" },
+    { name: "Manus official site (title: Manus: Hands On AI; footer: Manus AI)", url: "https://manus.im/", dateAccessed: "2026-12-24" },
+    { name: "Manus blog index (one new post since Dec 7: a customer story dated December 8, 2026)", url: "https://manus.im/blog", dateAccessed: "2026-12-24" },
+    { name: "Manus blog: Manus Resumes Independent Operations (still live; rechecked)", url: "https://manus.im/blog/manus-resumes-independent-operations", dateAccessed: "2026-12-24" },
     { name: "Manus blog: Manus 2.0 Ranks #1 on DesignArena's Slides Leaderboard (2026-12-07)", url: "https://manus.im/blog/manus-design-arena-slides", dateAccessed: "2026-12-07" },
     { name: "Manus Updates (nothing new between Sep 29 and Dec 7, 2026)", url: "https://manus.im/updates", dateAccessed: "2026-12-07" },
     { name: "Manus blog index", url: "https://manus.im/blog", dateAccessed: "2026-12-07" },
@@ -153,5 +162,5 @@ export const manusAi: ToolReview = {
   affiliateUrl: "https://manus.im/",
   status: "active",
   metaTitle: "Manus AI Review 2026: Manus 2.0, Independent After Meta",
-  metaDescription: "Manus AI review. Hosted autonomous agent, independent again after the Meta deal was unwound. Manus 2.0, Flex BYO-key, plans at $20 / $40 / $200. Nov 2026.",
+  metaDescription: "Manus AI review. Hosted autonomous agent, independent again after the Meta deal was unwound. Free plan, Pro $20 and Max $200 a month. Checked Dec 2026.",
 };

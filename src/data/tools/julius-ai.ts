@@ -18,7 +18,7 @@ export const juliusAi: ToolReview = {
   hasFreeTier: true,
   pricing: [
     {
-      plan: "Free (verified 2026-12-07)",
+      plan: "Free (verified 2026-12-24)",
       price: "$0",
       features: [
         "Free daily credits",
@@ -29,7 +29,7 @@ export const juliusAi: ToolReview = {
       ],
     },
     {
-      plan: "Plus (verified 2026-12-07)",
+      plan: "Plus (verified 2026-12-24)",
       price: "$20",
       period: "month ($16/month billed yearly)",
       features: [
@@ -41,7 +41,7 @@ export const juliusAi: ToolReview = {
       ],
     },
     {
-      plan: "Pro (verified 2026-12-07; the old Max plan is now a credit level here)",
+      plan: "Pro (verified 2026-12-24; the old Max plan is now a credit level here)",
       price: "$45",
       period: "month ($37 billed yearly) for 5,000 credits; $200 ($166) for 25,000 credits; $500 ($416) for 70,000 credits",
       features: [
@@ -53,7 +53,7 @@ export const juliusAi: ToolReview = {
       ],
     },
     {
-      plan: "Business (verified 2026-12-07)",
+      plan: "Business (verified 2026-12-24)",
       price: "$450",
       period: "month ($375 billed yearly) for 60,000 credits; the credit picker goes up to 850,000 credits at $5,000 ($4,166)",
       features: [
@@ -117,8 +117,10 @@ export const juliusAi: ToolReview = {
   verdict:
     "Julius AI is the tool you wish existed when your boss asks you to 'pull some insights' from a spreadsheet and you don't know pandas from Excel VLOOKUP. The 2026 version adds warehouse connectors on every paid plan and a credit-based ladder that starts at $20 a month, plus a growing pile of presentation, website and media features. For quick, one-off analysis of small-to-medium datasets it's genuinely useful. But don't trust it blindly -- always sanity-check the numbers, watch the credit meter, and don't expect it to replace a real analytics workflow.",
 
-  lastReviewedDate: "2026-12-07",
+  lastReviewedDate: "2026-12-24",
   dataSources: [
+    { name: "Julius AI pricing page -- rechecked, unchanged: Plus $20/$16, Pro $45/$37 with credit levels to $500/$416, Business $450/$375 with credit levels to $5,000/$4,166; GPT-6.1 Sol and Claude Opus 5.5", url: "https://julius.ai/pricing", dateAccessed: "2026-12-24" },
+    { name: "Julius AI homepage (title: AI Tools for Excel, Presentations, Websites and More | Julius AI)", url: "https://julius.ai/", dateAccessed: "2026-12-24" },
     { name: "Julius AI pricing page -- Plus $20/$16, Pro $45/$37 with credit levels to $500/$416, Business $450/$375 with credit levels to $5,000/$4,166, Enterprise; GPT-6.1 Sol and Claude Opus 5.5 (fetched 2026-12-07)", url: "https://julius.ai/pricing", dateAccessed: "2026-12-07" },
     { name: "Julius AI homepage", url: "https://julius.ai/", dateAccessed: "2026-12-07" },
     { name: "Julius AI: How to Use ChatGPT for Excel Analysis with Julius (2026-10-21)", url: "https://julius.ai/articles/chatgpt-excel-analysis", dateAccessed: "2026-12-07" },

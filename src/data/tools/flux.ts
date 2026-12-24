@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const flux: ToolReview = {
   slug: "flux",
   name: "Flux (FLUX 3.1 Image + FLUX 3 Image Klein)",
-  tagline: "**Black Forest Labs released FLUX 3.1 Video on December 9, 2026. One API call can mix up to 8 images, video clips and audio tracks, and it lists from $0.10 per second of video, at half price until December 23.** FLUX 3.1 Image (December 3) makes images from $0.015 per 1 MP, and its launch discount fell from 50% to 25% on December 17. For local use, FLUX 3 Image Klein is a 5.6B open-weight model that runs in 8GB of VRAM. On December 10 BFL bought mimic robotics to start a robotics division.",
+  tagline: "**FLUX Video Upscale V2 arrived on December 22, 2026, and the FLUX 3.1 Video launch discount fell from 50% to 25% on December 23.** FLUX 3.1 Video mixes up to 8 images, clips and audio tracks in one API call from $0.10 per second at list price, and FLUX 3.1 Image makes images from $0.015 per 1 MP. For local use, FLUX 3 Image Klein is a 5.6B open-weight model that runs in 8GB of VRAM.",
   category: "ai-image-generators",
   url: "https://bfl.ai",
 
@@ -61,7 +61,7 @@ export const flux: ToolReview = {
       price: "$0.10 / $0.12",
       period: "per second of HD video, fast / quality mode (list price)",
       features: [
-        "Launch discount: 50% off from December 9 to 23, 2026, then 25% off until January 6, 2027",
+        "Launch discount: 25% off from December 23, 2026 to January 6, 2027. The earlier 50% discount ran from December 9 to 23. List price applies after January 6",
         "Text or image to video, list: $0.10 to $0.39 per second fast and $0.12 to $0.41 quality, from HD to 4K",
         "Reference to video and video editing, list: $0.11 to $0.42 per second fast and $0.13 to $0.44 quality",
         "Up to 8 references in any mix of images, video clips and audio; references are not billed, only output seconds",
@@ -77,7 +77,7 @@ export const flux: ToolReview = {
         "Video-to-video, including continuing your own clip: $0.21 / $0.27 / $0.31 / $0.45 per second; draft renders $0.06/s, HD only",
         "Native audio included at no extra charge, dialogue and lip-sync in many languages, multiple shots in one generation, 24 fps up to 3840 x 2176",
         "Omni Reference (images, clips and audio as references) shipped in FLUX 3.1 Video on 2026-12-09, not in FLUX 3 Video; at HD, FLUX 3.1 Video quality mode lists lower at $0.12 per second",
-        "Video tools: FLUX 3 Upscale $0.035 (precise) or $0.05 (creative) per megapixel-second; FLUX Video Edit [fast] $0.03 per second of output",
+        "Video tools: FLUX Video Upscale V2 (2026-12-22) $0.035 (precise) or $0.05 (creative) per megapixel-second, clips up to 60 seconds; FLUX Video Edit [fast] $0.03 per second of output",
       ],
     },
     {
@@ -129,7 +129,12 @@ export const flux: ToolReview = {
   ],
   knownIssues: [
     {
-      description: "FLUX inside Claude, ChatGPT and other AI apps now runs on Studio credits (2026-12-17). FLUX MCP is the connector that lets those apps make images and video with FLUX. The address is still https://mcp.bfl.ai. The next time you connect, you sign in on flux.bfl.ai and pick an organization. What you make then uses that organization's Studio credits and lands in its Studio Library. You need no API key. If your workflow calls FLUX tools by name, the names have changed, for example studio_runs_create to make an image or video. If you see a message about the old server, remove the FLUX connector and add it again. API prices have not changed since December 17. FLUX 3.1 Video is still half price until December 23.",
+      description: "FLUX Video Upscale V2 went live on December 22, 2026. It sharpens and enlarges video you already have. Clips can now be up to 60 seconds long, up from 20 seconds. Creative mode can enlarge up to 5 times, enough to take 480p to 4K in one pass. BFL says detail and text are cleaner, and that Precise mode is up to twice as fast on 20-second 4K clips. Prices are the same: $0.035 per megapixel-second in Precise mode and $0.05 in Creative mode. Calls to the old v1 endpoint now run on the V2 models with no code change. Separately, the FLUX 3.1 Video launch discount fell from 50% to 25% on December 23. The 25% discount runs until January 6, 2027.",
+      source: "BFL docs release notes, 'December 22, 2026' entry (docs.bfl.ai/release-notes.md); bfl.ai/pricing (badge '25% off until 6 Jan' on FLUX 3.1 Video; page data gives the video promo start as 2026-12-23T00:00:00Z) -- fetched 2026-12-24",
+      date: "2026-12-22",
+    },
+    {
+      description: "FLUX inside Claude, ChatGPT and other AI apps now runs on Studio credits (2026-12-17). FLUX MCP is the connector that lets those apps make images and video with FLUX. The address is still https://mcp.bfl.ai. The next time you connect, you sign in on flux.bfl.ai and pick an organization. What you make then uses that organization's Studio credits and lands in its Studio Library. You need no API key. If your workflow calls FLUX tools by name, the names have changed, for example studio_runs_create to make an image or video. If you see a message about the old server, remove the FLUX connector and add it again. API prices did not change that day. FLUX 3.1 Video was still half price then, until December 23.",
       source: "BFL docs release notes, 'December 17, 2026' entry (docs.bfl.ai/release-notes); BFL docs: MCP integration (docs.bfl.ai/api_integration/mcp_integration); bfl.ai/pricing -- fetched 2026-12-21",
       date: "2026-12-17",
     },
@@ -198,8 +203,10 @@ export const flux: ToolReview = {
   notFor: "Non-technical users who want a simple web interface. If you don't know what ComfyUI is and don't want to learn, Midjourney or DALL-E will get you results with far less friction.",
   verdict: "Flux earned its reputation as the photorealism benchmark in open image generation. For local use, FLUX 3 Image Klein is now the model to run: it fits in 8GB of VRAM with the INT8 build, though you still need ComfyUI or Diffusers. For developers, FLUX 3.1 Image is a fast, cheap hosted model for images, and FLUX 3.1 Video (December 2026) adds mixed image, clip and audio references at a flat per-second price. FLUX 3 Action and the new robotics division point the same models at robots. None of this is plug-and-play. Video is API-only, and the open weights carry a revenue-capped licence. If you want the best open image weights or a metered image or video API, this is a strong answer. If you just want to type a prompt and get a picture, look elsewhere.",
 
-  lastReviewedDate: "2026-12-21",
+  lastReviewedDate: "2026-12-24",
   dataSources: [
+    { name: "BFL docs release notes (December 22, 2026: FLUX Video Upscale V2)", url: "https://docs.bfl.ai/release-notes.md", dateAccessed: "2026-12-24" },
+    { name: "BFL pricing page (FLUX 3.1 Video now '25% off until 6 Jan'; FLUX 3.1 Image '25% off until 31 Dec')", url: "https://bfl.ai/pricing", dateAccessed: "2026-12-24" },
     { name: "BFL docs release notes (December 17, 2026: FLUX MCP and Studio)", url: "https://docs.bfl.ai/release-notes.md", dateAccessed: "2026-12-21" },
     { name: "BFL docs: MCP integration (Studio credits, tool names, reconnect steps)", url: "https://docs.bfl.ai/api_integration/mcp_integration.md", dateAccessed: "2026-12-21" },
     { name: "BFL pricing page (unchanged; Video 50% off until 23 Dec, Image 25% off until 31 Dec)", url: "https://bfl.ai/pricing", dateAccessed: "2026-12-21" },

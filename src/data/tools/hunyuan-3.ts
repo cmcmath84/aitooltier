@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const hunyuan3: ToolReview = {
   slug: "hunyuan-3",
   name: "Tencent Hy4 / Hy3 (formerly Hunyuan)",
-  tagline: "Tencent's open-weight AI models, led by Hy4 (November 4, 2026), which reads text and images, takes up to 1M tokens, and costs $0.834 in / $2.501 out per 1M tokens. The smaller Hy4 flash (November 16) does everyday work for $0.07 / $0.281. **Both use a new Tencent license instead of Apache 2.0, and it limits big companies that sell access to AI models.**",
+  tagline: "Tencent's open-weight AI models. **Hy4.1 flash arrived on December 22, 2026 as open weights: 220B parameters with 12B active, text and image input, and up to 1M tokens.** The flagship Hy4 (November 4) costs $0.834 in / $2.501 out per 1M tokens, and Hy4 flash costs $0.07 / $0.281. All three use the Tencent Hy License, which limits big companies that sell access to AI models.",
   category: "ai-llms",
   url: "https://hy.tencent.ai/",
 
@@ -71,6 +71,7 @@ export const hunyuan3: ToolReview = {
   ],
 
   pros: [
+    "Hy4.1 flash (2026-12-22) is a newer open-weight model with only 12B parameters active per token. Tencent reports 74.9% on OSWorld 2.1 for computer use",
     "Hy4 flash is very cheap -- $0.07 in / $0.281 out per 1M tokens with a 1M-token context and image input. Tencent says it slightly beats the much larger Hy4 preview at about 1/13 of the cost per task, on its own internal test",
     "Hy4 can now see -- it reads images and charts, and it can operate apps through a graphical screen or a command line. Earlier Hy models in this family were text only",
     "A 1M-token context on Hy4 and Hy4 flash, and 256K on Hy3, which is plenty for long documents and agents",
@@ -87,6 +88,11 @@ export const hunyuan3: ToolReview = {
     "Both Hy4 models are too big for a home computer -- Tencent's own setup examples use 8 GPUs",
   ],
   knownIssues: [
+    {
+      description: "Tencent released Hy4.1 flash as open weights on December 22, 2026. Tencent calls it its most cost-effective Hy model so far. It has 220B total parameters, including 64B Engram parameters, with 12B active per token. It reads text and images and takes up to 1M tokens. Tencent says it reaches a 74.9% task success rate on OSWorld 2.1, up 6.8 points from Hy4 flash, and that computer use with it is now in WorkBuddy. A small built-in drafter model called DFly2.1 (0.85B) is included for speculative decoding. An INT4 version is also posted. The model card says Hy4.1 flash is priced the same as Hy4 flash and that Hy4 pricing is unchanged. We found no Hy4.1 flash price on the Tencent pages we saved on December 24. The licence is the Tencent Hy License. The card names no hardware requirement.",
+      source: "Tencent model card on Hugging Face (tencent/Hy4.1-flash README; API record createdAt 2026-12-22) -- read 2026-12-24",
+      date: "2026-12-22",
+    },
     {
       description: "Hy4 preview is on its way out of Tencent's cloud (2026-12-07). Tencent said it would remove the hy4-preview model from TokenHub on December 7, 2026, Beijing time, and told users to switch to hy4. Some users are moved to Hy4 automatically, but for others calls to hy4-preview will fail. On December 14 the price page still showed it as 'To Be Discontinued'. Hy4 has the same list price. The Hy4 preview weights are still on Hugging Face under Apache 2.0.",
       source: "Tencent Cloud notice (tencentcloud.com/announce/detail/101604, listed 2026-11-09); Tencent Cloud model pricing -- fetched 2026-12-14",
@@ -140,8 +146,10 @@ export const hunyuan3: ToolReview = {
   verdict:
     "Tencent has moved fast: Hy3 in July 2026, then the full Hy4 and Hy4 flash in November. Hy4 flash is the one to try first. It costs $0.07 / $0.281 per 1M tokens and handles text, images, and very long inputs. Hy4 at $0.834 / $2.501 is the stronger model for hard work, though it can think for too long and still trails the best closed models, by Tencent's own account. There are three catches. Most of the test results come from Tencent, Chinese content rules apply, and the new models use a Tencent license with limits for large model sellers. If you need plain Apache 2.0, Hy3 still has it.",
 
-  lastReviewedDate: "2026-12-14",
+  lastReviewedDate: "2026-12-24",
   dataSources: [
+    { name: "Hugging Face model card: tencent/Hy4.1-flash (2026-12-22)", url: "https://huggingface.co/tencent/Hy4.1-flash/raw/main/README.md", dateAccessed: "2026-12-24" },
+    { name: "Hugging Face API record: tencent/Hy4.1-flash (createdAt 2026-12-22)", url: "https://huggingface.co/api/models/tencent/Hy4.1-flash", dateAccessed: "2026-12-24" },
     { name: "Tencent: Hy4 launch (2026-11-04)", url: "https://www.tencent.com/tencent-launches-hy4-joining-the-ranks-of-the-worlds-leading-open-source-ai-models/", dateAccessed: "2026-12-14" },
     { name: "Tencent: Hy4 flash launch (2026-11-16)", url: "https://www.tencent.com/tencent-launches-hy4-flash-to-power-high-speed-cost-efficient-ai-deployment-for-everyday-workflows/", dateAccessed: "2026-12-14" },
     { name: "Tencent: Inside Hy4 -- AI team answers Reddit's questions (2026-11-27)", url: "https://www.tencent.com/inside-hy4-tencents-ai-team-answers-reddits-questions/", dateAccessed: "2026-12-14" },

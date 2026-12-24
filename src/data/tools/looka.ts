@@ -81,9 +81,10 @@ export const looka: ToolReview = {
   notFor: "Established brands or anyone who wants a truly unique, custom logo -- you'll outgrow Looka quickly.",
   verdict: "Looka solves a real problem: most small businesses and side projects need a logo and brand identity, but can't justify $2,000+ for a designer. The AI-generated options are polished enough to use on a real website or business card. But there's a ceiling -- the logos are assembled from templates and a limited icon set, so they'll never feel truly custom. For getting started quickly, Looka is excellent. For building a lasting brand identity, you'll eventually want to hire a human.",
 
-  lastReviewedDate: "2026-12-07",
+  lastReviewedDate: "2026-12-24",
   dataSources: [
-    { name: "Looka: Pricing -- logo packages, Brand Kit and Brand Kit Web subscriptions (rechecked, unchanged)", url: "https://looka.com/pricing/", dateAccessed: "2026-12-07" },
+    { name: "Looka: Pricing -- Basic $35, Premium $72, Brand Kit $96/yr, Brand Kit Web $129/yr (rechecked 2026-12-24, unchanged)", url: "https://looka.com/pricing/", dateAccessed: "2026-12-24" },
+    { name: "Looka home page (footer: Looka Inc.)", url: "https://looka.com/", dateAccessed: "2026-12-24" },
     { name: "Looka: Press page (no company news since 2019)", url: "https://looka.com/press/", dateAccessed: "2026-12-07" },
     { name: "Looka official site", dateAccessed: "2026-03-27" },
     { name: "Trustpilot Reviews", dateAccessed: "2026-03-27" },

@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const antigravity: ToolReview = {
   slug: "antigravity",
   name: "Google Antigravity",
-  tagline: "Google's coding tool where AI agents do the work, in a desktop app, a command line and extensions for your editor. **Gemini Helium arrived on December 18 for every plan and is now the default model on the free plan. Paid AI Pro and Ultra plans add Gemini Neon, Gemini Carbon and Claude models.**",
+  tagline: "Google's coding tool where AI agents do the work, in a desktop app, a command line, extensions for your editor and now phone apps. **Antigravity came to Android and iOS on December 21, 2026, on every personal plan including Free, but not in the EEA, the UK or Switzerland.** Gemini Helium is the default model on the free plan. Paid AI Pro and Ultra plans add Gemini Neon, Gemini Carbon and Claude models.",
   category: "ai-code-assistants",
   url: "https://antigravity.google",
 
@@ -17,7 +17,7 @@ export const antigravity: ToolReview = {
 
   hasFreeTier: true,
   pricing: [
-    { plan: "Individual (Free)", price: "$0", features: ["Gemini Helium (the default) and Gemini Hydrogen", "A base quota that refreshes every week", "App, CLI, editor extensions and Python SDK", "Parallel background agents, browser use and scheduled tasks"] },
+    { plan: "Individual (Free)", price: "$0", features: ["Gemini Helium (the default) and Gemini Hydrogen", "A base quota that refreshes every week", "Desktop app, Android and iOS apps, CLI, editor extensions and Python SDK", "Remote Agents in the cloud on every personal plan (changelog, 2026-12-22)", "Parallel background agents, browser use and scheduled tasks"] },
     { plan: "Google AI Pro", price: "$19.99", period: "month", features: ["Gemini Neon, Carbon, Helium and Hydrogen, plus Orchestrator", "Claude Sonnet 5.5 and Claude Opus 5.5 (not on trials)", "Quota refreshes every 5 hours, up to a weekly limit", "Optional AI credits when you run out", "Free trials get fewer models and less quota"] },
     { plan: "Google AI Ultra", price: "From $99.99", period: "month ($99.99 for 5x Pro limits, $199.99 for 20x)", features: ["Same models as Pro", "Highest quota, refreshed every 5 hours", "Highest weekly limits", "Full access to partner models and AI credits"] },
     { plan: "Gemini Team (Google Workspace)", price: "From $20", period: "seat / month billed yearly ($25 monthly); Team Premium $100 ($125 monthly)", features: ["For Google Workspace accounts; an admin turns it on", "Team Premium has 5x the usage of Team Standard", "Partner models are off by default and billed pay as you go when an admin enables them", "Company data is not used for AI model training by default"] },
@@ -32,6 +32,7 @@ export const antigravity: ToolReview = {
     "Several models on paid plans: Gemini Neon, Carbon, Helium and Hydrogen, plus Claude Sonnet 5.5 and Opus 5.5",
     "MCP (Model Context Protocol) support connects agents to GitHub, databases, and external APIs",
     "Extensions for Visual Studio Code, Visual Studio, Zed, JetBrains and Xcode, so you can keep your editor",
+    "Native Android and iOS apps (from 2026-12-21) let you start, watch and approve agent work from a phone, on every personal plan",
   ],
   cons: [
     "The free plan only includes the two faster models, Gemini Helium and Hydrogen, and its quota refreshes once a week",
@@ -40,8 +41,19 @@ export const antigravity: ToolReview = {
     "Agent coordination adds complexity -- managing many parallel agents requires a mental model most developers aren't used to",
     "Google has changed plans and limits several times, so they may change again",
     "AI Pro trials get a lower quota and fewer models than paid AI Pro plans",
+    "The phone apps are not available in the EEA, the UK or Switzerland, and Gemini Enterprise accounts cannot use them",
   ],
   knownIssues: [
+    {
+      description: "App version 2.43.0 put Remote Agents on all personal plans (December 22, 2026). Google's changelog says the release adds 'Remote Agents access on all personal Google Account plans'. Google's docs already listed free access on December 21, and this is the first dated statement of it. The same release adds an enhanced file viewer, custom theme plugins with the /theme command, and plugin sync between the desktop app and Remote Agents. It also starts rolling out workspace trust and more languages, and adds new Marketplace plugins. Google says versions roll out gradually and may take a few days to reach everyone. Version 2.43.1 on December 24 fixed a missing Language setting. On December 24 the pricing page still listed Claude Sonnet 5.5 and Opus 5.5, not the 5.6 models.",
+      source: "Google Antigravity changelog (v2.43.0 'December 22, 2026', v2.43.1 'December 24, 2026') and pricing page (antigravity.google) -- read 2026-12-24",
+      date: "2026-12-22",
+    },
+    {
+      description: "Antigravity now has phone and tablet apps (December 21, 2026). Google released native apps for Android and for iPhone and iPad. You can start agents, watch them work, answer their questions and approve actions from your phone. Remote Agents run in Google's cloud, so no laptop is needed. Remote Control lets you steer the desktop app or the CLI on your own computer over an encrypted link. The apps work on all personal plans, including Free, and on eligible Gemini Team and Workspace pay-as-you-go accounts. Gemini Enterprise accounts are not supported on mobile. The apps are not offered in the EEA, the UK or Switzerland. They need Android 14 or iOS 26 or later. Publishing live web apps with Antigravity Apps needs a personal AI Pro or Ultra plan, and includes up to 10 no-cost apps.",
+      source: "Google Antigravity blog 'Introducing Google Antigravity on Android and iOS' (JSON-LD datePublished 2026-12-21); Antigravity Mobile overview and 'Deploy and host apps' docs pages (antigravity.google/docs) -- read 2026-12-24",
+      date: "2026-12-21",
+    },
     {
       description: "Gemini Helium came to Antigravity on December 18, 2026. It is rolling out to all users in the app, the command line and the editor extensions. It is now the default model for free, AI Plus and standard AI Pro trial accounts. Hydrogen is still available on every plan. Helium has four thinking levels here, from Low to Extra High. Google says it finishes coding turns up to 2x faster than Hydrogen at Extra High in its own tests. Orchestrator can now plan with Neon or Carbon and hand the steps to Helium, which should stretch your quota. On Gemini Enterprise, Orchestrator still uses Carbon with Hydrogen. Google announced no change to plan prices.",
       source: "Google Antigravity blog 'Gemini Helium in Google Antigravity' (JSON-LD datePublished 2026-12-18); changelog 'December 18, 2026'; models, plans and pricing pages (antigravity.google) -- read 2026-12-21",
@@ -122,8 +134,13 @@ export const antigravity: ToolReview = {
   notFor: "Heavy users on a budget (the free plan has only Helium, Hydrogen and a weekly quota), anyone who wants exact usage limits up front, or developers who prefer lightweight tools.",
   verdict: "Google Antigravity is one of the most ambitious AI coding tools on the market. It runs many agents in parallel, tests your app in a built-in browser, supports several models and connects to outside tools through MCP. When it works, it's like having a team of junior developers. At $19.99 a month, AI Pro is now a good deal because it includes Neon, Carbon, Helium and Claude models. The weak spot is quota. Google does not publish request counts, so it is hard to know how far a plan will go. Past cuts to the free plan also hurt trust.",
 
-  lastReviewedDate: "2026-12-21",
+  lastReviewedDate: "2026-12-24",
   dataSources: [
+    { name: "Google Antigravity blog: Introducing Google Antigravity on Android and iOS (2026-12-21)", url: "https://antigravity.google/blog/antigravity-mobile/", dateAccessed: "2026-12-24" },
+    { name: "Google Antigravity docs: Antigravity Mobile overview (read 2026-12-24; plans, devices and regions)", url: "https://antigravity.google/docs/mobile/overview/", dateAccessed: "2026-12-24" },
+    { name: "Google Antigravity docs: Deploy and host apps (read 2026-12-24; AI Pro or Ultra, up to 10 no-cost apps)", url: "https://antigravity.google/docs/apps/", dateAccessed: "2026-12-24" },
+    { name: "Google Antigravity changelog (read 2026-12-24; app v2.43.0 and v2.43.1, CLI v1.5.30)", url: "https://antigravity.google/docs/changelog", dateAccessed: "2026-12-24" },
+    { name: "Google Antigravity pricing (read 2026-12-24; Claude models listed are still Sonnet 5.5 and Opus 5.5)", url: "https://antigravity.google/pricing", dateAccessed: "2026-12-24" },
     { name: "Google Antigravity blog: Gemini Helium in Google Antigravity (2026-12-18)", url: "https://antigravity.google/blog/gemini-helium-in-google-antigravity/", dateAccessed: "2026-12-21" },
     { name: "Google Antigravity blog: Introducing Agent View in Antigravity CLI (2026-12-17)", url: "https://antigravity.google/blog/agent-view-in-antigravity-cli/", dateAccessed: "2026-12-21" },
     { name: "Google Antigravity changelog (read 2026-12-21; app v2.42.0, CLI v1.5.30)", url: "https://antigravity.google/docs/changelog", dateAccessed: "2026-12-21" },
@@ -165,6 +182,6 @@ export const antigravity: ToolReview = {
   affiliateUrl: "https://antigravity.google",
   status: "active",
   poweredBy: "Gemini Helium and Gemini Hydrogen on every plan. Gemini Neon, Gemini Carbon, Claude Sonnet 5.5 and Claude Opus 5.5 on paid AI Pro and Ultra. Gemini Argon and older Gemini models are for Enterprise only. Gemini 4 Live runs voice mode (from 2026-12-02).",
-  metaTitle: "Google Antigravity Review 2026: Helium on Every Plan",
-  metaDescription: "Google Antigravity review. Gemini Helium on every plan, including free. Neon, Carbon and Claude on AI Pro ($19.99) and Ultra (from $99.99), plus limits.",
+  metaTitle: "Google Antigravity Review 2026: Now on Android and iOS",
+  metaDescription: "Google Antigravity review. New Android and iOS apps on every personal plan. Helium on Free; Neon, Carbon and Claude on AI Pro ($19.99) and Ultra.",
 };

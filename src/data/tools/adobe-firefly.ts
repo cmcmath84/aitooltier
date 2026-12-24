@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const adobeFirefly: ToolReview = {
   slug: "adobe-firefly",
   name: "Adobe Firefly",
-  tagline: "**The cheaper first 6 months on Firefly Pro and Pro Plus ended Dec 6, so the plans now cost Standard $9.99, Pro $19.99, Pro Plus $49.99 and Premium $199.99 a month.** Firefly is Adobe's creative AI studio, with Adobe's commercially safe models plus partner models from Google, OpenAI, Kling, Luma and Runway. Firefly Design and Firefly Graph have been in beta since Adobe MAX on Nov 10.",
+  tagline: "**Since December 16, a new setting in Photoshop and Lightroom turns every generative AI feature off, and since December 10 Adobe tools also work inside Meta Muse.** Firefly is Adobe's creative AI studio, with Adobe's commercially safe models plus partner models from Google, OpenAI, Kling, Luma and Runway. Plans cost Standard $9.99, Pro $19.99, Pro Plus $49.99 and Premium $199.99 a month.",
   category: "ai-image-generators",
   url: "https://firefly.adobe.com",
 
@@ -83,6 +83,16 @@ export const adobeFirefly: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "You can now switch off generative AI in Photoshop and Lightroom (2026-12-16). A new setting called 'Enable generative AI features' sits in Preferences. Unchecking it turns off every feature that uses a generative AI model, such as Generative Fill and Generative Expand in Photoshop and Generative Remove in Lightroom. You need Photoshop 28.1, Lightroom Classic 16.1 or Lightroom 10.1. The features stay on by default. In Photoshop they remain visible but grayed out. The setting does not remove AI metadata already in a file, and it does not cover third-party plugins. Adobe says Illustrator and InDesign get the setting in January, and Premiere and After Effects in the spring. Firefly and Creative Cloud plan prices were checked again on December 24, 2026 and have not changed.",
+      source: "Adobe blog (blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud, publication date 12-16-2026); Adobe Firefly plans page and Creative Cloud plans page via Firecrawl -- fetched 2026-12-24",
+      date: "2026-12-16",
+    },
+    {
+      description: "Adobe tools reached more AI assistants (2026-12-10). Adobe for Muse launched in the US. It lets a Meta Muse agent use an initial set of tools from Express, Photoshop, Lightroom and Acrobat. The Adobe connector for Claude gained an interactive image editor on web and desktop. Adobe also described its recently launched connector for Microsoft Copilot. That one works in Copilot Cowork for enterprise customers, and a Microsoft administrator must turn it on. One day earlier, on December 9, Adobe and OpenAI expanded their partnership. Adobe CX Enterprise Coworker became a plugin in ChatGPT, and the two companies are working on ChatGPT support for the local Creative Cloud MCP integrations. Adobe still dates those integrations to early 2027.",
+      source: "Adobe blog (blog.adobe.com/en/publish/2026/12/10/adobe-expands-ai-assistant-connectors, publication date 12-10-2026; blog.adobe.com/en/publish/2026/12/09/adobe-openai-advance-creativity-productivity-customer-experience-agentic-ai, publication date 12-09-2026) -- fetched 2026-12-24",
+      date: "2026-12-10",
+    },
+    {
       description: "The Firefly intro prices ended (2026-12-06). Until Dec 6, Firefly Pro cost $9.99 a month and Pro Plus $19.99 a month for the first 6 months. On Dec 7, Adobe's plans pages show only the regular prices: Pro at US$19.99 and Pro Plus at US$49.99 a month. Both plans still include unlimited image generations for the first year. On Pro this covers select models, and on Pro Plus it covers all image models at 1K and 2K plus select video models. After that year, every generation uses credits again. The Creative Cloud Pro offer is separate and still listed: US$34.99 a month for the first 3 months, for new subscribers only.",
       source: "Adobe Firefly plans page (adobe.com/products/firefly/plans.html) and Creative Cloud plans page (adobe.com/creativecloud/plans.html), both via Firecrawl; helpx.adobe.com Firefly unlimited generations special offer (last updated Nov 30, 2026) -- fetched 2026-12-07",
       date: "2026-12-06",
@@ -142,8 +152,14 @@ export const adobeFirefly: ToolReview = {
   notFor: "Anyone looking for the best standalone AI image generator. The quality doesn't justify the price on its own -- the value is in the Adobe integration.",
   verdict: "Firefly's real strength isn't as a standalone generator -- it's as a feature inside Photoshop. Generative Fill is a game-changer for photo editing. But if you're comparing it to Midjourney or DALL-E purely on image generation quality, it falls short. Worth it if you already pay for Creative Cloud. Hard to justify otherwise.",
 
-  lastReviewedDate: "2026-12-07",
+  lastReviewedDate: "2026-12-24",
   dataSources: [
+    { name: "Adobe blog: Expanding choice, control and transparency over generative AI across Creative Cloud (2026-12-16)", url: "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud", dateAccessed: "2026-12-24" },
+    { name: "Adobe blog: Adobe for Muse, Microsoft Copilot connector and image editing in Claude (2026-12-10)", url: "https://blog.adobe.com/en/publish/2026/12/10/adobe-expands-ai-assistant-connectors", dateAccessed: "2026-12-24" },
+    { name: "Adobe blog: Adobe and OpenAI expand their partnership (2026-12-09)", url: "https://blog.adobe.com/en/publish/2026/12/09/adobe-openai-advance-creativity-productivity-customer-experience-agentic-ai", dateAccessed: "2026-12-24" },
+    { name: "Adobe Firefly plans page -- Standard US$9.99, Pro US$19.99, Pro Plus US$49.99; unchanged (Firecrawl)", url: "https://www.adobe.com/products/firefly/plans.html", dateAccessed: "2026-12-24" },
+    { name: "Adobe Creative Cloud plans -- CC Pro US$69.99 (US$34.99 for 3 months, new subscribers), CC Standard US$54.99, Photography US$19.99, Firefly Premium US$199.99; unchanged (Firecrawl, US)", url: "https://www.adobe.com/creativecloud/plans.html", dateAccessed: "2026-12-24" },
+    { name: "Adobe Firefly web app (title: Adobe Firefly: Your all-in-one AI creative studio)", url: "https://firefly.adobe.com", dateAccessed: "2026-12-24" },
     { name: "Adobe Firefly plans page -- Standard US$9.99, Pro US$19.99, Pro Plus US$49.99, Premium US$199.99; no intro prices shown (Firecrawl)", url: "https://www.adobe.com/products/firefly/plans.html", dateAccessed: "2026-12-07" },
     { name: "Adobe Creative Cloud plans -- CC Pro US$69.99 (US$34.99 for 3 months, new subscribers), CC Standard US$54.99, Photography US$19.99 (Firecrawl)", url: "https://www.adobe.com/creativecloud/plans.html", dateAccessed: "2026-12-07" },
     { name: "Adobe Help: Firefly unlimited generations special offer (last updated 2026-11-30)", url: "https://helpx.adobe.com/firefly/web/get-started/learn-the-basics/current-firefly-promotions.html", dateAccessed: "2026-12-07" },
@@ -165,5 +181,5 @@ export const adobeFirefly: ToolReview = {
   affiliateUrl: "https://firefly.adobe.com",
   status: "active",
   metaTitle: "Adobe Firefly Review 2026: MAX Updates, Plans From $9.99",
-  metaDescription: "Adobe Firefly review. Intro prices ended Dec 6. Standard $9.99, Pro $19.99, Pro Plus $49.99/mo. Firefly Design and Graph betas from Adobe MAX 2026.",
+  metaDescription: "Adobe Firefly review. Standard $9.99, Pro $19.99, Pro Plus $49.99/mo. New in Dec 2026: a switch that turns generative AI off in Photoshop and Lightroom.",
 };

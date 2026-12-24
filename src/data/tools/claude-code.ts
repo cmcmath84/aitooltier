@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const claudeCode: ToolReview = {
   slug: "claude-code",
   name: "Claude Code",
-  tagline: "Claude Code is Anthropic's coding agent: it reads your whole project, edits files and runs tests. **If you use auto mode, update to version 2.1.345 or later before February 16, 2027, or it may stop working. You can also talk to Claude Code out loud, in beta on the web and desktop for Pro, Max, Ultra and Team plans.** The default models are Claude Opus 5.5 ($4 / $20 per 1M tokens) for Opus and Claude Fable 5.2 ($8 / $40) for Fable.",
+  tagline: "Claude Code is Anthropic's coding agent: it reads your whole project, edits files and runs tests. **Version 2.1.354 (December 21, 2026) made Claude Opus 5.6 ($4 / $20 per 1M tokens) and Claude Sonnet 5.6 ($2 / $10) the default models on most plans, with Claude Fable 5.2 ($8 / $40) still the top model. If you use auto mode, update to version 2.1.345 or later before February 16, 2027, or it may stop working.**",
   category: "ai-code-assistants",
   url: "https://docs.anthropic.com/en/docs/claude-code",
 
@@ -21,24 +21,24 @@ export const claudeCode: ToolReview = {
       plan: "Claude Pro",
       price: "$20",
       period: "month",
-      features: ["Included Claude Code access", "Usage limits apply", "Claude Sonnet 5.5 (default Sonnet since 2.1.284, 2026-09-28; Medium effort by default in Claude Code)", "Fable models run on usage credits (the Fable 5.2 launch-week allowance ended 2026-11-16)"],
+      features: ["Included Claude Code access", "Usage limits apply", "Claude Sonnet 5.6 (default Sonnet since 2.1.354, 2026-12-21; effort starts at medium)", "Fable models run on usage credits (the Fable 5.2 launch-week allowance ended 2026-11-16)"],
     },
     {
       plan: "Claude Max",
       price: "$100",
       period: "month",
-      features: ["5x Pro usage every 5 hours and every week", "Opus 5.5 access (default Opus since 2.1.280, 2026-09-22)", "Fable included up to half the weekly limit (Fable 5.2 is the default Fable since 2.1.321, 2026-11-09), plus $100 a month in API credits (late October 2026)"],
+      features: ["5x Pro usage every 5 hours and every week", "Opus 5.6 access (default Opus since 2.1.354, 2026-12-21)", "Fable included up to half the weekly limit (Fable 5.2 is the default Fable since 2.1.321, 2026-11-09), plus $100 a month in API credits (late October 2026)"],
     },
     {
       plan: "Claude Ultra (formerly Max 20x)",
       price: "$200",
       period: "month",
-      features: ["10x Pro usage every week, no 5-hour limit for verified accounts", "Opus 5.5 access (default Opus since 2.1.280, 2026-09-22)", "$200 a month in API credits; Max 20x subscribers moved over at the same price (about 2026-10-30)"],
+      features: ["10x Pro usage every week, no 5-hour limit for verified accounts", "Opus 5.6 access (default Opus since 2.1.354, 2026-12-21)", "$200 a month in API credits; Max 20x subscribers moved over at the same price (about 2026-10-30)"],
     },
     {
       plan: "API Direct",
       price: "Usage-based",
-      features: ["Pay per token: Opus 5.5 $4/$20 (cache reads $0.20; fast mode $8/$40 up to 2.5x), Sonnet 5.5 $2/$10, Fable 5.2 $8/$40 (cache reads $0.20; fast mode $16/$80; Fable 5.1 remains at $10/$50)","Full model selection", "No monthly commitment"],
+      features: ["Pay per token: Opus 5.6 $4/$20 (cache reads $0.20; fast mode $8/$40 on Google Cloud only for now), Sonnet 5.6 $2/$10 (Opus 5.5 and Sonnet 5.5 keep the same prices), Fable 5.2 $8/$40 (cache reads $0.20; fast mode $16/$80; Fable 5.1 remains at $10/$50)","Full model selection", "No monthly commitment"],
     },
   ],
 
@@ -55,6 +55,21 @@ export const claudeCode: ToolReview = {
     "Learning curve is real -- you need to understand how to write good prompts and set appropriate boundaries",
   ],
   knownIssues: [
+    {
+      description: "Claude Opus 5.6 and Claude Sonnet 5.6 are the default models in Claude Code since version 2.1.354 (December 21, 2026). Prices match the 5.5 models: $4 / $20 per 1M tokens for Opus 5.6 and $2 / $10 for Sonnet 5.6. Saved Opus 5.5 and Sonnet 5.5 picks move to 5.6, and effort starts again at medium. To go back, type `/model claude-opus-5-5`. On Enterprise plans the new models are off until an admin turns them on. They are not on Amazon Bedrock's Mantle endpoint yet. Fast mode for Opus 5.6 works only on Google Cloud for now, so new sessions with fast mode on stay on Opus 5.5 elsewhere. Anthropic says Sonnet 5.6 costs around 10% more than Sonnet 5.5 at default settings in Claude Code. Eligible paid plans get up to twice the usage until January 3, 2027 at 4 p.m. PT.",
+      source: "Claude Code changelog (section 2.1.354, raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md; npm publish time 2026-12-21T18:16Z); Anthropic: 'Introducing Claude Opus 5.6 and Claude Sonnet 5.6' (anthropic.com/claude-opus-5-6-and-sonnet-5-6, Dec 21, 2026); Claude changelog: 'Claude Opus 5.6 and Claude Sonnet 5.6' (Dec 21, 2026) -- fetched 2026-12-24",
+      date: "2026-12-21",
+    },
+    {
+      description: "What else changed in Claude Code 2.1.354 to 2.1.358 (December 21 to 24, 2026, UTC). **New in 2.1.354:** Claude Code can send local files to connectors that support it and save files they offer. Press Shift+Up or Shift+Down to change the effort level. A new `sandbox.filesystem.ask` setting lists paths that sandboxed commands cannot open until you allow them. `/goal` now takes up to 8,000 characters, up from 4,000. **Fixes:** `/usage` Stats showed token totals two to three times too high. Deleting a background session could remove another stopped session's worktree and its unsaved changes. **Breaking:** Sonnet 5.6 returns an error if your settings turn thinking off. Versions 2.1.355 to 2.1.357 list only bug fixes. Version 2.1.358 improves how auto mode checks `rm` commands in Git Bash on Windows.",
+      source: "Claude Code changelog (sections 2.1.354 to 2.1.358, raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md); npm publish times (2.1.354 2026-12-21T18:16Z, 2.1.355 2026-12-22T05:44Z, 2.1.356 2026-12-22T18:39Z, 2.1.357 2026-12-23T02:55Z, 2.1.358 2026-12-24T03:45Z) -- fetched 2026-12-24",
+      date: "2026-12-24",
+    },
+    {
+      description: "The experimental advisor turns off on January 5, 2027 (announced December 21, 2026). The advisor lets a second, stronger model give Claude Code advice during a task. From January 5 it is off in the Claude Code CLI, Claude Desktop and VS Code when you use Claude Code through Anthropic's own API and apps. Claude Enterprise bought in AWS Marketplace is the exception. Anthropic says models are now capable enough that most tasks do not need a second model. For now you can turn the advisor back on with an environment variable. Its calls then count toward your plan's limits or are billed. You can also ask Claude to use a subagent with a stronger model.",
+      source: "Claude changelog: 'The experimental advisor in Claude Code turns off in January' (claude.com/changelog/claude-code-advisor-turns-off-by-default, page date Dec 21, 2026) -- fetched 2026-12-24",
+      date: "2026-12-21",
+    },
     {
       description: "Auto mode needs an update before February 16, 2027 (announced December 18, 2026). Auto mode lets Claude act without asking you each time, with a safety check on its actions. From that date the check must run on the server, and the older check on your own computer stops working. Update to Claude Code 2.1.345 or later and Claude Desktop 19.9903.1 or later. Update every machine that runs `claude -p`, and check your Agent SDK and GitHub Actions versions too. If your company sends Claude traffic through a gateway, it must pass requests through unchanged. Anthropic warns that you may otherwise lose auto mode, and that some scripts could fail without a clear error.",
       source: "Claude changelog: 'Auto mode changes on February 16, 2027' (claude.com/changelog/auto-mode-changes-february-16, Dec 18, 2026) -- fetched 2026-12-21",
@@ -96,7 +111,7 @@ export const claudeCode: ToolReview = {
       date: "2026-12-09",
     },
     {
-      description: "What changed in Claude Code 2.1.339 and 2.1.340 (December 7 and 8, 2026). **Admins:** a new `lockedEffortLevel` managed setting locks the effort level for the whole organization (2.1.340). Organizations on Vertex AI that are managed in the Enterprise Admin Console can now sign in with Google in `/login`. The gateway can refuse requests from people whose Claude Code has not loaded the company settings. It also warns about four settings that Claude Desktop stops accepting on December 17, 2026. That cut-off was due on December 17 and is not confirmed on the vendor pages we checked as of December 21. **Models:** Haiku 5.5 is now in `/model` on Bedrock, Vertex and Foundry (2.1.339). **Auto mode:** Claude Code now warns that auto mode's built-in safety check is ending, for sessions that do not get the server-side check that replaces it (2.1.339). **Code Mode:** Remote Control, `/background` and `/fork` now work there (2.1.339). Both releases also fixed many bugs, including messages sometimes being sent and billed twice after a pause.",
+      description: "What changed in Claude Code 2.1.339 and 2.1.340 (December 7 and 8, 2026). **Admins:** a new `lockedEffortLevel` managed setting locks the effort level for the whole organization (2.1.340). Organizations on Vertex AI that are managed in the Enterprise Admin Console can now sign in with Google in `/login`. The gateway can refuse requests from people whose Claude Code has not loaded the company settings. It also warns about four settings that Claude Desktop stops accepting on December 17, 2026. That cut-off was due on December 17 and is not confirmed on the vendor pages we checked as of December 24. **Models:** Haiku 5.5 is now in `/model` on Bedrock, Vertex and Foundry (2.1.339). **Auto mode:** Claude Code now warns that auto mode's built-in safety check is ending, for sessions that do not get the server-side check that replaces it (2.1.339). **Code Mode:** Remote Control, `/background` and `/fork` now work there (2.1.339). Both releases also fixed many bugs, including messages sometimes being sent and billed twice after a pause.",
       source: "Claude Code CHANGELOG.md (sections 2.1.339 and 2.1.340, raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md); npm publish times (2.1.339 2026-12-07T19:41Z, 2.1.340 2026-12-08T20:08Z) -- fetched 2026-12-09",
       date: "2026-12-08",
     },
@@ -260,8 +275,12 @@ export const claudeCode: ToolReview = {
   notFor: "Beginners who want a visual coding assistant, or anyone who needs predictable monthly costs. If you're looking for autocomplete-style help, Copilot or Cursor are better fits.",
   verdict: "Claude Code is the most capable agentic coding tool available right now. The ability to read entire codebases, execute code, run tests, and iterate on results puts it in a different category than autocomplete-style assistants. The output quality on complex tasks is outstanding. But it's firmly a power-user tool -- the terminal-first design, unpredictable costs, and learning curve mean it's not for everyone. If you're a developer who thinks in terms of terminal workflows and you're working on non-trivial projects, Claude Code is worth every penny. Just keep an eye on your API bill.",
 
-  lastReviewedDate: "2026-12-21",
+  lastReviewedDate: "2026-12-24",
   dataSources: [
+    { name: "Claude Code CHANGELOG.md (sections 2.1.354 to 2.1.358)", url: "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md", dateAccessed: "2026-12-24" },
+    { name: "Anthropic: Introducing Claude Opus 5.6 and Claude Sonnet 5.6 (2026-12-21)", url: "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6", dateAccessed: "2026-12-24" },
+    { name: "Claude changelog: Claude Opus 5.6 and Claude Sonnet 5.6 (2026-12-21)", url: "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6", dateAccessed: "2026-12-24" },
+    { name: "Claude changelog: The experimental advisor in Claude Code turns off in January (2026-12-21)", url: "https://claude.com/changelog/claude-code-advisor-turns-off-by-default", dateAccessed: "2026-12-24" },
     { name: "Claude changelog: Auto mode changes on February 16, 2027 (2026-12-18)", url: "https://claude.com/changelog/auto-mode-changes-february-16", dateAccessed: "2026-12-21" },
     { name: "Claude Code CHANGELOG.md (sections 2.1.352 and 2.1.353)", url: "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md", dateAccessed: "2026-12-21" },
     { name: "Claude changelog: The self-hosted Agent Proxy for Claude Code is now available in beta (2026-12-18)", url: "https://claude.com/changelog/proxy-for-self-hosted-claude-code", dateAccessed: "2026-12-21" },
@@ -332,7 +351,7 @@ export const claudeCode: ToolReview = {
   ],
   affiliateUrl: "https://docs.anthropic.com/en/docs/claude-code",
   status: "active",
-  poweredBy: "Claude Sonnet 5.5 (default Sonnet since 2.1.284, 2026-09-28) / Claude Opus 5.5 (default Opus since 2.1.280, 2026-09-22; fast mode up to 2.5x) / Claude Fable 5.2 (top model and default Fable since 2.1.321, 2026-11-09; Medium effort by default, fast mode up to 2.5x; Fable 5.1 still selectable)",
-  metaTitle: "Claude Code Review 2026: Voice, Opus 5.5 and Fable 5.2",
-  metaDescription: "Claude Code review. Anthropic's coding agent adds voice conversations in beta. Plans from $20 a month. Opus 5.5 $4/$20, Sonnet 5.5 $2/$10, Fable 5.2 $8/$40.",
+  poweredBy: "Claude Sonnet 5.6 (default Sonnet since 2.1.354, 2026-12-21) / Claude Opus 5.6 (default Opus since 2.1.354, 2026-12-21; on Enterprise only after an admin turns it on) / Claude Fable 5.2 (top model and default Fable since 2.1.321, 2026-11-09; Medium effort by default, fast mode up to 2.5x; Fable 5.1 still selectable)",
+  metaTitle: "Claude Code Review 2026: Opus 5.6, Sonnet 5.6, Fable 5.2",
+  metaDescription: "Claude Code review. Anthropic's coding agent now defaults to Opus 5.6 ($4/$20) and Sonnet 5.6 ($2/$10). Plans from $20 a month. Fable 5.2 is $8/$40.",
 };

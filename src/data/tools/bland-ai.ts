@@ -99,8 +99,13 @@ export const blandAi: ToolReview = {
   verdict:
     "Bland AI works if you have developers who can wire up the integrations and tolerate the latency. The call quality is decent but not indistinguishable from a human. The bigger concern is support -- when things break (and they will), you're mostly on your own in Discord. At $0.14/min on the free tier, test carefully before committing volume. If you only want your own AI assistant to make calls, the $19.99 a month Agent Phone Plan is a much simpler starting point.",
 
-  lastReviewedDate: "2026-12-07",
+  lastReviewedDate: "2026-12-24",
   dataSources: [
+    { name: "Bland AI pricing -- Start $0 + $0.14/min, Build $299/mo + $0.12/min, Enterprise custom (confirmed unchanged 2026-12-24)", url: "https://www.bland.ai/pricing", dateAccessed: "2026-12-24" },
+    { name: "Bland AI phone number -- Agent Phone Plan $9.99 first month, then $19.99/month (confirmed unchanged 2026-12-24)", url: "https://www.bland.ai/ai-phone-number", dateAccessed: "2026-12-24" },
+    { name: "Bland AI official site (title: Bland | Enterprise Voice AI Platform for Phone Agents)", url: "https://www.bland.ai/", dateAccessed: "2026-12-24" },
+    { name: "Bland changelog (latest entry still 2026-08-03)", url: "https://www.bland.ai/changelog", dateAccessed: "2026-12-24" },
+    { name: "Bland blog index (newest dated post still 2026-11-17)", url: "https://www.bland.ai/blog", dateAccessed: "2026-12-24" },
     { name: "Bland AI phone number -- Agent Phone Plan $9.99 first month, then $19.99/month", url: "https://www.bland.ai/ai-phone-number", dateAccessed: "2026-12-07" },
     { name: "Bland blog: Can Codex make phone calls? (2026-11-03)", url: "https://www.bland.ai/blog/can-codex-make-phone-calls", dateAccessed: "2026-12-07" },
     { name: "Bland blog: Which agent phone plans can answer incoming calls? (2026-11-04)", url: "https://www.bland.ai/blog/agent-phone-plans-that-answer-incoming-calls", dateAccessed: "2026-12-07" },

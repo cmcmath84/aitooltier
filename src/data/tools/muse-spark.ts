@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const museSpark: ToolReview = {
   slug: "muse-spark",
   name: "Muse Spark + Muse Wonder (Meta)",
-  tagline: "**Meta released Muse Glimmer 1.5 on December 18, 2026, a free open model that runs on a Mac or a PC with one consumer graphics card. The day before, it opened its Muse Realtime Voice model to developers at $0.02 per minute.** Text models on the API cost from $0.07 / $0.35 per 1M tokens for Muse Ember 1.1 up to $4 / $20 for Muse Wonder, and the Muse agent app is free with limits, or $20 or $100 a month.",
+  tagline: "**Meta launched Muse Network on December 21, 2026, so your Muse agent can coordinate plans with the Muse agents of people you trust.** Muse Glimmer 1.5, a free open model for a Mac or PC, arrived on December 18. Text models on the API cost from $0.07 / $0.35 per 1M tokens for Muse Ember 1.1 up to $4 / $20 for Muse Wonder, and the Muse agent app is free with limits, or $20 or $100 a month.",
   category: "ai-llms",
   url: "https://dev.meta.ai",
 
@@ -54,6 +54,16 @@ export const museSpark: ToolReview = {
     "The Muse app is still limited to a few places: the US, Canada, the UK, the EU, Australia, Singapore and India. Privacy is also a fair concern given Meta's data practices",
   ],
   knownIssues: [
+    {
+      description: "Meta launched Muse Network on December 21, 2026. It lets your Muse agent work with the Muse agents of people you trust, such as a partner, family, friends or colleagues. The agents can compare calendars, pass on information and handle follow-ups. You choose who to connect with and what your Muse may share. Meta says the agents talk over an encrypted channel, and you can read their whole conversation as it happens. By default your Muse checks with you before it shares more than you allowed. You start from the Network tab in the Muse app, and Meta says it will also come to WhatsApp. Spaces can now be shared and edited with other people. Meta says both features will be available everywhere Muse is. The post names no price, country list or age limit.",
+      source: "Meta Newsroom 'Muse Network: Connect Your Muses and Get More Done Together' (about.fb.com, dated December 21, 2026) -- read 2026-12-24",
+      date: "2026-12-21",
+    },
+    {
+      description: "Muse Code can run on Muse models from Google Cloud or Microsoft Azure, according to two Meta docs pages we first saw on December 24, 2026. The pages have no date. On Google Cloud the models come through Agent Platform, formerly Vertex AI. You need Muse Code 1.4.28 or later and a project with billing. The docs list Muse Spark 1.3 as a Preview partner model there, plus Muse Wonder, Muse Ember and Muse Ember 1.1. On Azure the models come through Microsoft Foundry. You need Muse Code 1.5.1 or later, and the docs list Muse Spark 1.3, Muse Wonder and Muse Ember 1.1. Your cloud account is billed at the cloud's own rates, and Muse Code subscriptions do not apply. Muse Code's default model, Muse Spark 1.2, is not served on Google Cloud.",
+      source: "Meta Model API docs 'Use Muse models from Google Cloud' and 'Use Muse models from Microsoft Azure' (dev.meta.ai/docs/muse-code/cloud-providers/, undated) -- read 2026-12-24",
+      date: "2026-12-24",
+    },
     {
       description: "Muse Glimmer 1.5 is Meta's new open model for running agents on your own computer (2026-12-18). It has about 30 billion parameters, takes text, images and video, and is free under the Apache 2.0 license. Meta's model card shows a big jump over version 1.0. It scores 34 on the Artificial Analysis Intelligence Index, up from 6, and 74.1 on DeepSWE v1.1, up from 4.4. Meta says 32 GB of RAM is enough for a million tokens of context with its 4-bit settings, and a 24 GB graphics card fits 512K. A new free tool, muse-inference, downloads the model and runs it on Apple Silicon, NVIDIA or AMD hardware, even offline.",
       source: "Meta AI Research 'Muse Glimmer 1.5: Pushing the Frontier of Local Agentic Models' (research.meta.ai/blog/muse-glimmer-1-5, JSON-LD 2026-12-18); Hugging Face model card meta-models/Muse-Glimmer-1.5-30B (Apache 2.0, benchmark table); dev.meta.ai/docs/muse-glimmer/muse-inference -- fetched 2026-12-21",
@@ -174,8 +184,12 @@ export const museSpark: ToolReview = {
   notFor: "Anyone who needs Meta's very best model over an API (Wonder Full is subscription-only in Muse Code), anyone unwilling to opt out of Contributor mode training, and people outside the US, UK, EU, Canada, Australia, Singapore and India who want the Muse app today.",
   verdict: "Six months ago Muse Spark was a free chatbot with no API. It is now a full Meta stack: a frontier model (Muse Wonder), a cheap agentic workhorse (Spark 1.3), a small model for sub-agents (Muse Ember, 2026-11-09, now 1.1 at $0.07 / $0.35), the strongest US open-weight model at launch (Spark Open), an Apache-licensed local model (Glimmer, now 1.5), a voice model for developers (Muse Realtime Voice at $0.02 per minute), a terminal coding agent (Muse Code) and a consumer agent app (Muse). The pricing is aggressive and the open-weight releases are serious. The catches are that Meta's best model stays behind a Muse Code subscription, and that Muse Code subscriptions let Meta train on your content unless you turn that off. The same trade for a cheaper API price ended on December 16, 2026, when Meta removed the Contributor model IDs from its API.",
 
-  lastReviewedDate: "2026-12-21",
+  lastReviewedDate: "2026-12-24",
   dataSources: [
+    { name: "Meta Newsroom: Muse Network: Connect Your Muses and Get More Done Together (2026-12-21)", url: "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/", dateAccessed: "2026-12-24" },
+    { name: "Meta Model API docs: Use Muse models from Google Cloud (undated; read 2026-12-24)", url: "https://dev.meta.ai/docs/muse-code/cloud-providers/gcp", dateAccessed: "2026-12-24" },
+    { name: "Meta Model API docs: Use Muse models from Microsoft Azure (undated; read 2026-12-24)", url: "https://dev.meta.ai/docs/muse-code/cloud-providers/azure", dateAccessed: "2026-12-24" },
+    { name: "Meta AI Developer blog index (Firecrawl, read 2026-12-24; newest post is still Muse Realtime Voice)", url: "https://dev.meta.ai/resources/blog", dateAccessed: "2026-12-24" },
     { name: "Meta AI Research: Muse Glimmer 1.5 (2026-12-18)", url: "https://research.meta.ai/blog/muse-glimmer-1-5", dateAccessed: "2026-12-21" },
     { name: "Hugging Face: Muse Glimmer 1.5 30B model card (Apache 2.0)", url: "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/raw/main/README.md", dateAccessed: "2026-12-21" },
     { name: "Meta AI Research: Introducing Muse Realtime Voice (2026-12-17)", url: "https://research.meta.ai/blog/muse-realtime-voice", dateAccessed: "2026-12-21" },
@@ -250,6 +264,6 @@ export const museSpark: ToolReview = {
     { variant: "Muse Glimmer 1.5 30B (4-bit)", min: "24GB VRAM (up to 512K context, or 1M with the vision encoder moved to the CPU)", max: "32GB RAM for 1M context with a 4-bit KV cache", notes: "Apache 2.0; INT4 build for Apple Silicon, AMD, Intel and older NVIDIA cards, NVFP4 build for NVIDIA Blackwell cards such as the RTX 50 series; figures per Meta" },
     { variant: "Muse Glimmer 1.0 30B", min: "24GB VRAM (K-Quant-17GB, about 1.0% degradation)", max: "64GB VRAM at full precision", notes: "Apache 2.0; 32GB tier (K-Quant-Dynamic) shows 0.2% degradation per Meta" },
   ],
-  metaTitle: "Muse Review 2026: Glimmer 1.5, Realtime Voice, API Prices",
+  metaTitle: "Muse Review 2026: Muse Network, Glimmer 1.5, API Prices",
   metaDescription: "Meta Muse review: Glimmer 1.5 (free, open) and Muse Realtime Voice ($0.02/min). API: Ember 1.1 $0.07/$0.35, Spark 1.3 $1.25/$4.25, Wonder $4/$20.",
 };

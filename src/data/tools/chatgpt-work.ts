@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const chatgptWork: ToolReview = {
   slug: "chatgpt-work",
   name: "ChatGPT Work",
-  tagline: "OpenAI's long-running work agent. It gathers information from your connected apps, works for hours, and returns finished documents, sheets, slides and web apps. **Since December 18, 2026 you can also show it live video or your phone screen while you talk through a task.** Work is now part of the main ChatGPT conversation on Plus, Pro and Business, so you reach its tools by choosing medium reasoning or higher.",
+  tagline: "OpenAI's long-running work agent. It gathers information from your connected apps, works for hours, and returns finished documents, sheets, slides and web apps. **Since December 23, 2026 Work can add sound effects, instrumental music and speech to a project on paid plans, and since December 22 a dot can take meeting notes for Business and Enterprise users on Mac.** Work is part of the main ChatGPT conversation on Plus, Pro and Business, so you reach its tools by choosing medium reasoning or higher.",
   category: "ai-personal-agents",
   url: "https://openai.com/index/chatgpt-for-your-most-ambitious-work/",
 
@@ -35,6 +35,8 @@ export const chatgptWork: ToolReview = {
         "GPT-6.1 Terra in Work from 2026-10-26 on Plus, Pro, Business, Enterprise and Edu (plan usage limits unchanged; not available with UAE inference residency)",
         "Free and Go get GPT-6 Luna in the desktop app (from 2026-09-22)",
         "Live video and phone screen sharing in Work from 2026-12-18 on Plus, Pro and Business, in the iOS and Android apps",
+        "Sound generation from 2026-12-23 on all paid plans, on web and desktop, with higher reasoning: sound effects, ambience, instrumental music and speech",
+        "Dots can take meeting notes from 2026-12-22 for eligible Business and Enterprise users in the macOS app; Enterprise admins must enable it",
         "Voice inside Work on web and mobile from 2026-09-23 -- speak to create docs, decks and sheets or use connected apps; unfinished tasks continue in text after the call",
         "Enterprise/Edu admins get spend controls, group limits, and per-user overrides in the Admin Console",
       ],
@@ -58,6 +60,31 @@ export const chatgptWork: ToolReview = {
     "Enterprise admins have a lot to watch: access to new models depends on workspace settings, dots are on by default, and dots billing starts on January 14, 2027",
   ],
   knownIssues: [
+    {
+      description: "Work can generate sound since December 23, 2026. Describe the sound and when it should play, and Work adds sound effects, ambience, instrumental music or speech to a video, an animation or a game. You can then ask for changes, such as quieter rain or a later thunderclap. It is rolling out to all paid plans on web and desktop, and it needs higher reasoning. It does not make standalone songs or singing, clone voices, or accept audio files as input. Usage limits apply, and the feature is not in the API.",
+      source: "ChatGPT release notes 'December 23, 2026' (help.openai.com/en/articles/6825453-chatgpt-release-notes); OpenAI Help Center: Generating sound in ChatGPT and Codex (help.openai.com/en/articles/20001764); the OpenAI Deployment Safety Hub lists a Sound System Card dated 2026-12-23 -- fetched 2026-12-24",
+      date: "2026-12-23",
+    },
+    {
+      description: "A dot can take meeting notes since December 22, 2026. With everyone's permission it transcribes the meeting through your Mac's audio, so it does not join the call as a participant. You can ask it private questions while you talk, and it can start on action items without being asked. Notes and action items are saved in ChatGPT Space when you stop recording. The feature is rolling out to eligible Business and Enterprise users in the macOS desktop app, at no extra charge. Enterprise admins must enable it first. Leaving the call may not stop the recording, so press Stop yourself.",
+      source: "ChatGPT release notes 'December 22, 2026' (help.openai.com/en/articles/6825453-chatgpt-release-notes); OpenAI docs: Take meeting notes with your dot (learn.chatgpt.com/docs/dots/meetings.md) -- fetched 2026-12-24",
+      date: "2026-12-22",
+    },
+    {
+      description: "OpenAI updated ChatGPT for Financial Services on December 22, 2026. The update builds on GPT-6.3 Astra and adds a new search index for filings and earnings calls. A new tool, Company Screeners, builds a shortlist of companies that match your investment criteria. Two datasets were added: consensus estimates from LSEG I/B/E/S and private company data from Grata Intelligence. OpenAI says GPT-6.3 Astra scored 50.9% on 56 internal investment banking tasks, against 46.8% for Claude Fable 5.2, at about 70% lower cost per task. That is OpenAI's own test. Access is for financial institutions only. Enterprise customers ask their account team, and new customers contact sales. The post gives no price.",
+      source: "OpenAI: The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra (openai.com/index/chatgpt-financial-services-updates/, December 22, 2026) -- fetched 2026-12-24",
+      date: "2026-12-22",
+    },
+    {
+      description: "GPT-5.6 Sol and GPT-5.6 Terra have retired from Work in affected Business workspaces. This comes from OpenAI's Business models article, which changed between December 21 and December 24, 2026. GPT-5.6 Luna stays available in Work and Codex. Daybreak Blue users keep both older models. Workspaces with UAE inference residency keep GPT-5.6 Terra in Work and Codex for now.",
+      source: "OpenAI Help Center: ChatGPT Business models and limits (help.openai.com/en/articles/12003714), compared with our copy from 2026-12-21; OpenAI Codex changelog entry 2026-12-02 (learn.chatgpt.com/docs/changelog) -- fetched 2026-12-24",
+      date: "2026-12-23",
+    },
+    {
+      description: "OpenAI's API price list now shows a GPT-6.3 Astra version of Astra for Law. It costs $8 input and $40 output per 1M tokens, the same as the GPT-6.2 version. OpenAI says this promotional price runs through March 31, 2027. We first saw the row on December 24, 2026. It was not on the list on December 21, and the API changelog has no entry for it. The GPT-6 and GPT-6.2 versions keep their promotional prices at least through December 31, 2026.",
+      source: "OpenAI API pricing (developers.openai.com/api/docs/pricing.md, rows gpt-6.3-astra-law), compared with our copy from 2026-12-21 -- fetched 2026-12-24",
+      date: "2026-12-24",
+    },
     {
       description: "Voice in Work moved to GPT-Live-1.2 on December 18, 2026. On Plus and Pro you can now share your phone camera or phone screen while you talk in Chat or Work. For example, you can walk ChatGPT through a form on your screen and ask it to finish the task. Eligible Business workspaces get it too, depending on workspace permissions. In Enterprise workspaces an admin setting controls who sees the camera and screen controls. Sharing works only in the iOS and Android apps. If an action needs your approval, you still have to tap it. Saying yes out loud does not count.",
       source: "ChatGPT release notes 'December 18, 2026'; OpenAI Help Center: ChatGPT Voice (help.openai.com/en/articles/20001274) -- fetched 2026-12-21",
@@ -236,10 +263,16 @@ export const chatgptWork: ToolReview = {
   ],
   bestFor: "Knowledge workers with recurring, multi-source deliverables -- month-end close, launch checklists, account plans, competitive research -- who already live in ChatGPT and want the agent to assemble the finished artifact rather than a draft answer. Desktop users get the most complete version.",
   notFor: "Anyone who needs automation that behaves the same way every time, teams on non-OpenAI stacks, or privacy-sensitive orgs not ready to hand an agent connected-app access. For pure coding, Codex/Claude Code/Cursor remain the sharper tools.",
-  verdict: "ChatGPT Work takes the approach of OpenAI's coding agent and applies it to everyday office work. Since December 14, 2026 it is no longer a separate tab on Plus, Pro and Business. The same tools now appear in any ChatGPT conversation at medium reasoning or higher, and ChatGPT can switch up by itself. It connects to your apps through one plugin directory, runs for hours, asks before important steps, and publishes finished files and Sites. GPT-6.3 Astra, added on December 11, 2026, is the model for the hardest projects and can take in video and audio. GPT-6.2 Sol is the cheaper default for everyday work. Dots add a second way to work, and since 2026-12-02 they come with Plus. There are two main cautions. Heavy runs use up a Plus plan quickly, and that allowance is now shared with Codex and the rest of ChatGPT. And any agent that reads your email and files can be tricked by hidden instructions, a risk OpenAI has reduced but not removed. Plus, Pro and Business users should try it. Enterprise admins should decide on model and dots settings before January 14, 2027, when dots billing starts.",
+  verdict: "ChatGPT Work takes the approach of OpenAI's coding agent and applies it to everyday office work. Since December 14, 2026 it is no longer a separate tab on Plus, Pro and Business. The same tools now appear in any ChatGPT conversation at medium reasoning or higher, and ChatGPT can switch up by itself. It connects to your apps through one plugin directory, runs for hours, asks before important steps, and publishes finished files and Sites. GPT-6.3 Astra, added on December 11, 2026, is the model for the hardest projects and can take in video and audio. GPT-6.2 Sol is the cheaper default for everyday work. Dots add a second way to work, and since 2026-12-02 they come with Plus. There are two main cautions. Heavy runs use up a Plus plan quickly, and that allowance is now shared with Codex and the rest of ChatGPT. And any agent that reads your email and files can be tricked by hidden instructions, a risk OpenAI has reduced but not removed. Two additions arrived in late December 2026: Work can add sound to a project on paid plans, and a dot can take meeting notes for Business and Enterprise users on Mac. Plus, Pro and Business users should try it. Enterprise admins should decide on model and dots settings before January 14, 2027, when dots billing starts.",
 
-  lastReviewedDate: "2026-12-21",
+  lastReviewedDate: "2026-12-24",
   dataSources: [
+    { name: "ChatGPT release notes: December 22 and December 23, 2026 (dots in meetings; sound generation)", url: "https://help.openai.com/en/articles/6825453-chatgpt-release-notes", dateAccessed: "2026-12-24" },
+    { name: "OpenAI Help Center: Generating sound in ChatGPT and Codex (all paid plans, web and desktop)", url: "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex", dateAccessed: "2026-12-24" },
+    { name: "OpenAI docs: Take meeting notes with your dot (Business and Enterprise, macOS app)", url: "https://learn.chatgpt.com/docs/dots/meetings.md", dateAccessed: "2026-12-24" },
+    { name: "OpenAI: The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra (December 22, 2026)", url: "https://openai.com/index/chatgpt-financial-services-updates/", dateAccessed: "2026-12-24" },
+    { name: "OpenAI Help Center: ChatGPT Business models and limits (GPT-5.6 Sol and Terra retired from Work in affected Business workspaces)", url: "https://help.openai.com/en/articles/12003714-chatgpt-business-models-and-limits", dateAccessed: "2026-12-24" },
+    { name: "OpenAI API pricing (gpt-6.3-astra-law $8 / $40, promotional through March 31, 2027)", url: "https://developers.openai.com/api/docs/pricing.md", dateAccessed: "2026-12-24" },
     { name: "ChatGPT release notes (December 17 and 18, 2026)", url: "https://help.openai.com/en/articles/6825453-chatgpt-release-notes", dateAccessed: "2026-12-21" },
     { name: "OpenAI Help Center: ChatGPT Voice (camera and screen sharing in Chat and Work)", url: "https://help.openai.com/en/articles/20001274", dateAccessed: "2026-12-21" },
     { name: "OpenAI: Meet Skydive (updated December 18, 2026: now on Windows)", url: "https://openai.com/index/meet-skydive/", dateAccessed: "2026-12-21" },

@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const beautifulAi: ToolReview = {
   slug: "beautiful-ai",
   name: "Beautiful.ai",
-  tagline: "AI-powered presentation builder that auto-formats slides as you add content",
+  tagline: "**Since December 1, new users can make 50 free slides with Pro features and no credit card, but only by signing up through the ChatGPT or Claude connector.** Beautiful.ai is an AI presentation builder that auto-formats slides as you add content. Pro costs $14.50 a month billed yearly or $45 monthly.",
   category: "ai-presentation-tools",
   url: "https://www.beautiful.ai",
 
@@ -15,8 +15,13 @@ export const beautifulAi: ToolReview = {
     overall: 6.8,
   },
 
-  hasFreeTier: false,
+  hasFreeTier: true,
   pricing: [
+    {
+      plan: "Free (via ChatGPT or Claude)",
+      price: "$0",
+      features: ["50 free slides with Pro features, no credit card", "Only when you sign up through the ChatGPT or Claude connector", "Includes AI generation, editable exports, analytics and no watermarks", "After 50 slides you must upgrade to make more slides or keep using AI generation", "You can still edit, share and manage what you already made"],
+    },
     {
       plan: "Pro",
       price: "$14.50",
@@ -49,15 +54,25 @@ export const beautifulAi: ToolReview = {
     "Viewer analytics let you see who opened your deck and which slides they spent time on",
   ],
   cons: [
-    "No free plan at all -- just a 14-day trial, then you're paying $14.50/mo minimum on annual billing (or $45 monthly)",
+    "The only free option is 50 slides through the ChatGPT or Claude connector. On the website there is just a 14-day trial that needs a credit card, then you pay at least $14.50/mo on annual billing (or $45 monthly)",
     "Monthly pricing is absurd at $45/mo for a single user -- clearly designed to force annual commits",
     "PowerPoint exports can break formatting on complex slides -- fonts, images, and layouts shift",
     "Design output is starting to look dated compared to newer competitors like Gamma and Tome",
-    "No public developer API is listed. The Verified Claude Connector (July 2026) is the main way to build decks from outside the app, which limits other automation",
+    "No public developer API was listed when we checked the integrations page on 2026-12-07. The ChatGPT and Claude connectors are the main way to build decks from outside the app, which limits other automation",
   ],
   knownIssues: [
     {
-      description: "PRICE CHECK -- PRO ANNUAL RISES TO $14.50 (verified 2026-10-15 on the live pricing page): 'Pro is $14.50 per month for individuals, billed annually. Teams of 2 to 20 pay $40 per user per month billed annually, or $50 billed monthly.' This page had listed Pro at $12 since April. The month-to-month Pro option is still $45 ('Our monthly option makes one-time projects a breeze'); an Enterprise tier (custom pricing, SSO, SOC 2 Type II) is now listed. Still no free plan -- a 14-day trial of Pro or Team. Rechecked on the live page in December 2026, and all four prices were the same. The product changelog has no entries after Sep 29, 2026.",
+      description: "Beautiful.ai now has a free way in (2026-12-01). If you sign up through its ChatGPT or Claude connector, you get 50 free slides with Pro features. That includes AI generation, editable exports, analytics and no watermarks. No credit card is needed. After 50 slides you must upgrade to make more slides or to keep using AI generation. You can still edit, share and manage what you already made. The offer does not apply if you sign up on the website, where the 14-day trial still needs a credit card. Prices were checked again on December 24, 2026 and have not changed. Pro is $14.50 a month billed yearly or $45 monthly. Team is $40 a user billed yearly or $50 monthly.",
+      source: "Beautiful.ai product updates (beautiful.ai/product-updates, 'December 1, 2026' entry) and pricing page (beautiful.ai/pricing, 'Try with 50 slides free, no credit card') -- fetched 2026-12-24",
+      date: "2026-12-01",
+    },
+    {
+      description: "Beautiful.ai now works inside ChatGPT, and its Claude connector was rebuilt (2026-11-20). On October 30, Beautiful.ai launched in ChatGPT. You can turn a conversation, project content or an uploaded PowerPoint into a deck, then revise it through chat. On November 13 the ChatGPT version gained access to Team Presentation Templates and Shared Slides. On November 20 a new Claude connector arrived, and users of the original connector were told to connect to the new version. It can create decks, revise slides through chat and work with existing presentations, using your team's Brand Kits. Correction: this page said the product changelog had no entries after September 29, 2026. That was wrong. The changelog has entries most weeks through December 1.",
+      source: "Beautiful.ai product updates (beautiful.ai/product-updates, entries dated October 30, November 13 and November 20, 2026) -- fetched 2026-12-24",
+      date: "2026-11-20",
+    },
+    {
+      description: "PRICE CHECK -- PRO ANNUAL RISES TO $14.50 (verified 2026-10-15 on the live pricing page): 'Pro is $14.50 per month for individuals, billed annually. Teams of 2 to 20 pay $40 per user per month billed annually, or $50 billed monthly.' This page had listed Pro at $12 since April. The month-to-month Pro option is still $45 ('Our monthly option makes one-time projects a breeze'); an Enterprise tier (custom pricing, SSO, SOC 2 Type II) is now listed. At that time there was no free plan, only a 14-day trial of Pro or Team. Rechecked on the live page in December 2026, and all four prices were the same. An earlier version of this entry said the product changelog had no entries after Sep 29, 2026. It does have later entries; see the two entries above.",
       source: "Beautiful.ai pricing page (beautiful.ai/pricing, title 'Beautiful.ai Pricing and Plans') -- fetched 2026-10-15 and again 2026-12-07 via curl; product updates page (beautiful.ai/product-updates) fetched 2026-12-07",
       date: "2026-10-15",
     },
@@ -86,10 +101,13 @@ export const beautifulAi: ToolReview = {
   notFor: "Casual users, students, or anyone who balks at paying $14.50-45/mo for a presentation tool. Google Slides and Canva's free tiers are better starting points.",
   verdict: "Beautiful.ai is a solid presentation tool if you make decks regularly and can commit to annual billing. The smart formatting genuinely saves time, and the templates look good. But the pricing is aggressive -- $45/mo on monthly billing is hard to justify when Canva and Gamma exist. The billing complaints on Trustpilot are a red flag worth noting before you hand over a credit card.",
 
-  lastReviewedDate: "2026-12-07",
+  lastReviewedDate: "2026-12-24",
   dataSources: [
+    { name: "Beautiful.ai pricing -- 50 free slides via ChatGPT or Claude; Pro $14.50/mo annual, $45 monthly; Team $40/user annual or $50 monthly (checked 2026-12-24)", url: "https://www.beautiful.ai/pricing", dateAccessed: "2026-12-24" },
+    { name: "Beautiful.ai product updates (changelog; newest entry December 1, 2026)", url: "https://www.beautiful.ai/product-updates", dateAccessed: "2026-12-24" },
+    { name: "Beautiful.ai official site (footer: Beautiful Slides, Inc.)", url: "https://www.beautiful.ai/", dateAccessed: "2026-12-24" },
     { name: "Beautiful.ai pricing -- Pro $14.50/mo annual, $45 monthly; Team $40/user annual or $50 monthly (rechecked 2026-12-07)", url: "https://www.beautiful.ai/pricing", dateAccessed: "2026-12-07" },
-    { name: "Beautiful.ai product updates (changelog; newest entry Sep 29, 2026)", url: "https://www.beautiful.ai/product-updates", dateAccessed: "2026-12-07" },
+    { name: "Beautiful.ai product updates (changelog)", url: "https://www.beautiful.ai/product-updates", dateAccessed: "2026-12-07" },
     { name: "Beautiful.ai blog: Beautiful.ai x Claude Connector (2026-07-29)", url: "https://www.beautiful.ai/blog/beautiful-ai-claude-connector", dateAccessed: "2026-12-07" },
     { name: "Beautiful.ai integrations", url: "https://www.beautiful.ai/integrations", dateAccessed: "2026-12-07" },
     { name: "Beautiful.ai official site", dateAccessed: "2026-04-02" },
@@ -100,5 +118,5 @@ export const beautifulAi: ToolReview = {
   affiliateUrl: "https://www.beautiful.ai",
   status: "active",
   metaTitle: "Beautiful.ai Review 2026: Smart Slides Worth the Price?",
-  metaDescription: "Beautiful.ai review: smart auto-formatting but no free plan. Pro is $14.50/mo billed annually or $45 monthly; Team $40 per user annually. Checked December 2026.",
+  metaDescription: "Beautiful.ai review: smart auto-formatting slides. 50 free slides via ChatGPT or Claude, then Pro $14.50/mo billed annually or $45 monthly. Checked Dec 2026.",
 };

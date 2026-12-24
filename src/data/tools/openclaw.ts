@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const openclaw: ToolReview = {
   slug: "openclaw",
   name: "OpenClaw",
-  tagline: "**OpenClaw v2026.12.17 came out on December 21, 2026. If you manage Node.js yourself, update that too, because OpenClaw does not install its December security fixes for you.** OpenClaw is a free, open-source personal AI agent from the non-profit OpenClaw Foundation that you message through WhatsApp, Telegram, Discord, Slack, Signal or iMessage. It holds your real passwords and keys, so stay on the current release.",
+  tagline: "**OpenClaw v2026.12.20 came out on December 24, 2026, two days after v2026.12.18 added Claude Opus 5.6 and Sonnet 5.6 and reviews of your recurring automations that can cost money.** OpenClaw is a free, open-source personal AI agent from the non-profit OpenClaw Foundation that you message through WhatsApp, Telegram, Discord, Slack, Signal or iMessage. It holds your real passwords and keys, so stay on the current release.",
   category: "ai-personal-agents",
   url: "https://openclaw.ai/",
 
@@ -54,6 +54,11 @@ export const openclaw: ToolReview = {
     "LLM API costs are entirely on you, and an agent that runs on heartbeats can burn through tokens fast if you don't set explicit budgets",
   ],
   knownIssues: [
+    {
+      description: "Three more OpenClaw releases change some setup scripts (2026-12-22 to 2026-12-24). v2026.12.20 came out on December 24. It rejects token sign-in during unattended Tailscale Funnel setup, so those scripts must switch to a password. On v2026.12.18 (December 22), a full reset can delete unrelated SQLite files kept in the credentials folder, so store them elsewhere. That release adds Claude Opus 5.6 and Sonnet 5.6, and the built-in Opus and Sonnet shortcuts now pick 5.6. It also reviews recurring automations after five runs. Reviews may cost money, and nothing changes unless you agree. v2026.12.19 (December 23) adds GPT-6.2 Cyber for approved OpenAI projects. On December 21, v2026.11.34 brought critical security updates to the slower extended-stable channel. The security page still lists no active bulletins.",
+      source: "OpenClaw changelogs 2026.12.18, 2026.12.19 and 2026.12.20 (github.com/openclaw/openclaw, CHANGELOG folder); GitHub releases (v2026.12.18 published 2026-12-22T17:47Z, v2026.12.19 2026-12-23T23:44Z, v2026.12.20 2026-12-24T13:03Z, v2026.11.34 2026-12-21T23:55Z); openclaw.ai/security (still 'Updated Dec 14, 2026', no active bulletins) -- fetched 2026-12-24",
+      date: "2026-12-24",
+    },
     {
       description: "Three OpenClaw releases in four days, and a Node.js update to do yourself (2026-12-18 to 2026-12-21). v2026.12.15 lets you correct a coding agent while it works, if the agent supports it. When you hit a usage limit, chat can retry once at the reset time. Admins can download local models from Settings. v2026.12.16 warns about old Node.js versions. If you manage Node.js yourself, move to 24.24.0 or later on 24.x, or 26.15.1 or later on 26.x, to get the December security fixes. v2026.12.17 adds a Side chat next to your main chat and suggests Gemini Helium for Google AI Ultra plans. Some Linux setups on v2026.12.4 to v2026.12.15 cannot update themselves. They need one manual package update and a restart.",
       source: "OpenClaw changelogs 2026.12.15, 2026.12.16 and 2026.12.17 (github.com/openclaw/openclaw, CHANGELOG folder); GitHub releases (v2026.12.15 published 2026-12-18T08:53Z, v2026.12.16 2026-12-19T08:42Z, v2026.12.17 2026-12-21T11:27Z); openclaw.ai/security (unchanged, still 'Updated Dec 14, 2026') -- fetched 2026-12-21",
@@ -154,8 +159,13 @@ export const openclaw: ToolReview = {
   notFor: "Non-technical users, anyone running untested versions, anyone exposing instances to the public internet. Hermes Agent remains a reasonable alternative if you want a smaller security surface. Pair OpenClaw with Paperclip if you need multi-agent orchestration.",
   verdict: "OpenClaw was the viral entry that defined the messaging-first personal agent category, and its UX ideas are broadly correct. But the spring 2026 wave of vulnerability disclosures and reports of exposed public instances revealed that the project's rapid growth outran its security engineering. Developer migration to Hermes Agent has been visible on r/LocalLLaMA and Hacker News throughout March and April. UPDATE November 2026: the project did respond. It now sits under an independent non-profit foundation with a paid core team, publishes its own advisory numbers (723 fixed and published since January as of December 14, with 14 confirmed critical, all fixed), completed an outside security audit in September, and ships desktop apps and near-daily releases. That is a materially better posture than the one this verdict was written against, though the sheer advisory count is its own warning: run current releases, keep it off the public internet, and give it only the credentials it needs.",
 
-  lastReviewedDate: "2026-12-21",
+  lastReviewedDate: "2026-12-24",
   dataSources: [
+    { name: "GitHub API: openclaw/openclaw releases (v2026.12.18 to v2026.12.20, v2026.11.34)", url: "https://api.github.com/repos/openclaw/openclaw/releases?per_page=30", dateAccessed: "2026-12-24" },
+    { name: "OpenClaw security page (723 fixed and published, still updated Dec 14, 2026)", url: "https://openclaw.ai/security", dateAccessed: "2026-12-24" },
+    { name: "OpenClaw changelog 2026.12.18 (Claude Opus 5.6 and Sonnet 5.6, automation reviews, side questions)", url: "https://github.com/openclaw/openclaw/raw/refs/heads/main/CHANGELOG/2026.12.18.md", dateAccessed: "2026-12-24" },
+    { name: "OpenClaw changelog 2026.12.19 (GPT-6.2 Cyber, setup and update fixes)", url: "https://github.com/openclaw/openclaw/raw/refs/heads/main/CHANGELOG/2026.12.19.md", dateAccessed: "2026-12-24" },
+    { name: "OpenClaw changelog 2026.12.20 (Tailscale Funnel setup change, chat recovery, Telegram attachments)", url: "https://github.com/openclaw/openclaw/raw/refs/heads/main/CHANGELOG/2026.12.20.md", dateAccessed: "2026-12-24" },
     { name: "GitHub API: openclaw/openclaw releases (v2026.12.15 to v2026.12.17)", url: "https://api.github.com/repos/openclaw/openclaw/releases?per_page=30", dateAccessed: "2026-12-21" },
     { name: "OpenClaw security page (723 fixed and published, still updated Dec 14, 2026)", url: "https://openclaw.ai/security", dateAccessed: "2026-12-21" },
     { name: "OpenClaw changelog 2026.12.17 (Side chat, Gemini Helium default, Linux update fix)", url: "https://github.com/openclaw/openclaw/raw/refs/heads/main/CHANGELOG/2026.12.17.md", dateAccessed: "2026-12-21" },

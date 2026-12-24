@@ -183,6 +183,11 @@ export const mistral: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Mistral set up a science research team, with nothing new to download yet (2026-12-22). Mistral Discovery is a team of about a dozen scientists. It works on physics, materials simulation and mathematics with partners such as CNRS, INRIA and CERN. The post ships no new model, tool or access program. Mistral says Mistral 5 Flash scored a perfect 42/42 on this year's International Mathematical Olympiad for less than $1 in its own test. It also says Mistral 5 Nano produced four solutions to Erdos problems on a student laptop for under $3. These are Mistral's own claims. Mistral is also building an open mathematics dataset with CNRS and INRIA.",
+      source: "Mistral AI (mistral.ai/news/mistral-discovery/, JSON-LD datePublished 2026-12-22) -- fetched 2026-12-24",
+      date: "2026-12-22",
+    },
+    {
       description: "Mistral 5 Nano and Mistral 5 Flash are out as previews (2026-12-17). Mistral nicknames them the NemoChonks and trained them with NVIDIA. Nano has 95B parameters and runs on one H100 or H200 GPU. Flash has 422B and needs a server with several GPUs. Both read text and images. The weights are free on Hugging Face for most people. You need a paid licence if you host the model for others, or if your company group earns more than $1 billion in 12 months. On the Artificial Analysis Intelligence Index, Mistral's model cards show 40.4 for Flash and 35.6 for Nano. DeepSeek V4.1 Flash 1214 is just ahead of Flash there at 40.6. It also leads Flash 49.0 to 43.1 on the Coding Agent Index.",
       source: "Mistral (mistral.ai/news/mistral-5/, JSON-LD datePublished 2026-12-17); Hugging Face model cards and LICENSE.md for mistralai/NemoChonk-Nano-95B-A7B-Preview and mistralai/NemoChonk-Flash-422B-A24B-Preview; docs.mistral.ai/inference/pricing -- fetched 2026-12-21",
       date: "2026-12-17",
@@ -332,8 +337,11 @@ export const mistral: ToolReview = {
   notFor: "Non-technical users looking for a polished chat experience. ChatGPT and Claude are much better as consumer products.",
   verdict: "Mistral gives developers strong models at low prices. The new Mistral 5 Nano and Flash are the ones to try first for new projects, but they are still previews. Mistral Large 4 has open weights and costs $0.70 / $2.10 per 1M tokens. Read the licences before you build on the weights: companies that host the models for others need a paid licence, and for Mistral 5 so do groups earning over $1 billion a year. The consumer app, Vibe, is less polished than ChatGPT or Claude. If you are building AI applications on a budget, or need a European provider, Mistral should be on your shortlist.",
 
-  lastReviewedDate: "2026-12-21",
+  lastReviewedDate: "2026-12-24",
   dataSources: [
+    { name: "Mistral docs: release notes (newest entries Voxtral 3.1 on December 21 and Mistral 5 on December 17, 2026)", url: "https://docs.mistral.ai/resources/release-notes", dateAccessed: "2026-12-24" },
+    { name: "Mistral docs: API pricing rechecked (Mistral 5 Nano $0.105 / $0.30, Mistral 5 Flash $0.21 / $0.60, Voxtral 3.1 rows match this page)", url: "https://docs.mistral.ai/inference/pricing", dateAccessed: "2026-12-24" },
+    { name: "Mistral AI: Mistral Discovery research team (2026-12-22)", url: "https://mistral.ai/news/mistral-discovery/", dateAccessed: "2026-12-24" },
     { name: "Mistral: Mistral 5. Nano and Flash (2026-12-17)", url: "https://mistral.ai/news/mistral-5/", dateAccessed: "2026-12-21" },
     { name: "Hugging Face model card: mistralai/NemoChonk-Nano-95B-A7B-Preview", url: "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview/raw/main/README.md", dateAccessed: "2026-12-21" },
     { name: "Hugging Face model card: mistralai/NemoChonk-Flash-422B-A24B-Preview", url: "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview/raw/main/README.md", dateAccessed: "2026-12-21" },

@@ -39,6 +39,11 @@ export const grammarly: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Superhuman is speeding up its move to post-quantum encryption (2026-12-17, vendor-primary). Superhuman, the company that makes Grammarly, says TLS 1.3 with post-quantum key exchange is already live on its main endpoints. It says this will become the standard across its infrastructure over the coming weeks. The work covers Grammarly, Docs, Mail, Go, GPTZero and Fathom. Superhuman says users do not need to change anything, but company firewalls and proxies must allow TLS 1.3. It plans to complete the transition before March 15, 2027. No plan or price changed. On December 24, 2026, grammarly.com/plans still showed Free, Pro and Enterprise, and the Pro plan data still listed $144 a year, $60 a quarter and $30 a month.",
+      source: "Superhuman blog: Protecting What You Write in a Post-Quantum World (blog.superhuman.com/post-quantum-encryption/, article:published_time 2026-12-17); grammarly.com/plans and superhuman.com/plans -- fetched 2026-12-24",
+      date: "2026-12-17",
+    },
+    {
       description: "Superhuman's first user conference and a Typeform agent for Go (2026-12-03 and 2026-12-04, vendor-primary). Superhuman, the company that makes Grammarly, wrote up its first user conference, Superhuman Assembly, on Dec 3. Most of what it showed was already announced. New details: Superhuman Mail is introducing a Home view that shows the three things that need you most, and Go is coming to Mail as an inbox agent later. Superhuman says Grammarly makes over 100 billion LLM calls per week. On Dec 4, Superhuman Go added a Typeform connector. A Go agent can check claims in your draft against survey answers, build a weekly feedback digest, and create unpublished survey drafts. No price changed, and grammarly.com/plans still shows Free, Pro and Enterprise.",
       source: "Superhuman blog (blog.superhuman.com/superhuman-assembly-2026/, RSS pubDate Thu, 03 Dec 2026; blog.superhuman.com/superhuman-go-typeform-connector/, RSS pubDate Fri, 04 Dec 2026); grammarly.com/plans -- fetched 2026-12-07",
       date: "2026-12-04",
@@ -85,8 +90,11 @@ export const grammarly: ToolReview = {
   notFor: "Creative writers who have a deliberate style (Grammarly will try to 'fix' it) or anyone who just needs AI content generation (use Claude/ChatGPT).",
   verdict: "Grammarly is less of an AI tool and more of a writing safety net that now has AI features bolted on. It's excellent at what it was built for -- catching errors and improving clarity. The AI rewriting is fine but not why you'd buy it. Think of it as spell-check on steroids, not an AI writer. One structural note: the company behind it renamed itself Superhuman (October 2025) and is assembling a productivity suite around the writing product -- Superhuman Docs (formerly Coda), Superhuman Mail, the Superhuman Go assistant, since September 2026 GPTZero and the Fathom notetaker, and next the Hoop task manager (acquisition announced 2026-12-01) -- so expect the standalone Grammarly experience to keep drifting toward that bundle. That drift is now visible in the pricing: the old Premium and Business plans are a single $12 Pro plan, and Enterprise is sold through Superhuman Go.",
 
-  lastReviewedDate: "2026-12-07",
+  lastReviewedDate: "2026-12-24",
   dataSources: [
+    { name: "Superhuman blog: Protecting What You Write in a Post-Quantum World (2026-12-17)", url: "https://blog.superhuman.com/post-quantum-encryption/", dateAccessed: "2026-12-24" },
+    { name: "Grammarly: Prices and Plans (Free / Pro / Enterprise; Pro annual $144, quarterly $60, monthly $30; rechecked, unchanged)", url: "https://www.grammarly.com/plans", dateAccessed: "2026-12-24" },
+    { name: "Superhuman Suite: Pricing and Plans (Pro $12 annual / $15 monthly, Business $33 annual / $40 monthly; rechecked, unchanged)", url: "https://superhuman.com/plans", dateAccessed: "2026-12-24" },
     { name: "Superhuman blog: Superhuman Go + Typeform connector (2026-12-04)", url: "https://blog.superhuman.com/superhuman-go-typeform-connector/", dateAccessed: "2026-12-07" },
     { name: "Superhuman blog: Superhuman Assembly, first user conference (2026-12-03)", url: "https://blog.superhuman.com/superhuman-assembly-2026/", dateAccessed: "2026-12-07" },
     { name: "Grammarly: Prices and Plans (Free / Pro / Enterprise; Pro annual $144, quarterly $60, monthly $30)", url: "https://www.grammarly.com/plans", dateAccessed: "2026-12-07" },
