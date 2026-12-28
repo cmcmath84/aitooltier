@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const openclaw: ToolReview = {
   slug: "openclaw",
   name: "OpenClaw",
-  tagline: "**OpenClaw v2026.12.20 came out on December 24, 2026, two days after v2026.12.18 added Claude Opus 5.6 and Sonnet 5.6 and reviews of your recurring automations that can cost money.** OpenClaw is a free, open-source personal AI agent from the non-profit OpenClaw Foundation that you message through WhatsApp, Telegram, Discord, Slack, Signal or iMessage. It holds your real passwords and keys, so stay on the current release.",
+  tagline: "**OpenClaw v2026.12.22 came out on December 28, 2026, three days after v2026.12.21 added automations that can ask the agent to repair them and SSH access to other computers.** OpenClaw is a free, open-source personal AI agent from the non-profit OpenClaw Foundation that you message through WhatsApp, Telegram, Discord, Slack, Signal or iMessage. It holds your real passwords and keys, so stay on the current release.",
   category: "ai-personal-agents",
   url: "https://openclaw.ai/",
 
@@ -54,6 +54,11 @@ export const openclaw: ToolReview = {
     "LLM API costs are entirely on you, and an agent that runs on heartbeats can burn through tokens fast if you don't set explicit budgets",
   ],
   knownIssues: [
+    {
+      description: "OpenClaw shipped two more releases over the holidays (2026-12-25 and 2026-12-28). v2026.12.21 came out on December 25. An automation that reports a failed check can now ask the agent in the original chat to investigate and fix it, and a later run verifies the repair. Admins can save an SSH connection so agents run commands on another computer without OpenClaw installed there. By default every agent with SSH command access can use a new machine, so check access before you save one. v2026.12.22 came out on December 28. It keeps the first message of a long chat when the chat is summarized, lets running subagents resume after a Gateway restart, and stops recurring automations from skipping runs that fall due during startup.",
+      source: "OpenClaw changelog 2026.12.21 (github.com/openclaw/openclaw, CHANGELOG folder); GitHub releases API (v2026.12.21 published 2026-12-25T23:17Z, v2026.12.22 published 2026-12-28T05:32Z, neither a prerelease) -- fetched 2026-12-28",
+      date: "2026-12-28",
+    },
     {
       description: "Three more OpenClaw releases change some setup scripts (2026-12-22 to 2026-12-24). v2026.12.20 came out on December 24. It rejects token sign-in during unattended Tailscale Funnel setup, so those scripts must switch to a password. On v2026.12.18 (December 22), a full reset can delete unrelated SQLite files kept in the credentials folder, so store them elsewhere. That release adds Claude Opus 5.6 and Sonnet 5.6, and the built-in Opus and Sonnet shortcuts now pick 5.6. It also reviews recurring automations after five runs. Reviews may cost money, and nothing changes unless you agree. v2026.12.19 (December 23) adds GPT-6.2 Cyber for approved OpenAI projects. On December 21, v2026.11.34 brought critical security updates to the slower extended-stable channel. The security page still lists no active bulletins.",
       source: "OpenClaw changelogs 2026.12.18, 2026.12.19 and 2026.12.20 (github.com/openclaw/openclaw, CHANGELOG folder); GitHub releases (v2026.12.18 published 2026-12-22T17:47Z, v2026.12.19 2026-12-23T23:44Z, v2026.12.20 2026-12-24T13:03Z, v2026.11.34 2026-12-21T23:55Z); openclaw.ai/security (still 'Updated Dec 14, 2026', no active bulletins) -- fetched 2026-12-24",
@@ -159,8 +164,10 @@ export const openclaw: ToolReview = {
   notFor: "Non-technical users, anyone running untested versions, anyone exposing instances to the public internet. Hermes Agent remains a reasonable alternative if you want a smaller security surface. Pair OpenClaw with Paperclip if you need multi-agent orchestration.",
   verdict: "OpenClaw was the viral entry that defined the messaging-first personal agent category, and its UX ideas are broadly correct. But the spring 2026 wave of vulnerability disclosures and reports of exposed public instances revealed that the project's rapid growth outran its security engineering. Developer migration to Hermes Agent has been visible on r/LocalLLaMA and Hacker News throughout March and April. UPDATE November 2026: the project did respond. It now sits under an independent non-profit foundation with a paid core team, publishes its own advisory numbers (723 fixed and published since January as of December 14, with 14 confirmed critical, all fixed), completed an outside security audit in September, and ships desktop apps and near-daily releases. That is a materially better posture than the one this verdict was written against, though the sheer advisory count is its own warning: run current releases, keep it off the public internet, and give it only the credentials it needs.",
 
-  lastReviewedDate: "2026-12-24",
+  lastReviewedDate: "2026-12-28",
   dataSources: [
+    { name: "GitHub API: openclaw/openclaw releases (v2026.12.21 and v2026.12.22)", url: "https://api.github.com/repos/openclaw/openclaw/releases?per_page=30", dateAccessed: "2026-12-28" },
+    { name: "OpenClaw changelog 2026.12.21 (self-repairing automations, SSH machines, nested chats)", url: "https://raw.githubusercontent.com/openclaw/openclaw/main/CHANGELOG/2026.12.21.md", dateAccessed: "2026-12-28" },
     { name: "GitHub API: openclaw/openclaw releases (v2026.12.18 to v2026.12.20, v2026.11.34)", url: "https://api.github.com/repos/openclaw/openclaw/releases?per_page=30", dateAccessed: "2026-12-24" },
     { name: "OpenClaw security page (723 fixed and published, still updated Dec 14, 2026)", url: "https://openclaw.ai/security", dateAccessed: "2026-12-24" },
     { name: "OpenClaw changelog 2026.12.18 (Claude Opus 5.6 and Sonnet 5.6, automation reviews, side questions)", url: "https://github.com/openclaw/openclaw/raw/refs/heads/main/CHANGELOG/2026.12.18.md", dateAccessed: "2026-12-24" },

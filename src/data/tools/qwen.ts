@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const qwen: ToolReview = {
   slug: "qwen",
   name: "Qwen (Alibaba)",
-  tagline: "**The first open Qwen4 model is out: Qwen4-35B-A3B went up on Hugging Face on 2026-12-03 under Apache 2.0.** It has 35B parameters with 3B active and costs $0.06 / $0.36 per 1M tokens on Qwen Cloud. The flagship, Qwen4-Max (2026-11-16, $1.50 / $4.50), is still hosted only.",
+  tagline: "**The first open Qwen4 model is out: Qwen4-35B-A3B went up on Hugging Face on 2026-12-03 under Apache 2.0.** It costs $0.06 / $0.36 per 1M tokens on Qwen Cloud, and no other Qwen4 weights had followed as of 2026-12-28. The flagship, Qwen4-Max (2026-11-16, $1.50 / $4.50), is still hosted only.",
   category: "ai-local-models",
   url: "https://qwen.ai",
 
@@ -38,6 +38,7 @@ export const qwen: ToolReview = {
       period: "per 1M tokens (input/output), international price; weights not public",
       features: [
         "1M tokens of context and image input",
+        "Cached input: $0.075 per 1M tokens on Qwen Cloud (read 2026-12-28)",
         "China region price: $1.413 / $4.24",
         "Qwen3.8-Max costs $2 / $6, so Qwen4-Max is cheaper",
         "Also in the Token Plan, QwenWork, Qoder and Qwen Studio",
@@ -119,7 +120,12 @@ export const qwen: ToolReview = {
   ],
   knownIssues: [
     {
-      description: "First open Qwen4 model: Qwen4-35B-A3B (2026-12-03). Alibaba posted the weights on Hugging Face under Apache 2.0, with an FP8 build the same day. It is a mixture-of-experts model with 35B parameters and 3B active per token, plus 20B of n-gram embeddings. It takes text, image and video input and has a native 1M-token context. Qwen Cloud serves it as qwen4-35b-a3b for $0.06 input and $0.36 output per 1M tokens. The card says more Qwen4 open models are on the way. Benchmarks appear only as a chart image, so no scores are listed here. Qwen's blog feed had no post about it as of 2026-12-07.",
+      description: "Qwen-SVG is a research release, not a new chat model (2026-12-09). The Qwen team published Qwen-SVG, which writes pictures, animation, text and sound as SVG code in a single file. The blog post links a GitHub repository and a technical report. Neither the post nor the repository README names model weights, a licence or an API price. Qwen calls it 'an initial exploration' and says SVG 'cannot yet capture the full complexity of the real world'. No more Qwen4 open weights have shipped. On 2026-12-28 the newest models on the Qwen Hugging Face page were still Qwen4-35B-A3B and its FP8 build from 2026-12-03.",
+      source: "Qwen blog (qwen.ai/blog?id=qwen-svg, RSS pubDate 2026-12-09 16:00 GMT, read via Firecrawl); GitHub QwenLM/Qwen-SVG README (repo created 2026-12-08 per the GitHub API); Hugging Face API, Qwen models newest first -- fetched 2026-12-28",
+      date: "2026-12-09",
+    },
+    {
+      description: "First open Qwen4 model: Qwen4-35B-A3B (2026-12-03). Alibaba posted the weights on Hugging Face under Apache 2.0, with an FP8 build the same day. It is a mixture-of-experts model with 35B parameters and 3B active per token, plus 20B of n-gram embeddings. It takes text, image and video input and has a native 1M-token context. Qwen Cloud serves it as qwen4-35b-a3b for $0.06 input and $0.36 output per 1M tokens. The card says more Qwen4 open models are on the way. Benchmarks appear only as a chart image, so no scores are listed here. Qwen's blog feed had no post about it as of 2026-12-28.",
       source: "Hugging Face model card Qwen/Qwen4-35B-A3B (licence apache-2.0; createdAt 2026-12-03T02:45Z from the HF API; Qwen/Qwen4-35B-A3B-FP8 created the same day); Qwen Cloud model page (qwencloud.com/models/qwen4-35b-a3b); Qwen RSS feed (newest item Qwen4-Max, 2026-11-16) -- fetched 2026-12-07",
       date: "2026-12-03",
     },
@@ -198,8 +204,17 @@ export const qwen: ToolReview = {
   notFor: "Teams that need to self-host the newest flagship, because Qwen4-Max is API-only. It is also a poor fit for topics the Chinese government treats as sensitive.",
   verdict: "Qwen is the most complete open-weights family in 2026. Alibaba ships open models for text, coding, images and reasoning, many under Apache 2.0. Qwen4-Max is the new flagship, and at $1.50 / $4.50 per 1M tokens it is cheaper than the model it replaces. The catch is that Qwen4-Max is hosted only. The first open Qwen4 model, Qwen4-35B-A3B, arrived on December 3 under Apache 2.0, and Alibaba says more are coming. If you can accept the Chinese content filters, Qwen is the S-tier pick for open weights.",
 
-  lastReviewedDate: "2026-12-07",
+  lastReviewedDate: "2026-12-28",
   dataSources: [
+    { name: "Qwen blog: Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation (RSS 2026-12-09)", url: "https://qwen.ai/blog?id=qwen-svg", dateAccessed: "2026-12-28" },
+    { name: "Qwen research RSS feed (newest item Qwen-SVG, 2026-12-09)", url: "https://qwen.ai/api/v2/article/rss", dateAccessed: "2026-12-28" },
+    { name: "Hugging Face API: Qwen models, newest first (newest still Qwen4-35B-A3B-FP8, 2026-12-03)", url: "https://huggingface.co/api/models?author=Qwen&sort=createdAt&direction=-1&limit=12", dateAccessed: "2026-12-28" },
+    { name: "Qwen Cloud: Qwen4-35B-A3B model page ($0.06 / $0.36, cached $0.003; re-read 2026-12-28)", url: "https://www.qwencloud.com/models/qwen4-35b-a3b", dateAccessed: "2026-12-28" },
+    { name: "Qwen Cloud: Qwen4-Max model page ($1.5 / $4.5 per 1M tokens, cached $0.075)", url: "https://www.qwencloud.com/models/qwen4-max", dateAccessed: "2026-12-28" },
+    { name: "Qwen Cloud: Qwen3.8-Max model page ($2 / $6 per 1M tokens)", url: "https://www.qwencloud.com/models/qwen3.8-max", dateAccessed: "2026-12-28" },
+    { name: "Qwen Cloud: Qwen3.8-Flash model page ($0.15 / $0.47 per 1M tokens)", url: "https://www.qwencloud.com/models/qwen3.8-flash", dateAccessed: "2026-12-28" },
+    { name: "Qwen Cloud: Qwen3.8-27B model page ($0.5 / $3 per 1M tokens)", url: "https://www.qwencloud.com/models/qwen3.8-27b", dateAccessed: "2026-12-28" },
+    { name: "GitHub: QwenLM/Qwen-SVG README (repo created 2026-12-08)", url: "https://raw.githubusercontent.com/QwenLM/Qwen-SVG/main/README.md", dateAccessed: "2026-12-28" },
     { name: "Hugging Face: Qwen/Qwen4-35B-A3B model card -- first open Qwen4 model, Apache 2.0 (created 2026-12-03)", url: "https://huggingface.co/Qwen/Qwen4-35B-A3B", dateAccessed: "2026-12-07" },
     { name: "Hugging Face API: Qwen/Qwen4-35B-A3B (createdAt, licence)", url: "https://huggingface.co/api/models/Qwen/Qwen4-35B-A3B", dateAccessed: "2026-12-07" },
     { name: "Qwen Cloud: Qwen4-35B-A3B model page ($0.06 / $0.36 per 1M tokens)", url: "https://www.qwencloud.com/models/qwen4-35b-a3b", dateAccessed: "2026-12-07" },

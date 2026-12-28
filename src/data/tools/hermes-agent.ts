@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const hermesAgent: ToolReview = {
   slug: "hermes-agent",
   name: "Hermes Agent",
-  tagline: "**Hermes Agent v1.1.0, the Marquee Release, came out on December 23, 2026, with video generation you can direct, a plugin toolkit in beta and faster voice chat.** Hermes Agent is a free, open-source personal agent from Nous Research that remembers past work and writes its own reusable skills. It runs on your own computer or on optional Nous Portal plans from $20/month.",
+  tagline: "**Hermes Agent v1.1.2 came out on December 27, 2026. It is the second patch since v1.1.0, the Marquee Release of December 23 that added video generation you can direct.** Hermes Agent is a free, open-source personal agent from Nous Research that remembers past work and writes its own reusable skills. It runs on your own computer or on optional Nous Portal plans from $20/month.",
   category: "ai-personal-agents",
   url: "https://hermesagent.com/",
 
@@ -78,6 +78,11 @@ export const hermesAgent: ToolReview = {
     "Best in class only if you drive it hard -- a casual user will never see the learning loop pay off and would get the same result from OpenClaw with less setup",
   ],
   knownIssues: [
+    {
+      description: "Two patch releases followed the Marquee Release. v1.1.1 came out on December 24, 2026. It fixes sign-in for the Hermes Mobile apps against a v1.1.0 gateway. Android failed at sign-in, and iOS got stuck once its first access token expired. Update the gateway to v1.1.1 or later and the installed mobile apps work again. v1.1.2 came out on December 27. It rolls up 343 merged pull requests and adds version history for files in Desktop and a review dialog for pending memory changes. It also starts a trial: after a task that makes sense to repeat, Hermes can offer to run it on a schedule. Only half of new installs that share usage metrics see the offer. Nous says full notes will ship with v1.2.0.",
+      source: "GitHub release notes, Hermes Agent v1.1.1 (published 2026-12-24T20:49Z) and v1.1.2 (release date December 27, 2026; published 2026-12-28T02:40Z), neither a prerelease; read from the GitHub releases API -- fetched 2026-12-28",
+      date: "2026-12-27",
+    },
     {
       description: "Hermes Agent v1.1.0, the Marquee Release, came out on December 23, 2026. You can now direct videos. Give Hermes photos, reference clips and audio, and storyboard up to six shots. The list of FAL video models grows from 21 to 49. Video needs a paid Nous subscription or your own FAL key. A new Python toolkit for plugin authors, the Hermes Plugin SDK, is in beta. Computer use now plans a run of clicks and keystrokes at a time, so it goes back to the model less often. Nous says Voice Chat now starts talking 1.2 to 2.2 seconds after you stop, down from 8.8 to 12.5. The release also adds Claude Opus 5.6 and Sonnet 5.6. It documents patches v1.0.1 to v1.0.8 in full.",
       source: "GitHub release notes, Hermes Agent v1.1.0 'The Marquee Release' (github.com/NousResearch/hermes-agent/releases, tag v1.1.0, published 2026-12-23T20:36Z, not a prerelease; read from the GitHub releases API) -- fetched 2026-12-24",
@@ -183,8 +188,10 @@ export const hermesAgent: ToolReview = {
   notFor: "Someone who only wants a chat window. The v0.22.0 desktop app and guided onboarding removed most of the install pain, but Hermes still rewards depth: if you won't run it daily for a month, you won't see the self-improvement differential -- just use OpenClaw or a hosted agent.",
   verdict: "Hermes is the technically superior agent in the category -- better reasoning, better sandboxing, better delegation architecture, a real learning loop. Nous Research shipped the design most of the 'agent that grows with you' marketing was promising elsewhere. The tradeoff is complexity, a relentless release cadence and a smaller community. Since July 2026 the project has also become far easier to start with -- a signed desktop app, guided onboarding on a free trial model (a single setup question since 1.0 in December), one-click local models, and optional Nous Portal plans ($20-$200/month) that include a hosted Cloud agent -- so the old 'engineers only' caveat is weaker than it was. If you're the kind of person who enjoys tuning your own systems and will use an agent as an actual daily driver, this is the best open-source option in 2026. If you want viral momentum and plug-and-play skills, OpenClaw is the easier on-ramp. The honest read: Hermes for the engineer, OpenClaw for everyone else.",
 
-  lastReviewedDate: "2026-12-24",
+  lastReviewedDate: "2026-12-28",
   dataSources: [
+    { name: "GitHub: Hermes Agent v1.1.2 release page", url: "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2", dateAccessed: "2026-12-28" },
+    { name: "GitHub API: NousResearch/hermes-agent releases (v1.1.1 mobile sign-in fix, v1.1.2)", url: "https://api.github.com/repos/NousResearch/hermes-agent/releases?per_page=60", dateAccessed: "2026-12-28" },
     { name: "Hermes Agent releases list incl. the v1.1.0 'Marquee Release' body, published 2026-12-23 (GitHub API)", url: "https://api.github.com/repos/NousResearch/hermes-agent/releases?per_page=60", dateAccessed: "2026-12-24" },
     { name: "Hermes Agent releases list incl. v1.0.7 and v1.0.8 bodies (GitHub API)", url: "https://api.github.com/repos/NousResearch/hermes-agent/releases?per_page=60", dateAccessed: "2026-12-21" },
     { name: "Hermes Mobile page (still no launch date)", url: "https://hermesagent.com/mobile", dateAccessed: "2026-12-21" },

@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const nightcafe: ToolReview = {
   slug: "nightcafe",
   name: "NightCafe",
-  tagline: "Community-driven AI art generator with 50+ PRO image models, daily free credits, and a social gallery. **Every paid plan now includes unlimited base images on a set of models, and new PRO models like Nano Banana 3 keep arriving.**",
+  tagline: "Community-driven AI art generator with 50+ PRO image models, daily free credits, and a social gallery. **Every paid plan includes unlimited base images on a set of models, and December 2026 added Muse Image 2, Kling 4.5 Preview and optional two-factor sign-in.**",
   category: "ai-image-generators",
   url: "https://creator.nightcafe.studio",
 
@@ -32,7 +32,7 @@ export const nightcafe: ToolReview = {
       plan: "AI Hobbyist",
       price: "$7.49",
       period: "month (billed yearly, $89.91/year; $12.49 monthly)",
-      features: ["200 fast credits/month", "Unlimited base images on light models like Flux 2 Klein and Z-Image Turbo", "Basic AI video models only", "Earn 600+ relax credits/month", "First creation each day free"],
+      features: ["200 fast credits/month", "Unlimited base images on light models like Flux 2 Klein and Z-Image Turbo", "Basic AI video models only", "Earn 600+ relax credits/month", "First creation each day free", "Additional fast credits $0.05 each"],
     },
     {
       plan: "AI Enthusiast",
@@ -70,6 +70,11 @@ export const nightcafe: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "More models and a security option arrived in the second half of December 2026. Kling 4.5 Preview, PixVerse V7, FLUX 3.1 Video and HappyWan arrived on December 16 as video models for Enthusiast plans and above. Optional two-factor authentication launched the same day and works with standard authenticator apps. Muse Image 2 and Muse Video 2 from Meta followed on December 18, and Muse Image 2 costs 1 credit. P-Image-2 came on December 19, and its Low mode is open to everyone. Prompt Magic got a new look and a Personalised option on December 21. Prices were unchanged on December 28, on both monthly and yearly billing.",
+      source: "creator.nightcafe.studio/whats-new (entries dated 2026-12-15 to 2026-12-21) and creator.nightcafe.studio/pricing, monthly and yearly toggles -- Firecrawl, fetched 2026-12-28",
+      date: "2026-12-21",
+    },
+    {
       description: "Prices checked on December 9, 2026, with small corrections. Monthly billing now shows $12.49, $24.99, $39.99 and $62.49 for AI Hobbyist, AI Enthusiast, AI Creator and AI Artist. We had listed $12.50, $25, $40 and $62.50. Yearly billing is unchanged at $7.49, $14.99, $23.99 and $37.49 a month. Each paid plan card now lists a set of unlimited models. Base generations on those models cost no credits. They run in fast mode up to a monthly quota, then keep going in relax mode. Free users still get 5 credits a day and unlimited base Stable Diffusion images.",
       source: "creator.nightcafe.studio/pricing via Firecrawl, monthly and yearly toggles (fetched 2026-12-09)",
       date: "2026-12-09",
@@ -85,7 +90,7 @@ export const nightcafe: ToolReview = {
       date: "2026-11-27",
     },
     {
-      description: "Three legacy image models were retired early on November 18, 2026. NightCafe says its GPU provider cut off access to Style Transfer, Artistic and Coherent sooner than expected. Old creations made with them are unchanged. The Selfie Generator was retired on November 10, and NightCafe points users to Consistent Characters instead. GPT Image 1.5 was set to retire on December 1, and Gemini Omni Flash 1.1 on December 3.",
+      description: "Three legacy image models were retired early on November 18, 2026. NightCafe says its GPU provider cut off access to Style Transfer, Artistic and Coherent sooner than expected. Old creations made with them are unchanged. The Selfie Generator was retired on November 10, and NightCafe points users to Consistent Characters instead. GPT Image 1.5 was due to retire on December 1, and Gemini Omni Flash 1.1 on December 3. Neither retirement is confirmed on the vendor page as of 2026-12-28.",
       source: "creator.nightcafe.studio/whats-new (entries dated 2026-11-10, 2026-11-11 and 2026-11-18; fetched 2026-12-09)",
       date: "2026-11-18",
     },
@@ -120,8 +125,10 @@ export const nightcafe: ToolReview = {
   verdict:
     "NightCafe is the most approachable AI art platform for beginners and hobbyists. The free credits, community features, and fast-growing model list give it real staying power. Paid plans got better value in late 2026, because each one now includes unlimited base images on a set of models. But the credit policy changes, early model retirements and reliability issues have shaken trust with longtime users. It's still a solid starting point for AI art, just don't build a production workflow on it.",
 
-  lastReviewedDate: "2026-12-09",
+  lastReviewedDate: "2026-12-28",
   dataSources: [
+    { name: "NightCafe pricing (monthly $12.49 to $62.49; yearly $7.49 to $37.49 a month; unchanged)", url: "https://creator.nightcafe.studio/pricing", dateAccessed: "2026-12-28" },
+    { name: "NightCafe What's New (entries through 2026-12-21)", url: "https://creator.nightcafe.studio/whats-new", dateAccessed: "2026-12-28" },
     { name: "NightCafe pricing (monthly $12.49 to $62.49; yearly $7.49 to $37.49 a month)", url: "https://creator.nightcafe.studio/pricing", dateAccessed: "2026-12-09" },
     { name: "NightCafe What's New", url: "https://creator.nightcafe.studio/whats-new", dateAccessed: "2026-12-09" },
     { name: "NightCafe official site", dateAccessed: "2026-04-02" },

@@ -18,7 +18,7 @@ export const otterAi: ToolReview = {
   hasFreeTier: true,
   pricing: [
     {
-      plan: "Basic (free, verified 2026-12-07)",
+      plan: "Basic (free, verified 2026-12-28)",
       price: "$0",
       features: [
         "300 monthly transcription minutes",
@@ -29,7 +29,7 @@ export const otterAi: ToolReview = {
       ],
     },
     {
-      plan: "Pro (verified 2026-12-07)",
+      plan: "Pro (verified 2026-12-28)",
       price: "$16.99",
       period: "user/month billed monthly ($8.33/user/month billed annually, 51% off)",
       features: [
@@ -38,11 +38,12 @@ export const otterAi: ToolReview = {
         "10 monthly audio/video file imports",
         "Unlimited storage; AI Chat: 50 queries per user",
         "Advanced AI workflows and meeting templates; Salesforce, HubSpot and Zapier integrations",
+        "AI Chat with Gmail, Google Drive, Notion and Jira",
         "Students and teachers with a .edu email: $13.59 monthly or $6.67 a month billed $79.99 yearly",
       ],
     },
     {
-      plan: "Business (verified 2026-12-07)",
+      plan: "Business (verified 2026-12-28)",
       price: "$30",
       period: "user/month billed monthly ($19.99/user/month billed annually, 33% off); first-time subscribers pay $24 a month for the first 3 months on monthly billing",
       features: [
@@ -59,7 +60,7 @@ export const otterAi: ToolReview = {
       features: [
         "Everything in Business, with unlimited workspace members",
         "Unlimited custom AI workflows and Otter Sales Notetaker",
-        "AI Chat with Gmail, Google Drive, Notion and Jira",
+        "AI Chat with Salesforce, centralized customer calls and Live Assist coaching",
         "SSO and SCIM (100-user minimum), HIPAA add-on",
         "API and webhooks access; video replay for Zoom and Google Meet",
       ],
@@ -85,6 +86,11 @@ export const otterAi: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Year-end check: prices unchanged and two promises are still open (2026-12-28, vendor pricing page). Pro is still $16.99 a month or $8.33 billed yearly. Business is still $30 or $19.99, with $24 a month for the first 3 months for new monthly subscribers. Otter still lists 17 transcription languages, so the 14 more promised on November 10 have not arrived. Live Assist was due to reach all paid users within a few weeks of October 27. The comparison table still shows it on Enterprise only. One correction: AI Chat with Gmail, Google Drive, Notion and Jira is a Pro feature. We had listed it under Enterprise. Otter's press page shows no new release since our December 7 check.",
+      source: "Otter.ai pricing page (otter.ai/pricing, plan cards and comparison table; text identical to our 2026-12-07 copy), press page (otter.ai/press) and blog index (otter.ai/blog) -- fetched 2026-12-28",
+      date: "2026-12-28",
+    },
+    {
       description: "Pricing check: same prices, but Business is not fully unlimited (2026-12-07, vendor pricing page): Pro is still $16.99 a month or $8.33 billed yearly. Business is still $30 a month or $19.99 billed yearly. New first-time Business subscribers on monthly billing see $24 a month for the first 3 months. The comparison table corrects an earlier note on this page. Business has unlimited live meetings and recordings, but imported files are still capped at 6,000 minutes per user a month. Business workspaces allow up to 25 members, Pro and Basic up to 5. AI Chat allows 20, 50 or 200 queries a month on Basic, Pro and Business. SSO and SCIM require a license of at least 100 users.",
       source: "Otter.ai pricing page (otter.ai/pricing, plan cards and comparison table) -- Firecrawl render with US location and curl copy, fetched 2026-12-07",
       date: "2026-12-07",
@@ -95,7 +101,7 @@ export const otterAi: ToolReview = {
       date: "2026-11-10",
     },
     {
-      description: "Work Mode and Live Assist, a week after a $320M raise (2026-10-27, vendor press release): Work Mode writes a pre-meeting brief from past calls, open action items and files in connected apps such as Google Drive. After the call it drafts follow-up emails, proposals and CRM updates for you to review. Otter said Work Mode was available that day for all paid users. Live Assist shows private coaching tips inside the Zoom, Teams or Google Meet window during a call. It launched for Enterprise customers first, and Otter said it would reach all paid users within a few weeks. On October 20, Otter announced $320 million in growth financing from General Catalyst's Customer Value Fund and said it has more than 40 million users.",
+      description: "Work Mode and Live Assist, a week after a $320M raise (2026-10-27, vendor press release): Work Mode writes a pre-meeting brief from past calls, open action items and files in connected apps such as Google Drive. After the call it drafts follow-up emails, proposals and CRM updates for you to review. Otter said Work Mode was available that day for all paid users. Live Assist shows private coaching tips inside the Zoom, Teams or Google Meet window during a call. It launched for Enterprise customers first, and Otter said it would reach all paid users within a few weeks. As of 2026-12-28 the pricing table still lists Assist for Enterprise only. On October 20, Otter announced $320 million in growth financing from General Catalyst's Customer Value Fund and said it has more than 40 million users.",
       source: "Otter.ai press releases (otter.ai/blog/otter-rethinks-the-meeting-new-ai-preps-you-coaches-you-and-follows-through, dateline October 27, 2026; otter.ai/blog/general-catalyst-backs-otter-ais-voice-ai-ambitions-with-320m-growth-investment, dateline October 20, 2026) -- fetched 2026-12-07",
       date: "2026-10-27",
     },
@@ -122,10 +128,14 @@ export const otterAi: ToolReview = {
   notFor:
     "People in industries with strict confidentiality requirements who can't send meeting audio to a third party, or anyone expecting the free tier to cover real meetings.",
   verdict:
-    "Otter.ai solves a real problem -- nobody wants to take meeting notes. The auto-join and summary features work well enough that you can stop worrying about capturing everything, and the annual Pro price is hard to beat. Work Mode and Live Assist now push it toward an assistant that preps you and coaches you, not just a scribe. But the accuracy isn't perfect, the free tier is too limited, monthly billing doubles the cost, and you'll want to double-check important action items rather than blindly trusting the AI summary.",
+    "Otter.ai solves a real problem -- nobody wants to take meeting notes. The auto-join and summary features work well enough that you can stop worrying about capturing everything, and the annual Pro price is hard to beat. Work Mode now pushes it toward an assistant that preps you, not just a scribe, and Enterprise customers also get Live Assist coaching. But the accuracy isn't perfect, the free tier is too limited, monthly billing doubles the cost, and you'll want to double-check important action items rather than blindly trusting the AI summary.",
 
-  lastReviewedDate: "2026-12-07",
+  lastReviewedDate: "2026-12-28",
   dataSources: [
+    { name: "Otter.ai pricing page -- prices unchanged; 17 languages; Assist on Enterprise only; AI Chat connectors on Pro (fetched 2026-12-28)", url: "https://otter.ai/pricing", dateAccessed: "2026-12-28" },
+    { name: "Otter.ai press page (no new release since 2026-12-07)", url: "https://otter.ai/press", dateAccessed: "2026-12-28" },
+    { name: "Otter.ai homepage (text unchanged since 2026-12-07)", url: "https://otter.ai/", dateAccessed: "2026-12-28" },
+    { name: "Otter.ai blog index (only guides since 2026-12-07, no product posts)", url: "https://otter.ai/blog", dateAccessed: "2026-12-28" },
     { name: "Otter.ai pricing page -- Basic free, Pro $16.99/$8.33, Business $30/$19.99 ($24 for 3 months for new monthly subscribers), Enterprise custom; 6,000-minute import cap on Business (fetched 2026-12-07)", url: "https://otter.ai/pricing", dateAccessed: "2026-12-07" },
     { name: "Otter.ai: 27 new languages and multilingual capabilities (2026-11-10)", url: "https://otter.ai/blog/otter-ai-announces-its-biggest-multilingual-leap-yet-27-new-languages-and-multilingual-capabilities", dateAccessed: "2026-12-07" },
     { name: "Otter.ai: Otter Rethinks the Meeting -- Work Mode and Live Assist (2026-10-27)", url: "https://otter.ai/blog/otter-rethinks-the-meeting-new-ai-preps-you-coaches-you-and-follows-through", dateAccessed: "2026-12-07" },

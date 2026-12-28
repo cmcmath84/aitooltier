@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const jamba: ToolReview = {
   slug: "jamba",
   name: "AI21 Jamba2",
-  tagline: "AI21 Labs' hybrid SSM-Transformer open-weight family. Jamba2 (2026-01-08) comes in a 3B dense size and a Mini MoE with 12B active / 52B total parameters, under Apache 2.0 with 256K context. AI21's API serves Jamba2 Mini as jamba-mini at $0.20 / $0.40 per 1M tokens, while AI21 itself now sells post-training services.",
+  tagline: "AI21 Labs' hybrid SSM-Transformer open-weight family. Jamba2 (2026-01-08) comes in a 3B dense size and a Mini MoE with 12B active / 52B total parameters, under Apache 2.0 with 256K context. AI21's API serves Jamba2 Mini as jamba-mini at $0.20 / $0.40 per 1M tokens, while AI21 itself now sells post-training services and launched its AI21 Platform for that work on 2026-12-16.",
   category: "ai-local-models",
   url: "https://www.ai21.com/blog/introducing-jamba2/",
 
@@ -57,6 +57,11 @@ export const jamba: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "AI21 Platform launched, and still no Jamba news (2026-12-16). AI21 introduced the AI21 Platform, which it calls 'the frontier platform for post-training'. AI21 researchers train a custom model with your team inside it, and your team keeps the weights, datasets, eval suite and training recipe. The post does not mention Jamba. Neither do the three later posts, two on AI21's Harness Optimizer (December 17) and one on a training fix called Frozen Dither (December 22). Jamba prices were unchanged on 2026-12-28 at $0.2 / $0.4 per 1M tokens for Jamba Mini and $2 / $8 for Jamba Large. The docs still point jamba-mini to Jamba2 Mini and jamba-large to Jamba Large 1.7. No new ai21labs weights have appeared since 2026-01-06.",
+      source: "ai21.com/blog/ai21-post-training-platform (datePublished 2026-12-16) + ai21.com/blog (posts dated 2026-12-17 and 2026-12-22) + ai21.com/pricing + docs.ai21.com/docs/jamba-foundation-models.md + huggingface.co/api/models?author=ai21labs -- fetched 2026-12-28",
+      date: "2026-12-16",
+    },
+    {
       description: "Still no Jamba news, and the API version question is answered (checked 2026-12-10). AI21's docs say the jamba-mini endpoint points to jamba-mini-2-2026-01, which is Jamba2 Mini. The jamba-large endpoint still points to Jamba Large 1.7 from July 2025, a 398B model with 94B active parameters. Jamba2 3B has no API endpoint. Prices are unchanged at $0.2 / $0.4 per 1M tokens for Jamba Mini and $2 / $8 for Jamba Large. AI21's four blog posts from 2026-11-02 to 2026-12-01 cover post-training on NVIDIA Nemotron and a Python agent library called Teel. None mention Jamba. No new ai21labs weights have appeared since 2026-01-06.",
       source: "docs.ai21.com/docs/jamba-foundation-models (Model Details and API Versioning) + ai21.com/pricing + ai21.com/blog (posts dated 2026-11-02, 11-04, 11-05, 12-01) + huggingface.co/api/models?author=ai21labs -- fetched 2026-12-10",
       date: "2026-12-10",
@@ -86,16 +91,18 @@ export const jamba: ToolReview = {
   notFor: "Absolute peak-quality use cases where DeepSeek, GLM, or Qwen score higher. Also not for teams unwilling to deal with hybrid SSM-Transformer runtime quirks in their inference stack. And not ideal for heavy multilingual use cases -- Jamba is English-first.",
   verdict: "AI21 Jamba2 (January 2026) is the strongest pure-play hybrid SSM-Transformer open-weight release in 2026 outside of IBM Granite 4, and one of the few open-weight options where the 3B-dense variant is genuinely deployable on phones and laptops without major quality compromise. The architectural efficiency at 256K context is real and matters for long-document workflows. Absolute benchmarks lag the top Chinese models at comparable sizes, so pick Jamba for its architecture and edge story, not for peak score chasing. Factor in AI21's 2026 shift toward post-training services, which leaves Jamba's roadmap uncertain.",
 
-  lastReviewedDate: "2026-12-10",
+  lastReviewedDate: "2026-12-28",
   dataSources: [
-    { name: "AI21 docs: Jamba models (jamba-mini points to jamba-mini-2-2026-01; jamba-large to 1.7)", url: "https://docs.ai21.com/docs/jamba-foundation-models.md", dateAccessed: "2026-12-10" },
+    { name: "AI21 blog: Announcing the AI21 Platform for frontier-level specialized intelligence (2026-12-16; no Jamba mention)", url: "https://www.ai21.com/blog/ai21-post-training-platform/", dateAccessed: "2026-12-28" },
+    { name: "Hugging Face API: ai21labs models by creation date (newest repos 2026-01-06)", url: "https://huggingface.co/api/models?author=ai21labs&sort=createdAt&direction=-1&limit=10", dateAccessed: "2026-12-28" },
+    { name: "AI21 docs: Jamba models (jamba-mini points to jamba-mini-2-2026-01; jamba-large to 1.7)", url: "https://docs.ai21.com/docs/jamba-foundation-models.md", dateAccessed: "2026-12-28" },
     { name: "AI21 docs: Model availability by platform", url: "https://docs.ai21.com/docs/model-availability-across-platforms.md", dateAccessed: "2026-12-10" },
-    { name: "AI21 blog index (newest post Dec 1, 2026)", url: "https://www.ai21.com/blog/", dateAccessed: "2026-12-10" },
-    { name: "AI21 homepage (post-training focus)", url: "https://www.ai21.com/", dateAccessed: "2026-12-10" },
-    { name: "AI21 pricing (Jamba Mini $0.2 / $0.4, Jamba Large $2 / $8 per 1M tokens)", url: "https://www.ai21.com/pricing/", dateAccessed: "2026-12-10" },
+    { name: "AI21 blog index (newest post Dec 22, 2026)", url: "https://www.ai21.com/blog/", dateAccessed: "2026-12-28" },
+    { name: "AI21 homepage (post-training focus)", url: "https://www.ai21.com/", dateAccessed: "2026-12-28" },
+    { name: "AI21 pricing (Jamba Mini $0.2 / $0.4, Jamba Large $2 / $8 per 1M tokens)", url: "https://www.ai21.com/pricing/", dateAccessed: "2026-12-28" },
     { name: "AI21 blog: Partners with Gong, Deel and Alice to post-train on Nemotron 3.5 Super VL (2026-10-15)", url: "https://www.ai21.com/blog/ai21-post-trains-nvidia-nemotron-35-super-vl/", dateAccessed: "2026-10-29" },
     { name: "Hugging Face: ai21labs", url: "https://huggingface.co/ai21labs", dateAccessed: "2026-10-29" },
-    { name: "AI21: Introducing Jamba2", url: "https://www.ai21.com/blog/introducing-jamba2/", dateAccessed: "2026-04-17" },
+    { name: "AI21: Introducing Jamba2", url: "https://www.ai21.com/blog/introducing-jamba2/", dateAccessed: "2026-12-28" },
     { name: "Hugging Face: AI21-Jamba2-Mini", url: "https://huggingface.co/ai21labs/AI21-Jamba2-Mini", dateAccessed: "2026-04-17" },
   ],
   affiliateUrl: "https://www.ai21.com/blog/introducing-jamba2/",

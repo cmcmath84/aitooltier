@@ -80,6 +80,11 @@ export const opusClip: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Brand Kit now stores brand colors and fonts (2026-12-28, OpusClip changelog). You save your colors and fonts once and apply them in one click. They show up when you style captions, headlines, text, lower thirds, backgrounds, motion graphics and AI viral hooks. You can upload a custom font or choose one from the OpusClip library. The pricing page now lists 'Up to 5 fonts' beside 'Upload custom font'. Prices are unchanged from December 9. Free gives 60 credits a month. Starter is $15 a month for 150 credits. Pro is $29 a month, or $14.50 a month billed yearly at $174.",
+      source: "opusclip.canny.io/changelog (entry dated December 28, 2026) and opus.pro/pricing (curl, compared with our 2026-12-09 copy) -- fetched 2026-12-28",
+      date: "2026-12-28",
+    },
+    {
       description: "Prices checked on December 9, 2026, and our plan details were wrong. OpusClip sells credits, not processing minutes. Free gives 60 credits a month, with watermarked clips up to 1080p. Starter is $15 a month for 150 credits, and it is sold monthly only. Pro is $29 a month, or $14.50 a month billed yearly at $174 a year. One Pro pack gives 300 credits a month, or 3,600 over 12 months, and you can stack up to 15 packs. Unused yearly Pro credits roll over for 2 months.",
       source: "opus.pro/pricing (curl and Firecrawl, fetched 2026-12-09)",
       date: "2026-12-09",
@@ -114,8 +119,12 @@ export const opusClip: ToolReview = {
   notFor: "Creators who want full manual control of every cut. OpusClip has a text and timeline editor, but its strength is letting the AI pick moments. Pro editors may still finish in Premiere Pro or DaVinci Resolve.",
   verdict: "Opus Clip is the best long-to-short video tool on the market right now. It genuinely delivers on the promise of turning a 30-minute video into 10 usable short clips with minimal effort. The AI clipping is surprisingly good at finding engaging moments. Version 4.0 widens the pitch, because it now edits raw talking-head takes into finished videos too. It is still a starting point, so review and tweak clips before posting. At $15 a month for Starter, or $14.50 to $29 a month for Pro, it pays for itself if you repurpose content often.",
 
-  lastReviewedDate: "2026-12-09",
+  lastReviewedDate: "2026-12-28",
   dataSources: [
+    { name: "OpusClip pricing (Free 60 credits; Starter $15 monthly; Pro $29 monthly or $174/year; unchanged)", url: "https://www.opus.pro/pricing", dateAccessed: "2026-12-28" },
+    { name: "OpusClip changelog (Brand Kit colors and fonts, December 28, 2026)", url: "https://opusclip.canny.io/changelog", dateAccessed: "2026-12-28" },
+    { name: "OpusClip blog index (no new posts since 2026-12-09)", url: "https://www.opus.pro/blog", dateAccessed: "2026-12-28" },
+    { name: "OpusClip homepage (title and plans unchanged)", url: "https://www.opus.pro/", dateAccessed: "2026-12-28" },
     { name: "OpusClip pricing (Starter $15 monthly; Pro $29 monthly or $174/year)", url: "https://www.opus.pro/pricing", dateAccessed: "2026-12-09" },
     { name: "OpusClip blog: Introducing OpusClip 4.0 (November 2, 2026)", url: "https://www.opus.pro/blog/opusclip-4-0", dateAccessed: "2026-12-09" },
     { name: "OpusClip changelog", url: "https://opusclip.canny.io/changelog", dateAccessed: "2026-12-09" },

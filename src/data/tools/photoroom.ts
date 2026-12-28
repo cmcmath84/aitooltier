@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const photoroom: ToolReview = {
   slug: "photoroom",
   name: "PhotoRoom",
-  tagline: "AI background removal and product photo editor -- built for e-commerce sellers who need clean listings fast. **Video Ad Maker, launched October 21, 2026, turns product photos into short video ads on the Max and Ultra plans.**",
+  tagline: "AI background removal and product photo editor -- built for e-commerce sellers who need clean listings fast. **Video Ad Maker turns product photos into short video ads on the Max and Ultra plans, and since December 22, 2026 it is rolling out the Muse 2 video model from Meta.**",
   category: "ai-photo-editing",
   url: "https://www.photoroom.com",
 
@@ -58,6 +58,11 @@ export const photoroom: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Muse 2 comes to Video Ad Maker (2026-12-22, vendor post). Photoroom added Muse 2, which it calls Meta's newest AI video model. Photoroom says people, hands and movement look real, so UGC-style ads gain the most. The model works from your product photos and makes voice, dialogue and sound effects in the same pass as the video. Photoroom cites a number 1 rank among 52 models on Arena's text-to-video leaderboard as of December 16, 2026. The rollout started on web on December 22 with some users and will reach everyone over the coming weeks. iOS and Android are coming soon. Prices were unchanged on December 28: Pro $7.50, Max $20.99 and Ultra $82.50 a month, billed yearly. The MCP page now also lists Grok and Meta Muse as supported assistants.",
+      source: "photoroom.com/inside-photoroom/muse-2-video-ad-maker (JSON-LD datePublished 2026-12-22); photoroom.com/pricing, photoroom.com/mcp and help.photoroom.com articles 15284788 and 12523455 -- fetched 2026-12-28",
+      date: "2026-12-22",
+    },
+    {
       description: "Prices checked on December 9, 2026. Pro is still $7.50, Max $20.99 and Ultra $82.50 a month, billed yearly. They include 8,000, 25,000 and 75,000 AI credits and 1,000, 3,000 and 10,000 exports a month. One thing changed since October. The pricing page now says Pro, Max and Ultra include no API allowance, and the API has its own plans. In October it offered an API and MCP credit wallet with each plan. Edits through Photoroom's MCP server still use your plan credits. Free accounts get 100 exports a month, for personal use only.",
       source: "photoroom.com/pricing (curl and Firecrawl); photoroom.com/mcp; help.photoroom.com articles 15284788 (export limit) and 12523455 (free accounts) -- fetched 2026-12-09",
       date: "2026-12-09",
@@ -97,8 +102,15 @@ export const photoroom: ToolReview = {
   notFor: "Photographers who need full creative editing control. PhotoRoom is a product photo factory, not a creative tool. Use Photoshop or Lightroom for actual photo editing.",
   verdict: "PhotoRoom is the best tool for high-volume product photo editing, period. Background removal is nearly flawless, batch mode is a genuine differentiator, and the mobile app means you can shoot and edit from anywhere. The free tier lets you kick the tires, though it is for personal use only. Max and Ultra now add Video Ad Maker, which makes short product video ads from your photos. Just be aware that the company has a track record of changing plan terms on existing customers, so read the fine print on what you're actually getting.",
 
-  lastReviewedDate: "2026-12-09",
+  lastReviewedDate: "2026-12-28",
   dataSources: [
+    { name: "Photoroom pricing (Pro $7.50 / Max $20.99 / Ultra $82.50 a month, billed yearly; unchanged)", url: "https://www.photoroom.com/pricing", dateAccessed: "2026-12-28" },
+    { name: "Photoroom: Muse 2 is now in Video Ad Maker (December 22, 2026)", url: "https://www.photoroom.com/inside-photoroom/muse-2-video-ad-maker", dateAccessed: "2026-12-28" },
+    { name: "Inside Photoroom (post index)", url: "https://www.photoroom.com/inside-photoroom", dateAccessed: "2026-12-28" },
+    { name: "Photoroom MCP server page (now lists Grok and Meta Muse)", url: "https://www.photoroom.com/mcp", dateAccessed: "2026-12-28" },
+    { name: "Photoroom Help Center: Export limit (unchanged)", url: "https://help.photoroom.com/en/articles/15284788-export-limit", dateAccessed: "2026-12-28" },
+    { name: "Photoroom Help Center: Free accounts and commercial use (unchanged)", url: "https://help.photoroom.com/en/articles/12523455-free-accounts-and-commercial-use", dateAccessed: "2026-12-28" },
+    { name: "Photoroom homepage (title and owner unchanged)", url: "https://www.photoroom.com/", dateAccessed: "2026-12-28" },
     { name: "Photoroom pricing (Pro $7.50 / Max $20.99 / Ultra $82.50 a month, billed yearly)", url: "https://www.photoroom.com/pricing", dateAccessed: "2026-12-09" },
     { name: "Photoroom: Introducing Video Ad Maker (October 21, 2026)", url: "https://www.photoroom.com/inside-photoroom/video-ad-maker-launch", dateAccessed: "2026-12-09" },
     { name: "Photoroom: What's new in product, November 2026", url: "https://www.photoroom.com/inside-photoroom/what-s-new-in-product-november-2026", dateAccessed: "2026-12-09" },

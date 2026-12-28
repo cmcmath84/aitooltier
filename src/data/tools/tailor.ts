@@ -17,7 +17,7 @@ export const tailor: ToolReview = {
 
   hasFreeTier: true,
   pricing: [
-    { plan: "Free", price: "$0", features: ["3 tailored resumes/month", "Resume editor", "PDF and Word downloads", "Upload up to 30 career docs", "No card required", "Job finder not included"] },
+    { plan: "Free", price: "$0", features: ["3 tailored resumes/month", "Up to 25 attempts in any 24 hours, 3 at once (failed attempts count)", "Resume editor", "PDF and Word downloads", "Upload up to 30 career docs", "No card required", "Job finder not included"] },
     { plan: "Standard", price: "$11.99", period: "month", features: ["Unlimited resume generations", "Resume editor", "Job finder", "Upload up to 30 career docs", "7-day trial (card required)", "Cancel any time; latest charge refunded in full on request"] },
     { plan: "Standard (quarterly)", price: "$24.99", period: "3 months", features: ["Same features as Standard monthly", "Saves 30% vs monthly billing"] },
   ],
@@ -39,6 +39,11 @@ export const tailor: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Checked December 28, 2026: prices and plans are unchanged. Free is $0 with 3 tailored resumes a month. Standard is $11.99 a month or $24.99 a quarter, with a 7-day trial that needs a card. One detail is new since our December 10 check. The pricing page now states a rate limit for free accounts: up to 25 attempts in any 24 hours, with up to 3 at once. Failed attempts count toward that limit. The site does not date the change, so this is the day we saw it.",
+      source: "gettailor.ai/pricing (page title 'TAILOR Pricing: Free and Standard Plans'; structured offers Free 0, Standard Monthly 11.99, Standard Quarterly 24.99), home page and FAQ, fetched 2026-12-28; compared with our 2026-12-10 copy",
+      date: "2026-12-28",
+    },
+    {
       description: "Faster resumes, three templates and a free keyword checker: TAILOR's site now says a tailored resume takes about a minute. Our October check quoted about 1.5 minutes. The FAQ lists three single-column templates: Modern, Classic and Compact. TAILOR can write in the posting's language, so a Spanish posting gets a Spanish resume. A free ATS keyword checker runs in your browser with no sign-in, and nothing is uploaded. Standard can be cancelled any time, and TAILOR refunds your latest charge in full on request. Prices did not change. The site does not date these changes, so this is the day we saw them.",
       source: "gettailor.ai home page, FAQ, /ats-checker and /pricing (structured offers Free 0, Standard Monthly 11.99, Standard Quarterly 24.99), fetched 2026-12-10",
       date: "2026-12-10",
@@ -54,11 +59,11 @@ export const tailor: ToolReview = {
   notFor: "People who need a resume written from scratch, or anyone looking for a full career platform with cover letters, interview prep, and networking features.",
   verdict: "T-AI-LOR (now styled TAILOR) does one thing and does it well: it reads your existing resumes and career documents and cuts a resume for a specific job posting in about a minute, dropping keywords your record cannot support. The job match score is a nice touch. It's not going to replace a career coach, but at $11.99/mo (or $24.99 a quarter) it's still cheaper than a single professionally written resume. The free plan now stops at 3 tailored resumes a month, so if you're applying to 10+ positions you'll need Standard, and the time savings alone justify it.",
 
-  lastReviewedDate: "2026-12-10",
+  lastReviewedDate: "2026-12-28",
   dataSources: [
-    { name: "TAILOR pricing: Free 3 resumes/month, Standard $11.99/mo or $24.99/quarter", url: "https://www.gettailor.ai/pricing", dateAccessed: "2026-12-10" },
-    { name: "TAILOR home page (resume in about a minute)", url: "https://www.gettailor.ai/", dateAccessed: "2026-12-10" },
-    { name: "TAILOR FAQ (free plan, templates, languages, refunds, AI providers)", url: "https://www.gettailor.ai/faq", dateAccessed: "2026-12-10" },
+    { name: "TAILOR pricing: Free 3 resumes/month, Standard $11.99/mo or $24.99/quarter", url: "https://www.gettailor.ai/pricing", dateAccessed: "2026-12-28" },
+    { name: "TAILOR home page (resume in about a minute)", url: "https://www.gettailor.ai/", dateAccessed: "2026-12-28" },
+    { name: "TAILOR FAQ (free plan, templates, languages, refunds, AI providers)", url: "https://www.gettailor.ai/faq", dateAccessed: "2026-12-28" },
     { name: "TAILOR free ATS keyword checker", url: "https://www.gettailor.ai/ats-checker", dateAccessed: "2026-12-10" },
     { name: "gettailor.ai official site", dateAccessed: "2026-04-06" },
     { name: "gettailor.ai/pricing", dateAccessed: "2026-04-06" },

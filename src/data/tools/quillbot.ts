@@ -46,7 +46,7 @@ export const quillbot: ToolReview = {
       period: "month (billed yearly)",
       features: [
         "All Premium features",
-        "Billed $99.95/year (some visitors are shown $109.95 or $119.95)",
+        "Billed $99.95/year (some visitors are shown $109.95 to $149.95)",
         "2-year plan: $159.95 ($6.66/mo)",
       ],
     },
@@ -73,9 +73,14 @@ export const quillbot: ToolReview = {
     "125-word paraphrase limit (2 modes) on the free tier is tight -- you'll hit it constantly on anything longer than a paragraph",
     "Plagiarism checker is basic compared to Turnitin or Grammarly",
     "Heavy reliance on synonym swapping rather than true rewriting at times",
-    "Prices are A/B tested, so you may be shown up to $24.95 a month or $119.95 a year for the same Premium plan",
+    "Prices are A/B tested, so you may be shown up to $24.95 a month or $149.95 a year for the same Premium plan",
   ],
   knownIssues: [
+    {
+      description: "Base prices unchanged, but the price tests now go higher: On December 28, 2026, the plan data in quillbot.com/premium still listed the same base prices: $19.95 a month, $39.95 a quarter, $79.95 for six months, $99.95 a year and $159.95 for two years. The page still carries test price sets. Monthly test prices are $21.95, $23.95 or $24.95. Yearly test prices are $109.95, $119.50, $119.95 or $149.95. The highest yearly test price we saw is $149.95, which works out to $12.50 a month. Some sets also raise the quarterly price to $43.95 or $47.95. One of our page loads showed $9.95 a month billed yearly and another showed $8.33. The free plan is still 125 words in 2 modes. The footer still reads 'Quillbot, a Learneo, Inc. business'.",
+      source: "quillbot.com/premium (rendered twice via Firecrawl, plan data embedded in the page); QuillBot blog post list -- fetched 2026-12-28",
+      date: "2026-12-28",
+    },
     {
       description: "The price you see may not be the base price: On December 9, 2026, quillbot.com/premium still carried the same base prices: $19.95 a month, $39.95 a quarter, $79.95 for six months, $99.95 a year and $159.95 for two years. The page also holds several test price sets. They show monthly prices of $21.95, $23.95 or $24.95 and yearly prices of $109.95 ($9.16 a month) or $119.95. One of our page loads showed $9.16 a month and another showed $8.33. The free plan now lists 125 words in 2 paraphrasing modes, not the 100 words this page showed in October. The footer still reads 'Quillbot, a Learneo, Inc. business', and the site now spells the name Quillbot.",
       source: "quillbot.com/premium (rendered via Firecrawl, plan data embedded in the page) and quillbot.com -- fetched 2026-12-09",
@@ -106,11 +111,11 @@ export const quillbot: ToolReview = {
   notFor: "Professional writers or editors who need high-quality rewriting -- the output often needs manual cleanup.",
   verdict: "QuillBot is the most popular paraphrasing tool for a reason: it's cheap, easy, and good enough for quick rewrites. But 'good enough' is the key phrase. The output regularly needs human editing, and power users will outgrow the free tier in minutes. If you just need to rephrase a few sentences for an email or assignment, it works great. If you need polished, publication-ready rewrites, you'll want something better.",
 
-  lastReviewedDate: "2026-12-09",
+  lastReviewedDate: "2026-12-28",
   dataSources: [
-    { name: "QuillBot Premium pricing", url: "https://quillbot.com/premium", dateAccessed: "2026-12-09" },
+    { name: "QuillBot Premium pricing", url: "https://quillbot.com/premium", dateAccessed: "2026-12-28" },
     { name: "QuillBot homepage", url: "https://quillbot.com/", dateAccessed: "2026-12-09" },
-    { name: "QuillBot blog posts (WordPress API)", url: "https://quillbot.com/blog/wp-json/wp/v2/posts", dateAccessed: "2026-12-09" },
+    { name: "QuillBot blog posts (WordPress API)", url: "https://quillbot.com/blog/wp-json/wp/v2/posts", dateAccessed: "2026-12-28" },
     { name: "QuillBot official site", dateAccessed: "2026-04-02" },
     { name: "Reddit r/QuillBot", dateAccessed: "2026-04-02" },
     { name: "Trustpilot reviews", dateAccessed: "2026-04-02" },

@@ -2,8 +2,8 @@ import { ToolReview } from "@/lib/types";
 
 export const seedance: ToolReview = {
   slug: "seedance",
-  name: "Seedance 2.5 (ByteDance)",
-  tagline: "**In November 2026 ByteDance added Seedance 2.5 Flash, a cheaper 480p and 720p version, and 10-bit 4K output for Seedance 2.5 to its BytePlus API.** Seedance 2.5 makes 30-second clips with synchronized audio in one pass, at $1.156 per 5-second 720p clip or $4.568 at 4K, while 2.5 Flash costs $0.76 at 720p. Dreamina (from $15 a month) and CapCut Pro ($19.99 a month) both sell it to US users",
+  name: "Seedance 2.6 (ByteDance)",
+  tagline: "**ByteDance added Seedance 2.6 and a cheaper Seedance 2.6 Flash to its BytePlus API in December 2026, and Dreamina now offers both.** Seedance 2.6 makes clips of up to 30 seconds with synchronized sound, at $1.264 per 5-second 720p clip or $5.054 at 4K, while 2.6 Flash lists at $0.508 at 720p. Dreamina (from $15 a month) and CapCut Pro ($19.99 a month) sell Seedance to US users, though CapCut's pricing page still names Seedance 2.5",
   category: "ai-video-generators",
   url: "https://dreamina.capcut.com/",
 
@@ -35,8 +35,8 @@ export const seedance: ToolReview = {
         "Seedance 2.5 from $0.12 per second in the first month; Seedance 2.0 Mini at 480p from $0.007 per second",
         "Up to 240 seconds at 720p or 600 seconds at 480p with Seedance 2.0 Mini, per CapCut",
         "Native CapCut timeline integration; 7-day free trial for new users",
-        "CapCut Ultra is $79 a month with 8,645 credits; Team is $12.49 per seat a month",
-        "US reference prices checked 2026-12-10; this row said $9.99 at our April check",
+        "CapCut Ultra is $79 a month with 8,645 credits; Team showed $28 per seat a month on 2026-12-28 ($12.49 on 2026-12-10)",
+        "US reference prices checked 2026-12-28; this row said $9.99 at our April check",
       ],
     },
     {
@@ -56,6 +56,7 @@ export const seedance: ToolReview = {
       period: "month",
       features: [
         "Standard $36 (3,885 credits), Advanced $79 (8,645) or $159 (17,600), Ultra $520 (59,000)",
+        "Seedance 2.6 and 2.6 Flash are live on Dreamina; eligible Advanced, Ultra and Team annual plans get up to 30 days of unlimited 720p generation with them, per Dreamina (checked 2026-12-28)",
         "Dreamina Unlimited (November 2026): eligible plans get 7 to 30 days of unlimited Seedance generations, depending on plan and billing cycle",
         "In that offer, Seedance 2.5 runs at 480p and 720p, with 1080p only on Ultra quarterly or annual",
         "Local prices, credit tiers and taxes differ by region",
@@ -63,10 +64,12 @@ export const seedance: ToolReview = {
     },
     {
       plan: "BytePlus ModelArk API",
-      price: "$1.156",
-      period: "per 5s 720p clip (Seedance 2.5)",
+      price: "$1.264",
+      period: "per 5s 720p clip (Seedance 2.6)",
       features: [
-        "Seedance 2.5: about $0.103/s at 480p, $0.231/s at 720p, $0.569/s at 1080p and $0.914/s at 4K ($4.568 per 5s 4K clip)",
+        "Seedance 2.6 (December 2026): about $0.253/s at 720p, $0.622/s at 1080p and $1.011/s at 4K ($5.054 per 5s 4K clip); no 480p",
+        "Seedance 2.6 Flash: $0.25 per 5s 480p clip, $0.508 at 720p and $1.021 at 1080p at list price; 20% off until January 14, 2027 for individual users and January 31, 2027 for enterprise users",
+        "Seedance 2.5: $1.156 per 5s 720p clip ($0.231/s), $2.843 at 1080p and $4.568 at 4K",
         "Seedance 2.5 Flash (November 2026): $0.34 per 5s 480p clip and $0.76 at 720p; no 1080p or 4K",
         "Seedance 2.0: $0.76 per 5s 720p clip, $3.89 per 5s 4K clip; 2.0 Fast and 2.0 Mini cost less",
         "Video inputs cost more; videos made with the copyrighted IPs ModelArk offers add a copyright fee per IP per second",
@@ -82,9 +85,10 @@ export const seedance: ToolReview = {
     "Native CapCut integration means if you already edit video on your phone, Seedance clips drop into your timeline with zero friction -- no export, no file transfer, no separate app. CapCut's US pricing page now sells Seedance 2.5 on Pro, Ultra and Team",
     "Seedance 2.5 generates 30-second clips in a single pass and extends them over multiple rounds, so short-form content (TikTok, Reels, Shorts) rarely needs stitched generations; on the API it now also renders 10-bit 4K",
     "Seedance 2.5 Flash (November 2026) brings the 2.5 feature set to 480p and 720p at $0.76 per 5-second 720p clip on BytePlus, about a third less than full Seedance 2.5",
+    "Seedance 2.6 Flash (December 2026) adds 1080p to the cheaper Flash line, at a list price of $1.021 per 5-second 1080p clip on BytePlus, where 2.5 Flash stopped at 720p",
   ],
   cons: [
-    "On the BytePlus API, Seedance 2.5 costs about $0.231 per second at 720p versus $0.15 for Seedance 2.0, and 4K costs about $0.914 per second. Seedance 2.5 Flash matches the $0.15 rate but stops at 720p",
+    "On the BytePlus API each new version has cost more. Seedance 2.6 is about $0.253 per second at 720p, against $0.231 for Seedance 2.5 and $0.15 for Seedance 2.0, and 4K on 2.6 is about $1.011 per second. The Flash versions are cheaper, at about $0.102 per second at 720p for 2.6 Flash",
     "Access still varies by country. CapCut and Dreamina now sell Seedance 2.5 to US users, but we found no ByteDance statement formally ending its March 2026 pause on the international rollout, and both services say model access varies by region",
     "ByteDance ownership and data-practice concerns remain real for many Western users -- if Seedance usage triggers the same regulatory scrutiny TikTok did, access policies could change fast and unpredictably",
     "Generation quality is noticeably better with Chinese-language prompts -- English prompts work but the model was trained on a Chinese-dominant corpus, and the gap is visible in detail and coherence",
@@ -92,6 +96,16 @@ export const seedance: ToolReview = {
     "Character consistency via Identity Lock occasionally produces uncanny effects at shot seams -- the face is the same, but micro-expressions between shots can read as slightly off",
   ],
   knownIssues: [
+    {
+      description: "Seedance 2.6 and 2.6 Flash (December 2026). BytePlus ModelArk's December release notes list two new models, dreamina-seedance-2-6-261215 and dreamina-seedance-2-6-flash-261215. BytePlus calls Seedance 2.6 the next-generation model, 'with further improvements in handling fast motion, visual aesthetics, and instruction following'. It makes 720p, 1080p and 4K video but not 480p. A 5-second clip costs about $1.264 at 720p, $3.110 at 1080p and $5.054 at 4K. Seedance 2.6 Flash is the lighter version, at 480p, 720p and 1080p. Its list price is $0.508 per 5-second 720p clip. Flash is 20% off until January 14, 2027 for individual users and January 31, 2027 for enterprise users. Dreamina says Seedance 2.6 is live there too. ByteDance Seed has not published a blog post about it.",
+      source: "BytePlus ModelArk: Model releases (202612) and Model pricing (last updated December 27, 2026), read through Firecrawl and curl; Dreamina Seedance 2.6 page (dreamina.capcut.com/seedance/seedance-2-6); seed.bytedance.com/en -- fetched 2026-12-28",
+      date: "2026-12",
+    },
+    {
+      description: "CapCut Team price (checked December 28, 2026). CapCut's US pricing page now shows Team at $28 per seat a month, or $250 per seat a year for two seats. On December 10 it showed $12.49 per seat a month. Pro is still $19.99 a month with 1,200 credits, and Ultra is still $79 with 8,645. The page still names Seedance 2.5 and Seedance 2.0 Mini, not Seedance 2.6. CapCut does not date the change, so this is the day we saw it. Dreamina's US reference prices are unchanged at $15, $36, $79 or $159, and $520 a month.",
+      source: "CapCut pricing page (US), compared with our 2026-12-10 copy; Dreamina pricing page ('Reviewed November 17, 2026') -- fetched 2026-12-28",
+      date: "2026-12-28",
+    },
     {
       description: "Dreamina and CapCut prices corrected, plus Dreamina Unlimited (November 2026). Dreamina's pricing page, reviewed by Dreamina on November 17, lists US reference prices of $15 (Basic), $36 (Standard), $79 or $159 (Advanced) and $520 (Ultra) a month. This page still had $18 and $41-$167 from April. On November 20 Dreamina explained Dreamina Unlimited. Eligible quarterly, annual and higher plans get 7 to 30 days of unlimited Seedance generations, and monthly Basic gets none. CapCut's US pricing page lists Pro at $19.99 a month with 1,200 AI credits and Seedance 2.5 from $0.12 per second in the first month. We had $9.99.",
       source: "Dreamina pricing page (dreamina.capcut.com/pricing/dreamina-price, 'Reviewed November 17, 2026'); Dreamina: Dreamina Unlimited explainer (JSON-LD 2026-11-20); CapCut pricing page (US) -- fetched 2026-12-10",
@@ -123,19 +137,21 @@ export const seedance: ToolReview = {
       date: "2026-03",
     },
   ],
-  bestFor: "Short-form content creators already using CapCut (TikTok, Instagram Reels, YouTube Shorts). If you're producing high-volume social video where character consistency matters and you need audio synced to the shot, Seedance 2.5 inside CapCut or on Dreamina is friction-free and the output quality is a real jump over everything that came before in 2025.",
+  bestFor: "Short-form content creators already using CapCut (TikTok, Instagram Reels, YouTube Shorts). If you're producing high-volume social video where character consistency matters and you need audio synced to the shot, Seedance inside CapCut or on Dreamina is friction-free and the output quality is a real jump over everything that came before in 2025.",
   notFor: "Professional film or TV production where the 'AI video look' is a liability. Also not for anyone who won't use ByteDance apps on principle, or whose workflow is already committed to Adobe Premiere / Final Cut / DaVinci (Seedance's main advantage is the native CapCut integration that assumes you're editing inside it already).",
-  verdict: "Seedance is the first AI video tool where the audio and video feel like one thing instead of two stapled together. The unified multimodal architecture actually produces synchronized dialogue, music, and SFX that land in the same scene, not a silent clip with music pasted on top. Shipping inside CapCut is the move that could make this category-defining for short-form social content: no export, no stitching, no separate app, no learning curve. Seedance 2.5 (2026-07-31) doubles single-pass length to 30 seconds and adds multi-round extension, and in November 2026 it gained 4K output and a cheaper Flash version on the API. The honest read: for TikTok and Reels creators in 2026, Seedance beats every alternative on pure workflow friction. For creators uncomfortable with ByteDance or working in professional pipelines, Veo 3.1 remains the quality leader and the more flexible tool.",
+  verdict: "Seedance is the first AI video tool where the audio and video feel like one thing instead of two stapled together. The unified multimodal architecture actually produces synchronized dialogue, music, and SFX that land in the same scene, not a silent clip with music pasted on top. Shipping inside CapCut is the move that could make this category-defining for short-form social content: no export, no stitching, no separate app, no learning curve. Seedance 2.5 (2026-07-31) doubles single-pass length to 30 seconds and adds multi-round extension, and in November 2026 it gained 4K output and a cheaper Flash version on the API. Seedance 2.6 and 2.6 Flash followed in December 2026 with better fast motion and prompt following, by ByteDance's account. The honest read: for TikTok and Reels creators in 2026, Seedance beats every alternative on pure workflow friction. For creators uncomfortable with ByteDance or working in professional pipelines, Veo 3.1 remains the quality leader and the more flexible tool.",
 
-  lastReviewedDate: "2026-12-10",
+  lastReviewedDate: "2026-12-28",
   dataSources: [
-    { name: "BytePlus ModelArk model pricing (Seedance 2.5, 2.5 Flash, 2.0 series; 4K)", url: "https://docs.byteplus.com/en/docs/modelark/model-pricing", dateAccessed: "2026-12-10" },
-    { name: "BytePlus ModelArk: Model releases (Seedance 2.5 Flash, November 2026)", url: "https://docs.byteplus.com/en/docs/modelark/model-release-announcement", dateAccessed: "2026-12-10" },
-    { name: "BytePlus ModelArk: Product updates (10-bit 4K for Seedance 2.5, November 2026)", url: "https://docs.byteplus.com/en/docs/modelark/product-update-announcements", dateAccessed: "2026-12-10" },
-    { name: "Dreamina pricing (US reference prices, reviewed 2026-11-17)", url: "https://dreamina.capcut.com/pricing/dreamina-price", dateAccessed: "2026-12-10" },
+    { name: "Dreamina: Seedance 2.6 page (live on Dreamina; 2.6 Flash at 720p and 1080p)", url: "https://dreamina.capcut.com/seedance/seedance-2-6", dateAccessed: "2026-12-28" },
+    { name: "BytePlus ModelArk: Dreamina-Seedance-2.6 and 2.5 series tutorial (clips up to 30 seconds)", url: "https://docs.byteplus.com/en/docs/modelark/seedance-2-6", dateAccessed: "2026-12-28" },
+    { name: "BytePlus ModelArk model pricing (Seedance 2.6, 2.6 Flash, 2.5, 2.5 Flash, 2.0 series; last updated December 27, 2026)", url: "https://docs.byteplus.com/en/docs/modelark/model-pricing", dateAccessed: "2026-12-28" },
+    { name: "BytePlus ModelArk: Model releases (Seedance 2.6 and 2.6 Flash, December 2026; Seedance 2.5 Flash, November 2026)", url: "https://docs.byteplus.com/en/docs/modelark/model-release-announcement", dateAccessed: "2026-12-28" },
+    { name: "BytePlus ModelArk: Product updates (10-bit 4K for Seedance 2.5, November 2026)", url: "https://docs.byteplus.com/en/docs/modelark/product-update-announcements", dateAccessed: "2026-12-28" },
+    { name: "Dreamina pricing (US reference prices, reviewed 2026-11-17)", url: "https://dreamina.capcut.com/pricing/dreamina-price", dateAccessed: "2026-12-28" },
     { name: "Dreamina: Dreamina Unlimited explainer (2026-11-20)", url: "https://dreamina.capcut.com/resource/dreamina-unlimited", dateAccessed: "2026-12-10" },
-    { name: "CapCut pricing (US)", url: "https://www.capcut.com/pricing", dateAccessed: "2026-12-10" },
-    { name: "ByteDance Seed home page (blog list; no Seedance post after 2026-07-31)", url: "https://seed.bytedance.com/en/", dateAccessed: "2026-12-10" },
+    { name: "CapCut pricing (US; Pro $19.99, Ultra $79, Team $28 per seat)", url: "https://www.capcut.com/pricing", dateAccessed: "2026-12-28" },
+    { name: "ByteDance Seed home page (blog list; no Seedance post after 2026-07-31, newest post Dec 14, 2026)", url: "https://seed.bytedance.com/en/", dateAccessed: "2026-12-28" },
     { name: "ByteDance Seed: Introducing Seedance 2.5 (2026-07-31)", url: "https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5", dateAccessed: "2026-10-29" },
     { name: "Dreamina home page (US fetch, Seedance 2.5 promotion)", url: "https://dreamina.capcut.com/", dateAccessed: "2026-10-29" },
     { name: "TechCrunch: Seedance 2.0 comes to CapCut", url: "https://techcrunch.com/2026/03/26/bytedances-new-ai-video-generation-model-dreamina-seedance-2-0-comes-to-capcut/", dateAccessed: "2026-04-16" },
@@ -146,6 +162,6 @@ export const seedance: ToolReview = {
   ],
   affiliateUrl: "https://dreamina.capcut.com/",
   status: "active",
-  metaTitle: "Seedance 2.5 Review 2026: ByteDance's Unified AI Video + Audio Generator",
-  metaDescription: "Seedance 2.5 review: ByteDance's audio and video generator. 30-second clips, 4K on the API, 2.5 Flash from $0.76 per 5s 720p clip, CapCut and Dreamina plans.",
+  metaTitle: "Seedance 2.6 Review 2026: ByteDance AI Video + Audio Model",
+  metaDescription: "Seedance 2.6 review: ByteDance's audio and video generator. 30-second clips, 4K on the API, 2.6 Flash from $0.508 per 5s 720p clip, CapCut and Dreamina plans.",
 };

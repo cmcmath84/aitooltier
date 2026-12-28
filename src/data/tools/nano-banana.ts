@@ -73,7 +73,8 @@ export const nanoBanana: ToolReview = {
       period: "per 1K image",
       features: [
         "Same rates as Nano Banana 3 at 1K, 2K and 4K: $0.0336 / $0.0504 / $0.113 (Batch half)",
-        "Still available, with no shutdown date announced",
+        "Still available, with no shutdown date as of 2026-12-28",
+        "The original Nano Banana (gemini-2.5-flash-image, $0.039 per image) is still set to shut down on 2027-03-15",
         "Nano Banana 2 (gemini-3.1-flash-image) was deprecated on 2026-10-06 at $0.067 per 1K image",
       ],
     },
@@ -139,8 +140,13 @@ export const nanoBanana: ToolReview = {
   notFor: "Pure artistic or stylized image generation -- Midjourney's aesthetic wins there. Also not for anyone deeply in the open-weight camp; FLUX 3 Image Klein is an open-weight model you can run yourself, free for commercial use below $5M a year in revenue.",
   verdict: "Nano Banana earned its viral branded search volume honestly, and Nano Banana 3 turns it from an image generator into an image editor. Object selection, layers, transparent backgrounds and editable SVG text fix the old problem of every edit redrawing the whole picture. Google put it in the free Gemini app, Search and Workspace on day one, and kept the API price the same as Nano Banana 2.1. For design and marketing work in 2026 it is the default answer. For artistic exploration, stick with Midjourney.",
 
-  lastReviewedDate: "2026-12-09",
+  lastReviewedDate: "2026-12-28",
   dataSources: [
+    { name: "Gemini API pricing (re-read 2026-12-28: Nano Banana 3 and 2.1 from $0.0336 per 1K image)", url: "https://aistudio.google.com/docs/pricing.md", dateAccessed: "2026-12-28" },
+    { name: "Gemini API deprecations (re-read 2026-12-28: gemini-2.5-flash-image March 15, 2027; no other Nano Banana dates)", url: "https://aistudio.google.com/docs/deprecations.md", dateAccessed: "2026-12-28" },
+    { name: "Gemini API changelog (no Nano Banana entry after December 8, 2026; newest entry December 22)", url: "https://aistudio.google.com/docs/changelog.md", dateAccessed: "2026-12-28" },
+    { name: "Gemini API models list (Nano Banana 3 New; 2.1, 2, 2 Lite and Pro Stable)", url: "https://aistudio.google.com/docs/models.md", dateAccessed: "2026-12-28" },
+    { name: "Google: Gemini subscriptions and plan prices (re-read 2026-12-28)", url: "https://gemini.google/subscriptions", dateAccessed: "2026-12-28" },
     { name: "Google blog: Nano Banana 3 brings precise creative control to your images (2026-12-08)", url: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/", dateAccessed: "2026-12-09" },
     { name: "Google blog: Nano Banana 3 and a new image experience in Gemini (2026-12-08)", url: "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/", dateAccessed: "2026-12-09" },
     { name: "Google blog: Bringing Nano Banana 3 to Google Flow (2026-12-08)", url: "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/", dateAccessed: "2026-12-09" },

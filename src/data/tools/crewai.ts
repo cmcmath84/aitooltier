@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const crewai: ToolReview = {
   slug: "crewai",
   name: "CrewAI",
-  tagline: "A Python framework for building teams of AI agents, each with its own role and tasks. Since November 2026 its default model is GPT-6 Luna. Use version 1.15.54 or later. It fixes an import bug and includes the October security fixes.",
+  tagline: "A Python framework for building teams of AI agents, each with its own role and tasks. Since November 2026 its default model is GPT-6 Luna. The newest version is 1.15.56 (December 27, 2026), which adds more security fixes for its web and database tools.",
   category: "ai-agent-orchestration",
   url: "https://www.crewai.com/",
 
@@ -63,6 +63,11 @@ export const crewai: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "CrewAI 1.15.55 (December 26, 2026) and 1.15.56 (December 27) are mostly security and reliability fixes. 1.15.55 blocks private URLs in SeleniumScrapingTool, keeps the NL2SQLTool database read-only, hides credentials in traces and keeps tool and MCP server keys out of checkpoints. It also adds XLSXSearchTool for searching Excel files and replaces the MCP SDK with CrewAI's own client. 1.15.56 makes SeleniumScrapingTool send cookies only to its own site and hardens create_model_from_schema against untrusted schemas. If your agents browse the web or query a database, update to 1.15.56.",
+      source: "CrewAI changelog, v1.15.55 (Dec 26, 2026) and v1.15.56 (Dec 27, 2026) (docs.crewai.com/en/changelog) -- fetched 2026-12-28",
+      date: "2026-12-27",
+    },
+    {
       description: "Go straight to version 1.15.54, released on December 18, 2026. It fixes a bug with importing CrewAI after a default install. Version 1.15.53 came out hours earlier on the same day and changed two other things. The instructor package moved into the optional litellm extra, so add that extra if your code needs it. Training files are now saved as JSON instead of pickle, a Python format that can run hidden code when it is opened.",
       source: "CrewAI changelog and GitHub release notes, 1.15.53 and 1.15.54",
       date: "2026-12-18",
@@ -117,8 +122,9 @@ export const crewai: ToolReview = {
   notFor: "Anyone looking for a persistent personal agent (use OpenClaw or Hermes) or a governance-layer orchestrator for existing agents (use Paperclip). Also wrong if you need complex dynamic graphs -- reach for LangGraph.",
   verdict: "CrewAI earned its place as the default 'multi-agent framework' name in 2026 because the role/task abstraction is the right one for 70% of use cases. It's productive, well-documented, and the ecosystem is real. Just don't reach for it when you don't have a 'crew' problem -- a lot of CrewAI projects would have been simpler as a single agent with good tools. Pick it when the workflow genuinely is a team, skip it when it isn't.",
 
-  lastReviewedDate: "2026-12-21",
+  lastReviewedDate: "2026-12-28",
   dataSources: [
+    { name: "CrewAI changelog (current release 1.15.56, 2026-12-27)", url: "https://docs.crewai.com/en/changelog", dateAccessed: "2026-12-28" },
     { name: "CrewAI changelog (current release 1.15.54, 2026-12-18)", url: "https://docs.crewai.com/en/changelog", dateAccessed: "2026-12-21" },
     { name: "CrewAI pricing (Basic free, Enterprise custom)", url: "https://crewai.com/pricing", dateAccessed: "2026-12-21" },
     { name: "CrewAI 1.15.31 release notes (security fixes, 2026-10-27)", url: "https://api.github.com/repos/crewAIInc/crewAI/releases/tags/1.15.31", dateAccessed: "2026-12-03" },

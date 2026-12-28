@@ -38,6 +38,11 @@ export const perplexity: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Perplexity launched Perplexity Academy on December 28, 2026. It is a free library of short courses, each two to four minutes long, with a video and a written module. Watching does not use Computer credits. For developers, the API changelog says pplx-decider-flash-v1.2 sunsets on December 28 and is gone from the model lists, so move to pplx-decider-flash-v1.3 at the same $0.01 per 1M input tokens. On the Orchestrator API, DeepSeek V4.1 Flash 1017 sunsets on January 15, 2027. Switch from perplexity/deepseek-v4.1-flash to perplexity/deepseek-v4.1-flash-1214 before then. Both cost $0.30 in and $1.20 out per 1M tokens.",
+      source: "Perplexity blog 'Perplexity Academy: Practical AI skills, a few minutes at a time' (perplexity.ai/hub/blog, listed Dec 28, 2026); Perplexity API docs changelog, December 2026 entries (docs.perplexity.ai/docs/resources/changelog.md) -- fetched 2026-12-28",
+      date: "2026-12-28",
+    },
+    {
       description: "New in the app: Gemini Helium for Pro and Max (2026-12-22). Perplexity's app changelog says Pro and Max subscribers can now pick Google's Gemini Helium in Search and Computer. In Perplexity's own Frontier Knowledge Work test, Helium at Extra High reasoning scored 23.3% against 16.3% for Claude Opus 5.5, at 32% lower cost. That is Perplexity's number, not an outside ranking. The same update lets you open files that Computer made in Google Docs, Sheets and Slides, or in Word, Excel and PowerPoint. You edit them yourself and save the result as a new version. See our Perplexity Computer page for that. The rest of the update repeats launches already listed below.",
       source: "Perplexity changelog (perplexity.ai/changelog/perplexity-for-engineering-gemini-helium-and-editing-in-google-workspace-and-office, listed as 12/22/26 on perplexity.ai/changelog) -- fetched 2026-12-24",
       date: "2026-12-22",
@@ -68,7 +73,7 @@ export const perplexity: ToolReview = {
       date: "2026-12-16",
     },
     {
-      description: "Guardian 1 Decider: a cheap security-checking model for developers (2026-12-16). Perplexity released a model that reads logs, agent sessions or emails and answers a yes-or-no security question with a probability. It writes no text, so it is fast and cheap. It costs $0.02 per 1M input tokens, the same as Decider v1.3, and output is free. It reads up to 262,144 tokens. It is on the Decisions API, OpenRouter and the Batch API, which now accepts files of up to 50,000 Decisions requests and aims to finish within 24 hours. On Perplexity's own SecDetect benchmark it scored 0.9229 AUPRC against 0.8736 for Decider v1.3. On 48 outside benchmarks it averaged 0.8136, about level with Claude Haiku 5.5 at 0.8120. The older pplx-decider-flash-v1.2 model retires on December 28, 2026. This is an API product, not a feature of the Perplexity app. Also on Dec 16, Enterprise admins gained a CrowdStrike Falcon option for Computer sandboxes; see our Perplexity Computer page.",
+      description: "Guardian 1 Decider: a cheap security-checking model for developers (2026-12-16). Perplexity released a model that reads logs, agent sessions or emails and answers a yes-or-no security question with a probability. It writes no text, so it is fast and cheap. It costs $0.02 per 1M input tokens, the same as Decider v1.3, and output is free. It reads up to 262,144 tokens. It is on the Decisions API, OpenRouter and the Batch API, which now accepts files of up to 50,000 Decisions requests and aims to finish within 24 hours. On Perplexity's own SecDetect benchmark it scored 0.9229 AUPRC against 0.8736 for Decider v1.3. On 48 outside benchmarks it averaged 0.8136, about level with Claude Haiku 5.5 at 0.8120. The older pplx-decider-flash-v1.2 model was set to sunset on December 28, 2026, and Perplexity has since removed it from its model lists. This is an API product, not a feature of the Perplexity app. Also on Dec 16, Enterprise admins gained a CrowdStrike Falcon option for Computer sandboxes; see our Perplexity Computer page.",
       source: "Perplexity (perplexity.ai/hub/blog/perplexity-guardian-1-decider-for-cybersecurity and perplexity.ai/hub/blog/crowdstrike-falcon-adds-sandbox-visibility, both dated Dec 16, 2026, read via Firecrawl); Perplexity API docs changelog (docs.perplexity.ai/docs/resources/changelog, which dates the Decisions API support 'As of December 15, 2026') -- fetched 2026-12-17",
       date: "2026-12-16",
     },
@@ -222,8 +227,10 @@ export const perplexity: ToolReview = {
   notFor: "Creative writing, brainstorming, or tasks where you need a conversational AI partner. Use Claude or ChatGPT for that.",
   verdict: "Perplexity is the best AI tool for research, period. The citation system means you can actually trust and verify answers instead of blindly hoping the AI didn't hallucinate. It's not trying to be ChatGPT -- it's trying to replace Google for research queries, and it's succeeding. If you do any kind of research work, the Pro plan is worth it.",
 
-  lastReviewedDate: "2026-12-24",
+  lastReviewedDate: "2026-12-28",
   dataSources: [
+    { name: "Perplexity API docs: Changelog (decider-flash-v1.2 removed, DeepSeek V4.1 Flash 1017 sunset 2027-01-15)", url: "https://docs.perplexity.ai/docs/resources/changelog.md", dateAccessed: "2026-12-28" },
+    { name: "Perplexity blog: Perplexity Academy (2026-12-28)", url: "https://www.perplexity.ai/hub/blog/perplexity-academy-practical-ai-skills-a-few-minutes-at-a-time", dateAccessed: "2026-12-28" },
     { name: "Perplexity changelog index (newest entry 12/22/26)", url: "https://www.perplexity.ai/changelog", dateAccessed: "2026-12-24" },
     { name: "Perplexity changelog 12/22/26: Perplexity for Engineering, Gemini Helium, editing in Google Workspace and Microsoft Office", url: "https://www.perplexity.ai/changelog/perplexity-for-engineering-gemini-helium-and-editing-in-google-workspace-and-office", dateAccessed: "2026-12-24" },
     { name: "Perplexity API docs: Changelog (image and video search, Seedance 2.6, flex tier on Gemini, Claude 5.6, medium effort back on GPT-6 Luna, GPT Image 2 leaving 2027-02-10)", url: "https://docs.perplexity.ai/docs/resources/changelog.md", dateAccessed: "2026-12-24" },

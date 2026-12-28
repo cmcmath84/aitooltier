@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const tabnine: ToolReview = {
   slug: "tabnine",
   name: "Tabnine",
-  tagline: "**Tabnine is now an enterprise-only product owned by Tricentis. The IDE marketplaces list the individual plugin as '(Legacy) Tabnine' and say it takes no new users, while Tabnine Enterprise still ships monthly releases, most recently v6.7.7 on Nov 24, 2026.** Tricentis bought Tabnine on July 30, 2026, and tabnine.com now redirects to tricentis.com.",
+  tagline: "**Tabnine is now an enterprise-only product owned by Tricentis. The IDE marketplaces list the individual plugin as '(Legacy) Tabnine' and say it takes no new users, while Tabnine Enterprise still ships monthly releases, most recently the v6.7.34 security release on Dec 3, 2026.** Tricentis bought Tabnine on July 30, 2026, and tabnine.com now redirects to tricentis.com.",
   category: "ai-code-assistants",
   url: "https://www.tabnine.com",
 
@@ -54,6 +54,11 @@ export const tabnine: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Security release v6.7.34, and nothing else has moved (2026-12-03). Tabnine's release notes list v6.7.34, dated December 3, 2026. The entry sums up the security updates shipped after v6.7.7. It tightens account, administrator, invitation and SCIM authorization checks, including checks for deactivated accounts and revoked sessions. It adds protection for stored model-provider credentials and limits model connection testing to administrators. The Context Engine gets stronger repository and team access checks. We checked again on December 28. tabnine.com still redirects to tricentis.com. The VS Code and JetBrains listings are still titled '(Legacy) Tabnine'. The docs still describe only Enterprise plans, and the Tricentis newsroom lists no new Tabnine release.",
+      source: "Tabnine docs release notes (docs.tabnine.com/main/administering-tabnine/release-notes, v6.7.34 'December 3, 2026'); Visual Studio Marketplace (TabNine.tabnine-vscode, 9,676,659 installs), JetBrains Marketplace API (plugin 12798), Tabnine docs Subscription Plans, tricentis.com/news and the tabnine.com redirect -- all fetched 2026-12-28",
+      date: "2026-12-03",
+    },
+    {
       description: "Individual plugin closed to new users, while Tabnine Enterprise keeps shipping (2026-11-24). The VS Code Marketplace listing is now titled '(Legacy) Tabnine' and says: 'Tabnine does not onboard new users to this plugin.' The JetBrains listing says the same and points to enterprise@tabnine.com. Tabnine has not published when this changed, and this page did not record the label on 2026-10-06. The enterprise product is still active. Version 6.7.0 on Oct 21 made the new Tabnine Agent available to every team with Agent access and added an organization-wide monthly Agent budget. Version 6.7.5 on Nov 18 let developers apply Chat suggestions directly in VS Code, JetBrains, Eclipse and Visual Studio. Version 6.7.7 followed on Nov 24.",
       source: "Visual Studio Marketplace (TabNine.tabnine-vscode, title '(Legacy) Tabnine', v3.335.0, 9,670,162 installs) and JetBrains Marketplace (plugin 12798, name '(Legacy) Tabnine') -- both fetched 2026-12-07; Tabnine docs release notes (docs.tabnine.com, v6.7.0 'October 21, 2026', v6.7.5 'November 18, 2026', v6.7.7 'November 24, 2026') -- fetched 2026-12-07",
       date: "2026-11-24",
@@ -83,8 +88,16 @@ export const tabnine: ToolReview = {
   notFor: "Individual developers and small teams -- the individual plugin takes no new users. GitHub Copilot, Claude Code, Grok Build (formerly Cursor) and Devin Desktop (formerly Windsurf) are the self-serve options.",
   verdict: "Tabnine carved out a niche with privacy and on-premise deployment, and that niche is what Tricentis bought on July 30, 2026. Since then Tabnine has become an enterprise-only product. The individual plugin is labeled Legacy and takes no new users, the marketing site redirects to Tricentis, and there is no public price list. The enterprise product is not standing still, though. Monthly releases keep adding Agent features, admin budgets and model choices, and Tricentis now lists an Enterprise Context Engine in its new Tricentis One platform. For regulated enterprises that need a self-hosted or air-gapped coding agent, Tabnine Enterprise is still worth a sales call. For everyone else, it is not something you can sign up for, and the self-serve tools were already ahead on completion quality.",
 
-  lastReviewedDate: "2026-12-07",
+  lastReviewedDate: "2026-12-28",
   dataSources: [
+    { name: "Tabnine docs: Release Notes (v6.7.34 security release, December 3, 2026)", url: "https://docs.tabnine.com/main/administering-tabnine/release-notes", dateAccessed: "2026-12-28" },
+    { name: "tabnine.com (redirects to tricentis.com/products; /pricing redirects to tricentis.com/contact-us)", url: "https://www.tabnine.com", dateAccessed: "2026-12-28" },
+    { name: "Visual Studio Marketplace: '(Legacy) Tabnine' (9,676,659 installs)", url: "https://marketplace.visualstudio.com/items?itemName=TabNine.tabnine-vscode", dateAccessed: "2026-12-28" },
+    { name: "JetBrains Marketplace: '(Legacy) Tabnine' plugin listing (still closed to new users)", url: "https://plugins.jetbrains.com/api/plugins/12798", dateAccessed: "2026-12-28" },
+    { name: "Tabnine docs: Subscription Plans (still Enterprise SaaS and private installation only)", url: "https://docs.tabnine.com/main/welcome/readme/tabnine-subscription-plans", dateAccessed: "2026-12-28" },
+    { name: "Tabnine docs: AI Models (unchanged since 2026-12-07)", url: "https://docs.tabnine.com/main/welcome/readme/ai-models", dateAccessed: "2026-12-28" },
+    { name: "Tricentis newsroom (no Tabnine release after 2026-07-30)", url: "https://www.tricentis.com/news", dateAccessed: "2026-12-28" },
+    { name: "Tricentis One (unchanged since 2026-12-07)", url: "https://www.tricentis.com/one", dateAccessed: "2026-12-28" },
     { name: "Visual Studio Marketplace: '(Legacy) Tabnine' -- 'does not onboard new users to this plugin' (v3.335.0, 9,670,162 installs)", url: "https://marketplace.visualstudio.com/items?itemName=TabNine.tabnine-vscode", dateAccessed: "2026-12-07" },
     { name: "JetBrains Marketplace: '(Legacy) Tabnine' plugin listing", url: "https://plugins.jetbrains.com/api/plugins/12798", dateAccessed: "2026-12-07" },
     { name: "Visual Studio Marketplace: Tabnine for Enterprise extension (enterprise customers only)", url: "https://marketplace.visualstudio.com/items?itemName=TabNine.tabnine-vscode-self-hosted-updater", dateAccessed: "2026-12-07" },

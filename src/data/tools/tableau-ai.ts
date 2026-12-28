@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const tableauAi: ToolReview = {
   slug: "tableau-ai",
   name: "Tableau AI",
-  tagline: "**Tableau's AI still sits in the premium tier. Cloud+ Edition and the Tableau+ Bundle (contact sales) now add Tableau Studio, a workspace Tableau introduced on Nov 17, 2026 where analysts build dashboards and Data Apps by chatting with Tableau Agent.** Standard ($15/$42/$75 per Viewer/Explorer/Creator) and Enterprise ($35/$70/$115) include Pulse and Data Apps but no agent.",
+  tagline: "**On Tableau Cloud, Tableau Agent and Tableau Studio need Cloud+ Edition or the Tableau+ Bundle, both contact-sales. Self-hosted Tableau Server includes Tableau Agent in every edition if you bring your own LLM.** The Standard ($15/$42/$75 per Viewer/Explorer/Creator) and Enterprise ($35/$70/$115) Cloud editions include Pulse and Data Apps but no agent.",
   category: "ai-data-analytics",
   url: "https://tableau.com",
 
@@ -24,7 +24,8 @@ export const tableauAi: ToolReview = {
       features: [
         "Tableau Cloud with up to 3 sites, Tableau Pulse, Tableau Data Apps, Tableau MCP and MCP Skills",
         "Creators get Tableau Desktop and Prep Builder",
-        "Tableau Agent (the AI assistant) is not included in Standard",
+        "On Tableau Cloud, Tableau Agent (the AI assistant) is not included in Standard",
+        "On self-hosted Tableau Server, the same prices include Tableau Agent in Desktop, Web Edit and Prep, but you must supply your own LLM",
       ],
     },
     {
@@ -34,7 +35,7 @@ export const tableauAi: ToolReview = {
       features: [
         "Everything in Standard plus Data Management and Advanced Management",
         "Up to 10 sites, eLearning; Private Connect and cross-region continuity as add-ons",
-        "Tableau Agent still not included",
+        "Tableau Agent still not included on Tableau Cloud",
       ],
     },
     {
@@ -69,6 +70,7 @@ export const tableauAi: ToolReview = {
     "Tableau Pulse (metrics and digests) ships in every edition, including Standard, and Tableau MCP lets outside AI agents query Tableau content without the premium tier",
     "With Cloud+ or the Tableau+ Bundle, Tableau Agent works across Tableau Studio, authoring, Prep, Catalog, dashboards and Pulse, grounded in Tableau Knowledge graphs of your metadata and semantics",
     "Tableau Data Apps come with every Cloud edition: build a custom web app in Tableau Studio or with an outside agent such as Claude or ChatGPT over MCP, and it keeps Tableau's permissions and row-level security",
+    "Self-hosted Tableau Server includes Tableau Agent in Desktop, Web Edit and Prep on every edition, as long as you connect your own LLM",
     "Handles massive datasets without breaking a sweat -- this is enterprise-grade infrastructure",
   ],
   cons: [
@@ -78,6 +80,11 @@ export const tableauAi: ToolReview = {
     "Overlapping AI-era products (three Cloud editions, Server+, Tableau Next on Agentforce 360, and the Tableau+ Bundle) make it hard to tell what you are buying without a sales call",
   ],
   knownIssues: [
+    {
+      description: "Pricing check: same prices, and Tableau Server includes more AI than this page said (2026-12-28). List prices are unchanged. Standard is $15, $42 and $75 and Enterprise is $35, $70 and $115 per Viewer, Explorer and Creator a month, billed yearly. Our earlier notes covered Tableau Cloud only. On self-hosted Tableau Server, every edition includes Tableau Agent in Desktop, Web Edit and Prep, including Standard at the same prices. Server customers must provide their own LLM for it. Tableau Studio on Server still needs Server+. Tableau also offers a free Tableau Desktop Free Edition for local analysis. It cannot connect to Tableau Cloud or Server or publish work. On December 7, Tableau posted a guide to its open-source AI Model Evaluation Tool for testing LLMs with Tableau.",
+      source: "Tableau pricing (tableau.com/pricing, modified 2026-11-20), Tableau Cloud pricing (tableau.com/pricing/cloud, modified 2026-11-18) and Tableau Server pricing (tableau.com/pricing/server, modified 2026-11-20); Tableau blog index (tableau.com/blog/all-stories, post dated 'December 7, 2026') -- fetched 2026-12-28 via Firecrawl",
+      date: "2026-12-28",
+    },
     {
       description: "Tableau Studio and Data Apps arrive, but Studio needs a premium tier (2026-11-17). Tableau calls Tableau Studio 'a new agentic workspace for vibe coding analytics'. Analysts chat with Tableau Agent to build views and dashboards, and built-in Tableau Skills steer the agent toward clearer charts. Studio is only in Cloud+ Edition, Server+ Edition and the Tableau+ Bundle. Tableau Data Apps, introduced on Nov 3, are custom web apps hosted on Tableau that keep its permissions. You can build them in Studio or with an outside agent such as Claude or ChatGPT through Tableau MCP. Data Apps are included in every Tableau Cloud edition. The Cloud+ site limit rose from 50 to up to 200 sites, depending on capacity. List prices did not change.",
       source: "Tableau blog (tableau.com/blog/what-is-tableau-studio, 'November 17, 2026'; tableau.com/blog/what-are-tableau-data-apps, 'November 3, 2026'); Tableau pricing (tableau.com/pricing, modified 2026-11-20) and Tableau Cloud pricing (tableau.com/pricing/cloud, modified 2026-11-18) -- fetched 2026-12-07 via Firecrawl",
@@ -113,8 +120,13 @@ export const tableauAi: ToolReview = {
   verdict:
     "Tableau with AI is the most powerful analytics tool you can buy -- and it knows it, based on the pricing. The AI features are promising, and Tableau Studio and Tableau Agent in dashboards are the clearest examples. But they only come with the contact-sales Cloud+, Server+ or Tableau+ tiers, and you're paying enterprise prices, dealing with enterprise complexity, and navigating Salesforce's increasingly tangled product lineup. If your org already has Tableau, the AI additions are worth enabling. If you're starting from scratch, make sure you actually need this level of power.",
 
-  lastReviewedDate: "2026-12-07",
+  lastReviewedDate: "2026-12-28",
   dataSources: [
+    { name: "Tableau: Pricing -- Cloud, Server and Next editions, Desktop Free Edition (unchanged)", url: "https://www.tableau.com/pricing", dateAccessed: "2026-12-28" },
+    { name: "Tableau: Tableau Cloud pricing -- role-based prices per edition, feature table, FAQ (unchanged)", url: "https://www.tableau.com/pricing/cloud", dateAccessed: "2026-12-28" },
+    { name: "Tableau: Tableau Server pricing -- Tableau Agent in Desktop, Web Edit and Prep on every edition with your own LLM", url: "https://www.tableau.com/pricing/server", dateAccessed: "2026-12-28" },
+    { name: "Tableau blog: All Stories (posts dated December 7, 11 and 16, 2026)", url: "https://www.tableau.com/blog/all-stories", dateAccessed: "2026-12-28" },
+    { name: "Tableau Help: Desktop Public, Free and Professional Edition comparison", url: "https://help.tableau.com/current/pro/desktop/en-us/desktop_comparison.htm", dateAccessed: "2026-12-28" },
     { name: "Tableau: Pricing -- Cloud, Server (incl. Server+) and Next editions", url: "https://www.tableau.com/pricing", dateAccessed: "2026-12-07" },
     { name: "Tableau: Tableau Cloud pricing -- role-based prices per edition, feature table, FAQ", url: "https://www.tableau.com/pricing/cloud", dateAccessed: "2026-12-07" },
     { name: "Tableau blog: What Is Tableau Studio? (2026-11-17)", url: "https://www.tableau.com/blog/what-is-tableau-studio", dateAccessed: "2026-12-07" },
@@ -128,5 +140,5 @@ export const tableauAi: ToolReview = {
   affiliateUrl: "https://tableau.com",
   status: "active",
   metaTitle: "Tableau AI Review 2026: Studio and Agent Need Cloud+",
-  metaDescription: "Tableau AI review: Tableau Studio and Agent need Cloud+ or Tableau+. Standard is $75/$42/$15 and Enterprise $115/$70/$35 per user a month, billed yearly.",
+  metaDescription: "Tableau AI review: on Cloud, Tableau Studio and Agent need Cloud+ or Tableau+. Standard is $75/$42/$15, Enterprise $115/$70/$35 per user a month, billed yearly.",
 };

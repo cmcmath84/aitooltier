@@ -53,6 +53,11 @@ export const napkinAi: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Checked on December 28, 2026: no product or price changes since December 9. The pricing page text is identical to our last copy. Free is $0 with 500 AI credits a week. Plus is $9 and Pro is $22 per person a month billed yearly, or $12 and $30 billed monthly. Napkin Slides is still in beta, and so is the MCP server. The API changelog still ends at v1.2.2 from October 30, 2026. Napkin's blog added sixteen posts between December 9 and December 28. Going by their links, they are guides and comparison articles, such as a Gamma 5 review and a mind map guide. We found no feature launch among them.",
+      source: "napkin.ai/pricing (curl, plus a Firecrawl render of the monthly toggle), napkin.ai/slides, napkin.ai/blog, api.napkin.ai/docs/changelog and api.napkin.ai/mcp -- all fetched 2026-12-28 and compared with our 2026-12-09 copies",
+      date: "2026-12-28",
+    },
+    {
       description: "Prices are unchanged, but our October review missed big product changes. On December 9, 2026, Napkin's pricing page showed the same plans. Free is $0 with 500 AI credits a week. Plus is $9 and Pro is $22 per person a month billed yearly, or $12 and $30 billed monthly. Napkin Slides launched in beta on July 22, 2026. It builds a full deck from your notes, and it is part of every plan at no extra cost. A deeper editor arrived on April 14, 2026. Its ungroup mode lets you move or resize any element, and PPT and SVG exports stay editable.",
       source: "napkin.ai/pricing (fetched 2026-12-09); napkin.ai/blog/napkin-launches-slides (blog list date July 22, 2026); napkin.ai/blog/napkin-launches-editing (blog list date April 14, 2026); napkin.ai/slides",
       date: "2026-12-09",
@@ -87,8 +92,15 @@ export const napkinAi: ToolReview = {
   notFor: "Anyone who needs precise control over diagram layouts, detailed data visualization, or team-based design workflows. Use Figma or Miro instead.",
   verdict: "Napkin AI started as one fast trick: turn text into a visual. It still does that best, and the free tier is enough for casual use. In 2026 it grew up. You can now take any visual apart and edit it, export editable PPT and SVG files, and build whole decks with Napkin Slides. Slides is still in beta, so check every deck before you present it. Think of Napkin as a visual shortcut, not a full design tool.",
 
-  lastReviewedDate: "2026-12-09",
+  lastReviewedDate: "2026-12-28",
   dataSources: [
+    { name: "Napkin AI pricing (Plus $9 / Pro $22 yearly; $12 / $30 monthly; unchanged)", url: "https://www.napkin.ai/pricing", dateAccessed: "2026-12-28" },
+    { name: "Napkin blog index (sixteen new guide and comparison posts, December 9 to 28, 2026)", url: "https://www.napkin.ai/blog", dateAccessed: "2026-12-28" },
+    { name: "Napkin Slides page (still in beta)", url: "https://www.napkin.ai/slides/", dateAccessed: "2026-12-28" },
+    { name: "Napkin API page (unchanged since 2026-12-09)", url: "https://www.napkin.ai/api/", dateAccessed: "2026-12-28" },
+    { name: "Napkin API changelog (latest release still v1.2.2, 2026-10-30)", url: "https://api.napkin.ai/docs/changelog", dateAccessed: "2026-12-28" },
+    { name: "Napkin MCP server docs (still beta)", url: "https://api.napkin.ai/mcp", dateAccessed: "2026-12-28" },
+    { name: "Napkin homepage (text unchanged since 2026-12-09)", url: "https://www.napkin.ai/", dateAccessed: "2026-12-28" },
     { name: "Napkin AI pricing (Plus $9 / Pro $22 yearly; $12 / $30 monthly)", url: "https://www.napkin.ai/pricing", dateAccessed: "2026-12-09" },
     { name: "Napkin blog: Napkin Slides: The Next Chapter (July 22, 2026)", url: "https://www.napkin.ai/blog/napkin-launches-slides", dateAccessed: "2026-12-09" },
     { name: "Napkin blog: Introducing Deeper Editing (April 14, 2026)", url: "https://www.napkin.ai/blog/napkin-launches-editing", dateAccessed: "2026-12-09" },

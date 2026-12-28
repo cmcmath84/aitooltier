@@ -79,6 +79,11 @@ export const windsurf: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Devin Desktop v3.18.13 came out on December 25, 2026. It is a fix release. Devin Local sessions now start when you are connected to a Windows host over Remote SSH. Reject File and Reject all in the editor review bar now undo only the agent's changes and keep your own edits on other lines. Files and images you attach to an answer to a Devin Local question now reach the agent. The update also cuts CPU use while a session is working.",
+      source: "Devin Desktop changelog, v3.18.13 'December 25, 2026' (docs.devin.ai/desktop/changelog) -- fetched 2026-12-28",
+      date: "2026-12-25",
+    },
+    {
       description: "Version 3.18.2 (2026-12-21) lets Devin Local control apps on your computer. Cognition calls this Computer Use, and it works on macOS, Windows and Linux. Devin reads an app through its accessibility data first, then falls back to screenshots, mouse and keyboard. Actions need your approval, which you can give once, for the session or permanently. It will not control OS security dialogs or Devin Desktop itself. On a Mac you must grant Accessibility and Screen Recording permissions. The same release lets Remote SSH open Windows hosts that run the OpenSSH server, and adds a Start Devin at login setting on macOS and Linux. Claude Opus 5.6 and Sonnet 5.6 also arrived in Devin Desktop on December 21. See our Devin page for the test scores.",
       source: "Devin Desktop changelog (docs.devin.ai/desktop/changelog, 'v3.18.2 December 21, 2026'); Devin docs: Devin Local Computer Use (docs.devin.ai/desktop/devin-local/computer-use); Devin blog (devin.ai/blog/claude-opus-5-6-sonnet-5-6, 2026-12-21) -- fetched 2026-12-24",
       date: "2026-12-21",
@@ -203,8 +208,9 @@ export const windsurf: ToolReview = {
   notFor: "Developers who just want great autocomplete and inline chat -- Grok Build (the former Cursor) or Copilot is simpler, and there is no individual tier between the $20 Pro and $200 Max plans. Also not for teams with strict data-residency needs that preclude Cognition's cloud agents (unless you buy the Enterprise dedicated deployment).",
   verdict: "The Windsurf name is gone. Since June 2, 2026 this product is Devin Desktop, part of one Devin family: you supervise work in the editor, and Devin Cloud works on its own. The editor kept its VS Code base and your extensions still work. Cascade, the old built-in agent, was removed in v3.9.19 (2026-09-08). For agent-heavy work this is a first-tier choice alongside Grok Build (the former Cursor). If you only want autocomplete and chat, Grok Build or Copilot is simpler. Plans are Free, Pro $20, Max $200 and Teams at a flat $80 for up to 100 people, which is now easy to budget for. Cognition raised over $3 billion at a $78 billion valuation in December 2026, so it has the money to keep building.",
 
-  lastReviewedDate: "2026-12-24",
+  lastReviewedDate: "2026-12-28",
   dataSources: [
+    { name: "Devin Desktop changelog (v3.18.13, December 25, 2026)", url: "https://docs.devin.ai/desktop/changelog", dateAccessed: "2026-12-28" },
     { name: "Devin Desktop changelog (v3.18.2, December 21, 2026)", url: "https://docs.devin.ai/desktop/changelog", dateAccessed: "2026-12-24" },
     { name: "Devin docs: Devin Local Computer Use (requirements and safety limits)", url: "https://docs.devin.ai/desktop/devin-local/computer-use", dateAccessed: "2026-12-24" },
     { name: "Devin blog: Claude Opus 5.6 and Claude Sonnet 5.6 are now available in Devin (2026-12-21)", url: "https://devin.ai/blog/claude-opus-5-6-sonnet-5-6", dateAccessed: "2026-12-24" },

@@ -68,6 +68,11 @@ export const emergentWingman: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Checked December 28, 2026: plans and prices are the same. Starter is free with 10 credits. Growth is $20 a month for 100 credits, with a $1 first month. Pro is $50 a month for 275 credits, with a $19 first month. The site still says Built by Emergent and shows 'Trusted by 8M+ builders'. The newer Emergent posts cover its app builder, not Wingman. One describes an Ads Agent that sets up and runs Google Ads (blog post dated December 24). A news item says Claude Opus 5.6 and Sonnet 5.6 are live on Emergent (December 23). Emergent's blog still has no Wingman post since July 10.",
+      source: "getwingman.com (plans and FAQ); Emergent blog index and Emergent Launches Ads Agent That Creates and Runs Your Google Ads (emergent.sh/blog, Dec 24, 2026); emergent.sh/news index -- fetched 2026-12-28",
+      date: "2026-12-28",
+    },
+    {
       description: "Prices unchanged, and a business pitch (checked December 10, 2026). Wingman's plans are the same: Starter is free with 10 credits, Growth is $20 a month for 100 credits ($1 the first month), and Pro is $50 a month for 275 credits ($19 the first month). The homepage pitches Wingman as 'The AI agent that runs your business for you' and still says Built by Emergent. Emergent announced a $130M Series C led by Creaegis at a $1.5B valuation on July 16, 2026, and its December 10 news post, citing Analytics India Magazine, puts users at more than eight million in 190+ countries. This page had cited a $70M raise at a $300M valuation from April launch coverage. Emergent's blog has no Wingman post since July 10.",
       source: "getwingman.com (plans and FAQ); Emergent news: Emergent Wins Startup of the Year at NDTV Indian of the Year 2026 (emergent.sh/news, 2026-12-10); Emergent blog index -- fetched 2026-12-10",
       date: "2026-12-10",
@@ -97,12 +102,14 @@ export const emergentWingman: ToolReview = {
   notFor: "Users who want self-hosting, full data sovereignty, or bring-your-own-LLM flexibility -- Hermes Agent and OpenClaw are still the right answers for those requirements despite their ergonomic costs. Also not yet proven for regulated enterprise deployments.",
   verdict: "Wingman is the most interesting new personal-agent launch of Q2 2026. Emergent's founder team has credibility from their app-building product (more than 8 million users and a $130M Series C at a $1.5B valuation in July 2026) and they're applying the same playbook to consumer agents: strong onboarding, hosted defaults, messaging-first UX. If it executes, it becomes the 'plug and play' answer in the category where OpenClaw and Hermes still demand real setup effort. If it doesn't, it'll be the usual story of a well-funded launch that doesn't escape its initial hype window. The bet is that a hosted, consumer-polished agent on WhatsApp is what most of the world actually wants. By October 2026 it had its own domain, iMessage support, 300+ integrations and credit plans from $20/month, and those plans were unchanged in December. Uptime and task reliability still lack independent testing.",
 
-  lastReviewedDate: "2026-12-10",
+  lastReviewedDate: "2026-12-28",
   dataSources: [
+    { name: "Emergent blog: Emergent Launches Ads Agent That Creates and Runs Your Google Ads (Dec 24, 2026; no Wingman mention)", url: "https://emergent.sh/blog/emergent-launches-ads-agent", dateAccessed: "2026-12-28" },
+    { name: "Emergent news index (Emergent News items; none about Wingman)", url: "https://emergent.sh/news", dateAccessed: "2026-12-28" },
     { name: "Emergent: Emergent Is Now a Unicorn: $130M Series C at a $1.5B Valuation (2026-07-16)", url: "https://emergent.sh/news/emergent-now-a-unicorn-at-1-5-billion-valuation", dateAccessed: "2026-12-10" },
-    { name: "Wingman (getwingman.com): plans and FAQ", url: "https://getwingman.com/", dateAccessed: "2026-12-10" },
+    { name: "Wingman (getwingman.com): plans and FAQ", url: "https://getwingman.com/", dateAccessed: "2026-12-28" },
     { name: "Emergent news: Startup of the Year at NDTV Indian of the Year 2026 (users, Series C)", url: "https://emergent.sh/news/emergent-wins-startup-of-the-year-at-ndtv-indian-of-the-year-2026", dateAccessed: "2026-12-10" },
-    { name: "Emergent blog index", url: "https://emergent.sh/blog", dateAccessed: "2026-12-10" },
+    { name: "Emergent blog index", url: "https://emergent.sh/blog", dateAccessed: "2026-12-28" },
     { name: "Emergent blog: Building Security Into Wingman From the Start (2026-07-10)", url: "https://emergent.sh/blog/building-security-into-wingman-from-the-start", dateAccessed: "2026-10-29" },
     { name: "TechCrunch: Emergent Wingman launch", url: "https://techcrunch.com/2026/04/15/indias-vibe-coding-startup-emergent-enters-openclaw-like-ai-agent-space/", dateAccessed: "2026-04-17" },
     { name: "SiliconANGLE: Emergent launches Wingman personal AI agent", url: "https://siliconangle.com/2026/04/15/emergent-launches-wingman-personal-ai-agent-everyone/", dateAccessed: "2026-04-17" },

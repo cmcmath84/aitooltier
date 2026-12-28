@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const kimi: ToolReview = {
   slug: "kimi",
   name: "Kimi K3.1 Pro / K3 (Moonshot)",
-  tagline: "**Moonshot released Kimi K3.2 Flash on December 22, 2026, a faster and cheaper model that is in the Kimi apps now, with an API price of $0.30 / $1.20 per 1M tokens planned for the coming weeks.** Kimi K3.1 Pro is still the flagship, with open weights and an API price of $2 / $10. The older K2 models are due to retire by the end of December 2026, and the Kimi app has a free plan and four paid plans from $19 to $199 a month.",
+  tagline: "**Kimi K3.2 Flash is now on the Kimi API at $0.30 / $1.20 per 1M tokens. Moonshot launched it in the Kimi apps on December 22, 2026, and its API docs listed it as available by December 28.** Kimi K3.1 Pro is still the flagship, with open weights and an API price of $2 / $10. The older K2 models are due to retire by the end of December 2026, and the Kimi app has a free plan and four paid plans from $19 to $199 a month.",
   category: "ai-local-models",
   url: "https://www.moonshot.cn",
 
@@ -41,10 +41,10 @@ export const kimi: ToolReview = {
       features: ["kimi-k3.1-pro (2026-10-24): $2.00 input, $10.00 output, $0.20 cached input per 1M; cache writes $2.00 (5 min) or $4.00 (1 hour)", "kimi-k3.1-pro-highspeed: $4.00 / $20.00 per 1M at 2-3x the speed of K3.1 Pro", "Batch API at 60% of the standard price (K3.1 Pro and K3)", "1,048,576-token context; reasoning_effort low, high or max (default max)", "Unlocked after a top-up of at least $1; Zero Data Retention available"],
     },
     {
-      plan: "API (Kimi K3.2 Flash -- planned)",
+      plan: "API (Kimi K3.2 Flash)",
       price: "$0.30 / $1.20",
-      period: "per 1M tokens (input/output), not live yet",
-      features: ["Announced 2026-12-22; Moonshot says API access and open weights come in the coming weeks", "$0.006 cached input per 1M", "1M token context window, with image and video input", "In Kimi.ai, the Kimi apps, Kimi Work and Kimi Code now"],
+      period: "per 1M tokens (input/output)",
+      features: ["kimi-k3.2-flash: $0.30 input, $1.20 output, $0.006 cached input per 1M; cache writes $0.30 (5 min) or $0.60 (1 hour)", "Listed as available on the Kimi API platform as of 2026-12-28; the open weights are not out yet", "1M token context window, with image and video input", "reasoning_effort low, medium, high, xhigh or max (default max)", "Also in Kimi.ai, the Kimi apps, Kimi Work and Kimi Code since 2026-12-22"],
     },
     {
       plan: "API (Kimi K3)",
@@ -66,7 +66,7 @@ export const kimi: ToolReview = {
   ],
 
   pros: [
-    "Kimi K3.2 Flash (2026-12-22) adds a faster, cheaper option in the Kimi apps, with a planned API price of $0.30 / $1.20 per 1M tokens",
+    "Kimi K3.2 Flash (2026-12-22) adds a faster, cheaper option in the Kimi apps and on the API at $0.30 / $1.20 per 1M tokens",
     "K3.1 Pro posts a vendor-reported 65.7% on Terminal-Bench 4.0, within a point of Claude Opus 5.5 (66.4%) and ahead of GPT-6 Astra (58.2%), at $2 / $10 per 1M",
     "Frontier-tier performance -- Elo 1309 on GDPval-AA, behind only OpenAI and Anthropic flagships",
     "Unified thinking + non-thinking modes in one model (no need to swap)",
@@ -84,6 +84,11 @@ export const kimi: ToolReview = {
     "Documentation is heavily Chinese-first -- English docs trail releases",
   ],
   knownIssues: [
+    {
+      description: "Kimi K3.2 Flash is now listed as available on the Kimi API. Moonshot's platform changelog has a December 2026 entry that says kimi-k3.2-flash is now available. The rate card shows it at $0.30 input and $1.20 output per 1M tokens. Cached input is $0.006, and cache writes cost $0.30 for 5 minutes or $0.60 for 1 hour. Moonshot gives no exact day. Its December 22 launch post still says API access is coming, so the API opened some time between December 22 and December 28. The quickstart also gives scores as text for the first time: 76.2 on APEX-Agents, 93.2 on GPQA-Diamond and 82.1 on OSWorld v2.1. These are Moonshot's own numbers. The open weights were still not in Moonshot's Hugging Face list on December 28.",
+      source: "Kimi API platform changelog (platform.kimi.ai/docs/platform-changelog, 'December 2026: Kimi K3.2 Flash launched'); Kimi API rate card (platform.kimi.ai/docs/pricing/chat); Kimi K3.2 Flash quickstart (platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart); Hugging Face moonshotai model list -- read 2026-12-28",
+      date: "2026-12-28",
+    },
     {
       description: "Moonshot released Kimi K3.2 Flash on December 22, 2026. It is the company's first Flash model, a smaller and faster model for everyday work. It has a 1M-token context window and accepts images and video. It is available now in Kimi.ai, the Kimi apps, Kimi Work and Kimi Code, and Moonshot says the rollout may take up to 12 hours. API access and open weights are promised 'in the coming weeks'. The planned API price is $0.30 for input and $1.20 for output per 1M tokens, with cached input at $0.006. Moonshot says K3.1 Pro is still stronger on demanding tasks. It also lists three limits: the model over-explains, overthinks at Max effort and may look at files outside the task. The benchmark results in the post are charts only, so we quote no scores.",
       source: "Moonshot AI blog 'Meet Kimi K3.2 Flash, Our First Flash Model for Everyday Work' (kimi.ai/blog/kimi-k3-2-flash, JSON-LD datePublished 2026-12-22); Hugging Face moonshotai list (no K3.2 Flash repository) -- read 2026-12-24",
@@ -179,8 +184,11 @@ export const kimi: ToolReview = {
   notFor: "Solo developers or hobbyists who want to run models locally -- the K3 weights are public now, but 2.8T parameters is datacenter territory, far beyond consumer hardware. Use Qwen3-Coder-Next or DeepSeek for self-hosting today.",
   verdict: "Kimi K3.1 Pro is the Kimi model to test. It costs $2 / $10 per 1M tokens, which is a third less than K3. Moonshot reports a Terminal-Bench 4.0 score within a point of Claude Opus 5.5, but outside tests are still pending. The weights are public under the Kimi K3.1 Pro License, so read the terms before commercial use. At 2.8T parameters the model needs a data center, so most people should use the API or the Kimi app. Western teams can also use K3.1 Pro inside GitHub Copilot. For lighter work, Kimi K3.2 Flash arrived in the Kimi apps on December 22, 2026, and its API and weights are still to come. If you still use a K2 model, move before the end of December 2026.",
 
-  lastReviewedDate: "2026-12-24",
+  lastReviewedDate: "2026-12-28",
   dataSources: [
+    { name: "Kimi K3.2 Flash API quickstart (benchmark scores as text, reasoning effort levels)", url: "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart", dateAccessed: "2026-12-28" },
+    { name: "Kimi API rate card (kimi-k3.2-flash $0.30 / $1.20, cached $0.006, cache writes $0.30 and $0.60)", url: "https://platform.kimi.ai/docs/pricing/chat", dateAccessed: "2026-12-28" },
+    { name: "Kimi API platform changelog (December 2026: Kimi K3.2 Flash launched on the API)", url: "https://platform.kimi.ai/docs/platform-changelog", dateAccessed: "2026-12-28" },
     { name: "Moonshot AI: Meet Kimi K3.2 Flash, Our First Flash Model for Everyday Work (2026-12-22)", url: "https://www.kimi.ai/blog/kimi-k3-2-flash", dateAccessed: "2026-12-24" },
     { name: "GitHub Changelog: GitHub Copilot models deprecated on December 18, 2026 (Kimi K3 removed)", url: "https://github.blog/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/", dateAccessed: "2026-12-21" },
     { name: "GitHub Docs: Models and pricing for GitHub Copilot (Kimi K3.1 Pro $2 / $0.20 / $10)", url: "https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing", dateAccessed: "2026-12-21" },
@@ -244,5 +252,5 @@ export const kimi: ToolReview = {
     quirks: "Context handling is the whole pitch. Without a document to anchor to, replies feel plainer than Qwen or DeepSeek. Native Chinese quality is very strong; English is decent but not class-leading.",
   },
   metaTitle: "Kimi Review 2026: K3.2 Flash, K3.1 Pro, Prices and Plans",
-  metaDescription: "Kimi review: K3.2 Flash launched Dec 22 in the Kimi apps (API planned at $0.30/$1.20). K3.1 Pro costs $2/$10 per 1M tokens. App plans from free to $199.",
+  metaDescription: "Kimi review: K3.2 Flash is in the Kimi apps and on the API at $0.30/$1.20 per 1M tokens. K3.1 Pro costs $2/$10. App plans from free to $199.",
 };

@@ -81,7 +81,7 @@ export const mimo: ToolReview = {
         "Base TTS (general voice synthesis)",
         "VoiceDesign (designed-from-scratch synthetic voices)",
         "VoiceClone (replicate a target voice from a sample)",
-        "Free for a limited time on the API and in Token Plans, per Xiaomi's pricing page (checked 2026-12-10)",
+        "Free for a limited time on the API and in Token Plans, per Xiaomi's pricing page (checked 2026-12-28)",
         "MiMo Studio's voice library (2026-11-26) saves VoiceDesign and VoiceClone voices for reuse in TTS",
       ],
     },
@@ -117,6 +117,11 @@ export const mimo: ToolReview = {
     "Xiaomi retires API models quickly. The V2 series ended on June 30, 2026 and V2.5 on October 21, 2026, so expect to change model names every few months",
   ],
   knownIssues: [
+    {
+      description: "Support and billing updates, and no new model (December 2026). Xiaomi's API platform log added an online support chat and a ticket centre on December 24 (V2.2.8). On December 17 it added top-ups by corporate bank transfer for verified enterprise accounts (V2.2.7). MiMo Studio V3.4.8 (December 17) was a small maintenance release. Prices were unchanged on 2026-12-28, and the pricing page still shows an update time of November 18. The model release log has nothing after the V2.6 series of September 22. MiMo Code is still at v0.1.18 from November 27. The newest Hugging Face repos are still the MOPD checkpoints from September 27. The three V2.5 TTS models are still free for a limited time.",
+      source: "Xiaomi MiMo docs: API platform update log (V2.2.7, 2026-12-17; V2.2.8, 2026-12-24), MiMo Studio update log (V3.4.8, 2026-12-17), pricing page, model release log; GitHub releases API XiaomiMiMo/MiMo-Code; huggingface.co/api/models?author=XiaomiMiMo -- fetched 2026-12-28",
+      date: "2026-12-24",
+    },
     {
       description: "MiMo Code updates (October 26 to November 27, 2026). Xiaomi's open-source coding agent reached v0.1.18 on November 27. Version 0.1.16 (October 26) removed the old Compose mode. Complex work now goes through /compose-next, which runs clarify, spec, implement, verify, review and finish steps. The npm package became a thin launcher, so Xiaomi recommends the native installer. Version 0.1.17 (November 13) lets you sign in with a Xiaomi API key and a Token Plan key at the same time, and makes built-in web search opt-in. Version 0.1.18 picks up new or edited skills without a restart.",
       source: "GitHub (github.com/XiaomiMiMo/MiMo-Code/releases: v0.1.16 2026-10-26, v0.1.17 2026-11-13, v0.1.18 2026-11-27), fetched 2026-12-10",
@@ -185,16 +190,18 @@ export const mimo: ToolReview = {
   verdict:
     "MiMo is Xiaomi treating voice as a first-class agentic surface, not an after-the-fact integration. Shipping V2.5 Pro + the omnimodal V2.5 + TTS + open-source ASR together, with the 1M-context surcharge removed, was the most coordinated voice-stack launch from a Chinese frontier vendor in 2026. MiMo-V2.6 (September 2026) added MIT open weights for Pro and Flash at unchanged API prices and replaced V2.5 on the API on October 21, and a half-price Batch API makes it cheaper still for offline jobs. Xiaomi's own tables put V2.6-Pro near Claude Opus 5 on several agent benchmarks while trailing on Terminal Bench 4.0 and exploit tasks. Treat MiMo as a serious option for voice-pipeline builds, multimodal Chinese-language workloads, low-cost agentic API use, self-hosted open-weight deployments, and dialect-strong ASR. For text-only English-first work, Claude / GPT / Gemini still lead and DeepSeek is still the cheapest text-first frontier alternative.",
 
-  lastReviewedDate: "2026-12-10",
+  lastReviewedDate: "2026-12-28",
   dataSources: [
-    { name: "Xiaomi MiMo docs: API pricing (updated 2026-11-18)", url: "https://mimo.mi.com/docs/en-US/price/pay-as-you-go", dateAccessed: "2026-12-10" },
-    { name: "Xiaomi MiMo docs: model deprecation (V2.5 and V2.5-Pro retired 2026-10-21)", url: "https://mimo.mi.com/docs/en-US/updates/deprecate", dateAccessed: "2026-12-10" },
-    { name: "Xiaomi MiMo docs: Token Plan individual subscription", url: "https://mimo.mi.com/docs/en-US/tokenplan/Token%20Plan/subscription", dateAccessed: "2026-12-10" },
-    { name: "Xiaomi MiMo docs: API platform feature updates (V2.2.3, 2026-11-19)", url: "https://mimo.mi.com/docs/en-US/updates/feature/platform", dateAccessed: "2026-12-10" },
-    { name: "Xiaomi MiMo docs: MiMo Studio update log (V3.4.6, 2026-11-26)", url: "https://mimo.mi.com/docs/en-US/updates/feature/studio", dateAccessed: "2026-12-10" },
-    { name: "Xiaomi MiMo docs: model release log", url: "https://mimo.mi.com/docs/en-US/updates/model", dateAccessed: "2026-12-10" },
+    { name: "GitHub releases API: XiaomiMiMo/MiMo-Code (newest release v0.1.18, 2026-11-27)", url: "https://api.github.com/repos/XiaomiMiMo/MiMo-Code/releases?per_page=8", dateAccessed: "2026-12-28" },
+    { name: "Hugging Face API: XiaomiMiMo models by creation date (newest repos 2026-09-27)", url: "https://huggingface.co/api/models?author=XiaomiMiMo&sort=createdAt&direction=-1&limit=10", dateAccessed: "2026-12-28" },
+    { name: "Xiaomi MiMo docs: API pricing (updated 2026-11-18)", url: "https://mimo.mi.com/docs/en-US/price/pay-as-you-go", dateAccessed: "2026-12-28" },
+    { name: "Xiaomi MiMo docs: model deprecation (V2.5 and V2.5-Pro retired 2026-10-21)", url: "https://mimo.mi.com/docs/en-US/updates/deprecate", dateAccessed: "2026-12-28" },
+    { name: "Xiaomi MiMo docs: Token Plan individual subscription", url: "https://mimo.mi.com/docs/en-US/tokenplan/Token%20Plan/subscription", dateAccessed: "2026-12-28" },
+    { name: "Xiaomi MiMo docs: API platform feature updates (V2.2.3, 2026-11-19 to V2.2.8, 2026-12-24)", url: "https://mimo.mi.com/docs/en-US/updates/feature/platform", dateAccessed: "2026-12-28" },
+    { name: "Xiaomi MiMo docs: MiMo Studio update log (V3.4.6, 2026-11-26 to V3.4.8, 2026-12-17)", url: "https://mimo.mi.com/docs/en-US/updates/feature/studio", dateAccessed: "2026-12-28" },
+    { name: "Xiaomi MiMo docs: model release log", url: "https://mimo.mi.com/docs/en-US/updates/model", dateAccessed: "2026-12-28" },
     { name: "GitHub: XiaomiMiMo/MiMo-Code releases (v0.1.16 to v0.1.18)", url: "https://github.com/XiaomiMiMo/MiMo-Code/releases", dateAccessed: "2026-12-10" },
-    { name: "Xiaomi MiMo home page (blog list, no posts after 2026-09-27)", url: "https://mimo.xiaomi.com/", dateAccessed: "2026-12-10" },
+    { name: "Xiaomi MiMo home page (blog list, no posts after 2026-09-27)", url: "https://mimo.xiaomi.com/", dateAccessed: "2026-12-28" },
     { name: "Xiaomi MiMo blog: Introducing MiMo-V2.6 series (2026-09-22)", url: "https://mimo.xiaomi.com/mimo-v2-6", dateAccessed: "2026-10-29" },
     { name: "Hugging Face: XiaomiMiMo/MiMo-V2.6-Pro-RL", url: "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Pro-RL", dateAccessed: "2026-10-29" },
     { name: "Hugging Face: XiaomiMiMo/MiMo-V2.6-Flash-RL", url: "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL", dateAccessed: "2026-10-29" },

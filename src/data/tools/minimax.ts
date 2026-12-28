@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const minimax: ToolReview = {
   slug: "minimax",
   name: "MiniMax M4",
-  tagline: "**MiniMax released M4 on 2026-12-03, its biggest model yet, at $0.80 / $3.10 per 1M tokens.** It has 2.74T parameters with 66B active and a 1M-token context, and MiniMax says the open weights should follow within a few weeks. The cheaper M3.1 Flash costs $0.15 / $0.60, and H3-Image still has a 50% discount on 4K pictures.",
+  tagline: "**MiniMax released M4 on 2026-12-03, its biggest model yet, at $0.80 / $3.10 per 1M tokens.** The open weights it promised were still not on Hugging Face as of 2026-12-28. The rate card now adds a faster M4-Highspeed at $1.60 / $6.20, and the cheaper M3.1 Flash costs $0.15 / $0.60.",
   category: "ai-local-models",
   url: "https://www.minimax.io",
 
@@ -26,7 +26,7 @@ export const minimax: ToolReview = {
       plan: "API (MiniMax M4, 2026-12-03)",
       price: "$0.80 / $3.10",
       period: "per 1M tokens (input/output); cached input $0.05",
-      features: ["Model ID MiniMax-M4; thinking effort low, medium, high, xhigh or max (default max)", "2.74T total / 66B active, natively multimodal, 1M-token context", "Also in M Plan and MiniMax Code", "Weights not public yet. MiniMax hopes to release them within the next few weeks, after safety evaluations"],
+      features: ["Model ID MiniMax-M4; thinking effort low, medium, high, xhigh or max (default max)", "2.74T total / 66B active, natively multimodal, 1M-token context", "Also in M Plan and MiniMax Code", "MiniMax-M4-Highspeed: $1.60 / $6.20, cached input $0.10", "US Hosting (by partners) at api-us.minimax.io, pay-as-you-go only: M4 $1.20 / $4.65, M4-Highspeed $2.40 / $9.30", "Weights not public as of 2026-12-28. On December 3 MiniMax said it hoped to release them within the next few weeks, after safety evaluations"],
     },
     {
       plan: "API (MiniMax M3.1 Flash, 2026-10-19)",
@@ -43,7 +43,7 @@ export const minimax: ToolReview = {
       plan: "API (MiniMax H3-Image, 2026-11-10)",
       price: "$2.30 / $3.80",
       period: "per 1M tokens (input text / output image); input image $1.50",
-      features: ["Highspeed variant: $2.30 input text / $3.00 input image / $7.60 output image", "Vendor example totals, Standard text-to-image: $0.02179 at 1K, $0.02333 at 2K, $0.06879 at 4K", "50% off requests delivering at least 16,600,000 pixels. The rate card gave an end date of November 17, 2026, but on 2026-12-07 it still lists the offer with no end date", "Open weights on Hugging Face under a community licence that excludes the US, EU, UK and South Korea and needs written authorization above $1M annualized revenue or for hosted services"],
+      features: ["Highspeed variant: $2.30 input text / $3.00 input image / $7.60 output image", "Vendor example totals, Standard text-to-image: $0.02179 at 1K, $0.02333 at 2K, $0.06879 at 4K", "50% off requests delivering at least 16,600,000 pixels. The rate card gave an end date of November 17, 2026, but on 2026-12-28 it still lists the offer with no end date", "Open weights on Hugging Face under a community licence that excludes the US, EU, UK and South Korea and needs written authorization above $1M annualized revenue or for hosted services"],
     },
     {
       plan: "API (MiniMax M3, now under legacy models)",
@@ -62,7 +62,7 @@ export const minimax: ToolReview = {
       features: [
         "H3 Highspeed: $0.06 at 768P, $0.04 at 480P",
         "H3 Lite: $0.04 at 768P, $0.025 at 480P",
-        "The M2 models, including M2.7, have no price on the rate card as of 2026-12-03",
+        "The M2 models, including M2.7, have no price on the rate card as of 2026-12-28",
       ],
     },
   ],
@@ -78,7 +78,7 @@ export const minimax: ToolReview = {
     "Strong cost-to-performance ratio for agentic workloads vs closed frontier models",
   ],
   cons: [
-    "M4 weights are only promised so far, with no firm date. MiniMax also says M4 still trails the best overseas models by a substantial gap",
+    "M4 weights are only promised so far, with no firm date, and they were still missing on 2026-12-28. MiniMax also says M4 still trails the best overseas models by a substantial gap",
     "Smaller Western community than Qwen/DeepSeek -- tutorials sparse",
     "Ollama support arrived late -- community relied on vLLM for months",
     "English writing tone is noticeably less polished than Claude or Mistral",
@@ -86,6 +86,11 @@ export const minimax: ToolReview = {
     "MiniMax as a lab is less well-known than Alibaba or DeepSeek -- some enterprise buyers hesitate",
   ],
   knownIssues: [
+    {
+      description: "M4 gets a faster tier and US hosting, but still no weights (rate card changes dated 2026-12-14 and 2026-12-17). MiniMax added MiniMax-M4-Highspeed to its price page at $1.60 input, $6.20 output and $0.10 cached input per 1M tokens. That is twice the standard M4 rate. By December 17 it had also added US Hosting (by partners), a US-based endpoint at api-us.minimax.io for pay-as-you-go users. It costs $1.20 / $4.65 for M4 and $2.40 / $9.30 for M4-Highspeed. The page also lists a third-party model, DeepSeek-Flash, at $0.30 / $1.20 at peak hours and $0.15 / $0.60 off-peak. On December 3 MiniMax said it hoped to release the M4 weights within the next few weeks. As of 2026-12-28 there was no M4 repository on the MiniMax Hugging Face page, and the release notes had no entry after December 3.",
+      source: "MiniMax API docs pricing page (platform.minimax.io/docs/guides/pricing-paygo; page dateModified 2026-12-14 when M4-Highspeed first appeared in our copies, 2026-12-17 when US Hosting first appeared, 2026-12-18 on the day of this check); model release notes (newest entry Dec. 3, 2026); Hugging Face API, MiniMaxAI models newest first, plus a direct request for MiniMaxAI/MiniMax-M4 that returned not found -- fetched 2026-12-28",
+      date: "2026-12-14",
+    },
     {
       description: "MiniMax's CEO scores M4 at 50 out of 100 (2026-12-07, vendor-primary). At MiniMax's first Open Day, co-founder and CEO Junjie Yan, known as IO, gave a keynote that MiniMax posted in full. He said M4 'should be the best open-source model today'. He also said that on MiniMax's own internal benchmark 'we only score it 50 out of 100'. MiniMax will open-source its coding harness 'soon', to lower the cost of using M4. He said H3 was downloaded 200 million times in the last two months. He calls M4 open source, but on December 9 there was still no M4 model on MiniMax's Hugging Face page. The weights are still only promised.",
       source: "MiniMax (minimax.io/news/dare-to-dream, on-page date 2026-12-07; read via Firecrawl); Hugging Face API (models by MiniMaxAI, newest first) -- fetched 2026-12-09",
@@ -161,8 +166,13 @@ export const minimax: ToolReview = {
   notFor: "Teams that need polished English writing (Claude or Mistral are better). Companies in the US, EU, UK or South Korea should not plan to self-host H3 or H3-Image, because the open licence excludes those places.",
   verdict: "MiniMax offers a lot for the price. The new M4 flagship costs $0.80 / $3.10 per 1M tokens, which is low for a model of its size, but its weights are not out yet. M3.1 Flash costs $0.15 / $0.60, and M3 costs $0.30 / $1.20. Both have public weights and take text, images and video. The catch is licensing: each model has its own rules, and the H3 licences exclude several regions. The company also has less Western support than Alibaba or DeepSeek. It is a strong pick if you want a low-cost coding or agent model and have read the licence.",
 
-  lastReviewedDate: "2026-12-09",
+  lastReviewedDate: "2026-12-28",
   dataSources: [
+    { name: "MiniMax API docs: pricing (M4-Highspeed, US Hosting by partners, H3-Image 4K offer; page dateModified 2026-12-18)", url: "https://platform.minimax.io/docs/guides/pricing-paygo", dateAccessed: "2026-12-28" },
+    { name: "MiniMax API docs: model release notes (newest entry still Dec. 3, 2026)", url: "https://platform.minimax.io/docs/release-notes/models", dateAccessed: "2026-12-28" },
+    { name: "MiniMax News and Updates index (newest post still 2026-12-07 as of 2026-12-28)", url: "https://www.minimax.io/news", dateAccessed: "2026-12-28" },
+    { name: "Hugging Face API: MiniMaxAI models, newest first (no M4 repo as of 2026-12-28)", url: "https://huggingface.co/api/models?author=MiniMaxAI&sort=createdAt&direction=-1&limit=10", dateAccessed: "2026-12-28" },
+    { name: "Hugging Face API: MiniMaxAI/MiniMax-M4 (not found on 2026-12-28)", url: "https://huggingface.co/api/models/MiniMaxAI/MiniMax-M4", dateAccessed: "2026-12-28" },
     { name: "MiniMax: Dare to Dream, Build in the Open -- CEO keynote at MiniMax Partner Day (2026-12-07)", url: "https://www.minimax.io/news/dare-to-dream", dateAccessed: "2026-12-09" },
     { name: "MiniMax News and Updates index (newest post 2026-12-07 as of 2026-12-09)", url: "https://www.minimax.io/news", dateAccessed: "2026-12-09" },
     { name: "Hugging Face API: MiniMaxAI models, newest first (no M4 repo as of 2026-12-09)", url: "https://huggingface.co/api/models?author=MiniMaxAI&sort=createdAt&direction=-1&limit=8", dateAccessed: "2026-12-09" },

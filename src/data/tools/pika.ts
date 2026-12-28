@@ -63,6 +63,11 @@ export const pika: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Pika has an official MCP server that puts its video, image and audio tools inside AI chat apps. Pika's site lists plugins for ChatGPT, Claude, Codex, Claude Code, OpenClaw and Hermes, with what it calls 40+ tools and 85+ models. Separate pages for the Claude and Codex plugins appeared between December 24 and December 28, 2026. Generating from a chat uses your Pika credits, so ask the assistant to show the price first. On Claude Free you add Pika as a custom connector with the address mcp.pika.art/mcp. Pika gives no launch date for the MCP server, and this page had not covered it before.",
+      source: "Pika MCP page (pika.art/mcp), Pika Plugin for Claude (pika.art/mcp/claude), Pika Plugin for Codex (pika.art/mcp/codex), Pika pricing -- fetched 2026-12-28; the Claude and Codex pages were not linked on 2026-12-24",
+      date: "2026-12-28",
+    },
+    {
       description: "Checked 2026-12-21: Seedance 2.6 is now available on Pika. It makes clips of up to 30 seconds with stereo sound, at up to 4K. It costs 24.4 credits a second at 720p, so a 5-second clip is about 122 credits. At 1080p the same clip is about 301 credits, and at 4K about 486. Two free offers have ended. The free HappyWan videos and free Kling Image 4.0, due to run until December 20, are no longer on the pricing page. Fish Audio S3 Pro is still free until December 31. Plan prices and credits have not changed since December 17. Pika gives no launch date for Seedance 2.6.",
       source: "pika.art/model/seedance-2-6 and pika.art/pricing (fetched 2026-12-21), vendor-primary",
       date: "2026-12-21",
@@ -122,8 +127,11 @@ export const pika: ToolReview = {
   notFor: "Anyone who wants a free monthly allowance (Free now has no monthly credits), heavy users of premium video models on Starter (about 5 Seedance 2.5 720p clips a month), and filmmakers who want the deepest single-model control.",
   verdict: "Pika is no longer just a cheap Pika-model video generator: since the 2026-09-17 relaunch it is a multi-model creative platform that wraps Seedance, Kling, Veo, Wan and MiniMax alongside its own Pika 2.5, the open H3 Flex and new audio models, with simple apps on top. That makes it a convenient one-subscription front end from $10/mo, and Free exports lost the watermark. The catch is the free tier -- it no longer includes any monthly credits -- and premium video models eat credits quickly on the smaller plans, which also lost credits in late 2026 (Starter 900 to 600, Creator 3,150 to 2,600). Start on Starter if you want to test it seriously.",
 
-  lastReviewedDate: "2026-12-21",
+  lastReviewedDate: "2026-12-28",
   dataSources: [
+    { name: "Pika Plugin for Codex", url: "https://pika.art/mcp/codex", dateAccessed: "2026-12-28" },
+    { name: "Pika Plugin for Claude", url: "https://pika.art/mcp/claude", dateAccessed: "2026-12-28" },
+    { name: "Pika MCP for ChatGPT, Claude and Codex", url: "https://pika.art/mcp", dateAccessed: "2026-12-28" },
     { name: "Pika: Seedance 2.6 model page (credit costs)", url: "https://pika.art/model/seedance-2-6", dateAccessed: "2026-12-21" },
     { name: "Pika blog index", url: "https://pika.art/blog", dateAccessed: "2026-12-21" },
     { name: "Pika blog: Research Preview: Pika Enact (2026-11-18)", url: "https://pika.art/blog/pika-enact", dateAccessed: "2026-12-17" },

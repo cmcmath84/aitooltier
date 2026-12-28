@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const vapiAi: ToolReview = {
   slug: "vapi-ai",
   name: "Vapi AI",
-  tagline: "**Vapi opened early access to Agent Loop on 2026-11-11, a harness that scores every call against your goal and tests fixes on its own, with general availability planned for early 2027.** Vapi is a developer platform for building and deploying AI voice agents with modular provider support.",
+  tagline: "**On 2026-12-15 Vapi launched Sapien, its own language model for voice agents, and every customer can pick it from the model list.** Agent Loop, its self-improving harness, has been in early access since 2026-11-11, with the full release planned for early 2027. Vapi is a developer platform for building and deploying AI voice agents with modular provider support.",
   category: "ai-voice-agents",
   url: "https://vapi.ai",
 
@@ -18,7 +18,7 @@ export const vapiAi: ToolReview = {
   hasFreeTier: true,
   pricing: [
     {
-      plan: "By Usage (verified 2026-12-09)",
+      plan: "By Usage (verified 2026-12-28)",
       price: "$0.05/min",
       period: "Vapi hosting fee",
       features: [
@@ -29,7 +29,7 @@ export const vapiAi: ToolReview = {
       ],
     },
     {
-      plan: "Core (verified 2026-12-09)",
+      plan: "Core (verified 2026-12-28)",
       price: "$29",
       period: "month + usage",
       features: [
@@ -39,7 +39,7 @@ export const vapiAi: ToolReview = {
       ],
     },
     {
-      plan: "Pro (verified 2026-12-09)",
+      plan: "Pro (verified 2026-12-28)",
       price: "$999",
       period: "month minimum (10% of hosting fee)",
       features: [
@@ -49,7 +49,7 @@ export const vapiAi: ToolReview = {
       ],
     },
     {
-      plan: "Premier (verified 2026-12-09)",
+      plan: "Premier (verified 2026-12-28)",
       price: "Custom",
       features: [
         "Named support team, 1-hour P0 SLA, 99.9% uptime SLA",
@@ -65,6 +65,7 @@ export const vapiAi: ToolReview = {
     "Function calling lets agents trigger external APIs mid-conversation",
     "Knowledge base support (RAG) so agents can reference your docs during live calls",
     "Traffic splitting (October 2026) lets you send a set share of calls to a new assistant version and roll back instantly",
+    "Sapien (2026-12-15) is a Vapi-built model in the model list. Vapi claims about 240 ms to first token and prices more than 15% below comparable models",
   ],
   cons: [
     "The $0.05/min hosting fee is only part of the bill -- Vapi's own calculator puts a typical stack at $0.08-$0.13/min, and third-party reviews report $0.15-$0.35/min with premium providers",
@@ -74,6 +75,11 @@ export const vapiAi: ToolReview = {
     "Steep learning curve -- this is a developer tool, not a business tool",
   ],
   knownIssues: [
+    {
+      description: "Vapi launches Sapien, its own voice model (vendor-primary): On 2026-12-15 Vapi launched Sapien, a language model it built for voice agents. Every Vapi customer can use it now by choosing Vapi as the provider and Sapien as the model. Your transcriber, voice, tools and prompts stay the same. Vapi says Sapien reaches its first token in about 240 ms with a 10k-token prompt, and that it is priced more than 15% below comparable models. The post gives no per-minute or per-token price. Vapi also reports 97 out of 105 on its own test suite. These are Vapi's own figures. The week of December 14 also added Claude Sonnet 5.5, Grok Voice 3.0, Phonic and GPT-Live 1.1 as model options. Prices on vapi.ai/pricing are unchanged.",
+      source: "Vapi blog (vapi.ai/blog/introducing-vapi-sapien, JSON-LD 2026-12-15); Vapi docs, What's New, week of December 14, 2026 (docs.vapi.ai/whats-new); vapi.ai/pricing -- fetched 2026-12-28",
+      date: "2026-12-15",
+    },
     {
       description: "Vapi MCP server joins the Claude, ChatGPT and Codex directories (vendor-primary): On 2026-12-02 Vapi said its rebuilt MCP server is listed in the Claude, ChatGPT and Codex connector directories. You sign in with your Vapi account instead of an API key. Your AI tool can then create and update assistants and tools, run simulations, place calls and check how they ended. It asks for your approval before every call. Vapi says that in one recent week, 1.6M requests to its API came from AI agents. Prices have not changed: on 2026-12-09 vapi.ai/pricing still showed $0.05 a minute hosting, Core at $29 a month, Pro at 10% of the hosting fee with a $999 monthly minimum, and custom Premier.",
       source: "Vapi blog (vapi.ai/blog/vapi-mcp-server-launch, dated Dec 02, 2026); vapi.ai/pricing -- fetched 2026-12-09",
@@ -113,16 +119,18 @@ export const vapiAi: ToolReview = {
   notFor:
     "Business users looking for a turnkey phone agent solution. The complexity, hidden costs, and maintenance burden will eat your time.",
   verdict:
-    "Vapi is the most flexible voice agent platform out there, and that flexibility is both its strength and its curse. You can build almost anything, but you'll spend serious engineering time doing it, and the bills add up fast once you stack all the provider fees. Support is a known weak point, and Vapi now sells it explicitly: the free By Usage tier gets community support only, and SLAs start at the $29/month Core package. Agent Loop, in early access since November 2026, aims to automate much of the tuning work, but it is waitlist-only until its planned 2027 release. If you have the dev resources, it's powerful. If you don't, look at simpler alternatives.",
+    "Vapi is the most flexible voice agent platform out there, and that flexibility is both its strength and its curse. You can build almost anything, but you'll spend serious engineering time doing it, and the bills add up fast once you stack all the provider fees. Support is a known weak point, and Vapi now sells it explicitly: the free By Usage tier gets community support only, and SLAs start at the $29/month Core package. Agent Loop, in early access since November 2026, aims to automate much of the tuning work, but it is waitlist-only until its planned 2027 release. Sapien, the voice model Vapi launched in December 2026, adds a first-party option, though its speed and cost claims are Vapi's own. If you have the dev resources, it's powerful. If you don't, look at simpler alternatives.",
 
-  lastReviewedDate: "2026-12-09",
+  lastReviewedDate: "2026-12-28",
   dataSources: [
-    { name: "Vapi pricing -- $0.05/min hosting, Core $29, Pro 10% of hosting ($999/mo minimum), Premier custom; unchanged since October", url: "https://vapi.ai/pricing", dateAccessed: "2026-12-09" },
+    { name: "Vapi blog: Introducing Vapi Sapien, an intelligence model built for voice (2026-12-15)", url: "https://vapi.ai/blog/introducing-vapi-sapien", dateAccessed: "2026-12-28" },
+    { name: "Vapi blog index (newest post: Sapien, 2026-12-15)", url: "https://vapi.ai/blog", dateAccessed: "2026-12-28" },
+    { name: "Vapi pricing -- $0.05/min hosting, Core $29, Pro 10% of hosting ($999/mo minimum), Premier custom; unchanged since October", url: "https://vapi.ai/pricing", dateAccessed: "2026-12-28" },
     { name: "Vapi blog: Build voice agents from Claude, ChatGPT, and Codex with the Vapi MCP server (2026-12-02)", url: "https://vapi.ai/blog/vapi-mcp-server-launch", dateAccessed: "2026-12-09" },
     { name: "Vapi blog: Agent Loop is here (2026-11-11)", url: "https://vapi.ai/blog/agent-loop-launch", dateAccessed: "2026-12-09" },
     { name: "Vapi blog: VapiCon 2026 round-up -- full Agent Loop planned for Q1 (2026-12-02)", url: "https://vapi.ai/blog/vapicon-2026-round-up-recordings", dateAccessed: "2026-12-09" },
     { name: "Vapi blog: Traffic splitting is live (2026-10-26)", url: "https://vapi.ai/blog/traffic-splitting-is-live", dateAccessed: "2026-12-09" },
-    { name: "Vapi docs: What's New (weekly changelog, newest week of November 30, 2026)", url: "https://docs.vapi.ai/whats-new", dateAccessed: "2026-12-09" },
+    { name: "Vapi docs: What's New (weekly changelog, newest week of December 14, 2026; docs.vapi.ai/changelog redirects here)", url: "https://docs.vapi.ai/whats-new", dateAccessed: "2026-12-28" },
     { name: "Vapi pricing", url: "https://vapi.ai/pricing", dateAccessed: "2026-10-19" },
     { name: "Vapi AI official site", dateAccessed: "2026-04-02" },
     { name: "Trustpilot reviews", dateAccessed: "2026-04-02" },
@@ -133,5 +141,5 @@ export const vapiAi: ToolReview = {
   status: "active",
   metaTitle: "Vapi AI Review 2026: Agent Loop, Pricing and Real Costs",
   metaDescription:
-    "Vapi AI review, December 2026. $0.05/min hosting plus Core $29 and Pro $999 packages; the real all-in cost per minute; Agent Loop early access; verdict.",
+    "Vapi AI review, December 2026. $0.05/min hosting plus Core $29 and Pro $999 packages; new Sapien voice model; Agent Loop early access; real costs; verdict.",
 };

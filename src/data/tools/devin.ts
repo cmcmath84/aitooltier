@@ -41,6 +41,11 @@ export const devin: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Devin's December 23, 2026 release notes add Claude Opus 5.6 (Preview) as an agent mode you can select in a session. The Slack !opus command now sends new sessions to Opus 5.6 (Preview) too. You can attach files of up to 1 GB in a cloud session, and Devin uploads them straight to its machine. A new Streamer mode hides email addresses, your avatar and secrets while you share your screen. Devin sessions can also add threats from outside advisories to your organization's Security Threats board.",
+      source: "Devin release notes, heading 'December 23, 2026' (docs.devin.ai/release-notes/2026.md) -- fetched 2026-12-28",
+      date: "2026-12-23",
+    },
+    {
       description: "Claude Opus 5.6 and Claude Sonnet 5.6 are in Devin (2026-12-21). Both are live in Devin Desktop and the Devin CLI. Devin Cloud has them as a preview through January 4, 2027. On FrontierCode 2.0, Cognition's own coding test, Opus 5.6 takes first place with 57.6%, up from 47.3% for Opus 5.5. Sonnet 5.6 is second with 52.1%, ahead of Claude Fable 5.2 at 50.2%. They also cost much less per task: $3.12 for Opus 5.6 against $12.82 for Opus 5.5, and $1.61 for Sonnet 5.6 against $17.73 for Fable 5.2. These are Cognition's own numbers, at list API prices. The post does not say what happens on Devin Cloud after January 4.",
       source: "Devin blog 'Claude Opus 5.6 and Claude Sonnet 5.6 are now available in Devin' (devin.ai/blog/claude-opus-5-6-sonnet-5-6, 2026-12-21) -- fetched 2026-12-24",
       date: "2026-12-21",
@@ -300,8 +305,9 @@ export const devin: ToolReview = {
   notFor: "Developers who want fast inline suggestions while coding -- Grok Build (the former Cursor) or Copilot are better for that. Also not ready for unsupervised work on critical production systems.",
   verdict: "Devin is the most ambitious AI coding tool available, and at $20/mo it's finally priced for experimentation. When it works, it's like having a junior developer who never sleeps. When it doesn't, it's like watching that junior dev spend three hours on something you could've done in twenty minutes. The key is task selection -- give it clear, bounded work and it impresses. Give it vague requirements and you'll burn credits watching it spin. It's a glimpse of the future, but today it's a supplemental tool, not a replacement for an IDE-integrated copilot.",
 
-  lastReviewedDate: "2026-12-24",
+  lastReviewedDate: "2026-12-28",
   dataSources: [
+    { name: "Devin release notes 2026 (December 23: Opus 5.6 Preview agent mode, 1 GB uploads, Streamer mode)", url: "https://docs.devin.ai/release-notes/2026.md", dateAccessed: "2026-12-28" },
     { name: "Devin blog: Claude Opus 5.6 and Claude Sonnet 5.6 are now available in Devin (2026-12-21)", url: "https://devin.ai/blog/claude-opus-5-6-sonnet-5-6", dateAccessed: "2026-12-24" },
     { name: "Devin release notes 2026 (December 21 and 22)", url: "https://docs.devin.ai/release-notes/2026", dateAccessed: "2026-12-24" },
     { name: "Devin docs: self-serve plans (quota seats on Teams still not mentioned on 2026-12-24)", url: "https://docs.devin.ai/admin/billing/self-serve", dateAccessed: "2026-12-24" },

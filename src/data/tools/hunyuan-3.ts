@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const hunyuan3: ToolReview = {
   slug: "hunyuan-3",
   name: "Tencent Hy4 / Hy3 (formerly Hunyuan)",
-  tagline: "Tencent's open-weight AI models. **Hy4.1 flash arrived on December 22, 2026 as open weights: 220B parameters with 12B active, text and image input, and up to 1M tokens.** The flagship Hy4 (November 4) costs $0.834 in / $2.501 out per 1M tokens, and Hy4 flash costs $0.07 / $0.281. All three use the Tencent Hy License, which limits big companies that sell access to AI models.",
+  tagline: "Tencent's open-weight AI models. **Hy4.1 flash arrived on December 22, 2026 as open weights: 220B parameters with 12B active, text and image input, and up to 1M tokens. Since December 24 it also answers Tencent Cloud API calls to hy4-flash at the same $0.07 / $0.281 per 1M tokens.** The flagship Hy4 (November 4) costs $0.834 in / $2.501 out per 1M tokens. All three use the Tencent Hy License, which limits big companies that sell access to AI models.",
   category: "ai-llms",
   url: "https://hy.tencent.ai/",
 
@@ -47,6 +47,7 @@ export const hunyuan3: ToolReview = {
         "About 220B total / 12B active, 1M-token context, text and image input",
         "Tencent suggests it for most everyday tasks, and Hy4 for harder work such as long coding jobs",
         "Same price on OpenRouter (checked 2026-12-14)",
+        "Since 2026-12-24 the hy4-flash model ID is served by Hy4.1 flash at the same rates (Tencent Cloud notice)",
       ],
     },
     {
@@ -88,6 +89,11 @@ export const hunyuan3: ToolReview = {
     "Both Hy4 models are too big for a home computer -- Tencent's own setup examples use 8 GPUs",
   ],
   knownIssues: [
+    {
+      description: "Tencent Cloud moved its Hy4 flash API to Hy4.1 flash on December 24, 2026. A Tencent Cloud notice says the switch started at 14:00 Beijing time and needs no action from you. The model ID stays hy4-flash, and calls are billed at the existing rates. So the Hy4.1 flash API price is the Hy4 flash price: $0.07 in and $0.281 out per 1M tokens. If you test against exact outputs, run those tests again, because the same ID now answers with a newer model.",
+      source: "Tencent Cloud notice 'Notice on the Silent Upgrade of the Hy4 flash model to Hy4.1 flash model' (tencentcloud.com/announce/detail/101657, published 2026-12-24) -- fetched 2026-12-28",
+      date: "2026-12-24",
+    },
     {
       description: "Tencent released Hy4.1 flash as open weights on December 22, 2026. Tencent calls it its most cost-effective Hy model so far. It has 220B total parameters, including 64B Engram parameters, with 12B active per token. It reads text and images and takes up to 1M tokens. Tencent says it reaches a 74.9% task success rate on OSWorld 2.1, up 6.8 points from Hy4 flash, and that computer use with it is now in WorkBuddy. A small built-in drafter model called DFly2.1 (0.85B) is included for speculative decoding. An INT4 version is also posted. The model card says Hy4.1 flash is priced the same as Hy4 flash and that Hy4 pricing is unchanged. We found no Hy4.1 flash price on the Tencent pages we saved on December 24. The licence is the Tencent Hy License. The card names no hardware requirement.",
       source: "Tencent model card on Hugging Face (tencent/Hy4.1-flash README; API record createdAt 2026-12-22) -- read 2026-12-24",
@@ -146,8 +152,9 @@ export const hunyuan3: ToolReview = {
   verdict:
     "Tencent has moved fast: Hy3 in July 2026, then the full Hy4 and Hy4 flash in November. Hy4 flash is the one to try first. It costs $0.07 / $0.281 per 1M tokens and handles text, images, and very long inputs. Hy4 at $0.834 / $2.501 is the stronger model for hard work, though it can think for too long and still trails the best closed models, by Tencent's own account. There are three catches. Most of the test results come from Tencent, Chinese content rules apply, and the new models use a Tencent license with limits for large model sellers. If you need plain Apache 2.0, Hy3 still has it.",
 
-  lastReviewedDate: "2026-12-24",
+  lastReviewedDate: "2026-12-28",
   dataSources: [
+    { name: "Tencent Cloud notice: Hy4 flash silently upgraded to Hy4.1 flash (2026-12-24)", url: "https://www.tencentcloud.com/announce/detail/101657", dateAccessed: "2026-12-28" },
     { name: "Hugging Face model card: tencent/Hy4.1-flash (2026-12-22)", url: "https://huggingface.co/tencent/Hy4.1-flash/raw/main/README.md", dateAccessed: "2026-12-24" },
     { name: "Hugging Face API record: tencent/Hy4.1-flash (createdAt 2026-12-22)", url: "https://huggingface.co/api/models/tencent/Hy4.1-flash", dateAccessed: "2026-12-24" },
     { name: "Tencent: Hy4 launch (2026-11-04)", url: "https://www.tencent.com/tencent-launches-hy4-joining-the-ranks-of-the-worlds-leading-open-source-ai-models/", dateAccessed: "2026-12-14" },

@@ -25,7 +25,7 @@ export const v0: ToolReview = {
   ],
 
   pros: [
-    "ChatGPT Plus, Pro and Business subscribers can connect their plan, so eligible responses on GPT-6 Luna, GPT-6.1 Sol and GPT-6 Astra count against ChatGPT instead of v0 credits",
+    "ChatGPT Plus, Pro and Business subscribers can connect their plan, so eligible responses on GPT-6 Luna, GPT-6.2 Sol and GPT-6.3 Astra count against ChatGPT instead of v0 credits",
     "Paid plans can ask v0 to run DeepSec, a security review that checks changed code for issues like missing auth checks, injection and SSRF before you ship",
     "Best-in-class for generating React/Next.js components -- the output uses real Tailwind, shadcn/ui, and proper component patterns",
     "Tight Vercel integration: one-click deploy, GitHub sync, and instant preview URLs",
@@ -42,6 +42,11 @@ export const v0: ToolReview = {
     "Quality drops on very complex multi-screen apps -- works best for individual components and pages",
   ],
   knownIssues: [
+    {
+      description: "Newer OpenAI models behind ChatGPT plans in v0: The v0 ChatGPT docs now map v0 Pro to GPT-6.2 Sol and v0 Max to GPT-6.3 Astra. On December 10 they listed GPT-6.1 Sol and GPT-6 Astra. v0 Mini still maps to GPT-6 Luna. Fast mode is unavailable on a ChatGPT plan, so use Standard speed or switch to v0 credits. The docs do not date the change, so this is the day we saw it. Nothing else changed. The changelog has no entry after November 20, 2026. Plans are still Free, Plus at $30 and Business at $100 per user a month. Token rates are still $0.10 / $0.50 for v0 Mini, $2 / $10 for Pro, $4 / $20 for Max and $8 / $40 for Max Fast per 1M tokens.",
+      source: "v0.app/docs/chatgpt ('Supported models', compared with our 2026-12-10 copy), v0.app/pricing, v0.app/docs/pricing and v0.app/changelog, fetched 2026-12-28",
+      date: "2026-12-28",
+    },
     {
       description: "Lower token rates for three v0 models: The v0 pricing page now lists lower rates per 1M tokens than at our October check. v0 Mini is $0.10 input and $0.50 output, down from $0.20 and $1.20. v0 Max is $4 and $20, down from $5 and $25. v0 Max Fast is $8 and $40, down from $10 and $50. v0 Pro is unchanged at $2 and $10. Mini costs more above 272K input tokens. The ChatGPT docs now map v0 Mini to GPT-6 Luna, v0 Pro to GPT-6.1 Sol and v0 Max to GPT-6 Astra. Neither change is dated, so this is the day we saw it.",
       source: "v0.app/pricing (model pricing table) and v0.app/docs/chatgpt ('Supported models'), fetched 2026-12-10",
@@ -82,12 +87,12 @@ export const v0: ToolReview = {
   notFor: "Anyone using a non-React framework, anyone needing complex backend logic, or anyone with a tight budget who can't stomach unpredictable credit burn.",
   verdict: "v0 is the gold standard for AI-generated React UIs in 2026. The output is genuinely production-grade -- real Tailwind, real shadcn/ui patterns, real exportable code -- not the broken hallucinations you get from generic AI app builders. The Vercel integration makes deployment effortless. The catch is the credit-based pricing: it works great until you start iterating heavily on a complex project, then the bills add up. Best used as a scaffolding tool rather than a full app builder.",
 
-  lastReviewedDate: "2026-12-10",
+  lastReviewedDate: "2026-12-28",
   dataSources: [
-    { name: "v0 pricing: Free, Plus $30/user, Business $100/user, Enterprise, model token rates", url: "https://v0.app/pricing", dateAccessed: "2026-12-10" },
-    { name: "v0 docs: Pricing (Premium closed to new users, one-time Free credits, 65-day rollover, ChatGPT Business)", url: "https://v0.app/docs/pricing", dateAccessed: "2026-12-10" },
-    { name: "v0 changelog (Team renamed Plus 2026-07-21, ChatGPT plans 2026-09-29, team workspaces 2026-10-06, ChatGPT Business and DeepSec 2026-11-10, Enterprise spend caps 2026-11-20)", url: "https://v0.app/changelog", dateAccessed: "2026-12-10" },
-    { name: "v0 docs: ChatGPT (supported models per v0 tier)", url: "https://v0.app/docs/chatgpt", dateAccessed: "2026-12-10" },
+    { name: "v0 pricing: Free, Plus $30/user, Business $100/user, Enterprise, model token rates", url: "https://v0.app/pricing", dateAccessed: "2026-12-28" },
+    { name: "v0 docs: Pricing (Premium closed to new users, one-time Free credits, 65-day rollover, ChatGPT Business)", url: "https://v0.app/docs/pricing", dateAccessed: "2026-12-28" },
+    { name: "v0 changelog (Team renamed Plus 2026-07-21, ChatGPT plans 2026-09-29, team workspaces 2026-10-06, ChatGPT Business and DeepSec 2026-11-10, Enterprise spend caps 2026-11-20)", url: "https://v0.app/changelog", dateAccessed: "2026-12-28" },
+    { name: "v0 docs: ChatGPT (supported models: GPT-6 Luna, GPT-6.2 Sol, GPT-6.3 Astra)", url: "https://v0.app/docs/chatgpt", dateAccessed: "2026-12-28" },
     { name: "v0.app official site", dateAccessed: "2026-04-08" },
     { name: "v0.app/pricing", dateAccessed: "2026-04-08" },
     { name: "Vercel blog: Updated v0 pricing", dateAccessed: "2026-04-08" },

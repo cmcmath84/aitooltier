@@ -92,6 +92,11 @@ export const kreaAi: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Krea replaced its Christmas Sale with a New Year sale at the same prices. The Christmas Sale was due to end on December 26, 2026. Krea's pricing file, last updated on December 28, now says the New Year's Sale ends on December 30 at midnight Pacific time. With yearly billing it works out to $5.25 a month for Basic, $21 for Pro, $28 for Max and $24 for Business. Monthly billing is $9, $35, $70 and $50. The file still gives list prices of $42 a month for Pro and $94 for Max, so those two plans may cost more after the sale.",
+      source: "Krea pricing file (krea.ai/pricing.md: 'Last updated: 2026-12-28', 'New Year's Sale ends 2026-12-30T08:00:00.000Z') -- fetched 2026-12-28",
+      date: "2026-12-28",
+    },
+    {
       description: "Krea moved the end of its Christmas Sale to December 26, 2026 at midnight Pacific time. This page said December 22 before. The new date comes from Krea's pricing file, which was last updated on December 24. With yearly billing, the sale prices work out to $5.25 a month for Basic, $21 for Pro, $28 for Max and $24 for Business. Monthly billing is $9, $35, $70 and $50. The file gives list prices of $42 a month for Pro and $94 for Max, so those two plans may cost more after the sale. Krea's release notes show nothing newer than December 11.",
       source: "Krea pricing file (krea.ai/pricing.md: 'Last updated: 2026-12-24', 'Christmas Sale ends 2026-12-26T08:00:00.000Z'); Krea release notes -- fetched 2026-12-24",
       date: "2026-12-24",
@@ -156,8 +161,9 @@ export const kreaAi: ToolReview = {
   notFor: "Users who want maximum image quality and don't mind a slower workflow. Midjourney still produces better results for patient users.",
   verdict: "Krea AI stands out with its real-time generation canvas, which makes the creative process feel more hands-on than typing prompts into a box. The free tier is useful, the upscaler is excellent, and Krea 3 makes it a strong image editor too. Paid plans cost more than they used to, with Pro now at $35 a month. It won't match Midjourney on raw output quality, but it's faster, more accessible, and more fun to use. A strong pick if you want something between 'type a prompt and wait' and full manual editing.",
 
-  lastReviewedDate: "2026-12-24",
+  lastReviewedDate: "2026-12-28",
   dataSources: [
+    { name: "Krea pricing file (New Year's Sale ends 2026-12-30 08:00 UTC; last updated 2026-12-28)", url: "https://www.krea.ai/pricing.md", dateAccessed: "2026-12-28" },
     { name: "Krea pricing file (Christmas Sale now ends 2026-12-26 08:00 UTC; last updated 2026-12-24)", url: "https://www.krea.ai/pricing.md", dateAccessed: "2026-12-24" },
     { name: "Krea pricing file (Christmas Sale prices and end date)", url: "https://www.krea.ai/pricing.md", dateAccessed: "2026-12-21" },
     { name: "Krea pricing page (all plans re-checked)", url: "https://www.krea.ai/pricing", dateAccessed: "2026-12-21" },

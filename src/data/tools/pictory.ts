@@ -58,6 +58,11 @@ export const pictory: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Prices and credits re-checked, and nothing has changed: On December 28, 2026, pictory.ai/pricing showed the same plans as on December 9. Starter is $25 a month billed yearly or $29 monthly. Professional is $35 or $59. Teams is $119 or $199. The yearly credit grants are still 24,000, 72,000 and 216,000. The site runs a banner for a limited offer of 40% off Professional yearly. The Professional yearly price on the page is the same $35 a month it showed on December 9, and the banner gives no end date. The terms of service page now carries a publication date of December 15, 2026. It still names Pictory, Corp. as the company. The blog has carried only how-to posts since December 9.",
+      source: "pictory.ai/pricing (JSON-LD dateModified 2026-12-22); pictory.ai/terms-of-service (JSON-LD datePublished 2026-12-15); pictory.ai/feed -- fetched 2026-12-28",
+      date: "2026-12-28",
+    },
+    {
       description: "Pictory 3 adds an AI video agent: Pictory launched Pictory 3 on October 22, 2026. You describe the video you want, add sources if you have them, and answer five setup questions about voiceover, visuals, aspect ratio, layout and brand kit. The agent then writes a script, builds scenes and makes a preview. You refine it by chat or in the editor before you generate the final file. You can start from an idea, a script, a web page, documents, a PowerPoint deck or an audio recording. Older projects stay in Projects and are not converted. New users start in Pictory 3 as it rolls out.",
       source: "Pictory blog, 'Announcement: What's new in Pictory 3' (pictory.ai/blog/introducing-pictory-3, dated October 22, 2026); pictory.ai/pictory-3 -- fetched 2026-12-09",
       date: "2026-10-22",
@@ -103,15 +108,15 @@ export const pictory: ToolReview = {
   verdict:
     "Pictory solves a real problem -- turning text content into video is tedious, and the script-to-video pipeline genuinely works for basic social content. But the output needs babysitting. The AI picks wrong visuals constantly, rendering glitches waste time, and the voice options are stiff. Pictory 3 adds an AI video agent that drafts the script and scenes from your brief, which speeds up the first version, but it's still a draft generator, not a finished-video machine. Worth the Starter plan if you're churning out social clips from blog posts.",
 
-  lastReviewedDate: "2026-12-09",
+  lastReviewedDate: "2026-12-28",
   dataSources: [
-    { name: "Pictory pricing", url: "https://pictory.ai/pricing/", dateAccessed: "2026-12-09" },
+    { name: "Pictory pricing", url: "https://pictory.ai/pricing/", dateAccessed: "2026-12-28" },
     { name: "Pictory blog: What's new in Pictory 3", url: "https://pictory.ai/blog/introducing-pictory-3", dateAccessed: "2026-12-09" },
     { name: "Pictory 3 overview", url: "https://pictory.ai/pictory-3", dateAccessed: "2026-12-09" },
     { name: "Pictory MCP server", url: "https://pictory.ai/pictory-mcp", dateAccessed: "2026-12-09" },
-    { name: "Pictory homepage", url: "https://pictory.ai/", dateAccessed: "2026-12-09" },
-    { name: "Pictory blog RSS feed", url: "https://pictory.ai/feed", dateAccessed: "2026-12-09" },
-    { name: "Pictory terms of service (Pictory, Corp.)", url: "https://pictory.ai/terms-of-service", dateAccessed: "2026-12-09" },
+    { name: "Pictory homepage", url: "https://pictory.ai/", dateAccessed: "2026-12-28" },
+    { name: "Pictory blog RSS feed", url: "https://pictory.ai/feed", dateAccessed: "2026-12-28" },
+    { name: "Pictory terms of service (Pictory, Corp.; republished 2026-12-15)", url: "https://pictory.ai/terms-of-service", dateAccessed: "2026-12-28" },
     { name: "Pictory official site", dateAccessed: "2026-04-02" },
     { name: "Trustpilot reviews", dateAccessed: "2026-04-02" },
     { name: "Capterra reviews", dateAccessed: "2026-04-02" },

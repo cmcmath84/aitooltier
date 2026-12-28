@@ -66,6 +66,11 @@ export const deepseek: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "DeepSeek's Search API can now search images (2026-12-25). You can search for images with text, or find similar images from a query image. Results contain images and text. Image search is billed at the same rate as text search, which the Web Search guide lists as $0.75 per 1,000 successful requests. Requests that fail before the search are not billed, and searches the model runs through server-side tools still cost nothing extra.",
+      source: "DeepSeek API change log, '2026-12-25: Search API now supports image search' (api-docs.deepseek.com/updates.md); DeepSeek Web Search guide, pricing table (api-docs.deepseek.com/guides/search.md) -- fetched 2026-12-28",
+      date: "2026-12-25",
+    },
+    {
       description: "DeepSeek-V4.1-Flash-1214 replaced the October version on December 14, 2026. It is live on the web, in the app and in the API. The model name in your code and the price stay the same. DeepSeek says the training focused on real jobs, so it is stronger at coding, computer use and science. It also calls several tools at once more often, which shortens long agent tasks. DeepSeek reports 61.1 on Terminal Bench 4.1 and 83.3 on OSWorld V2.1, a computer-use test, using an offline set of 82 tasks. These are DeepSeek's own numbers. It also says the model still trails the leading closed models. The weights are free to download under the MIT license.",
       source: "DeepSeek (api-docs.deepseek.com/news/news261214 and api-docs.deepseek.com/updates, 2026-12-14); Hugging Face model card deepseek-ai/DeepSeek-V4.1-Flash-1214 (license: mit) -- fetched 2026-12-14",
       date: "2026-12-14",
@@ -170,8 +175,10 @@ export const deepseek: ToolReview = {
   notFor: "Anyone working on content that touches geopolitical topics, or teams that need guaranteed uptime and enterprise SLAs. Also not ideal if your primary use case is creative English writing.",
   verdict: "DeepSeek is the real deal when it comes to bang-for-your-buck AI. The reasoning capabilities are legitimately impressive, and the open-source angle gives it a flexibility that closed models can't match. The censorship limitations are a dealbreaker for some use cases, and the writing quality trails behind Claude and ChatGPT. But for coding, math, and analytical tasks? It's hard to argue with near-frontier performance at a fraction of the cost.",
 
-  lastReviewedDate: "2026-12-14",
+  lastReviewedDate: "2026-12-28",
   dataSources: [
+    { name: "DeepSeek Web Search guide (image search, $0.75 per 1,000 successful requests)", url: "https://api-docs.deepseek.com/guides/search.md", dateAccessed: "2026-12-28" },
+    { name: "DeepSeek API change log (2026-12-25: Search API image search)", url: "https://api-docs.deepseek.com/updates.md", dateAccessed: "2026-12-28" },
     { name: "DeepSeek News: DeepSeek-V4.1-Flash-1214 (2026-12-14)", url: "https://api-docs.deepseek.com/news/news261214/", dateAccessed: "2026-12-14" },
     { name: "DeepSeek API Change Log (2026-12-14 entry)", url: "https://api-docs.deepseek.com/updates", dateAccessed: "2026-12-14" },
     { name: "Hugging Face: DeepSeek-V4.1-Flash-1214 model card (MIT)", url: "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214", dateAccessed: "2026-12-14" },

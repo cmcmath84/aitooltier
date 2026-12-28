@@ -51,7 +51,7 @@ export const ideogram: ToolReview = {
       plan: "Ideogram 4.6 API",
       price: "$0.008-$0.60",
       period: "per image",
-      features: ["New images at 2K: $0.008 Very Low, $0.03 Low, $0.06 Medium, $0.10 High", "New images at 4K: $0.06 Low, $0.12 Medium, $0.20 High", "High-quality edits: $0.22 at 2K, $0.60 at 4K", "Ideogram Vector SVGs: from $0.13 each"],
+      features: ["New images at 2K: $0.008 Very Low, $0.03 Low, $0.06 Medium, $0.10 High", "New images at 4K: $0.06 Low, $0.12 Medium, $0.20 High", "High-quality edits: $0.22 at 2K, $0.60 at 4K", "Ideogram Vector SVGs: from $0.13 each", "Ideogram 4.6 Layerize: $0.04 per image plus $0.03 per foreground layer, up to $0.94"],
     },
     {
       plan: "Ideogram 4.6 Dev (open weights)",
@@ -87,6 +87,11 @@ export const ideogram: ToolReview = {
     "Training your own custom model costs $40 (4,000 credits) per run and still builds on the older Ideogram 3.0; bigger custom models are an Enterprise feature",
   ],
   knownIssues: [
+    {
+      description: "Ideogram now lists Ideogram 4.6 Layerize as its own model. It splits a flat image into a background and separate layers for objects and text, so an app can change a price or translate a headline. The API price is $0.04 per image plus $0.03 per foreground layer, and billing stops after 30 foreground layers, at $0.94. Ideogram says it handles a 2K image in about 37 seconds and returned layers for all 75 images in its own test. The page has no release date. We first saw it on December 28, 2026, and it was not linked from Ideogram's site on December 24.",
+      source: "Ideogram model page 'Ideogram 4.6 Layerize' (ideogram.ai/models/ideogram-4.6-layerize/); Ideogram API reference 'Layerize a design with Ideogram 4.6 Layerize' (developer.ideogram.ai) -- fetched 2026-12-28; the model was not linked from ideogram.ai/features/about on 2026-12-24",
+      date: "2026-12-28",
+    },
     {
       description: "Ideogram published its own benchmark of image-to-SVG tools on December 16, 2026. It converted 78 logos and illustrations with six tools and ranked five of them by how closely each SVG matched the source. Ideogram's vectorizer had the highest median PSNR at 34.02 dB and was closest on 45 of 78 images. Vectorizer.AI was second at 33.62 dB and had the higher median SSIM. Ideogram says the gap between the two is not statistically significant. Ideogram ran the test on its own image set, so treat it as a vendor claim. A conversion costs $0.10 through the API. Separately, an undated Creator Program page, seen 2026-12-24, offers accepted creators a free account and a 20% commission. People who subscribe through a creator link get 100 bonus priority credits.",
       source: "Ideogram: AI vectorizer benchmark (ideogram.ai/benchmarks/vector/, JSON-LD datePublished 2026-12-16); Ideogram Creator Program (ideogram.ai/features/creators-club/, undated) -- fetched 2026-12-24",
@@ -147,8 +152,10 @@ export const ideogram: ToolReview = {
   notFor: "Anyone who wants to try before paying (new accounts get no free credits), companies over $1M a year that expect free commercial open weights, and pure artistic image work where Midjourney still leads.",
   verdict: "Ideogram is still the best at putting readable text in images, and it has become a very strong image editor too. Ideogram 4.6 edits the same picture over many rounds without wrecking the rest of it, works at up to 4K, and now has open weights that small businesses can use for free. The platform also runs other labs' image and video models on one credit balance. The trade-off is the price of entry. New accounts get no free credits, so the real starting point is a $10 credit pack or Plus at $20 a month ($16 billed yearly), and yearly plans cost more than they did in November. For typography-heavy marketing work and repeated edits it remains a clear pick; pure artistic image work still favors Midjourney.",
 
-  lastReviewedDate: "2026-12-24",
+  lastReviewedDate: "2026-12-28",
   dataSources: [
+    { name: "Ideogram API reference: Layerize a design with Ideogram 4.6 Layerize", url: "https://developer.ideogram.ai/v2/api-reference/images/layerize/ideogram-4-6.md", dateAccessed: "2026-12-28" },
+    { name: "Ideogram: Ideogram 4.6 Layerize model page (API price, speed and reliability claims)", url: "https://ideogram.ai/models/ideogram-4.6-layerize/", dateAccessed: "2026-12-28" },
     { name: "Ideogram: AI vectorizer benchmark (2026-12-16) -- 78 images, median PSNR 34.02 dB, $0.10 per conversion", url: "https://ideogram.ai/benchmarks/vector/", dateAccessed: "2026-12-24" },
     { name: "Ideogram Creator Program: free account and 20% commission (undated, seen 2026-12-24)", url: "https://ideogram.ai/features/creators-club/", dateAccessed: "2026-12-24" },
     { name: "Ideogram official site", url: "https://ideogram.ai", dateAccessed: "2026-12-14" },
