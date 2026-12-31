@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const diffusiongemma: ToolReview = {
   slug: "diffusiongemma",
   name: "DiffusionGemma (Google)",
-  tagline: "Google DeepMind's experimental open-weights text-diffusion model, released June 10, 2026. It is a 26B mixture-of-experts model (3.8B active) under Apache 2.0 that writes 256-token blocks in parallel for up to 4x faster output. Re-checked Dec 17, 2026: still one experimental checkpoint with no successor, six months after launch.",
+  tagline: "Google DeepMind's experimental open-weights text-diffusion model, released June 10, 2026. It is a 26B mixture-of-experts model (3.8B active) under Apache 2.0 that writes 256-token blocks in parallel for up to 4x faster output. Re-checked Dec 31, 2026: still one experimental checkpoint, with no successor more than six months after launch.",
   category: "ai-local-models",
   url: "https://blog.google/innovation-and-ai/technology/developers-tools/diffusion-gemma-faster-text-generation/",
 
@@ -44,7 +44,12 @@ export const diffusiongemma: ToolReview = {
   ],
   knownIssues: [
     {
-      description: "Status check: no new release (last repository change 2026-11-16). Google's Hugging Face org still has one DiffusionGemma repository, google/diffusiongemma-26B-A4B-it. Its only change since July was a banner fix on November 16, 2026. The model is still labelled experimental and the licence is still Apache 2.0. Google's Gemma releases page lists newer Gemma family models, including EmbeddingGemma 2 and Gemma 4 12B Unified on October 6 and CellGemma on December 1, but no second DiffusionGemma. The launch post still says official llama.cpp support is 'arriving soon', and we found no Google page confirming it has arrived. Benchmarks, speeds and hardware needs on this page are unchanged",
+      description: "Status check, December 31, 2026: Google ended 2026 with one DiffusionGemma checkpoint. The Hugging Face repository google/diffusiongemma-26B-A4B-it was last changed on November 16, 2026. It is still ungated and under Apache 2.0. Google's Gemma releases page lists MedGemma 2 on December 3 and EmbeddingGemma for Biomedicine on December 17, but no new DiffusionGemma. Google's launch post still calls the model experimental and still says llama.cpp support is 'arriving soon'. Correction: an earlier note here dated Gemma 4 12B Unified to October 6. Google's releases page dates it June 3, 2026, a week before DiffusionGemma launched.",
+      source: "Hugging Face model API and commit history (huggingface.co/api/models/google/diffusiongemma-26B-A4B-it), Gemma releases page (ai.google.dev/gemma/docs/releases, newest entry December 17, 2026), Google blog launch post (dateModified 2026-06-20) -- fetched 2026-12-31",
+      date: "2026-12-17",
+    },
+    {
+      description: "Status check: no new release (last repository change 2026-11-16). Google's Hugging Face org still has one DiffusionGemma repository, google/diffusiongemma-26B-A4B-it. Its only change since July was a banner fix on November 16, 2026. The model is still labelled experimental and the licence is still Apache 2.0. Google's Gemma releases page lists newer Gemma family models, including EmbeddingGemma 2 on October 6 and CellGemma on December 1, but no second DiffusionGemma. (Corrected 2026-12-31: this note also dated Gemma 4 12B Unified to October 6. Google's releases page lists it under June 3, 2026.) The launch post still says official llama.cpp support is 'arriving soon', and we found no Google page confirming it has arrived. Benchmarks, speeds and hardware needs on this page are unchanged",
       source: "Hugging Face model API, commit history and model card (huggingface.co/google/diffusiongemma-26B-A4B-it), Gemma releases page (ai.google.dev/gemma/docs/releases), Google blog launch post, all fetched 2026-12-17",
       date: "2026-11-16",
     },
@@ -63,8 +68,14 @@ export const diffusiongemma: ToolReview = {
   notFor: "Quality-first workloads (use Gemma 4 or a frontier API model), Mac-only setups (the speedup mostly evaporates on Apple Silicon), or anyone wanting a hosted try-before-you-deploy API -- there isn't one yet.",
   verdict: "DiffusionGemma is the most interesting open-weights release of June 2026 not because it's the best model -- Google openly says Gemma 4 beats it on quality -- but because it's the first serious, deployable text-diffusion LLM from a frontier lab. The 4x generation-speed claim holds on the right hardware (H100/RTX-class GPUs), which makes it a genuine option for latency-sensitive local work like autocomplete and agent inner-loops. Treat it as a speed specialist and an architecture preview: if diffusion decoding keeps scaling, this is what the next generation of local models may look like. For now, pair it with a quality model rather than replacing one.",
 
-  lastReviewedDate: "2026-12-17",
+  lastReviewedDate: "2026-12-31",
   dataSources: [
+    { name: "Hugging Face API: google/diffusiongemma-26B-A4B-it (lastModified 2026-11-16, ungated, Apache 2.0)", url: "https://huggingface.co/api/models/google/diffusiongemma-26B-A4B-it", dateAccessed: "2026-12-31" },
+    { name: "Hugging Face API: google/diffusiongemma-26B-A4B-it commit history (last change still 2026-11-16)", url: "https://huggingface.co/api/models/google/diffusiongemma-26B-A4B-it/commits/main", dateAccessed: "2026-12-31" },
+    { name: "Hugging Face API: google org search for diffusion models (still one DiffusionGemma repository)", url: "https://huggingface.co/api/models?author=google&search=diffusion&limit=50", dateAccessed: "2026-12-31" },
+    { name: "Google AI for Developers: Gemma model releases (newest entry December 17, 2026; no new DiffusionGemma)", url: "https://ai.google.dev/gemma/docs/releases", dateAccessed: "2026-12-31" },
+    { name: "Hugging Face model card source: google/diffusiongemma-26B-A4B-it README", url: "https://huggingface.co/google/diffusiongemma-26B-A4B-it/raw/main/README.md", dateAccessed: "2026-12-31" },
+    { name: "Google blog: DiffusionGemma launch post (re-read 2026-12-31; still experimental, llama.cpp still 'arriving soon')", url: "https://blog.google/innovation-and-ai/technology/developers-tools/diffusion-gemma-faster-text-generation/", dateAccessed: "2026-12-31" },
     { name: "Hugging Face API: google/diffusiongemma-26B-A4B-it commit history (last change 2026-11-16)", url: "https://huggingface.co/api/models/google/diffusiongemma-26B-A4B-it/commits/main", dateAccessed: "2026-12-17" },
     { name: "Hugging Face API: google org search for diffusion models (one DiffusionGemma repository)", url: "https://huggingface.co/api/models?author=google&search=diffusion&limit=50", dateAccessed: "2026-12-17" },
     { name: "Google AI for Developers: Gemma model releases (no new DiffusionGemma listed)", url: "https://ai.google.dev/gemma/docs/releases", dateAccessed: "2026-12-17" },

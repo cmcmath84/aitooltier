@@ -85,6 +85,11 @@ export const kimi: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Kimi raised the rate limits for its lowest API tier in December 2026. Tier0 accounts can now run 3 requests at once, up from 1, and send 10 requests a minute, up from 3. The daily token cap is gone. The limit of 500,000 tokens a minute and the top-up rules did not change. The new limits cover new and existing Tier0 accounts. The entry appeared in Kimi's platform changelog between December 28 and December 31, with no exact date. On December 31 the rate card still carried the notice that the K2 series retires by the end of December 2026, so that retirement is not confirmed yet.",
+      source: "Kimi API Platform changelog (platform.kimi.ai/docs/platform-changelog.md, December 2026: Higher Tier0 rate limits), compared with our 2026-12-28 copy; Kimi rate card K2 notice -- fetched 2026-12-31",
+      date: "2026-12",
+    },
+    {
       description: "Kimi K3.2 Flash is now listed as available on the Kimi API. Moonshot's platform changelog has a December 2026 entry that says kimi-k3.2-flash is now available. The rate card shows it at $0.30 input and $1.20 output per 1M tokens. Cached input is $0.006, and cache writes cost $0.30 for 5 minutes or $0.60 for 1 hour. Moonshot gives no exact day. Its December 22 launch post still says API access is coming, so the API opened some time between December 22 and December 28. The quickstart also gives scores as text for the first time: 76.2 on APEX-Agents, 93.2 on GPQA-Diamond and 82.1 on OSWorld v2.1. These are Moonshot's own numbers. The open weights were still not in Moonshot's Hugging Face list on December 28.",
       source: "Kimi API platform changelog (platform.kimi.ai/docs/platform-changelog, 'December 2026: Kimi K3.2 Flash launched'); Kimi API rate card (platform.kimi.ai/docs/pricing/chat); Kimi K3.2 Flash quickstart (platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart); Hugging Face moonshotai model list -- read 2026-12-28",
       date: "2026-12-28",
@@ -184,8 +189,9 @@ export const kimi: ToolReview = {
   notFor: "Solo developers or hobbyists who want to run models locally -- the K3 weights are public now, but 2.8T parameters is datacenter territory, far beyond consumer hardware. Use Qwen3-Coder-Next or DeepSeek for self-hosting today.",
   verdict: "Kimi K3.1 Pro is the Kimi model to test. It costs $2 / $10 per 1M tokens, which is a third less than K3. Moonshot reports a Terminal-Bench 4.0 score within a point of Claude Opus 5.5, but outside tests are still pending. The weights are public under the Kimi K3.1 Pro License, so read the terms before commercial use. At 2.8T parameters the model needs a data center, so most people should use the API or the Kimi app. Western teams can also use K3.1 Pro inside GitHub Copilot. For lighter work, Kimi K3.2 Flash arrived in the Kimi apps on December 22, 2026, and its API and weights are still to come. If you still use a K2 model, move before the end of December 2026.",
 
-  lastReviewedDate: "2026-12-28",
+  lastReviewedDate: "2026-12-31",
   dataSources: [
+    { name: "Kimi API Platform changelog: Higher Tier0 rate limits (December 2026)", url: "https://platform.kimi.ai/docs/platform-changelog.md", dateAccessed: "2026-12-31" },
     { name: "Kimi K3.2 Flash API quickstart (benchmark scores as text, reasoning effort levels)", url: "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart", dateAccessed: "2026-12-28" },
     { name: "Kimi API rate card (kimi-k3.2-flash $0.30 / $1.20, cached $0.006, cache writes $0.30 and $0.60)", url: "https://platform.kimi.ai/docs/pricing/chat", dateAccessed: "2026-12-28" },
     { name: "Kimi API platform changelog (December 2026: Kimi K3.2 Flash launched on the API)", url: "https://platform.kimi.ai/docs/platform-changelog", dateAccessed: "2026-12-28" },

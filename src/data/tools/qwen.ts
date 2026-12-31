@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const qwen: ToolReview = {
   slug: "qwen",
   name: "Qwen (Alibaba)",
-  tagline: "**The first open Qwen4 model is out: Qwen4-35B-A3B went up on Hugging Face on 2026-12-03 under Apache 2.0.** It costs $0.06 / $0.36 per 1M tokens on Qwen Cloud, and no other Qwen4 weights had followed as of 2026-12-28. The flagship, Qwen4-Max (2026-11-16, $1.50 / $4.50), is still hosted only.",
+  tagline: "**The first open Qwen4 model is out: Qwen4-35B-A3B went up on Hugging Face on 2026-12-03 under Apache 2.0.** It costs $0.06 / $0.36 per 1M tokens on Qwen Cloud, and no other Qwen4 weights had followed as of 2026-12-31. The flagship, Qwen4-Max (2026-11-16, $1.50 / $4.50), is still hosted only. Qwen-Image-3.5, a hosted image model, launched on December 29.",
   category: "ai-local-models",
   url: "https://qwen.ai",
 
@@ -120,6 +120,11 @@ export const qwen: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Alibaba launched Qwen-Image-3.5, dated December 29, 2026 on the Qwen blog. It is one model for both making and editing images. Alibaba says it keeps faces, handwriting and backgrounds steady through more than 100 rounds of edits. It takes up to 10 reference images in one request and can output images with a transparent background. It also draws text in dozens of languages. These are Alibaba's own claims and the post gives no benchmark scores. The model is hosted only, on Qwen Cloud and Alibaba Cloud Model Studio. Qwen Cloud lists $0.012 for a 1K image and $0.024 for a 2K image, plus $0.008 for each input image. No Qwen-Image-3.5 weights were on the Qwen Hugging Face page as of December 31, and the post does not promise any. The newest open image model is still Qwen-Image-2.1.",
+      source: "Qwen blog: Qwen-Image-3.5: From Generation to the 100th Edit (qwen.ai/blog?id=qwen-image-3.5, article date 2026-12-29, RSS pubDate 2026-12-30); Qwen Cloud model page qwen-image-3.5 (pricing rows); Hugging Face Qwen org listing -- fetched 2026-12-31",
+      date: "2026-12-29",
+    },
+    {
       description: "Qwen-SVG is a research release, not a new chat model (2026-12-09). The Qwen team published Qwen-SVG, which writes pictures, animation, text and sound as SVG code in a single file. The blog post links a GitHub repository and a technical report. Neither the post nor the repository README names model weights, a licence or an API price. Qwen calls it 'an initial exploration' and says SVG 'cannot yet capture the full complexity of the real world'. No more Qwen4 open weights have shipped. On 2026-12-28 the newest models on the Qwen Hugging Face page were still Qwen4-35B-A3B and its FP8 build from 2026-12-03.",
       source: "Qwen blog (qwen.ai/blog?id=qwen-svg, RSS pubDate 2026-12-09 16:00 GMT, read via Firecrawl); GitHub QwenLM/Qwen-SVG README (repo created 2026-12-08 per the GitHub API); Hugging Face API, Qwen models newest first -- fetched 2026-12-28",
       date: "2026-12-09",
@@ -204,8 +209,10 @@ export const qwen: ToolReview = {
   notFor: "Teams that need to self-host the newest flagship, because Qwen4-Max is API-only. It is also a poor fit for topics the Chinese government treats as sensitive.",
   verdict: "Qwen is the most complete open-weights family in 2026. Alibaba ships open models for text, coding, images and reasoning, many under Apache 2.0. Qwen4-Max is the new flagship, and at $1.50 / $4.50 per 1M tokens it is cheaper than the model it replaces. The catch is that Qwen4-Max is hosted only. The first open Qwen4 model, Qwen4-35B-A3B, arrived on December 3 under Apache 2.0, and Alibaba says more are coming. If you can accept the Chinese content filters, Qwen is the S-tier pick for open weights.",
 
-  lastReviewedDate: "2026-12-28",
+  lastReviewedDate: "2026-12-31",
   dataSources: [
+    { name: "Qwen Cloud: Qwen-Image-3.5 model page ($0.012 per 1K image, $0.024 per 2K image, $0.008 per input image)", url: "https://www.qwencloud.com/models/qwen-image-3.5", dateAccessed: "2026-12-31" },
+    { name: "Qwen blog: Qwen-Image-3.5: From Generation to the 100th Edit (2026-12-29)", url: "https://qwen.ai/blog?id=qwen-image-3.5", dateAccessed: "2026-12-31" },
     { name: "Qwen blog: Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation (RSS 2026-12-09)", url: "https://qwen.ai/blog?id=qwen-svg", dateAccessed: "2026-12-28" },
     { name: "Qwen research RSS feed (newest item Qwen-SVG, 2026-12-09)", url: "https://qwen.ai/api/v2/article/rss", dateAccessed: "2026-12-28" },
     { name: "Hugging Face API: Qwen models, newest first (newest still Qwen4-35B-A3B-FP8, 2026-12-03)", url: "https://huggingface.co/api/models?author=Qwen&sort=createdAt&direction=-1&limit=12", dateAccessed: "2026-12-28" },

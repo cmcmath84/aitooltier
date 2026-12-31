@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const agentforceVibes: ToolReview = {
   slug: "agentforce-vibes",
   name: "Agentforce Vibes",
-  tagline: "**Free daily Vibes use now covers every org outside Gov Cloud, not only Developer Edition (extension v4.46.0, Dec 12, 2026). The shared allowance is 60 requests or 1.2 million tokens a day on Claude Sonnet 5.5.** Salesforce's AI development environment for building on the platform: org-aware, multi-model (Claude and GPT families), shipped as an IDE and VS Code extension. It sits under AIforce, the September 2026 rename of Headless 360.",
+  tagline: "**Every org outside Gov Cloud gets free daily Vibes use: 60 requests or 1.2 million tokens a day on Claude Sonnet 5.5, shared across the org. Paid access is Flex Credits at $500 per 100k, or a flat fee that Salesforce lists at $125 per user a month.** Salesforce's AI development environment for building on the platform, shipped as an IDE and VS Code extension under the AIforce umbrella.",
   category: "ai-agent-orchestration",
   url: "https://www.salesforce.com/agentforce/",
 
@@ -40,10 +40,11 @@ export const agentforceVibes: ToolReview = {
     },
     {
       plan: "Unmetered (Platform Developer and Admin AI User permission set licence)",
-      price: "Contact sales",
+      price: "$125",
+      period: "user/month (USD list price for Flat Fee Access)",
       features: [
-        "Flat-fee, per-user licence -- price not published",
-        "GPT 6.0 Luna and GPT 5 included (contractual fair use)",
+        "Flat fee per user; Salesforce says to contact sales for detailed pricing",
+        "GPT 6.0 Luna included (contractual fair use); the guide still lists GPT 5, which extension v4.48.0 retired",
         "Premium models Claude Sonnet 5.5 (default) and Claude Sonnet 5: 3,600 requests or 50 million tokens per user per org, resetting every 30 days after first use",
         "After the premium limit, switch to Flex Credits or the included model",
       ],
@@ -58,11 +59,21 @@ export const agentforceVibes: ToolReview = {
   ],
   cons: [
     "Only useful if you're already deep in Salesforce -- there's no standalone use case. For non-Salesforce shops, you'd pick CrewAI / LangGraph / Paperclip instead",
-    "Production pricing is hard to predict -- the unmetered per-user licence has no published price, and metered use burns Flex Credits ($500 per 100k) in 2,000-token increments, with Opus models on the most expensive prompt type",
+    "Production pricing is hard to predict -- flat-fee access lists at $125 per user a month and caps premium models, and metered use burns Flex Credits ($500 per 100k) in 2,000-token increments, with Opus models on the most expensive prompt type",
     "The free daily pool is small: 60 requests or 1.2M tokens shared by everyone in the org. After that, chat pauses until the reset unless the org pays through Flex Credits or an unmetered licence",
     "Most mid-market buyers will not have the SFDC muscle to take advantage of the new MCP tools and skills -- the product is aimed at enterprises with dedicated Salesforce teams",
   ],
   knownIssues: [
+    {
+      description: "Correction (2026-12-31): the flat-fee price is published. This page said the Unmetered licence had no public price. Salesforce's Agentforce Vibes pricing page lists Flat Fee Access at $125 per user per month in US dollars, next to Flex Credits at $500 per 100k credits. The same figure was in our December 17 copy of the page, and we missed it because the numbers load separately from the text. The pricing page does not use the word Unmetered, so we match the two by description. Salesforce says the page is for information only and tells buyers to contact a sales representative for detailed pricing.",
+      source: "salesforce.com/agentforce/developers/vibe-coding/pricing/ (fetched 2026-12-31, raw HTML; compared with the copy fetched 2026-12-17)",
+      date: "2026-12-31",
+    },
+    {
+      description: "Extension v4.48.0 retired GPT-5 (2026-12-29). If GPT-5 was your saved model, Vibes now switches you to GPT-6 Luna and shows a one-time notice. The same release lets you ask questions about a running plan in Orchestrate, which is still Beta, and turn a problem into a follow-up task that you approve. Gov Cloud orgs on a paid tier can now pick GPT 5.6 Sol and GPT 5.6 Luna. Salesforce's billing guide had not caught up on December 31, 2026: it still lists GPT 5 as an included model on Unmetered licences. The free daily limits did not change. Version 4.48.2 appeared on the Marketplace on December 31.",
+      source: "Agentforce Vibes change log on the VS Code Marketplace (v4.48.0; version dates from the Marketplace listing); Salesforce Developers billing guide (afv-admin-billing) and free-tier guide (afv-free-tier), fetched 2026-12-31",
+      date: "2026-12-29",
+    },
     {
       description: "Salesforce now calls the product Agentforce Vibes. Its developer docs, pricing page and extension listing no longer use the 2.0 label from the April 2026 launch, and the extension itself is at version 4.47. This page dropped the 2.0 from its name on December 17, 2026. Older entries below still say 2.0 where they describe the launch.",
       source: "developer.salesforce.com/docs/platform/agentforcevibes (change log and billing guide) and salesforce.com/agentforce/developers/vibe-coding/pricing/, read 2026-12-17",
@@ -127,19 +138,20 @@ export const agentforceVibes: ToolReview = {
     },
   ],
   bestFor:
-    "Enterprise Salesforce shops with existing Agentforce deployments and mature agent platform teams. Also firms where Claude or GPT models are already approved for enterprise use -- Vibes 2.0 inherits model selection flexibility.",
+    "Enterprise Salesforce shops with existing Agentforce deployments and mature agent platform teams. Also firms where Claude or GPT models are already approved for enterprise use -- Vibes inherits model selection flexibility.",
   notFor:
     "Anyone without a Salesforce org. Also not a fit for mid-market buyers who don't have dedicated Salesforce admins or integration engineers -- the tools are powerful but require skill to wire together.",
   verdict:
-    "Agentforce Vibes 2.0 + Headless 360 (renamed AIforce in September 2026) is one of the more strategically consequential enterprise AI releases of 2026. The deeper story isn't the agent -- it's that Salesforce now exposes every piece of its platform as API/MCP/CLI, which means external agents (Claude Code, Cursor, Codex) can operate the world's biggest CRM directly. For enterprise Salesforce buyers, this is the new baseline. For everyone else, it's mostly a signal that the agent-driven-enterprise-software era has started arriving in enterprise SaaS, not a product you can buy today.",
+    "Agentforce Vibes + Headless 360 (renamed AIforce in September 2026) is one of the more strategically consequential enterprise AI releases of 2026. The deeper story isn't the agent -- it's that Salesforce now exposes every piece of its platform as API/MCP/CLI, which means external agents (Claude Code, Cursor, Codex) can operate the world's biggest CRM directly. For enterprise Salesforce buyers, this is the new baseline. For everyone else, it's mostly a signal that the agent-driven-enterprise-software era has started arriving in enterprise SaaS, not a product you can buy today.",
 
-  lastReviewedDate: "2026-12-17",
+  lastReviewedDate: "2026-12-31",
   dataSources: [
-    { name: "VS Code Marketplace: Agentforce Vibes change log (v4.43.0 to v4.47.0)", url: "https://marketplace.visualstudio.com/items/salesforce.salesforcedx-einstein-gpt/changelog", dateAccessed: "2026-12-17" },
-    { name: "Salesforce Developers: Build Every Day for Free with Agentforce Vibes", url: "https://developer.salesforce.com/docs/platform/agentforcevibes/guide/afv-free-tier.html", dateAccessed: "2026-12-17" },
-    { name: "Salesforce Developers: Usage and Billing for Agentforce Vibes", url: "https://developer.salesforce.com/docs/platform/agentforcevibes/guide/afv-admin-billing.html", dateAccessed: "2026-12-17" },
+    { name: "VS Code Marketplace: Agentforce Vibes listing (version history to v4.48.2)", url: "https://marketplace.visualstudio.com/items?itemName=salesforce.salesforcedx-einstein-gpt", dateAccessed: "2026-12-31" },
+    { name: "VS Code Marketplace: Agentforce Vibes change log (v4.43.0 to v4.48.0)", url: "https://marketplace.visualstudio.com/items/salesforce.salesforcedx-einstein-gpt/changelog", dateAccessed: "2026-12-31" },
+    { name: "Salesforce Developers: Build Every Day for Free with Agentforce Vibes", url: "https://developer.salesforce.com/docs/platform/agentforcevibes/guide/afv-free-tier.html", dateAccessed: "2026-12-31" },
+    { name: "Salesforce Developers: Usage and Billing for Agentforce Vibes", url: "https://developer.salesforce.com/docs/platform/agentforcevibes/guide/afv-admin-billing.html", dateAccessed: "2026-12-31" },
     { name: "Salesforce Developers: Agentforce Vibes change log", url: "https://developer.salesforce.com/docs/platform/agentforcevibes/guide/afv-changelog.html", dateAccessed: "2026-12-17" },
-    { name: "Salesforce: Agentforce Vibes pricing", url: "https://www.salesforce.com/agentforce/developers/vibe-coding/pricing/", dateAccessed: "2026-12-17" },
+    { name: "Salesforce: Agentforce Vibes pricing", url: "https://www.salesforce.com/agentforce/developers/vibe-coding/pricing/", dateAccessed: "2026-12-31" },
     { name: "Salesforce Help: AIforce release notes (Headless 360 rebrand, 2026-09-04)", url: "https://help.salesforce.com/s/articleView?id=release-notes.rn_headless360.htm&language=en&release=264&type=5", dateAccessed: "2026-12-17" },
     { name: "Salesforce newsroom: Introducing Salesforce Headless 360 (2026-04-15)", url: "https://www.salesforce.com/news/stories/salesforce-headless-360-announcement/", dateAccessed: "2026-11-11" },
     { name: "Salesforce blog: TDX 2026 Roundup, Agentforce Edition (2026-04-15)", url: "https://www.salesforce.com/blog/tdx-2026-roundup-agentforce-edition/", dateAccessed: "2026-11-11" },
@@ -152,5 +164,5 @@ export const agentforceVibes: ToolReview = {
   status: "active",
   metaTitle: "Agentforce Vibes Review 2026: Salesforce AI Dev Tool",
   metaDescription:
-    "Agentforce Vibes 2.0 review. Salesforce's multi-model AI dev environment plus AIforce (ex-Headless 360). Free daily allowance of 60 requests per org.",
+    "Agentforce Vibes review. Salesforce's multi-model AI dev environment plus AIforce (ex-Headless 360). Free daily allowance of 60 requests per org.",
 };

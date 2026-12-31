@@ -58,6 +58,11 @@ export const boltNew: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "New Bolt database tables are private by default from December 14, 2026 (vendor-primary). Your app now needs explicit permission to read or write a new table, and tables made before that date are not affected. If a project shows a database permissions error, ask Bolt to fix the table permissions. Bolt first dated this change October 30, and this page reported that. Its release notes now list it under the week of December 14. The same week added a notifications panel on the homepage that covers all your workspaces. The week of December 7 brought a new homepage sidebar with a built-in template browser. Prices are unchanged on 2026-12-31: Pro $25 a month, Teams $30 per paid seat.",
+      source: "Bolt release notes, 'Dec 14 - 20' and 'Dec 7 - 13' (support.bolt.new/release-notes); bolt.new/pricing (both fetched 2026-12-31); the October 30 wording is from the copy fetched 2026-12-14",
+      date: "2026-12-14",
+    },
+    {
       description: "Bolt Forge was removed from the Pro plan (2026-11-30, vendor-primary). Forge is a third Bolt agent that runs on open-source models such as GLM 5.3 and Kimi K3. Its research preview was first set to end on October 14, but it ran until November 30, 2026. Forge now works only on the $9-a-month Lite plan, and Lite is closed to new subscribers. Projects built with Forge on Pro now open with the Standard agent. Unused Forge usage was not converted into regular tokens. If you cancel Lite, you cannot sign up for it again.",
       source: "Bolt release notes, 'Nov 30 - Dec 6' (support.bolt.new/release-notes); support.bolt.new/account/bolt-forge (fetched 2026-12-14)",
       date: "2026-11-30",
@@ -68,7 +73,7 @@ export const boltNew: ToolReview = {
       date: "2026-11",
     },
     {
-      description: "MODEL-TRAINING DEFAULT (2026-10-07, vendor-primary): a new Model training setting decides whether Bolt can use your projects and chats to train AI models -- 'It's on by default, except for accounts based in the EU, UK, or Switzerland, where it's off by default.' 'The setting applies to content you create or submit to Bolt's AI features on or after October 7, 2026.' Also: from 2026-11-01 Stripe's Link handles plan and domain billing (local-currency checkout possible), and from 2026-10-30 new Bolt database tables are private by default.",
+      description: "MODEL-TRAINING DEFAULT (2026-10-07, vendor-primary): a new Model training setting decides whether Bolt can use your projects and chats to train AI models -- 'It's on by default, except for accounts based in the EU, UK, or Switzerland, where it's off by default.' 'The setting applies to content you create or submit to Bolt's AI features on or after October 7, 2026.' Also: from 2026-11-01 Stripe's Link handles plan and domain billing (local-currency checkout possible), and Bolt's notes then said new database tables would be private by default from 2026-10-30. Bolt now dates that change December 14, 2026 (see the entry at the top).",
       source: "Bolt release notes (support.bolt.new/release-notes, fetched 2026-11-05)",
       date: "2026-10-07",
     },
@@ -117,17 +122,17 @@ export const boltNew: ToolReview = {
   notFor: "Anyone trying to build a production app purely with AI prompts. Once your project gets complex, you'll need to write real code. Developers are better off using Grok Build (formerly Cursor) or Claude Code. Also anyone who does not want their projects used for model training without opting out.",
   verdict: "Bolt.new is the most impressive AI app builder demo you'll ever see -- and the most frustrating production tool you'll ever use. The first 15 minutes are magical: describe an app, watch it appear. But past a basic prototype, the AI loses context, burns tokens, and breaks things faster than it builds them. The 2026 additions (visual edits, prompt queue, skills, security audits) smooth the workflow without fixing that core problem, Pro costs $25 a month ($216 a year), and model training on your content is on by default outside the EU, UK and Switzerland. Use it to prototype ideas quickly, then port the code to a real development environment. Don't try to build your startup on it.",
 
-  lastReviewedDate: "2026-12-14",
+  lastReviewedDate: "2026-12-31",
   dataSources: [
-    { name: "Bolt.new pricing", url: "https://bolt.new/pricing", dateAccessed: "2026-12-14" },
-    { name: "Bolt release notes", url: "https://support.bolt.new/release-notes", dateAccessed: "2026-12-14" },
-    { name: "Bolt help: Bolt Forge", url: "https://support.bolt.new/account/bolt-forge", dateAccessed: "2026-12-14" },
-    { name: "Bolt help: Choose an agent (Standard and Max)", url: "https://support.bolt.new/building/agents", dateAccessed: "2026-12-14" },
-    { name: "Bolt help: Billing (annual plan prices)", url: "https://support.bolt.new/account/billing", dateAccessed: "2026-12-14" },
-    { name: "Bolt help: Tokens (free limits, rollover)", url: "https://support.bolt.new/account/tokens", dateAccessed: "2026-12-14" },
+    { name: "Bolt.new pricing", url: "https://bolt.new/pricing", dateAccessed: "2026-12-31" },
+    { name: "Bolt release notes", url: "https://support.bolt.new/release-notes", dateAccessed: "2026-12-31" },
+    { name: "Bolt help: Bolt Forge", url: "https://support.bolt.new/account/bolt-forge", dateAccessed: "2026-12-31" },
+    { name: "Bolt help: Choose an agent (Standard and Max)", url: "https://support.bolt.new/building/agents", dateAccessed: "2026-12-31" },
+    { name: "Bolt help: Billing (annual plan prices)", url: "https://support.bolt.new/account/billing", dateAccessed: "2026-12-31" },
+    { name: "Bolt help: Tokens (free limits, rollover)", url: "https://support.bolt.new/account/tokens", dateAccessed: "2026-12-31" },
     { name: "Bolt.new blog: Bolt.new comes to Microsoft Azure and Microsoft 365 (2026-05-05)", url: "https://bolt.new/blog/bolt-microsoft-partnership", dateAccessed: "2026-12-14" },
-    { name: "Bolt.new blog index", url: "https://bolt.new/blog", dateAccessed: "2026-12-14" },
-    { name: "Bolt.new official site", url: "https://bolt.new", dateAccessed: "2026-12-14" },
+    { name: "Bolt.new blog index", url: "https://bolt.new/blog", dateAccessed: "2026-12-31" },
+    { name: "Bolt.new official site", url: "https://bolt.new", dateAccessed: "2026-12-31" },
     { name: "Trustpilot reviews", dateAccessed: "2026-04-02" },
     { name: "Reddit r/webdev", dateAccessed: "2026-04-02" },
     { name: "Product Hunt reviews", dateAccessed: "2026-04-02" },

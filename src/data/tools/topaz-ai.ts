@@ -45,7 +45,7 @@ export const topazAi: ToolReview = {
       plan: "Topaz Studio Pro",
       price: "$799",
       period: "year",
-      features: ["All the apps with Pro licenses and pro-exclusive models", "600 monthly cloud video credits", "256MP cloud export limit", "Full commercial use, seat management", "$79/mo with annual commitment", "Single-app Pro licences: Gigapixel Pro $499/yr, Photo Pro $599/yr, Video Pro $699/yr"],
+      features: ["All the apps with Pro licenses and pro-exclusive models", "600 monthly cloud video credits", "256MP cloud export limit", "Full commercial use, seat management", "$79/mo with annual commitment", "Single-app Pro licences: Gigapixel Pro $499/yr ($54/mo), Photo Pro $599/yr ($63/mo), Video Pro $699/yr ($74/mo); the monthly figures need an annual commitment"],
     },
     {
       plan: "Topaz for Web",
@@ -73,6 +73,11 @@ export const topazAi: ToolReview = {
     "Personal plans carry a commercial-use cap (organisations under $1M USD annual revenue) and cloud video credits expire monthly; larger shops are pushed to the Pro tiers",
   ],
   knownIssues: [
+    {
+      description: "Topaz published UpscaleBench, its own blind test of video upscalers (2026-12-18). Topaz says 30 video professionals made 260 blind comparisons across 20 clips. Ten clips were AI-generated, and ten were live action, archival footage and classic animation. The test covered four AI models and plain bicubic resizing. Starlight 2.6, a Topaz model, got the highest preference score. Read that with care. Topaz ran the study itself, and it says no difference between two upscalers reached statistical significance. In the 80 comparisons against bicubic, the panel preferred the AI upscale 45 times and bicubic 30 times, with five ties. We rechecked prices on December 31. List prices are unchanged, and the pricing page shows no holiday sale.",
+      source: "Topaz Labs news: Topaz Labs launches UpscaleBench, a blind test of video upscalers (topazlabs.com/news/topaz-labs-launches-upscalebench-a-blind-test-of-video-upscalers, dated December 18, 2026 on topazlabs.com/news); pricing page (topazlabs.com/pricing) -- fetched 2026-12-31",
+      date: "2026-12-18",
+    },
     {
       description: "December 2026 video update and end of sale pricing (2026-12-15). Topaz released Starlight 2.7, a cloud-only video upscaler for 4K output with an adjustable sharpness slider, in Topaz Video and Topaz for Web. Hyperion 3 HDR converts SDR video to HDR, and Hyperion 3 Bit Depth turns 8-bit footage into 10-bit and 16-bit formats. Topaz video models now run on iPhone and Android through cloud rendering; Starlight 2.7 and the Hyperion 3 models come to mobile later. A November 2026 update added Wonder 4, a one-click upscale, sharpen and denoise model, plus Image HDR, in Topaz for Web and Topaz for Mobile. The pricing page no longer shows the first-year Black Friday discounts. List prices are unchanged, and an Enterprise tier with custom pricing is now listed",
       source: "Topaz Labs: December 2026 Product Updates (topazlabs.com/updates/dec2026, dated December 15, 2026 on topazlabs.com/news), November 2026 Product Updates (topazlabs.com/updates/nov2026), pricing page (topazlabs.com/pricing), fetched 2026-12-17",
@@ -113,8 +118,12 @@ export const topazAi: ToolReview = {
   notFor: "Hobbyists who can't justify $150-200+/year for photo enhancement, or anyone without a dedicated GPU. Free alternatives like Upscayl handle basic upscaling fine.",
   verdict: "Topaz still produces the best AI-enhanced images and video on the market -- that hasn't changed. What has changed is the pricing model. The shift from a one-time $299 purchase to a $149-499/year subscription alienated a huge chunk of their user base, and the persistent bug issues don't help. Since September 23, 2026 Topaz is owned by Adobe, which says the standalone apps will continue. If you're a working professional who bills clients, the cost is easy to justify. Everyone else should think hard about whether the quality bump over free alternatives is worth the annual fee.",
 
-  lastReviewedDate: "2026-12-17",
+  lastReviewedDate: "2026-12-31",
   dataSources: [
+    { name: "Topaz Labs news: Topaz Labs launches UpscaleBench, a blind test of video upscalers (2026-12-18)", url: "https://www.topazlabs.com/news/topaz-labs-launches-upscalebench-a-blind-test-of-video-upscalers", dateAccessed: "2026-12-31" },
+    { name: "Topaz Labs news index (newest entry December 18, 2026)", url: "https://www.topazlabs.com/news", dateAccessed: "2026-12-31" },
+    { name: "Topaz Labs pricing page (list prices unchanged, no holiday sale shown; Pro single-app monthly rates)", url: "https://www.topazlabs.com/pricing", dateAccessed: "2026-12-31" },
+    { name: "Topaz Labs homepage (title and footer still Topaz Labs)", url: "https://www.topazlabs.com", dateAccessed: "2026-12-31" },
     { name: "Topaz Labs: December 2026 Product Updates (Starlight 2.7, Hyperion 3, video on mobile)", url: "https://www.topazlabs.com/updates/dec2026", dateAccessed: "2026-12-17" },
     { name: "Topaz Labs: November 2026 Product Updates (Wonder 4, Image HDR)", url: "https://www.topazlabs.com/updates/nov2026", dateAccessed: "2026-12-17" },
     { name: "Topaz Labs news index (dates the December video update to 2026-12-15)", url: "https://www.topazlabs.com/news", dateAccessed: "2026-12-17" },

@@ -21,25 +21,25 @@ export const midjourney: ToolReview = {
       plan: "Basic",
       price: "$10",
       period: "month",
-      features: ["200 minutes of fast GPU time / month", "3 concurrent jobs", "$8/month if you pay yearly", "General commercial terms"],
+      features: ["200 minutes of fast GPU time / month", "3 concurrent jobs", "$8/month if you pay yearly", "SD video only", "Extra fast GPU time is $4 an hour on every plan", "General commercial terms"],
     },
     {
       plan: "Standard",
       price: "$30",
       period: "month",
-      features: ["15hr fast generations", "Unlimited relaxed", "$24/month if you pay yearly", "General commercial terms"],
+      features: ["15hr fast generations", "Unlimited relaxed images", "SD and HD video", "$24/month if you pay yearly", "General commercial terms"],
     },
     {
       plan: "Pro",
       price: "$60",
       period: "month",
-      features: ["30hr fast generations", "Stealth mode", "12 concurrent jobs", "$48/month if you pay yearly", "Pro or Mega is required for companies with more than $1M in yearly revenue"],
+      features: ["30hr fast generations", "Unlimited relaxed images and SD video", "Stealth mode", "12 concurrent jobs", "$48/month if you pay yearly", "Pro or Mega is required for companies with more than $1M in yearly revenue"],
     },
     {
       plan: "Mega",
       price: "$120",
       period: "month",
-      features: ["60hr fast generations", "Stealth mode", "$96/month if you pay yearly"],
+      features: ["60hr fast generations", "Unlimited relaxed images and SD video", "Stealth mode", "12 concurrent jobs", "$96/month if you pay yearly"],
     },
   ],
 
@@ -58,6 +58,11 @@ export const midjourney: ToolReview = {
     "No API access for developers on lower plans",
   ],
   knownIssues: [
+    {
+      description: "Prices and limits rechecked on December 31, 2026. Midjourney has posted no update since December 16, so V9 is still the newest model and the default. Plans are still $10, $30, $60 and $120 a month, with 20% off if you pay for a year. Three details were missing from this page. Extra fast GPU time costs $4 an hour on every plan. Basic makes video in SD only, while Standard, Pro and Mega add HD video. Relax mode gives unlimited images on Standard, and unlimited images and SD video on Pro and Mega.",
+      source: "Midjourney docs: Comparing Midjourney Plans and Version page ('The current default Midjourney version is V9'); Midjourney updates index (midjourney.com/updates, newest entry December 16, 2026), plans page and index read via Firecrawl -- fetched 2026-12-31",
+      date: "2026-12-31",
+    },
     {
       description: "Website update: shared folders, a new prompt bar and one 4K upscale button (2026-12-16). Midjourney says everyone is now on the refreshed website that arrived with V9. A rough live preview appears as you type on V9 and V8.2, and you can turn it off in Settings. The prompt bar now has one row of buttons for Image, Attachments, Styles, Personalization and Settings. You can mix several styles with a weight slider for each. Folders can be shared with people as Collaborators, who can generate into the folder, or as Viewers. Sharing does not make images private: non-stealth images can still appear on Explore. On V8.1, V8.2 and V9, Upscale is now a single 4K button. Uploads can be up to 32MB. You can still pick 'Go back to previous UI' in your account menu. The post mentions no price change.",
       source: "Midjourney updates: Website Changelog - 12/16/26 (midjourney.com/updates/website-changelog-12-16-26, 'December 16, 2026 4:57 PM'), read via Firecrawl -- fetched 2026-12-17",
@@ -143,8 +148,11 @@ export const midjourney: ToolReview = {
   notFor: "Anyone who wants to try before paying, or developers who need API access on a budget.",
   verdict: "Midjourney is still the gold standard for AI image quality, and V9 (December 2026) closes its old gaps in long prompts and readable text. The output is consistently stunning. It works on the web as well as Discord, but the lack of a free tier means you cannot test it before committing. If image quality is your top priority, it is worth the price. If you want something simpler, look at DALL-E or Leonardo AI.",
 
-  lastReviewedDate: "2026-12-17",
+  lastReviewedDate: "2026-12-31",
   dataSources: [
+    { name: "Midjourney updates index (newest entry still December 16, 2026)", url: "https://www.midjourney.com/updates", dateAccessed: "2026-12-31" },
+    { name: "Midjourney docs: Comparing Midjourney Plans ($10 / $30 / $60 / $120, extra GPU time $4/hr, video resolution by plan)", url: "https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans", dateAccessed: "2026-12-31" },
+    { name: "Midjourney docs: Version page (V9 still the default; HD 2 min and 4K upscale 2.5 min GPU cost)", url: "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version", dateAccessed: "2026-12-31" },
     { name: "Midjourney updates index (newest entry December 16, 2026; no other entry after December 9)", url: "https://www.midjourney.com/updates", dateAccessed: "2026-12-17" },
     { name: "Midjourney updates: Website Changelog - 12/16/26 (live preview, new prompt bar, shared folders, single 4K upscale)", url: "https://www.midjourney.com/updates/website-changelog-12-16-26", dateAccessed: "2026-12-17" },
     { name: "Midjourney updates: Version 9 (2026-12-09) -- V9 default, Thinking mode, 4K upscaler, website refresh", url: "https://www.midjourney.com/updates/version-9", dateAccessed: "2026-12-10" },

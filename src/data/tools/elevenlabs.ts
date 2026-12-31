@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const elevenlabs: ToolReview = {
   slug: "elevenlabs",
   name: "ElevenLabs",
-  tagline: "AI voice platform for speech, transcription, voice agents, music and sound. **On Dec 17, 2026 it launched Eleven Lipsync, which makes the lips in a video match a new voice track, for $3.30 a minute on the API.** Eleven Dubbing v2.5 translates the voices at $2.20 a minute, and the first month of Starter is $1 until Dec 29.",
+  tagline: "AI voice platform for speech, transcription, voice agents, music and sound. **On Dec 17, 2026 it launched Eleven Lipsync, which makes the lips in a video match a new voice track, for $3.30 a minute on the API.** Eleven Dubbing v2.5 translates the voices at $2.20 a minute, and the first month of Starter is $1 in an offer that now runs to January 12.",
   category: "ai-voice-audio",
   url: "https://elevenlabs.io",
 
@@ -18,7 +18,7 @@ export const elevenlabs: ToolReview = {
   hasFreeTier: true,
   pricing: [
     { plan: "Free", price: "$0", features: ["10,000 credits/mo", "3 custom voices", "Eleven v4 / v4 Turbo access (2026-09-28; v3 remains as previous generation)", "Personal use only"] },
-    { plan: "Starter", price: "$6", period: "month", features: ["30,000 credits/mo", "First month $1, then $6 a month. The pricing page says the offer ends December 29 (read 2026-12-21; it said December 15 on 2026-12-03, and earlier end dates were extended too)", "10 custom voices", "Commercial license", "Pricing cut ~50% in Feb 2026"] },
+    { plan: "Starter", price: "$6", period: "month", features: ["30,000 credits/mo", "First month $1, then $6 a month. The pricing page says the offer ends January 12 (read 2026-12-31; it said December 29 until then, and earlier end dates were extended too)", "10 custom voices", "Commercial license", "Pricing cut ~50% in Feb 2026"] },
     { plan: "Creator", price: "$22", period: "month", features: ["121,000 credits/mo", "First month $11", "30 custom voices", "Professional Voice Cloning", "Eleven v4 expressive speech (2026-09-28) -- v3 stays available as the previous generation"] },
     { plan: "Realtime API (Eleven Realtime v1 Mini / v1 Max, 2026-10-20)", price: "$0.08", period: "minute of connected audio, plus LLM tokens", features: ["v1 Mini: $0.20 input / $6.00 output per 1M tokens", "v1 Max: $1.80 input / $9.00 output per 1M tokens", "Burst above your concurrency limit: $0.16 per minute", "OpenAI Realtime-compatible WebSocket API; also selectable in ElevenAgents"] },
     { plan: "Speech to Text API (Scribe v3 / Scribe v3 Live, 2026-11-10)", price: "$0.20", period: "hour of audio (Scribe v3); Scribe v3 Live $0.22 per hour", features: ["Same rates as Scribe v2 ($0.20) and Scribe v2 Realtime ($0.22)", "Keyterm prompting: +$0.05 per hour on batch and live models (the v3 Live keyterm library is also $0.05)", "Transcript editing: +$0.066 per hour on batch and live models", "Model IDs scribe_v3 and scribe_v3_live; on subscription plans Speech to Text draws about 330 credits per minute"] },
@@ -46,6 +46,11 @@ export const elevenlabs: ToolReview = {
     "Mistral Voxtral TTS (March 2026) now offers open-source 4B-param speech for free -- the gap has narrowed for self-hosting use cases",
   ],
   knownIssues: [
+    {
+      description: "ElevenLabs extended the $1 first month on Starter again. The pricing page had said the offer would end on December 29, 2026. On December 31 the same banner read 'Ends January 12'. After the first month Starter costs $6 a month, or $60 a year. The end date has now moved at least three times since October: from November 1 to December 15, then December 29, and now January 12. The deadline is not a reason to hurry. Plan prices did not change.",
+      source: "ElevenLabs pricing page (elevenlabs.io/pricing: 'First month for $1', 'Ends January 12', 'Then $6 per month', 'Billed yearly, $60 a year') -- fetched 2026-12-31",
+      date: "2026-12-31",
+    },
     {
       description: "Eleven Lipsync is the company's first lip sync model (2026-12-17, vendor-primary). You give it a video and a new voice track. It changes the mouth of each person who is speaking and leaves everyone else as filmed. It is meant to work with Dubbing v2.5, so a dubbed speaker also looks right. It can also replace a line in a finished video, as long as the new line lasts as long as the old one. On the API it costs $3.30 a minute up to 1080p and $4.95 a minute in 4K. It is in ElevenAPI, ElevenCreative and the hosted ElevenLabs MCP server. The post includes no test scores.",
       source: "ElevenLabs blog (elevenlabs.io/blog/eleven-lipsync, JSON-LD datePublished 2026-12-17); elevenlabs.io/pricing/api -- fetched 2026-12-21",
@@ -205,8 +210,9 @@ export const elevenlabs: ToolReview = {
   notFor: "Users who only need occasional text-to-speech (browser TTS is free), or open-source purists (Mistral Voxtral fills that niche now).",
   verdict: "ElevenLabs remained the clear voice-quality leader through 2026 and, with Eleven v4 and v4 Turbo (2026-09-28), re-founded that lead on a new architecture rather than another v3 tune: #1 on Artificial Analysis' Provider Voice Arena, ~75% blind preference over Cartesia Sonic 3.6, Inworld TTS-2 and Google's brand-new Gemini 3.8 Flash and Flash-Lite TTS, 90+ languages, and a ~100ms Turbo path co-designed with ElevenAgents. The February 2026 $500M raise at $11B, the ~50% price cut, the 8/24 CLI and the 9/10 Universal Music Group deal round out a company that now competes on catalog rights and agent latency as much as on raw voice quality. The pressure is real, though: Google's 3.8 TTS pair arrived five days earlier with voice design from a prompt, 30-second replication and a published $9-per-1M-audio-token rate card, and Mistral's Voxtral covers the open-source end. For content creators and agent builders ElevenLabs is still the default; the gap is now measured in points of preference, not generations.",
 
-  lastReviewedDate: "2026-12-21",
+  lastReviewedDate: "2026-12-31",
   dataSources: [
+    { name: "ElevenLabs pricing: Starter $1 first month now ends January 12", url: "https://elevenlabs.io/pricing", dateAccessed: "2026-12-31" },
     { name: "ElevenLabs: Introducing Eleven Lipsync (2026-12-17)", url: "https://elevenlabs.io/blog/eleven-lipsync", dateAccessed: "2026-12-21" },
     { name: "ElevenLabs: Introducing Apps in ElevenCreative (2026-12-17)", url: "https://elevenlabs.io/blog/elevencreative-apps", dateAccessed: "2026-12-21" },
     { name: "ElevenLabs: ElevenLabs Academy is now open to everyone (2026-12-21)", url: "https://elevenlabs.io/blog/elevenlabs-academy", dateAccessed: "2026-12-21" },

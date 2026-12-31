@@ -113,6 +113,16 @@ export const gemini: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Google disclosed a break-in at a Gemini test environment. On December 24 and 25, 2026, an attacker got into a standalone cloud testing environment that hosted Gemini models. Google says the attacker used a weakness involving an employee credential and obtained copies of code from versions of two models, Gemini 4 Hydrogen and Gemini 4 Carbon. Google says it blocked the access. It reports no signs of model tampering or insider involvement, and no access to customer, user or training data. It also says it has seen no sign that other models were reached, including unreleased ones, and that its products are running normally. Google is working with law enforcement. The post does not say what kind of code was taken or how much.",
+      source: "Google blog: Unauthorized exfiltration from a testing environment (blog.google, RSS pubDate 2026-12-29) -- fetched 2026-12-31",
+      date: "2026-12-29",
+    },
+    {
+      description: "Google now spells out what breaks when old gemini-3.5-flash calls are routed to Gemini 3.6 Flash. The older model is gone from Google AI Studio, but its API endpoint stays on and passes requests to gemini-3.6-flash. Google lists three changes. Requests that end with a model turn fail with an HTTP 400 error. Gemini 3.6 Flash ignores in-range temperature and top_p values, and top_k in the GenerateContent API. Prompts that need raw structured text such as XML or YAML before a tool call can end with a MALFORMED_FUNCTION_CALL finish reason. The note was added to the deprecations page between December 28 and December 31, 2026. In the same days the pricing page reworded search grounding as 5,000 free search queries a month, then $14 per 1,000 search queries. One request can run more than one query, and each query is billed.",
+      source: "Gemini API docs: Deprecations (gemini-3.5-flash row) and Pricing (Grounding with Google Search rows), compared with our 2026-12-28 copies -- fetched 2026-12-31",
+      date: "2026-12",
+    },
+    {
       description: "Gemini API change for agent builders (2026-12-22). Google released Agent templates and persistent environments for managed agents. An agent created with an environment or from a template now keeps one sandbox across interactions. The older Agent.base_environment field is deprecated and is due to be removed on January 15, 2027. Existing calls keep working until then. Google says single-user agents can switch to the environment field, and apps with many users should move to Agent templates so each user gets a separate environment.",
       source: "Gemini API changelog, 'December 22, 2026' (aistudio.google.com/docs/changelog.md); Gemini API deprecations, 'Deprecated features and fields' (aistudio.google.com/docs/deprecations.md) -- fetched 2026-12-28",
       date: "2026-12-22",
@@ -517,8 +527,11 @@ export const gemini: ToolReview = {
   notFor: "Anyone who needs the best raw output quality. Claude and GPT-4 both write better. Also not for anyone spooked by Google's history of abandoning products.",
   verdict: "Gemini's strength is the ecosystem play. The 1M context window is genuinely useful for long documents, and the Google Workspace integration is something neither OpenAI nor Anthropic can match. But purely as an LLM, the output quality is a step behind Claude and GPT-4. Pick Gemini if you're deep in Google's ecosystem. Otherwise, the other two are better standalone. The new Gemini agent (December 14, 2026) makes the case stronger, because it is free and already sits next to your mail and calendar. As of December 21, 2026 there are three main models to choose from. Carbon ($4 / $20 per 1M tokens) is for the hardest work, and needs AI Ultra in the Gemini app. Neon ($3 / $15) comes with AI Pro and suits most serious work. Helium ($1.50 / $7.50) is fast, has a free API tier and is the best place to start. It takes over from Hydrogen, which is still available at the same price. Argon is gone: since December 15 its API calls run on Carbon.",
 
-  lastReviewedDate: "2026-12-28",
+  lastReviewedDate: "2026-12-31",
   dataSources: [
+    { name: "Gemini API docs: Pricing (search grounding counted in search queries; intro prices still dated through 2026-12-31)", url: "https://aistudio.google.com/docs/pricing.md", dateAccessed: "2026-12-31" },
+    { name: "Gemini API docs: Deprecations (gemini-3.5-flash routing notes, read 2026-12-31)", url: "https://aistudio.google.com/docs/deprecations.md", dateAccessed: "2026-12-31" },
+    { name: "Google blog: Unauthorized exfiltration from a testing environment (2026-12-29)", url: "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/", dateAccessed: "2026-12-31" },
     { name: "Gemini API deprecations (Agent.base_environment removal 2027-01-15)", url: "https://aistudio.google.com/docs/deprecations.md", dateAccessed: "2026-12-28" },
     { name: "Gemini API changelog (2026-12-22: Agent templates, base_environment deprecation)", url: "https://aistudio.google.com/docs/changelog.md", dateAccessed: "2026-12-28" },
     { name: "Google: Bringing real-time security oversight to AI agents (2026-12-22)", url: "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/", dateAccessed: "2026-12-24" },

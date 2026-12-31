@@ -41,6 +41,11 @@ export const devin: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Devin's release notes for December 25, 28 and 30, 2026 are mostly about security testing and admin controls. You can now attach files and folders of up to 1 GB from any composer, including the home page. The old limit was 75 MB. Red Teaming tests are no longer capped at 1,000 repositories, and a workspace can add more than 25 domains as targets. You can retest up to 50 fixed findings in one run. Members, invites, groups and service users can hold more than one role. Devin Review settings open on a new overview page, and Review chat can tell you which commit and author last changed a line. All notification settings now sit on one Notifications page. None of these notes change prices or models.",
+      source: "Devin release notes 2026 (docs.devin.ai/release-notes/2026.md, headings December 25, December 28 and December 30, 2026) -- fetched 2026-12-31",
+      date: "2026-12-30",
+    },
+    {
       description: "Devin's December 23, 2026 release notes add Claude Opus 5.6 (Preview) as an agent mode you can select in a session. The Slack !opus command now sends new sessions to Opus 5.6 (Preview) too. You can attach files of up to 1 GB in a cloud session, and Devin uploads them straight to its machine. A new Streamer mode hides email addresses, your avatar and secrets while you share your screen. Devin sessions can also add threats from outside advisories to your organization's Security Threats board.",
       source: "Devin release notes, heading 'December 23, 2026' (docs.devin.ai/release-notes/2026.md) -- fetched 2026-12-28",
       date: "2026-12-23",
@@ -305,8 +310,9 @@ export const devin: ToolReview = {
   notFor: "Developers who want fast inline suggestions while coding -- Grok Build (the former Cursor) or Copilot are better for that. Also not ready for unsupervised work on critical production systems.",
   verdict: "Devin is the most ambitious AI coding tool available, and at $20/mo it's finally priced for experimentation. When it works, it's like having a junior developer who never sleeps. When it doesn't, it's like watching that junior dev spend three hours on something you could've done in twenty minutes. The key is task selection -- give it clear, bounded work and it impresses. Give it vague requirements and you'll burn credits watching it spin. It's a glimpse of the future, but today it's a supplemental tool, not a replacement for an IDE-integrated copilot.",
 
-  lastReviewedDate: "2026-12-28",
+  lastReviewedDate: "2026-12-31",
   dataSources: [
+    { name: "Devin release notes: December 25, 28 and 30, 2026", url: "https://docs.devin.ai/release-notes/2026", dateAccessed: "2026-12-31" },
     { name: "Devin release notes 2026 (December 23: Opus 5.6 Preview agent mode, 1 GB uploads, Streamer mode)", url: "https://docs.devin.ai/release-notes/2026.md", dateAccessed: "2026-12-28" },
     { name: "Devin blog: Claude Opus 5.6 and Claude Sonnet 5.6 are now available in Devin (2026-12-21)", url: "https://devin.ai/blog/claude-opus-5-6-sonnet-5-6", dateAccessed: "2026-12-24" },
     { name: "Devin release notes 2026 (December 21 and 22)", url: "https://docs.devin.ai/release-notes/2026", dateAccessed: "2026-12-24" },

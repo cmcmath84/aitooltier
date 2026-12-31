@@ -5,7 +5,7 @@ export const veo: ToolReview = {
   name: "Google Veo 3.1",
   tagline: "Google's AI video models: Veo 3.1 for 4K clips with sound, and Gemini Omni 1.2 Flash for cheaper 15-second clips you can edit by chatting. **Omni 1.2 Flash costs about $0.07 per second of 720p video in the Gemini API. Through January 31, 2027, anyone with a Google account can make up to 25 AI videos in Google Vids at no cost.** A new Google Flow agent that builds multi-shot videos up to 60 seconds is in early access for AI Ultra subscribers.",
   category: "ai-video-generators",
-  url: "https://deepmind.google/technologies/veo",
+  url: "https://deepmind.google/models/veo/",
 
   scores: {
     easeOfUse: 7.5,
@@ -22,7 +22,7 @@ export const veo: ToolReview = {
       price: "$0",
       features: [
         "From 2026-11-05 Google Vids runs on Omni 1.2 Flash: anyone with a Google account or Workspace subscription can generate up to three 15-second videos a month at no cost",
-        "Seasonal offer: up to 25 AI videos at no cost through 2027-01-31. Google's 2026-12-16 post gives the normal limit as four a month",
+        "Seasonal offer: up to 25 AI videos at no cost through 2027-01-31. Google's 2026-12-16 post gives the normal limit as four a month. The offer was still live on 2026-12-31",
         "Scene extension, exact clip lengths, 1080p scenes, upscaling and templates (added 2026-09-23), with a SynthID watermark",
         "Editing happens inside Google Vids",
       ],
@@ -71,23 +71,26 @@ export const veo: ToolReview = {
       ],
     },
     {
-      plan: "Vertex AI (Veo 3.1 Lite API)",
-      price: "Usage-based",
-      period: "per second of video",
+      plan: "Google Cloud Gemini platform (Veo 3.1 API)",
+      price: "$0.40",
+      period: "per count (we read this as per second) for Veo 3.1 with audio at 720p or 1080p",
       features: [
-        "API access for developers",
+        "Google Cloud's price table (read 2026-12-31) prices Veo per '1 count' and does not define the unit on the page. We read it as one second of video",
+        "Veo 3.1 with audio: $0.40 at 720p or 1080p and $0.60 at 4K. Without audio: $0.20, or $0.40 at 4K",
+        "Veo 3.1 Fast with audio: $0.10 at 720p, $0.12 at 1080p, $0.30 at 4K. Veo 3.1 Lite with audio: $0.05 at 720p, $0.08 at 1080p",
+        "Clips are 4, 6 or 8 seconds at 24 FPS, per Google Cloud's Veo 3.1 model page",
+        "veo-3.1-generate-001 and veo-3.1-fast-generate-001 are GA, with a retirement date of May 4, 2027 or later. veo-3.1-lite-generate-001 is still Preview",
+        "This row used to be labelled Vertex AI. Google Cloud's docs now file Veo under the Gemini Enterprise Agent Platform",
         "Gemini API preview IDs veo-3.1-generate-preview, -fast and -lite reached their 2026-10-22 shutdown date; Google now names gemini-omni-1.2-flash as the replacement",
-        "Veo upscaling capability",
-        "Commercial use licensing",
       ],
     },
   ],
 
   pros: [
-    "Output quality is the clear leader after OpenAI shut down Sora in March 2026 -- native 4K at 60fps, motion coherence, and lighting are a generation ahead of what Kling, Runway, or Pika deliver in pure-quality tests",
+    "Output quality is the clear leader after OpenAI shut down Sora in March 2026 -- 4K output, motion coherence, and lighting are a generation ahead of what Kling, Runway, or Pika deliver in pure-quality tests",
     "Synchronized audio in a single pass is genuinely excellent -- dialogue, SFX, and ambient match the scene without post-hoc stitching, rivaling Seedance 2.0 for A/V unity",
     "Free rollout to every Google account via Google Vids (April 2026) is a major accessibility shift -- you no longer need a paid subscription to try best-in-class AI video, just a Google login",
-    "Vertex AI API for Veo 3.1 Lite means developers can now build Veo into their own tools, which was a huge gap in the original Veo release",
+    "Google Cloud offers Veo 3.1, Veo 3.1 Fast and Veo 3.1 Lite through an API, so developers can build Veo into their own tools, which was a huge gap in the original Veo release",
   ],
   cons: [
     "Free tier limits on Google Vids are modest -- serious iteration or long-form work will push you to Google AI Pro ($19.99/mo) or Ultra (from $99.99/mo) quickly",
@@ -96,6 +99,16 @@ export const veo: ToolReview = {
     "Google ecosystem lock-in remains -- your generations live inside Google Vids / Drive, and pulling them into Premiere or DaVinci workflows adds friction that Seedance + CapCut doesn't",
   ],
   knownIssues: [
+    {
+      description: "Correction: Veo 3.1 runs at 24 frames per second, not 60. Google Cloud's Veo 3.1 model page, last updated December 23, 2026, lists 'Supported framerates: 24 FPS' for Veo 3.1, Veo 3.1 Fast and Veo 3.1 Lite. Clips are 4, 6 or 8 seconds. Veo 3.1 outputs 720p, 1080p or 4K. We removed the 60fps claim from this page. The same page gives the two GA models a retirement date of 'May 4, 2027 or later' on Google Cloud, and Veo 3.1 Lite is still Preview. We also replaced the vague 'usage-based' price row with Google Cloud's listed prices, such as $0.40 per count for Veo 3.1 with audio.",
+      source: "Google Cloud docs 'Veo 3.1' (docs.cloud.google.com/gemini-enterprise-agent-platform/models/veo/3-1-generate, 'Last updated 2026-12-23 UTC') and Google Cloud 'Gemini platform pricing' (cloud.google.com/model-garden/pricing) -- fetched 2026-12-31",
+      date: "2026-12-23",
+    },
+    {
+      description: "Status check, December 31, 2026: no new Google video model or price change since mid-December. The Vids offer of up to 25 AI videos at no cost still runs through January 31, 2027. The Vids product page carries a banner reading 'Generate 6x more AI videos at no cost'. Omni 1.2 Flash still costs $12.00 per 1M video tokens in the Gemini API, about $0.07 per second at 720p. The Flow agent is still early access for AI Ultra subscribers. On December 17 Google said it is developing Flow into a multi-user studio with a shared timeline. It gave no date.",
+      source: "Google Workspace blog 'Generate more AI videos in Google Vids through January 31' (dateModified 2026-12-16, unchanged); workspace.google.com/products/vids; Gemini API pricing (aistudio.google.com/docs/pricing); Google blog 'The latest AI news we announced in December 2026' (RSS pubDate 2026-12-29) and 'What artists taught us about creative tools in 2026' (JSON-LD datePublished 2026-12-17) -- fetched 2026-12-31",
+      date: "2026-12-29",
+    },
     {
       description: "Google Flow has a new agent that builds whole videos in one chat (December 15, 2026). It can plan a shot list, make the clips, add narration and music, and edit multi-shot videos up to 60 seconds. It has Standard and Deep Thinking modes. You can upload reference images and your logo. You can fix one shot or one title without redoing the video, and export in 16:9, 9:16 and 1:1. For now it is early access for eligible Google AI Ultra subscribers on desktop web, age 18 and up. Google plans a wider rollout in early 2027. Agent planning costs nothing extra during the preview. Generated images and videos still use Flow credits. You can switch back to classic Flow in Settings.",
       source: "Google Labs blog: 'A more helpful creative agent in Google Flow' (blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/, JSON-LD datePublished 2026-12-15) -- fetched 2026-12-17",
@@ -157,7 +170,7 @@ export const veo: ToolReview = {
       date: "2026-08-27",
     },
     {
-      description: "NEW SIBLING MODEL (2026-06-30): Google shipped **Gemini Omni Flash** (`gemini-omni-flash-preview`), a natively multimodal video-generation + conversational-editing model, to the Gemini API / AI Studio at **$0.10 per second of video output** (10-second clips at launch, longer coming). It sits alongside Veo 3.1 rather than replacing it -- Omni Flash targets fast, natural-language, in-conversation video editing, while Veo remains the peak-quality 4K/60fps cinematic model. Worth knowing if you're choosing a Google video API by cost vs. fidelity.",
+      description: "NEW SIBLING MODEL (2026-06-30): Google shipped **Gemini Omni Flash** (`gemini-omni-flash-preview`), a natively multimodal video-generation + conversational-editing model, to the Gemini API / AI Studio at **$0.10 per second of video output** (10-second clips at launch, longer coming). It sits alongside Veo 3.1 rather than replacing it -- Omni Flash targets fast, natural-language, in-conversation video editing, while Veo remains the peak-quality 4K cinematic model. Worth knowing if you're choosing a Google video API by cost vs. fidelity.",
       source: "blog.google (blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni-flash-nano-banana-2-lite/)",
       date: "2026-06-30",
     },
@@ -172,7 +185,7 @@ export const veo: ToolReview = {
       date: "2026-04",
     },
     {
-      description: "Veo 3.1 Lite (free tier) defaults to 1080p and shorter clips -- the full 4K/60fps/long-clip experience still requires Pro or Ultra",
+      description: "Veo 3.1 Lite (free tier) defaults to 1080p and shorter clips -- the full 4K/long-clip experience still requires Pro or Ultra",
       source: "Google Vids help docs",
       date: "2026-04",
     },
@@ -184,10 +197,21 @@ export const veo: ToolReview = {
   ],
   bestFor: "Creators who need the highest-quality AI video available and want free or low-cost access. Google Vids gives any Google account a few free videos a month, and up to 25 through January 31, 2027, so it is an easy place to start. Professional teams get the most Flow credits on Ultra (10,000 or 25,000).",
   notFor: "High-volume TikTok / Reels creators where CapCut + Seedance 2.0 beats Veo on workflow friction. Also not ideal for anyone wanting strong stylistic control -- Veo's cinematic default is hard to escape.",
-  verdict: "Update 2026-11-05: Gemini Omni 1.2 Flash (GA on Nov 5) is now the cheaper, more editable half of this stack -- 15-second clips you can revise turn by turn at about $0.07 per second in the API -- while Veo 3.1 remains the 4K/60fps quality option. Veo 3.1 solidified Google's video lead after OpenAI shut down Sora in March 2026. Quality-wise it remains the benchmark -- 4K/60fps with synchronized audio, and the April 2026 free rollout to every Google account is a structural shift that puts best-in-class AI video in front of billions overnight. The remaining weaknesses are workflow friction (generation is slow, Google ecosystem lock-in) and stylistic narrowness. The honest read: for pure quality and accessibility, Veo 3.1 is the 2026 default. For short-form social workflows where speed matters more than peak quality, Seedance 2.0 inside CapCut is the more pragmatic choice.",
+  verdict: "Update 2026-11-05: Gemini Omni 1.2 Flash (GA on Nov 5) is now the cheaper, more editable half of this stack -- 15-second clips you can revise turn by turn at about $0.07 per second in the API -- while Veo 3.1 remains the 4K quality option. Veo 3.1 solidified Google's video lead after OpenAI shut down Sora in March 2026. Quality-wise it remains the benchmark -- 4K with synchronized audio, and the April 2026 free rollout to every Google account is a structural shift that puts best-in-class AI video in front of billions overnight. The remaining weaknesses are workflow friction (generation is slow, Google ecosystem lock-in) and stylistic narrowness. The honest read: for pure quality and accessibility, Veo 3.1 is the 2026 default. For short-form social workflows where speed matters more than peak quality, Seedance 2.0 inside CapCut is the more pragmatic choice.",
 
-  lastReviewedDate: "2026-12-17",
+  lastReviewedDate: "2026-12-31",
   dataSources: [
+    { name: "Google Cloud docs: Veo 3.1 model page (24 FPS, 4, 6 or 8 seconds, retirement May 4, 2027 or later; last updated 2026-12-23)", url: "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/veo/3-1-generate", dateAccessed: "2026-12-31" },
+    { name: "Google Cloud: Gemini platform pricing (Veo 3.1, Fast and Lite price table)", url: "https://cloud.google.com/model-garden/pricing", dateAccessed: "2026-12-31" },
+    { name: "Google Workspace blog: Generate more AI videos in Google Vids through January 31 (re-read 2026-12-31, unchanged)", url: "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/", dateAccessed: "2026-12-31" },
+    { name: "Google Workspace: Google Vids product page (banner 'Generate 6x more AI videos at no cost')", url: "https://workspace.google.com/products/vids/", dateAccessed: "2026-12-31" },
+    { name: "Gemini API pricing (read 2026-12-31): Omni 1.2 Flash $12.00 per 1M video tokens, unchanged", url: "https://aistudio.google.com/docs/pricing", dateAccessed: "2026-12-31" },
+    { name: "Gemini API deprecations (read 2026-12-31): gemini-omni-1.2-flash has no shutdown date", url: "https://aistudio.google.com/docs/deprecations", dateAccessed: "2026-12-31" },
+    { name: "Google: Gemini subscriptions and plan prices (read 2026-12-31): $4.99, $19.99, $99.99 and $199.99; Flow credits 200, 1,000, 10,000 or 25,000", url: "https://gemini.google/subscriptions/", dateAccessed: "2026-12-31" },
+    { name: "Google DeepMind: Veo 3.1 page (read 2026-12-31; the old /technologies/veo address redirects here)", url: "https://deepmind.google/models/veo/", dateAccessed: "2026-12-31" },
+    { name: "Google Labs blog: A more helpful creative agent in Google Flow (re-read 2026-12-31, still early access for AI Ultra)", url: "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/", dateAccessed: "2026-12-31" },
+    { name: "Google blog: The latest AI news we announced in December 2026 (2026-12-29)", url: "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/", dateAccessed: "2026-12-31" },
+    { name: "Google blog: What artists taught us about creative tools in 2026 (2026-12-17)", url: "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/", dateAccessed: "2026-12-31" },
     { name: "Google Labs blog: A more helpful creative agent in Google Flow (2026-12-15)", url: "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/", dateAccessed: "2026-12-17" },
     { name: "Google Workspace blog: Generate more AI videos in Google Vids through January 31 (2026-12-16)", url: "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/", dateAccessed: "2026-12-17" },
     { name: "Gemini API pricing (read 2026-12-17): Omni 1.2 Flash unchanged; no Omni 2.1 model listed", url: "https://aistudio.google.com/docs/pricing", dateAccessed: "2026-12-17" },
@@ -217,8 +241,8 @@ export const veo: ToolReview = {
     { name: "Reddit r/aivideo", dateAccessed: "2026-04-16" },
     { name: "Hands-on testing via Gemini + Google Vids", dateAccessed: "2026-04-16" },
   ],
-  affiliateUrl: "https://deepmind.google/technologies/veo",
+  affiliateUrl: "https://deepmind.google/models/veo/",
   status: "active",
   metaTitle: "Google Veo and Omni Review 2026: 15s Clips at $0.07/s",
-  metaDescription: "Google Veo 3.1 and Gemini Omni 1.2 Flash review: 15-second clips at about $0.07 per second in the API, three free videos a month in Vids, plans and limits.",
+  metaDescription: "Google Veo 3.1 and Gemini Omni 1.2 Flash review: 15-second clips at about $0.07 per second in the API, 25 free Vids videos through Jan 31, 2027, and plans.",
 };

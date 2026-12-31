@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const vapiAi: ToolReview = {
   slug: "vapi-ai",
   name: "Vapi AI",
-  tagline: "**On 2026-12-15 Vapi launched Sapien, its own language model for voice agents, and every customer can pick it from the model list.** Agent Loop, its self-improving harness, has been in early access since 2026-11-11, with the full release planned for early 2027. Vapi is a developer platform for building and deploying AI voice agents with modular provider support.",
+  tagline: "**On 2026-12-15 Vapi launched Sapien, its own language model for voice agents. Since the week of December 28 it is open to every US organization, and new assistants that would have used a GPT-4 model start on Sapien.** Agent Loop, its self-improving harness, has been in early access since 2026-11-11, with the full release planned for early 2027. Vapi is a developer platform for building and deploying AI voice agents with modular provider support.",
   category: "ai-voice-agents",
   url: "https://vapi.ai",
 
@@ -76,6 +76,11 @@ export const vapiAi: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Vapi's update for the week of December 28, 2026 makes Sapien the starting model for many new assistants. Sapien is Vapi's own hosted model, and it is now available to every organization in the US. New assistants that would have started on a GPT-4 model now start on Sapien, unless the organization uses its own OpenAI key. Saved assistants keep their model. The same update adds GPT-Live 1.2 as the default for new GPT-Live assistants (US only), GPT-6.2 Sol, and Google's Gemini 4 Live speech-to-speech model (US and Australia). It also adds Rime Prism, AssemblyAI text-to-speech and Inworld TTS-2 Flash. The ElevenLabs voices Talia and Maisie replace Sarah and Matilda, which ElevenLabs is retiring, and Talia is the new default ElevenLabs voice.",
+      source: "Vapi docs: What's New, Week of December 28, 2026 (docs.vapi.ai/whats-new) -- fetched 2026-12-31",
+      date: "2026-12-28",
+    },
+    {
       description: "Vapi launches Sapien, its own voice model (vendor-primary): On 2026-12-15 Vapi launched Sapien, a language model it built for voice agents. Every Vapi customer can use it now by choosing Vapi as the provider and Sapien as the model. Your transcriber, voice, tools and prompts stay the same. Vapi says Sapien reaches its first token in about 240 ms with a 10k-token prompt, and that it is priced more than 15% below comparable models. The post gives no per-minute or per-token price. Vapi also reports 97 out of 105 on its own test suite. These are Vapi's own figures. The week of December 14 also added Claude Sonnet 5.5, Grok Voice 3.0, Phonic and GPT-Live 1.1 as model options. Prices on vapi.ai/pricing are unchanged.",
       source: "Vapi blog (vapi.ai/blog/introducing-vapi-sapien, JSON-LD 2026-12-15); Vapi docs, What's New, week of December 14, 2026 (docs.vapi.ai/whats-new); vapi.ai/pricing -- fetched 2026-12-28",
       date: "2026-12-15",
@@ -121,8 +126,9 @@ export const vapiAi: ToolReview = {
   verdict:
     "Vapi is the most flexible voice agent platform out there, and that flexibility is both its strength and its curse. You can build almost anything, but you'll spend serious engineering time doing it, and the bills add up fast once you stack all the provider fees. Support is a known weak point, and Vapi now sells it explicitly: the free By Usage tier gets community support only, and SLAs start at the $29/month Core package. Agent Loop, in early access since November 2026, aims to automate much of the tuning work, but it is waitlist-only until its planned 2027 release. Sapien, the voice model Vapi launched in December 2026, adds a first-party option, though its speed and cost claims are Vapi's own. If you have the dev resources, it's powerful. If you don't, look at simpler alternatives.",
 
-  lastReviewedDate: "2026-12-28",
+  lastReviewedDate: "2026-12-31",
   dataSources: [
+    { name: "Vapi docs: What's New, Week of December 28, 2026", url: "https://docs.vapi.ai/whats-new", dateAccessed: "2026-12-31" },
     { name: "Vapi blog: Introducing Vapi Sapien, an intelligence model built for voice (2026-12-15)", url: "https://vapi.ai/blog/introducing-vapi-sapien", dateAccessed: "2026-12-28" },
     { name: "Vapi blog index (newest post: Sapien, 2026-12-15)", url: "https://vapi.ai/blog", dateAccessed: "2026-12-28" },
     { name: "Vapi pricing -- $0.05/min hosting, Core $29, Pro 10% of hosting ($999/mo minimum), Premier custom; unchanged since October", url: "https://vapi.ai/pricing", dateAccessed: "2026-12-28" },

@@ -19,7 +19,7 @@ export const notionAi: ToolReview = {
   pricing: [
     { plan: "Free", price: "$0", features: ["Limited trial of Notion AI", "Basic forms and sites", "Notion Calendar"] },
     { plan: "Plus", price: "$10", period: "seat/month billed yearly ($12 monthly)", features: ["Limited trial of Notion AI (Standard credits)", "Custom forms and sites, charts", "Basic connections"] },
-    { plan: "Business", price: "$20", period: "seat/month billed yearly ($24 monthly)", features: ["Notion Agent, Custom Agents, Notion Notetaker, Enterprise Search", "1,500 Standard and 500 Select credits per seat each month, no rollover or pooling", "Notion Notetaker and Database Autofill do not use credits for now (help page read 2026-12-03)", "SAML SSO, granular database permissions"] },
+    { plan: "Business", price: "$20", period: "seat/month billed yearly ($24 monthly)", features: ["Notion Agent, Custom Agents, Notion Notetaker, Enterprise Search", "1,500 Standard and 500 Select credits per seat each month, no rollover or pooling", "Notion Notetaker and Database Autofill do not use credits for now (help page read 2026-12-31)", "Reads and writes through Notion MCP and the Notion API use no credits", "SAML SSO, granular database permissions"] },
     { plan: "Enterprise", price: "Custom", features: ["Custom credit amounts", "Zero data retention with LLM providers", "SCIM, audit log, DLP and SIEM connections", "Bring your own key (private alpha)"] },
     { plan: "Notion credits (add-on)", price: "$10 / 1,000", period: "monthly credits ($13 / 1,000 annual)", features: ["Bought by admins for the workspace", "Covers usage past included Standard and Select credits, high credit consumption models such as Fable and Astra, and workspace-funded Custom Agents"] },
   ],
@@ -39,6 +39,11 @@ export const notionAi: ToolReview = {
     "Q&A sometimes confidently returns wrong answers based on outdated or irrelevant pages in your workspace",
   ],
   knownIssues: [
+    {
+      description: "Rechecked on December 31, 2026, and nothing has changed. Notion has posted no release since Custom Blocks on December 16. Plus is still $10 and Business $20 a seat per month billed yearly. Each Business seat still gets 1,500 Standard and 500 Select credits a month. The help page still says Database Autofill and Notion Notetaker 'do not currently reduce credit balance, but may in the future as functionality evolves.' Extra Notion credits still cost $10 per 1,000 monthly or $13 per 1,000 annual. One detail we had not recorded: everyday reads and writes through Notion MCP and the Notion API use no credits.",
+      source: "Notion releases index (notion.com/releases, newest 2026-12-16), notion.com/pricing (yearly view), Notion help (standard-select-and-notion-credits-eligible-features, what-are-notion-credits) -- fetched 2026-12-31",
+      date: "2026-12-31",
+    },
     {
       description: "Custom Blocks are in beta (2026-12-16, vendor-primary). A custom block is a small tool built with code that sits in a Notion page and reads your live Notion data. You can also make a custom database view or a full-screen custom page. You can ask Notion AI to build one, use a coding agent such as Claude Code or Codex, or write the code yourself. It needs a Business or Enterprise plan with Workers turned on. Building or editing a block with Notion AI uses Notion credits. Viewing a block does not. Workers are free during the beta. Notion warns that blocks run code with access to private workspace data, so only add blocks from developers you trust. Notion Notetaker, launched on Dec 1, is recorded in the next entry.",
       source: "Notion releases (notion.com/releases/2026-12-16, page title 'December 16, 2026 - Now in beta: Custom Blocks') + Notion help (notion.com/help/custom-blocks), both via Firecrawl -- fetched 2026-12-17",
@@ -120,8 +125,12 @@ export const notionAi: ToolReview = {
   verdict:
     "Notion AI is convenient, not exceptional. If Notion is already your team's brain, the AI features add genuine value for summarization and workspace search. But the writing output is mediocre, the per-member pricing adds up fast, and you can get better AI writing from dedicated tools. It's a nice-to-have, not a must-have.",
 
-  lastReviewedDate: "2026-12-17",
+  lastReviewedDate: "2026-12-31",
   dataSources: [
+    { name: "Notion releases index (newest release still 2026-12-16)", url: "https://www.notion.com/releases", dateAccessed: "2026-12-31" },
+    { name: "Notion pricing (yearly view: Plus $10, Business $20 per seat; 1,500 Standard and 500 Select credits)", url: "https://www.notion.com/pricing", dateAccessed: "2026-12-31" },
+    { name: "Notion help: which features use Standard, Select and Notion credits (Notetaker and Autofill still use none; MCP and API actions use none)", url: "https://www.notion.com/help/standard-select-and-notion-credits-eligible-features", dateAccessed: "2026-12-31" },
+    { name: "Notion help: What are Notion credits ($10 per 1,000 monthly, $13 per 1,000 annual)", url: "https://www.notion.com/help/what-are-notion-credits", dateAccessed: "2026-12-31" },
     { name: "Notion help: Create custom blocks in Notion (beta)", url: "https://www.notion.com/help/custom-blocks", dateAccessed: "2026-12-17" },
     { name: "Notion release 2026-12-16: Now in beta: Custom Blocks", url: "https://www.notion.com/releases/2026-12-16", dateAccessed: "2026-12-17" },
     { name: "Notion releases index (newest: Notion Notetaker, 2026-12-01)", url: "https://www.notion.com/releases", dateAccessed: "2026-12-07" },

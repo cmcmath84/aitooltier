@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const n8n: ToolReview = {
   slug: "n8n",
   name: "n8n",
-  tagline: "**Dec 2026: n8n 3.x is now the stable line, and n8n Assistant reached self-hosted Business and Enterprise plans in n8n 3.6 on 2026-12-08.** Open-source workflow automation with AI nodes and Agents (preview), self-hostable and much cheaper than Zapier for complex flows. Cloud starts at $24/mo, and the Business plan is self-hosted only at $960/mo ($800/mo billed annually)",
+  tagline: "**Dec 2026: n8n 3.7 is now the stable release, and seven security advisories published on 2026-12-23 mean self-hosters should upgrade.** Open-source workflow automation with AI nodes and Agents (preview), self-hostable and much cheaper than Zapier for complex flows. Cloud starts at $24/mo, and the Business plan is self-hosted only at $960/mo ($800/mo billed annually)",
   category: "ai-automation-workflow",
   url: "https://n8n.io",
 
@@ -66,6 +66,7 @@ export const n8n: ToolReview = {
         "SSO and LDAP, multiple environments, Git version control, queue mode",
         "6 shared projects; n8n Assistant (preview) with your own model key",
         "Forum support",
+        "Startup plan: companies under 20 employees can apply for 50% off Business",
       ],
     },
     {
@@ -75,6 +76,7 @@ export const n8n: ToolReview = {
       features: [
         "Custom workflow executions",
         "Hosted by n8n or self-hosted",
+        "Unlimited shared projects, 200+ concurrent executions, dedicated support with SLA",
       ],
     },
   ],
@@ -94,6 +96,16 @@ export const n8n: ToolReview = {
     "Visual canvas gets unwieldy with highly complex branching logic or recursive flows",
   ],
   knownIssues: [
+    {
+      description: "Security: n8n published seven more GitHub advisories on 2026-12-23, and five of the seven are rated high. Three let a workspace member run code: one through the Onfleet node, one through the Edit Image node's color settings and one through the Code node's HTTP request options. Each of those has a CVSS 4.0 score of 8.7. A fourth shows that turning off community packages did not stop them from being installed or loaded (7.5). A fifth exposes main-process memory through binary data in expressions (7.1). The two medium ones are a SQL injection in the MySQL node and an external secrets check that was not enforced. Fixed builds are 1.123.112, 2.50.19, 3.7.5 and 3.8.1 or later, depending on the line you run.",
+      source: "GitHub security advisories (github.com/n8n-io/n8n/security/advisories; GHSA-74cg-w924-5fhq, GHSA-grmv-q83v-hvpr, GHSA-2mww-g3mx-q2gq, GHSA-p92p-r46p-g8gw, GHSA-35pc-7m6h-6c56, GHSA-w8hp-vwfm-fppx, GHSA-73vr-6rfj-jg48), vendor-primary -- fetched 2026-12-31",
+      date: "2026-12-23",
+    },
+    {
+      description: "n8n 3.7 is now the stable release. GitHub first marked a 3.7 build as a full release with n8n@3.7.4 on 2026-12-18. On 2026-12-31 the docs listed 'Current stable: 3.7.9' and 'Current beta: 3.8.5'. n8n 3.7 (2026-12-15) is a small release. A new Review with Assistant item in the workflow menu checks a workflow without changing it. Failed agent runs get a Fix with Assistant button. You can test an agent schedule from Preview and upload skills from a ZIP file. A blog post on 2026-12-15 also put workflows in skills into preview, so a skill can call a set workflow every time. The 2.x and 1.x lines still get patch releases. Annual prices are unchanged from our 2026-12-17 check.",
+      source: "GitHub releases (n8n-io/n8n), docs.n8n.io changelog and release notes ('n8n 3.7 ... Released: 2026-12-15'), n8n blog: Workflows in your skills (2026-12-15), n8n.io/pricing (US view, annual), vendor-primary -- fetched 2026-12-31",
+      date: "2026-12-18",
+    },
     {
       description: "n8n 3.x is now the stable line. n8n's docs list 'Current stable: 3.6.6' as of 2026-12-17, and GitHub first marked a 3.x build as a full release with n8n@3.4.1 on 2026-11-26. The 2.x and 1.x lines still get patch releases. n8n 3.6 (2026-12-08) brought n8n Assistant to self-hosted Business and Enterprise plans as a public beta. You bring your own model key, and v2 instances must finish the v3 migration first. Agents, still in Preview, gained an API channel (3.3, 2026-11-17), a WhatsApp channel and per-turn token costs (3.4, 2026-11-24), and guided Microsoft Teams setup (3.6). SCIM provisioning arrived for Enterprise from version 2.50.0. Prices are unchanged from our 2026-11-05 check.",
       source: "docs.n8n.io changelog, GitHub releases (n8n-io/n8n), n8n blog posts of 2026-12-14 and 2026-12-16, n8n.io/pricing (US view), vendor-primary",
@@ -170,8 +182,17 @@ export const n8n: ToolReview = {
   verdict:
     "n8n is the best value in workflow automation, full stop. The self-hosted version is free with no execution limits, and even the cloud plans are cheaper than Zapier for complex workflows. The trade-off is complexity -- it takes longer to learn and self-hosting means you're responsible for security patches (which matter, given the recent CVEs). But if you're building AI-powered automations and don't want to pay per step, n8n is the clear choice.",
 
-  lastReviewedDate: "2026-12-17",
+  lastReviewedDate: "2026-12-31",
   dataSources: [
+    { name: "GitHub n8n-io/n8n releases list (first stable 3.7 build: n8n@3.7.4, 2026-12-18)", url: "https://api.github.com/repos/n8n-io/n8n/releases?per_page=40", dateAccessed: "2026-12-31" },
+    { name: "GitHub n8n-io/n8n latest stable release (n8n@3.7.9, 2026-12-31)", url: "https://api.github.com/repos/n8n-io/n8n/releases/latest", dateAccessed: "2026-12-31" },
+    { name: "GitHub n8n-io/n8n security advisories (seven published 2026-12-23)", url: "https://api.github.com/repos/n8n-io/n8n/security-advisories?per_page=40", dateAccessed: "2026-12-31" },
+    { name: "n8n docs: changelog (current stable 3.7.9, current beta 3.8.5)", url: "https://docs.n8n.io/release-notes/", dateAccessed: "2026-12-31" },
+    { name: "n8n docs: release notes (n8n 3.7, released 2026-12-15)", url: "https://docs.n8n.io/changelog/release-notes", dateAccessed: "2026-12-31" },
+    { name: "n8n pricing page (US view via Firecrawl, annual toggle: Starter $20, Pro $50, Business $800; Startup plan 50% off Business)", url: "https://n8n.io/pricing/", dateAccessed: "2026-12-31" },
+    { name: "n8n homepage ('Connect 500+ apps or any API')", url: "https://n8n.io", dateAccessed: "2026-12-31" },
+    { name: "n8n blog index (newest post 2026-12-22, an opinion piece)", url: "https://blog.n8n.io/", dateAccessed: "2026-12-31" },
+    { name: "n8n blog: Workflows in your skills (2026-12-15, preview)", url: "https://blog.n8n.io/workflows-in-your-skills/", dateAccessed: "2026-12-31" },
     { name: "GitHub n8n-io/n8n releases list (first stable 3.x: n8n@3.4.1, 2026-11-26)", url: "https://api.github.com/repos/n8n-io/n8n/releases?per_page=100", dateAccessed: "2026-12-17" },
     { name: "n8n blog: n8n Assistant for Enterprise (2026-12-16)", url: "https://blog.n8n.io/n8n-assistant-for-enterprise-more-builders-same-governance-2/", dateAccessed: "2026-12-17" },
     { name: "n8n blog: New channels for n8n Agents (2026-12-14)", url: "https://blog.n8n.io/agent-channels/", dateAccessed: "2026-12-17" },
@@ -195,5 +216,5 @@ export const n8n: ToolReview = {
   status: "active",
   metaTitle: "n8n Review 2026: Best Open-Source Automation for AI Workflows?",
   metaDescription:
-    "Honest n8n review. Free self-hosted automation, 500+ app integrations, AI nodes and Agents. Cloud from $24/mo. n8n 3.x now stable. Updated December 2026.",
+    "Honest n8n review. Free self-hosted automation, 500+ app integrations, AI nodes and Agents. Cloud from $24/mo. n8n 3.7 is now stable. Updated December 2026.",
 };

@@ -3,7 +3,7 @@ import { ToolReview } from "@/lib/types";
 export const llama: ToolReview = {
   slug: "llama",
   name: "Llama 4 (Meta)",
-  tagline: "**Dec 2026: still no new Llama since April 2025, and Meta now ships its open weights as Muse.** Meta's Llama 4 open-weights family (Scout with a 10M context, Maverick as a multimodal 400B MoE) is still documented at dev.meta.ai/llama and cheap to rent. Meta's current open weights are Muse Glimmer and Muse Spark Open, covered on the Muse Spark page",
+  tagline: "**Dec 31, 2026: still no new Llama since April 2025. Meta's newest open weights are Muse Glimmer 1.5, released December 18 under Apache 2.0.** Meta's Llama 4 open-weights family (Scout with a 10M context, Maverick as a multimodal 400B MoE) is still documented at dev.meta.ai/llama and cheap to rent. Meta's Muse open models are covered on the Muse Spark page",
   category: "ai-local-models",
   url: "https://dev.meta.ai/llama",
 
@@ -27,8 +27,8 @@ export const llama: ToolReview = {
       price: "From $0.10",
       period: "per 1M input tokens",
       features: [
-        "Llama 4 Scout: OpenRouter lists $0.10 in / $0.30 out per 1M tokens (2026-12-17)",
-        "Llama 4 Maverick: OpenRouter lists $0.35 in / $1.00 out per 1M tokens (2026-12-17)",
+        "Llama 4 Scout: OpenRouter lists $0.10 in / $0.30 out per 1M tokens (2026-12-31)",
+        "Llama 4 Maverick: OpenRouter lists $0.35 in / $1.00 out per 1M tokens (2026-12-31)",
         "Meta's own Meta Model API serves Muse models, not Llama",
         "No hardware needed",
       ],
@@ -50,6 +50,11 @@ export const llama: ToolReview = {
     "The standalone Llama site is gone: llama.meta.com and llama.com redirect to Meta's developer site, dev.meta.ai",
   ],
   knownIssues: [
+    {
+      description: "Status check, December 31, 2026: Meta closed the year without a new Llama. The newest repo in the meta-llama Hugging Face org is still Llama Prompt Guard 2, created 2025-04-28. Meta's newest open-weights release is Muse Glimmer 1.5, published December 18, 2026 under Apache 2.0, with image and video input. Its repos sit in the meta-models org, not meta-llama. Meta's Model API docs now say 'Meta ships nine model lines', up from eight on December 17, and none of them is Llama. The Llama docs and the Llama 4 model page are still live. OpenRouter still lists Scout at $0.10 in / $0.30 out and Maverick at $0.35 in / $1.00 out per 1M tokens.",
+      source: "huggingface.co/api/models?author=meta-llama and ?author=meta-models, research.meta.ai/blog and research.meta.ai/blog/muse-glimmer-1-5 (JSON-LD 2026-12-18), dev.meta.ai/docs/models, dev.meta.ai/llama, dev.meta.ai/llama/models/llama-4, about.fb.com/wp-json search, openrouter.ai/api/v1/models (all fetched 2026-12-31)",
+      date: "2026-12-18",
+    },
     {
       description: "Status check, 2026-12-17: Meta has still not shipped a new Llama. The newest repo in the meta-llama Hugging Face org is still Llama Prompt Guard 2, created 2025-04-28. The newest posts on Meta's research blog are about Muse models (Muse Video 2 and Muse Image 2 on 2026-12-16, Muse Ember 1.1 on 2026-12-08), not Llama. Meta's Model API docs say 'Meta ships eight model lines', and none of them is Llama. llama.com now redirects through developer.meta.com/ai to dev.meta.ai. The Llama docs and the Llama 4 model page are still live, and we found no retirement notice on them. OpenRouter still lists Scout at $0.10 in / $0.30 out and Maverick at $0.35 in / $1.00 out per 1M tokens.",
       source: "dev.meta.ai/llama, dev.meta.ai/llama/models/llama-4, dev.meta.ai/docs/models, research.meta.ai/blog, huggingface.co/api/models?author=meta-llama, about.fb.com/wp-json search, openrouter.ai/api/v1/models (all fetched 2026-12-17)",
@@ -95,8 +100,17 @@ export const llama: ToolReview = {
   notFor: "New self-hosted projects that want Meta's current open weights (use Muse Glimmer or Muse Spark Open -- see the Muse Spark page), teams chasing the frontier on benchmarks, and anyone who needs true MIT/Apache licensing from Llama itself (Muse Glimmer is Apache 2.0; Qwen, GLM and MiniMax are other options).",
   verdict: "Llama 4 is still the compatibility king of open weights -- biggest ecosystem, longest context (Scout's 10M), genuine multimodality (Maverick) -- and it is cheap to rent. But it is now a finished line: there has been no new Llama since April 2025, the standalone Llama site has been folded into dev.meta.ai, and when Meta returned to open weights in 2026 it did so under the Muse name (Muse Glimmer, Apache 2.0; Muse Spark Open, 816B). Existing Llama 4 weights aren't going anywhere and remain a safe pick for tooling compatibility, but new projects should evaluate Meta's Muse open models first.",
 
-  lastReviewedDate: "2026-12-17",
+  lastReviewedDate: "2026-12-31",
   dataSources: [
+    { name: "Meta: Llama docs and downloads (read 2026-12-31)", url: "https://dev.meta.ai/llama", dateAccessed: "2026-12-31" },
+    { name: "Meta: Llama 4 model page (read 2026-12-31)", url: "https://dev.meta.ai/llama/models/llama-4", dateAccessed: "2026-12-31" },
+    { name: "Meta Model API: Models (read 2026-12-31: 'Meta ships nine model lines', none is Llama)", url: "https://dev.meta.ai/docs/models", dateAccessed: "2026-12-31" },
+    { name: "Hugging Face: meta-llama models, API listing (newest repo still 2025-04-28)", url: "https://huggingface.co/api/models?author=meta-llama&sort=createdAt&direction=-1&limit=10", dateAccessed: "2026-12-31" },
+    { name: "Hugging Face: meta-models (Muse) models, API listing (Muse Glimmer 1.5 repos created 2026-12-10)", url: "https://huggingface.co/api/models?author=meta-models&sort=createdAt&direction=-1&limit=10", dateAccessed: "2026-12-31" },
+    { name: "Meta AI Research blog (read 2026-12-31; newest post December 18, 2026, no Llama posts)", url: "https://research.meta.ai/blog", dateAccessed: "2026-12-31" },
+    { name: "Meta AI Research: Muse Glimmer 1.5 (2026-12-18, Apache 2.0)", url: "https://research.meta.ai/blog/muse-glimmer-1-5", dateAccessed: "2026-12-31" },
+    { name: "Meta Newsroom: post search for 'llama' (newest match still 2025-12-19)", url: "https://about.fb.com/wp-json/wp/v2/posts?search=llama&per_page=10&_fields=date,link,title", dateAccessed: "2026-12-31" },
+    { name: "OpenRouter: public model catalog API (read 2026-12-31; Llama 4 Scout and Maverick prices unchanged)", url: "https://openrouter.ai/api/v1/models", dateAccessed: "2026-12-31" },
     { name: "Meta: llama.com (redirects via developer.meta.com/ai to dev.meta.ai)", url: "https://www.llama.com", dateAccessed: "2026-12-17" },
     { name: "Meta: Llama docs and downloads (dev.meta.ai/llama)", url: "https://dev.meta.ai/llama", dateAccessed: "2026-12-17" },
     { name: "Meta: Llama 4 model page", url: "https://dev.meta.ai/llama/models/llama-4", dateAccessed: "2026-12-17" },

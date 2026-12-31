@@ -61,6 +61,11 @@ export const deepl: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Status check, December 31, 2026. DeepL's only new post since mid-December is a leadership change. On December 18 it named Gavin Mee, until then its Chief Operating Officer, as Chief Commercial Officer. The same post says more than 200,000 business teams use DeepL. Plans and prices are unchanged: Individual EUR 7.49, Team EUR 24.99 and Business EUR 49.99 per user per month on annual billing, as served to our fetch. The API changelog has no entry after December 16. One earlier entry we had not recorded: since December 9, a translation request can skip a glossary that has no dictionary for the language pair, instead of failing.",
+      source: "DeepL blog 'Gavin Mee appointed Chief Commercial Officer at DeepL' (deepl.com/en/blog/gavin-mee-cco, 2026-12-18); DeepL Pro pricing page (deepl.com/en/pro); DeepL press page; DeepL API changelog (developers.deepl.com/docs/resources/roadmap-and-release-notes) -- fetched 2026-12-31",
+      date: "2026-12-18",
+    },
+    {
       description: "Aure v2 voice model (2026-11-26). DeepL launched Aure v2 at its Unmute Summit in Tokyo, two weeks after the first Aure. It translates directly from speech to speech in one step instead of three. In DeepL's internal benchmarks it had 50% lower median translation delay than Aure and 32% fewer English-Japanese errors than Google Gemini 3.5 Live Translate. Those are vendor tests on 1-minute recordings across 10 language pairs, not independent results. Aure v2 supports six languages at launch: English, German, French, Spanish, Japanese and Korean. It is on by default for those languages in DeepL Voice for meetings, in-person conversations and the Voice API. The release gives no separate price",
       source: "DeepL press release (deepl.com/en/press-release/aure-v2, 2026-11-26)",
       date: "2026-11-26",
@@ -115,8 +120,14 @@ export const deepl: ToolReview = {
   notFor: "Casual users who just need quick gist translations (Google Translate is free and good enough), or teams needing Asian language pairs as their primary use case.",
   verdict: "DeepL earned its reputation honestly -- for European language pairs, the translation quality is measurably better than the competition. It reads like a human translated it, not a machine. The gap narrows significantly for Asian languages, though, where Google has invested more heavily. The entry-level Individual plan (EUR 7.49 a month on annual billing, 300,000 characters) is reasonable, but the free tier is too limited to be useful for regular work. If you translate European languages professionally, DeepL is the obvious choice.",
 
-  lastReviewedDate: "2026-12-17",
+  lastReviewedDate: "2026-12-31",
   dataSources: [
+    { name: "DeepL blog: Gavin Mee appointed Chief Commercial Officer at DeepL (2026-12-18)", url: "https://www.deepl.com/en/blog/gavin-mee-cco", dateAccessed: "2026-12-31" },
+    { name: "DeepL Pro plans and pricing (read 2026-12-31; EUR 7.49 / 24.99 / 49.99, unchanged)", url: "https://www.deepl.com/en/pro", dateAccessed: "2026-12-31" },
+    { name: "DeepL API changelog (read 2026-12-31; newest entry December 16, plus the December 9 glossary change)", url: "https://developers.deepl.com/docs/resources/roadmap-and-release-notes", dateAccessed: "2026-12-31" },
+    { name: "DeepL blog index (read 2026-12-31)", url: "https://www.deepl.com/en/blog", dateAccessed: "2026-12-31" },
+    { name: "DeepL press page (read 2026-12-31; newest release still TaskUs, 2026-12-10)", url: "https://www.deepl.com/en/press", dateAccessed: "2026-12-31" },
+    { name: "DeepL home page (read 2026-12-31)", url: "https://www.deepl.com", dateAccessed: "2026-12-31" },
     { name: "DeepL press release: Aure v2 (2026-11-26)", url: "https://www.deepl.com/en/press-release/aure-v2", dateAccessed: "2026-12-17" },
     { name: "DeepL press release: TaskUs partnership (2026-12-10)", url: "https://www.deepl.com/en/press-release/taskus", dateAccessed: "2026-12-17" },
     { name: "DeepL API changelog (entries Nov 30 to Dec 16, 2026)", url: "https://developers.deepl.com/docs/resources/roadmap-and-release-notes", dateAccessed: "2026-12-17" },

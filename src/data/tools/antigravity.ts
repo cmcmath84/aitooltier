@@ -45,6 +45,11 @@ export const antigravity: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Google shipped three Antigravity CLI updates in three days. Version 1.6.5 came out on December 29, 2026 with faster streaming and a faster /resume for long histories. Version 1.6.6 followed on December 30 with quicker startup and a more responsive Remote Control. Version 1.6.7 on December 31 adds filters and safer defaults for cleaning up old conversations. It also shows hidden control characters in tool approval prompts, which makes a disguised command easier to spot. Each release lists about 50 bug fixes. No prices, plans or models changed.",
+      source: "Google Antigravity changelog (antigravity.google/docs/changelog: v1.6.5 December 29, v1.6.6 December 30, v1.6.7 December 31, 2026) -- fetched 2026-12-31",
+      date: "2026-12-31",
+    },
+    {
       description: "App version 2.43.0 put Remote Agents on all personal plans (December 22, 2026). Google's changelog says the release adds 'Remote Agents access on all personal Google Account plans'. Google's docs already listed free access on December 21, and this is the first dated statement of it. The same release adds an enhanced file viewer, custom theme plugins with the /theme command, and plugin sync between the desktop app and Remote Agents. It also starts rolling out workspace trust and more languages, and adds new Marketplace plugins. Google says versions roll out gradually and may take a few days to reach everyone. Version 2.43.1 on December 24 fixed a missing Language setting. On December 24 the pricing page still listed Claude Sonnet 5.5 and Opus 5.5, not the 5.6 models.",
       source: "Google Antigravity changelog (v2.43.0 'December 22, 2026', v2.43.1 'December 24, 2026') and pricing page (antigravity.google) -- read 2026-12-24",
       date: "2026-12-22",
@@ -134,8 +139,9 @@ export const antigravity: ToolReview = {
   notFor: "Heavy users on a budget (the free plan has only Helium, Hydrogen and a weekly quota), anyone who wants exact usage limits up front, or developers who prefer lightweight tools.",
   verdict: "Google Antigravity is one of the most ambitious AI coding tools on the market. It runs many agents in parallel, tests your app in a built-in browser, supports several models and connects to outside tools through MCP. When it works, it's like having a team of junior developers. At $19.99 a month, AI Pro is now a good deal because it includes Neon, Carbon, Helium and Claude models. The weak spot is quota. Google does not publish request counts, so it is hard to know how far a plan will go. Past cuts to the free plan also hurt trust.",
 
-  lastReviewedDate: "2026-12-24",
+  lastReviewedDate: "2026-12-31",
   dataSources: [
+    { name: "Google Antigravity changelog: CLI 1.6.5, 1.6.6 and 1.6.7 (2026-12-29 to 2026-12-31)", url: "https://antigravity.google/docs/changelog", dateAccessed: "2026-12-31" },
     { name: "Google Antigravity blog: Introducing Google Antigravity on Android and iOS (2026-12-21)", url: "https://antigravity.google/blog/antigravity-mobile/", dateAccessed: "2026-12-24" },
     { name: "Google Antigravity docs: Antigravity Mobile overview (read 2026-12-24; plans, devices and regions)", url: "https://antigravity.google/docs/mobile/overview/", dateAccessed: "2026-12-24" },
     { name: "Google Antigravity docs: Deploy and host apps (read 2026-12-24; AI Pro or Ultra, up to 10 no-cost apps)", url: "https://antigravity.google/docs/apps/", dateAccessed: "2026-12-24" },

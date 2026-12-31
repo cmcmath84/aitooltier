@@ -3,9 +3,9 @@ import { ToolReview } from "@/lib/types";
 export const notebookLm: ToolReview = {
   slug: "notebooklm",
   name: "Gemini Notebook (formerly NotebookLM)",
-  tagline: "Google's free research assistant, formerly NotebookLM, answers questions from your own documents and can turn them into a podcast, a website or a comic. **Since December 9 its chat runs on Gemini 4 reasoning models for Google AI subscribers, and Google says that cut hallucinations by 93%. Immersive Audio Overviews, with music, sound effects and several voices, were announced on December 16 and roll out in beta over the coming weeks.**",
+  tagline: "Google's free research assistant, formerly NotebookLM, answers questions from your own documents and can turn them into a podcast, a website or a comic. **Since December 9 its chat runs on Gemini 4 reasoning models for Google AI subscribers, and Google says that cut hallucinations by 93%. Immersive Audio Overviews, with music, sound effects and several voices, are in beta, and Google listed them as available now on December 18.**",
   category: "ai-chatbots",
-  url: "https://notebooklm.google.com",
+  url: "https://notebook.google.com",
 
   scores: {
     easeOfUse: 8,
@@ -45,11 +45,11 @@ export const notebookLm: ToolReview = {
   pros: [
     "Free to use with the main features included, though there are usage limits",
     "Audio Overview feature is genuinely unique -- it generates surprisingly listenable podcast-style summaries of your sources",
-    "Grounded in your documents only, so it doesn't hallucinate from general knowledge -- every answer cites your sources",
+    "Grounded in your documents, and every answer cites your sources. A switch added in December 2026 turns web search off, so answers come only from your files",
     "Great for students and researchers who need to synthesize information from multiple PDFs, articles, or notes",
   ],
   cons: [
-    "Limited to your uploaded sources -- it can't pull in general knowledge, so it's useless without documents loaded",
+    "Built around your own sources. It searches the web only when you ask it to, so it is little use without documents loaded",
     "Audio Overviews still have a slightly robotic cadence that gives away they're AI-generated",
     "Free notebooks stop at 50 sources each. Paid plans raise that to between 100 and 600",
     "Google does not publish the weekly usage limit for any plan",
@@ -57,12 +57,17 @@ export const notebookLm: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Immersive Audio Overviews and comics are now listed as available (December 18, 2026). Google's Workspace Updates blog marks both features 'Available now' on Rapid Release and Scheduled Release domains. It says they are open to all Google Workspace customers and to personal Google accounts, for users 18 and older. They are on by default, and admins get no separate control for them. Immersive Audio Overviews are still labelled beta. Google's December recap, posted on December 29, lists no newer Gemini Notebook launch. We rechecked the plans on December 31. The free plan still allows 100 notebooks with 50 sources each, and Google AI plan prices are unchanged. The old address notebooklm.google.com now redirects to notebook.google.com, so our links point there.",
+      source: "Google Workspace Updates: 'More ways to learn with Immersive Audio Overviews and comics in Gemini Notebook' (published 2026-12-18); Google blog: 'The latest AI news we announced in December 2026' (RSS pubDate 2026-12-29); Google Support: Learn about Gemini Notebook's plans (answer/16213268) -- fetched 2026-12-31",
+      date: "2026-12-18",
+    },
+    {
       description: "Immersive Audio Overviews are coming to Gemini Notebook in beta (announced December 16, 2026). Audio Overviews turn your sources into a podcast-style recording. The new immersive format adds music, sound effects and several speakers, languages and accents. Notebook suggests a format based on your sources, such as a language lesson or a documentary. You can also design your own. The classic Deep Dive and Brief formats stay. It rolls out in the coming weeks on web and mobile to eligible consumer, Workspace and Education accounts, for users 18 and older. Google says people have made more than 250 million Audio Overviews. The post names no plan requirement.",
       source: "Google blog: 'Make learning more engaging with Immersive Audio Overviews in Gemini Notebook' (blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/, JSON-LD datePublished 2026-12-16) -- fetched 2026-12-17",
       date: "2026-12-16",
     },
     {
-      description: "Gemini 4 comes to Gemini Notebook chat (December 9, 2026). Google says chat now runs on its Gemini 4 reasoning models for Google AI subscribers. In Google's own NotebookBench tests, people preferred Gemini 4 answers nearly 9 times out of 10 over Gemini 3. Google says total hallucinations fell by 93% and answers cite sources 21% more often. Google says search inside big notebooks, with up to 600 sources, now works better. Notebook also writes and runs code about twice as reliably for sums and averages from spreadsheets. Answers finish 13% faster, and complex ones over 33% faster. A new switch turns off web search so answers come only from your files, and that switch is open to everyone. Faster routing through the Gemini Decisions API is due in the coming weeks. These numbers are Google's own, not independent tests.",
+      description: "Gemini 4 comes to Gemini Notebook chat (December 9, 2026). Google says chat now runs on its Gemini 4 reasoning models for Google AI subscribers. In Google's own NotebookBench tests, people preferred Gemini 4 answers nearly 9 times out of 10 over Gemini 3. Google says total hallucinations fell by 93% and answers cite sources 21% more often. Google says search inside big notebooks, with up to 600 sources, now works better. Notebook also writes and runs code about twice as reliably for sums and averages from spreadsheets. Answers finish 13% faster, and complex ones over 33% faster. If your connection drops or you close the app mid-answer, the work finishes in the background. A new switch turns off web search so answers come only from your files, and that switch is open to everyone. Faster routing through the Gemini Decisions API is due in the coming weeks. These numbers are Google's own, not independent tests.",
       source: "Google blog: 'Raising the bar on quality in Gemini Notebook' (blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/, RSS pubDate 2026-12-09) -- fetched 2026-12-10",
       date: "2026-12-09",
     },
@@ -154,11 +159,19 @@ export const notebookLm: ToolReview = {
     },
   ],
   bestFor: "Students researching papers, professionals who need to quickly digest long documents, and anyone who wants to turn a pile of PDFs into something they can query and listen to.",
-  notFor: "People who want a general-purpose AI chatbot -- NotebookLM deliberately won't answer questions outside your uploaded sources. Also not for teams needing shared workspaces.",
-  verdict: "NotebookLM is the rare Google product that's both free and genuinely useful. The source-grounded approach means you can trust the answers more than a general chatbot, and Audio Overviews are a legitimately novel feature. The limitations are real -- the 50-source cap on the free plan, usage limits that Google does not spell out, and no general knowledge -- but for individual research and document synthesis, nothing else is this good at this price (free). It feels like Google's loss leader for Workspace AI, so enjoy it while it lasts.",
+  notFor: "People who want a general-purpose AI chatbot. Gemini Notebook is built to answer from your own sources, not from general knowledge. Also not for teams needing shared workspaces.",
+  verdict: "Gemini Notebook (formerly NotebookLM) is the rare Google product that's both free and genuinely useful. The source-grounded approach means you can trust the answers more than a general chatbot, and Audio Overviews are a legitimately novel feature. The limitations are real -- the 50-source cap on the free plan, usage limits that Google does not spell out, and no general knowledge -- but for individual research and document synthesis, nothing else is this good at this price (free). It feels like Google's loss leader for Workspace AI, so enjoy it while it lasts.",
 
-  lastReviewedDate: "2026-12-17",
+  lastReviewedDate: "2026-12-31",
   dataSources: [
+    { name: "Google Workspace Updates: Immersive Audio Overviews and comics in Gemini Notebook (2026-12-18)", url: "https://workspaceupdates.googleblog.com/2026/12/more-ways-to-learn-with-immersive-audio-Overviews-and-comics-in-Gemini-Notebook.html", dateAccessed: "2026-12-31" },
+    { name: "Google blog: The latest AI news we announced in December 2026 (2026-12-29)", url: "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/", dateAccessed: "2026-12-31" },
+    { name: "Gemini Notebook home (notebooklm.google.com redirects here with a 301)", url: "https://notebook.google.com/", dateAccessed: "2026-12-31" },
+    { name: "Google Support: Learn about Gemini Notebook's plans (100 / 200 / 500 notebooks; 50 to 600 sources)", url: "https://support.google.com/gemininotebook/answer/16213268", dateAccessed: "2026-12-31" },
+    { name: "Google Support: Manage your Gemini Notebook usage limits (5-hour refresh under a weekly limit, unchanged)", url: "https://support.google.com/gemininotebook/answer/17670842", dateAccessed: "2026-12-31" },
+    { name: "Google: Raising the bar on quality in Gemini Notebook (2026-12-09), re-read for background completion", url: "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/", dateAccessed: "2026-12-31" },
+    { name: "Google blog: Gemini Notebook post feed (newest post 2026-12-16)", url: "https://blog.google/innovation-and-ai/products/gemini-notebook/rss/", dateAccessed: "2026-12-31" },
+    { name: "Google: gemini.google/subscriptions (AI Plus $4.99, AI Pro $19.99, AI Ultra $99.99 and $199.99)", url: "https://gemini.google/subscriptions/", dateAccessed: "2026-12-31" },
     { name: "Google: Immersive Audio Overviews in Gemini Notebook (2026-12-16)", url: "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/", dateAccessed: "2026-12-17" },
     { name: "Google: gemini.google/subscriptions (read 2026-12-17, plan prices unchanged)", url: "https://gemini.google/subscriptions/", dateAccessed: "2026-12-17" },
     { name: "Google: Raising the bar on quality in Gemini Notebook (2026-12-09) -- Gemini 4 models, 93% fewer hallucinations, web search switch", url: "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/", dateAccessed: "2026-12-10" },
@@ -182,7 +195,7 @@ export const notebookLm: ToolReview = {
     { name: "Reddit r/NotebookLM", dateAccessed: "2026-03-31" },
     { name: "Hands-on testing", dateAccessed: "2026-04-25" },
   ],
-  affiliateUrl: "https://notebooklm.google.com",
+  affiliateUrl: "https://notebook.google.com",
   status: "active",
   personality: {
     oneLiner: "The source-bound study partner",

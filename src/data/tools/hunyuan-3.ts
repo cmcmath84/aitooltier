@@ -90,6 +90,11 @@ export const hunyuan3: ToolReview = {
   ],
   knownIssues: [
     {
+      description: "Tencent Cloud documented a new kind of model, Hy Decision Flash. Its API name is hy-decision-v0.1-flash and it has a 256k context length. It does not write an answer. It checks text and images against questions you define and returns a decision with probabilities. It handles single-choice, yes or no, and rating questions, with up to 64 questions in one call. Tencent suggests it for intent recognition, content classification, routing, risk checks and quality scoring. The documentation page was last updated on December 30, 2026, and first showed up in the TokenHub menu between December 28 and December 31. It gives no price, and Tencent has posted no launch notice, so we cannot say when it opened or what it costs.",
+      source: "Tencent Cloud docs: Decision Model (tencentcloud.com/document/product/1300/87736, 'Last updated: 2026-12-30') and the TokenHub announcements page -- fetched 2026-12-31",
+      date: "2026-12-30",
+    },
+    {
       description: "Tencent Cloud moved its Hy4 flash API to Hy4.1 flash on December 24, 2026. A Tencent Cloud notice says the switch started at 14:00 Beijing time and needs no action from you. The model ID stays hy4-flash, and calls are billed at the existing rates. So the Hy4.1 flash API price is the Hy4 flash price: $0.07 in and $0.281 out per 1M tokens. If you test against exact outputs, run those tests again, because the same ID now answers with a newer model.",
       source: "Tencent Cloud notice 'Notice on the Silent Upgrade of the Hy4 flash model to Hy4.1 flash model' (tencentcloud.com/announce/detail/101657, published 2026-12-24) -- fetched 2026-12-28",
       date: "2026-12-24",
@@ -152,8 +157,9 @@ export const hunyuan3: ToolReview = {
   verdict:
     "Tencent has moved fast: Hy3 in July 2026, then the full Hy4 and Hy4 flash in November. Hy4 flash is the one to try first. It costs $0.07 / $0.281 per 1M tokens and handles text, images, and very long inputs. Hy4 at $0.834 / $2.501 is the stronger model for hard work, though it can think for too long and still trails the best closed models, by Tencent's own account. There are three catches. Most of the test results come from Tencent, Chinese content rules apply, and the new models use a Tencent license with limits for large model sellers. If you need plain Apache 2.0, Hy3 still has it.",
 
-  lastReviewedDate: "2026-12-28",
+  lastReviewedDate: "2026-12-31",
   dataSources: [
+    { name: "Tencent Cloud docs: Decision Model (Hy Decision Flash, hy-decision-v0.1-flash; last updated 2026-12-30)", url: "https://www.tencentcloud.com/document/product/1300/87736", dateAccessed: "2026-12-31" },
     { name: "Tencent Cloud notice: Hy4 flash silently upgraded to Hy4.1 flash (2026-12-24)", url: "https://www.tencentcloud.com/announce/detail/101657", dateAccessed: "2026-12-28" },
     { name: "Hugging Face model card: tencent/Hy4.1-flash (2026-12-22)", url: "https://huggingface.co/tencent/Hy4.1-flash/raw/main/README.md", dateAccessed: "2026-12-24" },
     { name: "Hugging Face API record: tencent/Hy4.1-flash (createdAt 2026-12-22)", url: "https://huggingface.co/api/models/tencent/Hy4.1-flash", dateAccessed: "2026-12-24" },
